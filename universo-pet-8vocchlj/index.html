@@ -53,7 +53,8 @@ nav a:hover,nav a:focus-visible{background:#f2e6cf}
 .b-capa p{margin:0 0 22px;max-width:40ch;color:#d6e2f0;font-size:17px}
 .b-capa .acoes{display:flex;flex-wrap:wrap;gap:10px}
 .orbitas{position:absolute;right:-90px;top:-90px;width:360px;height:360px;pointer-events:none}
-.orbitas circle{fill:none;stroke:#2c5b8e}
+.orbitas circle{fill:none;stroke:#2c5b8e;opacity:.55}
+@media (max-width:520px){.orbitas{width:240px;height:240px;right:-110px;top:-110px}}
 .orbitas .planeta{fill:var(--sol)}
 .giro{transform-origin:180px 180px;animation:gira 26s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
