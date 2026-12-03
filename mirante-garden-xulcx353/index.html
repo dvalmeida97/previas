@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Floricultura Mirante Garden · Floricultura no Centro de Pedro Leopoldo</title>
+<meta name="description" content="Floricultura na Rua Dirceu Lopes, 313, Centro de Pedro Leopoldo. Monte a encomenda, pergunte por uma planta e veja se está aberto agora, tudo pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Encode+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pista:#DCE7EE; --pista-2:#D6DFB0; --papel:#F3F7FA; --linha:#B9C8D4;
+  --ardosia:#22344A; --ardosia-2:#2F4762; --ardosia-3:#5A7088;
+  --tange:#F07A3E; --tange-esc:#D9612A;
+  --tinta:#1A2433; --suave:#4A5462; --claro:#D3DCE6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--pista);color:var(--tinta);font:400 16px/1.6 "Encode Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--ardosia);outline-offset:3px;border-radius:6px}
+.escuro :focus-visible{outline-color:var(--tange)}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px;margin:0}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+.serif{font-family:"Petrona",Georgia,serif}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(230,235,203,.96);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1.05 "Petrona",serif;letter-spacing:-.01em}
+.marca small{display:block;font:500 11px "Encode Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:4px;transition:background .2s,color .2s}
+nav a:hover{background:var(--pista-2)}
+nav a.cta{background:var(--ardosia);color:#fff}
+nav a.cta:hover{background:var(--ardosia-2)}
+.btn-menu{display:none;border:1.5px solid var(--tinta);background:transparent;border-radius:4px;padding:8px 14px;font:700 14px "Encode Sans",sans-serif;color:var(--tinta);cursor:pointer}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--pista);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 18px 18px;gap:2px}
+  nav a{padding:13px 12px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tange);color:var(--tinta);font:700 16px "Encode Sans",sans-serif;text-decoration:none;padding:15px 24px;border:0;border-radius:4px;cursor:pointer;transition:background .2s,transform .12s ease}
+.btn:hover{background:#F58B55}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.btn-linha:hover{background:var(--pista-2)}
+.escuro .btn-linha{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.escuro .btn-linha:hover{background:var(--ardosia-2)}
+
+/* rótulo de altitude */
+.cota{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--suave);margin:0 0 14px}
+.cota::before{content:"";width:34px;height:1.5px;background:currentColor}
+.escuro .cota{color:var(--claro)}
+h1,h2,h3{font-family:"Petrona",Georgia,serif;margin:0}
+h2{font-weight:700;font-size:clamp(32px,5vw,54px);line-height:1.02;letter-spacing:-.025em}
+h2 em{font-style:italic;font-weight:500}
+.exemplo{display:inline-block;font-size:13px;line-height:1.45;background:var(--papel);border:1px dashed var(--ardosia-3);padding:7px 11px;border-radius:4px;color:var(--suave)}
+.escuro .exemplo{background:transparent;color:var(--claro);border-color:var(--ardosia-3)}
+
+/* abertura: texto + panorama */
+.abertura{padding:56px 0 0;position:relative}
+.abertura .grade{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.abertura h1{font-weight:800;font-size:clamp(42px,7.4vw,92px);line-height:.95;letter-spacing:-.035em}
+.abertura h1 em{font-weight:500;font-style:italic;color:var(--ardosia-2)}
+.abertura .lead{font-size:18px;max-width:44ch;margin:22px 0 26px;color:var(--suave)}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.painel{border-top:1.5px solid var(--tinta);padding-top:16px;display:grid;gap:18px}
+.painel .lin{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--linha);padding-bottom:14px}
+.painel .lin:last-child{border-bottom:0}
+.painel span{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.painel b{font:700 22px/1.15 "Petrona",serif;text-align:right}
+.painel .nota b{font-size:40px;letter-spacing:-.03em}
+.painel small{display:block;font-size:13px;color:var(--suave);text-align:right;font-weight:400}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ardosia-3);margin-right:8px;vertical-align:1px}
+.ponto.on{background:#2E7D4F;box-shadow:0 0 0 4px rgba(46,125,79,.22)}
+@media (max-width:860px){.abertura .grade{grid-template-columns:1fr;gap:28px}.abertura{padding-top:36px}}
+
+.panorama{display:block;width:100%;height:clamp(260px,34vw,420px);margin-top:44px}
+.panorama .cam{will-change:transform}
+
+/* encomenda */
+section{padding:84px 0}
+.encomenda{background:var(--ardosia);color:#fff;padding-top:64px;margin-top:-1px}
+.encomenda .grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.encomenda p.txt{color:var(--claro);max-width:40ch;font-size:17px}
+.encomenda h2 em{color:#FFC4A3}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:var(--ardosia-2);padding:28px;border-radius:6px;border-top:4px solid var(--tange)}
+.form .cheio{grid-column:1/-1}
+.campo{display:grid;gap:7px;font-size:14px;font-weight:600;color:#fff;margin:0;border:0;padding:0;min-width:0}
+.campo legend{padding:0;margin-bottom:8px;font-weight:600}
+.campo input,.campo select,.campo textarea{font:inherit;font-weight:400;width:100%;padding:12px 13px;border:1.5px solid var(--ardosia-3);border-radius:4px;background:var(--ardosia);color:#fff}
+.campo textarea{resize:vertical;min-height:84px}
+.campo input::placeholder,.campo textarea::placeholder{color:#AFBCCB}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--tange);outline:none}
+.campo input[type=date]{color-scheme:dark}
+.tipos{display:flex;flex-wrap:wrap;gap:8px}
+.tipos label{position:relative}
+.tipos input{position:absolute;opacity:0;width:1px;height:1px}
+.tipos span{display:block;padding:9px 14px;border:1.5px solid var(--ardosia-3);border-radius:999px;font-weight:500;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tipos label:hover span{border-color:#fff}
+.tipos input:checked+span{background:var(--tange);border-color:var(--tange);color:var(--tinta);font-weight:700}
+.tipos input:focus-visible+span{outline:3px solid var(--tange);outline-offset:3px}
+.modo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.modo label span{border-radius:4px;text-align:center}
+.previa-msg{background:var(--ardosia);border-left:3px solid var(--tange);padding:12px 14px;font-size:14px;color:var(--claro);white-space:pre-line;border-radius:0 4px 4px 0}
+.previa-msg b{display:block;color:#fff;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+#bairro-box[hidden]{display:none}
+@media (max-width:860px){.encomenda .grade{grid-template-columns:1fr;gap:28px}}
+@media (max-width:560px){.form{grid-template-columns:1fr;padding:20px}.modo{grid-template-columns:1fr}}
+
+/* estufa: tem essa planta? */
+.estufa .cab{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.estufa .cab p{max-width:46ch;color:var(--suave);margin:14px 0 0;font-size:17px}
+.vidraca{display:grid;grid-template-columns:repeat(3,1fr);border:3px solid var(--ardosia);background:var(--ardosia);gap:3px;border-radius:120px 120px 0 0;overflow:hidden;padding-top:36px;position:relative}
+.vidraca::before{content:"";position:absolute;top:0;left:0;right:0;height:36px;background:repeating-linear-gradient(90deg,var(--papel) 0 calc(16.66% - 3px),var(--ardosia) calc(16.66% - 3px) 16.66%)}
+.vidro{position:relative;background:var(--papel);border:0;padding:16px 14px 14px;font:600 15px/1.25 "Encode Sans",sans-serif;color:var(--tinta);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;transition:background .2s}
+.vidro svg{width:74px;height:74px;transition:transform .3s ease}
+.vidro:hover{background:#FDFEF6}
+.vidro:hover svg{transform:translateY(-3px) rotate(-2deg)}
+.vidro[aria-pressed="true"]{background:var(--pista-2)}
+.vidro[aria-pressed="true"]::after{content:"✓";position:absolute;top:8px;right:10px;width:24px;height:24px;border-radius:50%;background:var(--tange);color:var(--tinta);font-size:13px;line-height:24px;font-weight:800}
+.vidro:focus-visible{outline-offset:-5px}
+.pedido-planta{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:22px;align-items:end}
+.pedido-planta .campo{color:var(--tinta)}
+.pedido-planta .campo input{background:var(--papel);color:var(--tinta);border-color:var(--linha)}
+.pedido-planta .campo input:focus{border-color:var(--ardosia)}
+.pedido-planta .campo input::placeholder{color:#6B7480}
+.foto{display:flex;align-items:flex-start;gap:10px;font-size:15px;margin-top:12px;cursor:pointer}
+.foto input{width:20px;height:20px;accent-color:var(--ardosia);margin:2px 0 0;flex:none}
+.escolhidas{font-size:14px;color:var(--suave);margin:10px 0 0;min-height:1.4em}
+@media (max-width:760px){.pedido-planta{grid-template-columns:1fr}}
+@media (max-width:520px){.vidraca{grid-template-columns:repeat(2,1fr);border-radius:80px 80px 0 0}.vidraca::before{background:repeating-linear-gradient(90deg,var(--papel) 0 calc(25% - 3px),var(--ardosia) calc(25% - 3px) 25%)}.vidro svg{width:62px;height:62px}}
+
+/* horário e endereço */
+.visita{padding-top:0}
+.horizonte{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--tinta)}
+.horizonte>div{padding:34px 0}
+.horizonte>div:first-child{padding-right:40px;border-right:1px solid var(--linha)}
+.horizonte>div:last-child{padding-left:40px}
+.agora{font:700 clamp(30px,4.4vw,46px)/1.05 "Petrona",serif;letter-spacing:-.02em;margin:6px 0 6px}
+.agora-sub{color:var(--suave);margin:0 0 22px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#A4441A;font-weight:700}
+.endereco{font:700 clamp(26px,3.4vw,36px)/1.1 "Petrona",serif;letter-spacing:-.015em;margin:6px 0 10px;font-style:normal}
+.endereco+p{color:var(--suave);margin:0 0 24px}
+.voz{margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--linha)}
+.voz blockquote{margin:0;font:500 italic 21px/1.35 "Petrona",serif}
+.voz figcaption{font-size:14px;color:var(--suave);margin-top:10px}
+.etiqueta{font-size:14px;color:var(--suave);margin:18px 0 0}
+@media (max-width:760px){.horizonte{grid-template-columns:1fr}.horizonte>div:first-child{padding-right:0;border-right:0;border-bottom:1px solid var(--linha)}.horizonte>div:last-child{padding-left:0}}
+
+footer{background:var(--tinta);color:var(--claro);padding:40px 0 110px;font-size:14px}
+footer b{display:block;color:#fff;font:700 22px "Petrona",serif;margin-bottom:6px}
+footer a{color:#fff}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(26,36,51,.28)}
+@media (min-width:781px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.vidro,.vidro svg,.tipos span,nav a{transition:none}
+  .vidro:hover svg{transform:none}
+  .panorama .cam{transform:none!important}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Floricultura Mirante Garden (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Floricultura na Rua Dirceu Lopes, 313, Centro de Pedro Leopoldo. Monte a encomenda, pergunte por uma planta e veja se está aberto agora, tudo pelo…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/mirante-garden-xulcx353/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/mirante-garden-xulcx353/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Floricultura Mirante Garden">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Floricultura Mirante Garden. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Floricultura Mirante Garden, início">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="18" fill="#22344A"/><circle cx="26" cy="14" r="4" fill="#F07A3E"/><path d="M1.5 24c6-5 11-6 17-2s11 3 18-1V26a18 18 0 0 1-35 0z" fill="#D6DFB0"/><path d="M4 30c5-3 9-3 14-.5s10 2.5 15-.5a18 18 0 0 1-29 1z" fill="#9FB08A"/></svg>
+      <span>Mirante Garden<small>Floricultura</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#encomenda">Encomenda</a></li>
+      <li><a href="#planta">Tem essa planta?</a></li>
+      <li><a href="#visita">Horário e endereço</a></li>
+      <li><a class="cta" id="nav-zap" href="https://wa.me/5531971707418?text=Ol%C3%A1%2C%20Floricultura%20Mirante%20Garden!" target="_blank" rel="noopener">WhatsApp</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="abertura">
+    <div class="wrap grade">
+      <div>
+        <p class="cota">Centro · Pedro Leopoldo</p>
+        <h1>Flores e plantas, <em>vistas de perto.</em></h1>
+        <p class="lead">A Floricultura Mirante Garden fica na Rua Dirceu Lopes, 313. Conte a ocasião e o que você imagina; a mensagem chega pronta no WhatsApp da floricultura.</p>
+        <div class="acoes">
+          <a class="btn" href="#encomenda">Montar uma encomenda</a>
+          <a class="btn btn-linha" href="#planta">Perguntar por uma planta</a>
+        </div>
+      </div>
+      <div class="painel" aria-label="Resumo">
+        <div class="lin"><span><i class="ponto" id="ponto"></i><span id="status-txt" style="letter-spacing:inherit">Horário</span></span><b id="status-b">Todos os dias, desde 8h30</b></div>
+        <div class="lin nota"><span>Nota no Google</span><div><b>4,9</b><small>41 avaliações · consulta de 03/12/2026</small></div></div>
+        <div class="lin"><span>Endereço</span><b>R. Dirceu Lopes, 313</b></div>
+      </div>
+    </div>
+
+    <svg class="panorama" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle class="cam" data-v=".3" cx="860" cy="150" r="54" fill="#F07A3E"/>
+      <path class="cam" data-v=".22" d="M0 230 C120 190 220 200 330 215 S560 170 690 190 S930 230 1040 196 S1160 180 1200 186 V420 H0Z" fill="#D6DFB0"/>
+      <path class="cam" data-v=".15" d="M0 270 C140 240 250 262 380 250 S600 222 760 248 S1000 280 1200 236 V420 H0Z" fill="#B8C795"/>
+      <path class="cam" data-v=".09" d="M0 310 C160 286 300 300 430 292 S700 270 850 296 S1080 318 1200 290 V420 H0Z" fill="#7E9682"/>
+      <path class="cam" data-v=".04" d="M0 352 C180 330 330 344 480 336 S780 318 940 340 S1120 356 1200 340 V420 H0Z" fill="#4C6574"/>
+      <g class="cam" data-v="0" fill="#22344A">
+        <path d="M0 420 V380 C80 360 160 372 240 384 S420 400 520 392 S760 372 900 388 S1100 404 1200 384 V420Z"/>
+        <!-- costela-de-adão à esquerda -->
+        <path d="M40 420 C30 360 60 300 130 280 C190 262 240 300 236 350 C232 392 190 410 150 420Z"/>
+        <path d="M130 300 l-26 40 M180 292 l-12 50 M214 318 l-30 34" stroke="#4C6574" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <path d="M150 420 C150 380 140 330 130 290" stroke="#4C6574" stroke-width="3" fill="none"/>
+        <!-- samambaia -->
+        <path d="M300 420 C310 360 330 318 372 286" stroke="#22344A" stroke-width="6" fill="none"/>
+        <path d="M320 380 l-30 -14 M326 360 l-28 -20 M336 340 l-24 -24 M348 320 l-18 -26 M330 372 l26 -20 M340 350 l26 -22 M352 330 l22 -24" stroke="#22344A" stroke-width="9" stroke-linecap="round"/>
+        <!-- folhas longas à direita -->
+        <path d="M1050 420 C1040 340 1060 270 1100 230 C1110 290 1100 360 1080 420Z"/>
+        <path d="M1110 420 C1120 350 1150 300 1192 270 C1190 330 1160 380 1140 420Z"/>
+        <path d="M1000 420 C980 370 960 330 920 304 C940 350 960 390 970 420Z"/>
+      </g>
+    </svg>
+  </div>
+
+  <section class="encomenda escuro" id="encomenda">
+    <div class="wrap grade">
+      <div class="surge">
+        <p class="cota">Primeiro mirante · a encomenda</p>
+        <h2>Diga a ocasião. <em>O resto vai escrito.</em></h2>
+        <p class="txt">Escolha um tipo, a data e, se quiser, a mensagem do cartão. O WhatsApp abre com tudo isso; a floricultura vê e responde com o que tem e o valor.</p>
+        <p class="exemplo">Tipos de exemplo: a Mirante Garden confirma o que monta e o que tem na loja.</p>
+      </div>
+      <form class="form surge" id="f-enc" onsubmit="return false" aria-label="Montar encomenda">
+        <fieldset class="campo cheio">
+          <legend>O que você imagina?</legend>
+          <div class="tipos">
+            <label><input type="radio" name="tipo" value="um buquê" checked><span>Buquê</span></label>
+            <label><input type="radio" name="tipo" value="um arranjo"><span>Arranjo</span></label>
+            <label><input type="radio" name="tipo" value="um vaso com planta"><span>Vaso com planta</span></label>
+            <label><input type="radio" name="tipo" value="uma fruteira suspensa"><span>Fruteira suspensa</span></label>
+            <label><input type="radio" name="tipo" value="uma sugestão de vocês"><span>Não sei, me sugiram</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">Ocasião
+          <select id="e-ocasiao">
+            <option>Aniversário</option><option>Agradecimento</option><option>Casamento ou noivado</option><option>Homenagem</option><option>Para enfeitar a casa</option><option>Só porque sim</option>
+          </select>
+        </label>
+        <label class="campo">Para quando?
+          <input id="e-data" type="date">
+        </label>
+        <label class="campo cheio">Mensagem do cartão (opcional)
+          <textarea id="e-cartao" maxlength="240" placeholder="Ex.: Feliz aniversário, mãe! Com carinho, Ana."></textarea>
+        </label>
+        <fieldset class="campo cheio">
+          <legend>Como fica com você?</legend>
+          <div class="tipos modo">
+            <label><input type="radio" name="modo" value="buscar" checked><span>Vou buscar na loja</span></label>
+            <label><input type="radio" name="modo" value="entrega"><span>Quero perguntar: entregam?</span></label>
+          </div>
+        </fieldset>
+        <label class="campo cheio" id="bairro-box" hidden>Para qual bairro?
+          <input id="e-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Centro">
+        </label>
+        <div class="previa-msg cheio" aria-live="polite"><b>Vai assim no WhatsApp</b><span id="e-previa"></span></div>
+        <a class="btn cheio" id="e-enviar" href="https://wa.me/5531971707418" target="_blank" rel="noopener">Mandar a encomenda no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section class="estufa" id="planta">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <p class="cota">Segundo mirante · a estufa</p>
+          <h2>Tem essa planta? <em>Pergunte antes de sair.</em></h2>
+          <p>Toque nas que você procura, escreva outra se não estiver aqui e, se tiver foto, avise que vai mandar.</p>
+        </div>
+        <p class="exemplo">Plantas de exemplo: o estoque é a floricultura quem confirma.</p>
+      </div>
+
+      <div class="vidraca surge" id="vidraca">
+        <button type="button" class="vidro" aria-pressed="false" data-p="costela-de-adão">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M30 76h20l3-14H27z" fill="#F07A3E"/><path d="M40 62C40 46 34 34 22 26c14-4 30 4 32 20 1 8-4 14-14 16z" fill="#2F4762"/><path d="M30 34l8 6M28 42l10 4M46 38l-6 6" stroke="#F6F8EC" stroke-width="3" stroke-linecap="round"/></svg>
+          Costela-de-adão
+        </button>
+        <button type="button" class="vidro" aria-pressed="false" data-p="samambaia">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M28 76h24l2-12H26z" fill="#F07A3E"/><path d="M40 64C38 46 30 32 14 24M40 64C42 46 50 32 66 24M40 64V18" stroke="#2F4762" stroke-width="3" fill="none"/><path d="M22 30l-4 6M28 38l-6 4M34 48l-6 2M58 30l4 6M52 38l6 4M46 48l6 2M40 26l-5-3M40 34l5-3M40 42l-5-3" stroke="#2F4762" stroke-width="4" stroke-linecap="round"/></svg>
+          Samambaia
+        </button>
+        <button type="button" class="vidro" aria-pressed="false" data-p="suculentas">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><rect x="20" y="58" width="40" height="18" rx="2" fill="#F07A3E"/><path d="M40 58c-12 0-18-6-18-12 6 0 12 4 18 12zM40 58c12 0 18-6 18-12-6 0-12 4-18 12zM40 58c-6-6-8-14-4-22 4 8 6 14 4 22zM40 58c6-6 8-14 4-22-4 8-6 14-4 22z" fill="#2F4762"/></svg>
+          Suculentas
+        </button>
+        <button type="button" class="vidro" aria-pressed="false" data-p="orquídea">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M28 76h24l2-14H26z" fill="#F07A3E"/><path d="M38 62V22c0-6 6-8 12-6" stroke="#2F4762" stroke-width="2.5" fill="none"/><path d="M26 62c4-8 10-10 12-10-2 6-6 10-12 10zM50 62c-4-8-10-10-12-10 2 6 6 10 12 10z" fill="#2F4762"/><circle cx="52" cy="20" r="6" fill="#F6F8EC" stroke="#2F4762" stroke-width="2.5"/><circle cx="46" cy="32" r="5" fill="#F6F8EC" stroke="#2F4762" stroke-width="2.5"/><circle cx="52" cy="20" r="2" fill="#F07A3E"/></svg>
+          Orquídea
+        </button>
+        <button type="button" class="vidro" aria-pressed="false" data-p="espada-de-são-jorge">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><rect x="24" y="60" width="32" height="16" rx="2" fill="#F07A3E"/><path d="M34 60c-4-14-4-30 0-46 4 16 4 32 0 46zM44 60c-2-12 0-24 6-38 2 14 0 26-6 38zM30 60c-6-8-10-18-10-30 6 10 10 20 10 30z" fill="#2F4762"/></svg>
+          Espada-de-são-jorge
+        </button>
+        <button type="button" class="vidro" aria-pressed="false" data-p="lírio-da-paz">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M28 76h24l2-14H26z" fill="#F07A3E"/><path d="M40 62c-14-4-18-16-16-28 10 6 16 16 16 28zM40 62c14-4 18-16 16-28-10 6-16 16-16 28z" fill="#2F4762"/><path d="M40 62V30" stroke="#2F4762" stroke-width="2.5"/><path d="M40 16c8 4 8 16 0 20-8-4-8-16 0-20z" fill="#F6F8EC" stroke="#2F4762" stroke-width="2.5"/></svg>
+          Lírio-da-paz
+        </button>
+      </div>
+
+      <div class="pedido-planta surge">
+        <div>
+          <label class="campo">Procura outra? Escreva aqui
+            <input id="p-outra" type="text" placeholder="Ex.: uma planta pendente para a varanda">
+          </label>
+          <label class="foto"><input type="checkbox" id="p-foto"> Tenho uma foto da planta e quero perguntar se posso mandar.</label>
+          <p class="escolhidas" id="p-lista" aria-live="polite">Nenhuma escolhida ainda.</p>
+        </div>
+        <a class="btn" id="p-enviar" href="https://wa.me/5531971707418" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <div class="wrap">
+      <p class="cota surge">Terceiro mirante · a visita</p>
+      <div class="horizonte surge">
+        <div>
+          <span><i class="ponto" id="ponto2"></i><span id="agora-rot">Horário de hoje</span></span>
+          <p class="agora" id="agora">Aberto todos os dias</p>
+          <p class="agora-sub" id="agora-sub">Domingo também, de manhã.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h30 às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h30 às 14h</span></li>
+            <li data-d="0"><span>Domingo</span><span>8h30 às 13h</span></li>
+          </ul>
+        </div>
+        <div>
+          <span class="cota" style="margin:0">Onde fica</span>
+          <address class="endereco">R. Dirceu Lopes, nº 313</address>
+          <p>Centro · Pedro Leopoldo · MG · 33250-117</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Floricultura%20Mirante%20Garden%2C%20R.%20Dirceu%20Lopes%2C%20313%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033250-117" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="v-zap" href="https://wa.me/5531971707418" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+          <figure class="voz">
+            <blockquote>“Sensacional desde a recepção a finalização! Espaço muito organizado, com ótimas opções.”</blockquote>
+            <figcaption>Avaliação no Google · nota 4,9 com 41 avaliações (consulta de 03/12/2026)</figcaption>
+          </figure>
+          <p class="etiqueta">No cadastro do Google, a floricultura se identifica como uma empresa de empreendedoras.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Floricultura Mirante Garden</b>R. Dirceu Lopes, 313 · Centro · Pedro Leopoldo · MG · <a href="https://wa.me/5531971707418?text=Ol%C3%A1%2C%20Floricultura%20Mirante%20Garden!" target="_blank" rel="noopener">(31) 97170-7418</a></div></footer>
+<a class="btn zap" href="https://wa.me/5531971707418?text=Ol%C3%A1%2C%20Floricultura%20Mirante%20Garden!" target="_blank" rel="noopener" aria-label="Falar com a Floricultura Mirante Garden no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531971707418', NOME='Olá, Floricultura Mirante Garden!';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var HOR={0:[8.5,13],1:[8.5,18],2:[8.5,18],3:[8.5,18],4:[8.5,18],5:[8.5,18],6:[8.5,14]};
+  function fmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60);return hh+'h'+(mm?String(mm).padStart(2,'0'):'');}
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hj=HOR[d];
+  var aberto=h>=hj[0]&&h<hj[1], frase, sub;
+  if(aberto){frase='Aberto agora';sub='Hoje fecha às '+fmt(hj[1])+'.';}
+  else if(h<hj[0]){frase='Fechado agora';sub='Hoje abre às '+fmt(hj[0])+' e fecha às '+fmt(hj[1])+'.';}
+  else{var am=HOR[(d+1)%7];frase='Fechado agora';sub='Amanhã abre às '+fmt(am[0])+' e fecha às '+fmt(am[1])+'.';}
+  ['ponto','ponto2'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  document.getElementById('status-txt').textContent=frase;
+  document.getElementById('status-b').textContent=sub.replace(/\.$/,'');
+  document.getElementById('agora-rot').textContent='Agora em Pedro Leopoldo';
+  document.getElementById('agora').textContent=frase;
+  document.getElementById('agora-sub').textContent=sub;
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+  document.getElementById('v-zap').href=wa(NOME+' Estou indo até a floricultura'+(aberto?' agora':'')+'. Vocês estão aí até que horas hoje?');
+
+  // encomenda
+  var f=document.getElementById('f-enc'),dt=document.getElementById('e-data');
+  var iso=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');
+  dt.min=iso;
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function val(name){var r=f.querySelector('input[name="'+name+'"]:checked');return r?r.value:'';}
+  function montaEnc(){
+    var modo=val('modo'),bairro=document.getElementById('e-bairro').value.trim(),cartao=document.getElementById('e-cartao').value.trim();
+    document.getElementById('bairro-box').hidden=modo!=='entrega';
+    var quando='';
+    if(dt.value){var p=dt.value.split('-'),x=new Date(+p[0],+p[1]-1,+p[2]);quando=p[2]+'/'+p[1]+' ('+DIAS[x.getDay()]+')';}
+    var t=NOME+' Queria fazer uma encomenda.\nO que imagino: '+val('tipo')+'\nOcasião: '+document.getElementById('e-ocasiao').value.toLowerCase()
+      +(quando?'\nPara: '+quando:'')
+      +(cartao?'\nMensagem do cartão: "'+cartao+'"':'')
+      +(modo==='entrega'?'\nVocês entregam?'+(bairro?' Seria no bairro '+bairro+'.':''):'\nVou buscar na loja.')
+      +'\nO que vocês sugerem e quanto fica?';
+    document.getElementById('e-previa').textContent=t;
+    document.getElementById('e-enviar').href=wa(t);
+  }
+  f.addEventListener('input',montaEnc);f.addEventListener('change',montaEnc);montaEnc();
+
+  // tem essa planta?
+  var vid=document.querySelectorAll('.vidro'),outra=document.getElementById('p-outra'),foto=document.getElementById('p-foto');
+  function montaPlanta(){
+    var esc=[].filter.call(vid,function(b){return b.getAttribute('aria-pressed')==='true';}).map(function(b){return b.dataset.p;});
+    var o=outra.value.trim(),lista=esc.slice();if(o)lista.push(o);
+    document.getElementById('p-lista').textContent=lista.length?'Vai perguntar por: '+lista.join(', ')+'.':'Nenhuma escolhida ainda.';
+    var t=NOME+(lista.length?' Vocês têm '+lista.join(', ')+'?':' Queria saber que plantas vocês têm hoje.')
+      +(foto.checked?' Tenho uma foto da planta: posso mandar aqui para vocês verem?':'');
+    document.getElementById('p-enviar').href=wa(t);
+  }
+  vid.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');montaPlanta();});});
+  outra.addEventListener('input',montaPlanta);foto.addEventListener('change',montaPlanta);montaPlanta();
+
+  // panorama em camadas (paralaxe leve)
+  if(!reduz){
+    var cams=document.querySelectorAll('.panorama .cam'),pend=false;
+    window.addEventListener('scroll',function(){
+      if(pend)return;pend=true;
+      requestAnimationFrame(function(){var y=Math.min(window.scrollY,700);cams.forEach(function(c){c.style.transform='translateY('+(y*parseFloat(c.dataset.v)*.5)+'px)';});pend=false;});
+    },{passive:true});
+  }
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !reduz){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

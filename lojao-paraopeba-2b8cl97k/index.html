@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lojão Paraopeba — utilidades, decoração e bijuterias no Centro (prévia)</title>
+<meta name="description" content="Prévia de site para o Lojão Paraopeba, loja de utilidades, decoração e bijuterias na Rua Olímpio Moreira, 10, Centro de Paraopeba. Pergunte se tem, peça para separar e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Reddit+Sans:wght@400;500;700;800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --piso:#F1EEE6; --piso-2:#E6E1D4; --branco:#FFFDF8;
+  --tinta:#1B1F3B; --tinta-2:#2A2F55; --suave:#4E5270;
+  --casa:#C7361F; --deco:#0F6E63; --bijou:#A8206F; --brinq:#F2B705;
+  --linha:#D3CCBC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Reddit Sans',system-ui,sans-serif;background:var(--piso);color:var(--tinta);font-size:17px;line-height:1.55;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brinq);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:'Bowlby One',Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em}
+.mono{font-family:'DM Mono',ui-monospace,monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:30;background:var(--piso);border-bottom:3px solid var(--tinta)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bowlby One',sans-serif;font-size:20px;line-height:1}
+.marca .tag{display:inline-block;background:var(--tinta);color:var(--piso);padding:7px 12px 7px 20px;position:relative;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%)}
+.marca .tag::before{content:"";position:absolute;left:9px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--piso)}
+.btn-menu{font:700 15px 'Reddit Sans',sans-serif;background:var(--tinta);color:#fff;border:0;padding:10px 16px;border-radius:6px;cursor:pointer}
+nav ul{list-style:none}
+#nav{position:absolute;left:0;right:0;top:100%;background:var(--piso);border-bottom:3px solid var(--tinta);display:none}
+#nav.aberto{display:block}
+#nav a{display:block;padding:14px 16px;text-decoration:none;font-weight:700;border-top:1px solid var(--linha)}
+#nav a:hover{background:var(--piso-2)}
+@media (min-width:860px){
+  .btn-menu{display:none}
+  #nav{position:static;display:block;border:0;background:none}
+  #nav ul{display:flex;gap:4px}
+  #nav a{border:0;padding:8px 12px;border-radius:6px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 16px 'Reddit Sans',sans-serif;text-decoration:none;padding:14px 20px;border-radius:8px;border:3px solid var(--tinta);cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;box-shadow:4px 4px 0 var(--tinta)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--tinta)}
+.btn-zap{background:var(--tinta);color:#fff;box-shadow:4px 4px 0 var(--brinq)}
+.btn-zap:hover{box-shadow:6px 6px 0 var(--brinq)}
+.btn-zap:active{box-shadow:1px 1px 0 var(--brinq)}
+.btn-claro{background:var(--branco);color:var(--tinta)}
+
+/* topo */
+.topo{padding:40px 0 56px}
+.topo .wrap{display:grid;gap:36px}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--branco);border:2px solid var(--tinta);border-radius:999px;padding:6px 14px 6px 10px;font-weight:700;font-size:15px}
+.ponto{width:12px;height:12px;border-radius:50%;background:#9A9AA6;flex:none}
+.ponto.on{background:#1E8A4C;box-shadow:0 0 0 4px rgba(30,138,76,.2)}
+.topo h1{font-size:clamp(38px,8.4vw,76px);margin:18px 0 16px}
+.topo h1 .s{display:inline-block;padding:0 .16em;color:#fff;transform:rotate(-1.5deg)}
+.topo h1 .s1{background:var(--casa)}
+.topo h1 .s2{background:var(--deco);transform:rotate(1deg)}
+.topo h1 .s3{background:var(--bijou)}
+.topo h1 .s4{background:var(--brinq);color:var(--tinta);transform:rotate(1.5deg)}
+.topo p.lead{font-size:19px;max-width:34em;color:var(--suave)}
+.topo .acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.nota{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:22px;font-size:15px;color:var(--suave)}
+.nota b{font-family:'Bowlby One',sans-serif;font-weight:400;font-size:26px;color:var(--tinta)}
+
+/* gôndola */
+.gondola{background:var(--branco);border:3px solid var(--tinta);border-radius:10px;padding:14px 14px 0;box-shadow:8px 8px 0 var(--tinta);max-width:520px;width:100%;justify-self:center}
+.prat{position:relative;height:108px;border-bottom:10px solid var(--tinta);display:flex;align-items:flex-end;gap:10px;padding:0 6px 0 6px}
+.prat+.prat{margin-top:12px}
+.prat .etq{position:absolute;left:0;bottom:-30px;z-index:2;color:#fff;font-family:'DM Mono',monospace;font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:2px}
+.prat:nth-last-child(2){margin-bottom:34px}
+.prat svg{height:86px;width:auto}
+.e-casa{background:var(--casa)} .e-deco{background:var(--deco)} .e-bijou{background:var(--bijou)} .e-brinq{background:var(--brinq);color:var(--tinta)!important}
+.gondola .pe{font-size:12px;color:var(--suave);text-align:center;padding:6px 0 10px}
+@media (min-width:900px){
+  .topo{padding:64px 0 80px}
+  .topo .wrap{grid-template-columns:1.15fr .85fr;align-items:center}
+}
+
+/* faixa de seções */
+.faixa{background:var(--tinta);color:#fff;padding:14px 0;overflow:hidden}
+.faixa ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center}
+.faixa li{font-family:'Bowlby One',sans-serif;font-size:18px;display:flex;align-items:center;gap:10px}
+.faixa li::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--c)}
+
+section{padding:64px 0}
+.cab{max-width:720px;margin-bottom:30px}
+.cab .mono{display:inline-block;margin-bottom:12px;color:var(--suave)}
+.cab h2{font-size:clamp(30px,5.4vw,50px);margin-bottom:12px}
+.cab p{color:var(--suave);font-size:18px}
+
+/* tem isso aí */
+.corredores{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:0}
+.corredores button{font:700 16px 'Reddit Sans',sans-serif;border:3px solid var(--tinta);background:var(--branco);color:var(--tinta);padding:10px 16px 10px 14px;border-radius:8px 8px 0 0;border-bottom:0;cursor:pointer;display:flex;align-items:center;gap:8px;transition:background .15s ease}
+.corredores button::before{content:"";width:12px;height:12px;border-radius:2px;background:var(--c)}
+.corredores button[aria-selected="true"]{background:var(--c);color:#fff}
+.corredores button[aria-selected="true"]::before{background:#fff}
+.corredores button[data-k="brinq"][aria-selected="true"]{color:var(--tinta)}
+.corredores button[data-k="brinq"][aria-selected="true"]::before{background:var(--tinta)}
+.balcao{border:3px solid var(--tinta);background:var(--branco);border-radius:0 10px 10px 10px;display:grid;gap:0;overflow:hidden}
+.balcao .lado{padding:24px}
+.balcao .lado+.lado{border-top:3px dashed var(--linha)}
+.painel-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.painel-topo h3{font-size:28px}
+.selo{font-family:'DM Mono',monospace;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:2px dashed var(--tinta);padding:4px 8px;border-radius:4px}
+.painel p.aviso{font-size:15px;color:var(--suave);margin-bottom:16px}
+.itens{display:flex;flex-wrap:wrap;gap:10px}
+.itens button{font:500 16px 'Reddit Sans',sans-serif;background:var(--piso);border:2px solid var(--linha);color:var(--tinta);padding:9px 14px;border-radius:999px;cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.itens button:hover{border-color:var(--tinta)}
+.itens button[aria-pressed="true"]{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.itens button[aria-pressed="true"]::before{content:"✓ "}
+label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+input[type=text],textarea,select{width:100%;font:400 17px 'Reddit Sans',sans-serif;color:var(--tinta);background:#fff;border:2px solid var(--tinta);border-radius:8px;padding:11px 12px}
+textarea{min-height:84px;resize:vertical}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:500;background:var(--piso);border-radius:8px;padding:12px;margin-top:16px;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--tinta);flex:none}
+.foto{display:flex;gap:14px;align-items:center;margin-top:6px}
+.foto svg{flex:none}
+.previa-msg{background:var(--piso);border-left:6px solid var(--c,var(--tinta));border-radius:6px;padding:14px;font-size:15px;white-space:pre-wrap;margin:16px 0;color:var(--tinta);min-height:60px}
+.lado .acoes{display:flex;flex-wrap:wrap;gap:12px}
+@media (min-width:900px){
+  .balcao{grid-template-columns:1.1fr .9fr}
+  .balcao .lado+.lado{border-top:0;border-left:3px dashed var(--linha)}
+}
+
+/* separar */
+.separar{background:var(--tinta);color:#fff}
+.separar .cab p,.separar .cab .mono{color:#C9CBE0}
+.sep-grid{display:grid;gap:28px}
+.bilhete{background:var(--branco);color:var(--tinta);border-radius:10px;padding:24px;position:relative}
+.bilhete::after{content:"";position:absolute;left:24px;right:24px;top:-8px;height:16px;background:radial-gradient(circle at 8px 8px,var(--tinta) 6px,transparent 6.5px) 0 0/22px 16px repeat-x}
+.bilhete h3{font-size:24px;margin-bottom:4px}
+.lista{list-style:none;margin:14px 0 4px;display:grid;gap:8px}
+.lista li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px dotted var(--linha);padding:6px 0}
+.lista li button{font:700 13px 'Reddit Sans',sans-serif;background:none;border:2px solid var(--linha);border-radius:6px;padding:4px 8px;cursor:pointer;color:var(--tinta)}
+.lista li button:hover{border-color:var(--tinta)}
+.vazia{color:var(--suave);font-size:15px}
+.add{display:flex;gap:8px;margin-top:10px}
+.add input{flex:1;min-width:0}
+.add button{font:800 15px 'Reddit Sans',sans-serif;background:var(--brinq);color:var(--tinta);border:2px solid var(--tinta);border-radius:8px;padding:0 14px;cursor:pointer}
+.dias{display:flex;flex-wrap:wrap;gap:8px}
+.dias label{margin:0;font-weight:500}
+.dias input{position:absolute;opacity:0;width:1px;height:1px}
+.dias span{display:inline-block;border:2px solid var(--linha);border-radius:8px;padding:8px 12px;cursor:pointer;background:var(--piso)}
+.dias input:checked+span{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.dias input:focus-visible+span{outline:3px solid var(--brinq);outline-offset:2px}
+.passos{list-style:none;display:grid;gap:18px;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+.passos li::before{content:counter(p);font-family:'Bowlby One',sans-serif;font-size:22px;width:48px;height:48px;display:grid;place-items:center;border-radius:6px;background:var(--c);color:#fff}
+.passos li:nth-child(1){--c:var(--casa)} .passos li:nth-child(2){--c:var(--deco)} .passos li:nth-child(3){--c:var(--bijou)}
+.passos b{display:block;font-size:18px}
+.passos span{color:#C9CBE0}
+@media (min-width:900px){.sep-grid{grid-template-columns:.8fr 1.2fr;align-items:start}}
+
+/* onde */
+.onde-grid{display:grid;gap:24px}
+.placa{background:var(--branco);border:3px solid var(--tinta);border-radius:10px;padding:24px}
+.placa h3{font-size:26px;margin-bottom:10px}
+.agora{display:flex;align-items:center;gap:12px;font-family:'Bowlby One',sans-serif;font-size:clamp(26px,4.6vw,36px);line-height:1.1;margin-bottom:6px}
+.agora .ponto{width:18px;height:18px}
+#agora-sub{color:var(--suave);margin-bottom:18px}
+.horas{list-style:none;border-top:2px solid var(--tinta)}
+.horas li{display:flex;justify-content:space-between;gap:10px;padding:11px 10px;border-bottom:1px solid var(--linha)}
+.horas li.hoje{background:var(--brinq);font-weight:800}
+.horas li.hoje::after{content:""}
+.end{font-size:20px;font-weight:700;line-height:1.35;margin-bottom:16px}
+.placa .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.mapa{margin-top:22px;border:2px solid var(--tinta);border-radius:8px;overflow:hidden;background:var(--piso-2)}
+.mapa svg{width:100%;height:auto}
+.etiquetas{margin-top:18px;font-size:14px;color:var(--suave)}
+@media (min-width:900px){.onde-grid{grid-template-columns:1fr 1fr}}
+
+/* avaliação */
+.aval{padding:56px 0;background:var(--piso-2)}
+.aval .wrap{display:grid;gap:18px;align-items:center}
+.aval blockquote{font-family:'Bowlby One',sans-serif;font-size:clamp(26px,4.8vw,44px);line-height:1.1}
+.aval blockquote::before{content:"“";color:var(--casa)}
+.aval blockquote::after{content:"”";color:var(--casa)}
+.aval cite{font-style:normal;font-size:15px;color:var(--suave)}
+.aval .num{font-family:'Bowlby One',sans-serif;font-size:56px;line-height:1}
+@media (min-width:900px){.aval .wrap{grid-template-columns:1fr auto;gap:48px}}
+
+footer{background:var(--tinta);color:#C9CBE0;padding:36px 0 96px;font-size:15px}
+footer .wrap{display:grid;gap:10px}
+footer strong{color:#fff;font-family:'Bowlby One',sans-serif;font-weight:400;font-size:22px}
+footer a{color:#fff}
+@media (min-width:860px){footer{padding-bottom:36px}}
+
+.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;height:60px;border-radius:50%;background:#1E8A4C;display:grid;place-items:center;border:3px solid var(--tinta);box-shadow:3px 3px 0 var(--tinta);transition:transform .15s ease}
+.zap-fixo:hover{transform:scale(1.06)}
+@media (min-width:860px){.zap-fixo{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+.balanca{animation:balanca 5s ease-in-out infinite;transform-origin:50% 0}
+@keyframes balanca{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .surge{opacity:1;transform:none;transition:none}
+  .balanca{animation:none}
+  .btn,.zap-fixo,.corredores button,.itens button{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Lojão Paraopeba (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Prévia de site para o Lojão Paraopeba, loja de utilidades, decoração e bijuterias na Rua Olímpio Moreira, 10, Centro de Paraopeba. Pergunte se…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/lojao-paraopeba-2b8cl97k/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/lojao-paraopeba-2b8cl97k/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Lojão Paraopeba">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para o Lojão Paraopeba. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Lojão Paraopeba, voltar ao topo"><span class="tag">Lojão Paraopeba</span></a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tem">Tem isso aí?</a></li>
+      <li><a href="#separar">Separar para buscar</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+<section class="topo" aria-labelledby="titulo">
+  <div class="wrap">
+    <div>
+      <span class="status"><span class="ponto" id="ponto-topo"></span><span id="status-topo">Horário da loja</span></span>
+      <h1 id="titulo"><span class="s s1">Casa</span>, <span class="s s2">decoração</span>, <span class="s s3">bijuteria</span> e <span class="s s4">brinquedo</span> no Centro de Paraopeba.</h1>
+      <p class="lead">O Lojão fica na Rua Olímpio Moreira, 10. Antes de passar lá, pergunte pelo WhatsApp se tem o que você procura ou peça para separar.</p>
+      <div class="acoes">
+        <a class="btn btn-zap" id="zap-topo" href="https://wa.me/5531997384294?text=Ol%C3%A1%2C%20Loj%C3%A3o%20Paraopeba!" target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+        <a class="btn btn-claro" href="#tem">Ver as seções</a>
+      </div>
+      <p class="nota"><b>5,0</b> no Google, 14 avaliações (consulta de 03/12/2026)</p>
+    </div>
+
+    <div class="gondola" aria-hidden="true">
+      <div class="prat">
+        <svg viewBox="0 0 220 86"><rect x="6" y="40" width="58" height="40" rx="4" fill="#C7361F"/><rect x="0" y="36" width="70" height="8" rx="3" fill="#1B1F3B"/><rect x="64" y="46" width="22" height="5" rx="2" fill="#1B1F3B"/><rect x="100" y="22" width="26" height="58" rx="5" fill="#F1EEE6" stroke="#1B1F3B" stroke-width="3"/><rect x="106" y="14" width="14" height="10" rx="2" fill="#1B1F3B"/><rect x="140" y="52" width="70" height="28" rx="4" fill="none" stroke="#1B1F3B" stroke-width="3"/><rect x="146" y="44" width="58" height="10" rx="3" fill="#0F6E63"/></svg>
+        <span class="etq e-casa">Casa</span>
+      </div>
+      <div class="prat">
+        <svg viewBox="0 0 220 86"><path d="M20 80 Q8 50 26 30 L22 18 h24 l-4 12 Q60 50 48 80z" fill="#0F6E63"/><path d="M34 30 q-10 -14 -2 -28 M34 30 q12 -10 8 -26" stroke="#1B1F3B" stroke-width="3" fill="none"/><rect x="78" y="18" width="52" height="62" fill="#F2B705" stroke="#1B1F3B" stroke-width="3"/><path d="M86 70 l12 -22 10 14 8 -10 8 18z" fill="#1B1F3B"/><rect x="148" y="46" width="14" height="34" fill="#F1EEE6" stroke="#1B1F3B" stroke-width="3"/><path d="M155 44 q-5 -8 0 -14 q5 6 0 14" fill="#C7361F"/><rect x="172" y="56" width="14" height="24" fill="#F1EEE6" stroke="#1B1F3B" stroke-width="3"/></svg>
+        <span class="etq e-deco">Decoração</span>
+      </div>
+      <div class="prat">
+        <svg viewBox="0 0 220 86"><g class="balanca"><path d="M20 4 Q50 70 80 4" fill="none" stroke="#A8206F" stroke-width="4"/><circle cx="50" cy="40" r="7" fill="#F2B705" stroke="#1B1F3B" stroke-width="2"/></g><rect x="96" y="6" width="4" height="74" fill="#1B1F3B"/><rect x="90" y="76" width="16" height="4" fill="#1B1F3B"/><circle cx="98" cy="30" r="9" fill="none" stroke="#A8206F" stroke-width="4"/><circle cx="98" cy="54" r="9" fill="none" stroke="#0F6E63" stroke-width="4"/><path d="M136 30 v24" stroke="#1B1F3B" stroke-width="2"/><path d="M128 54 l8 14 8 -14z" fill="#A8206F"/><path d="M176 30 v24" stroke="#1B1F3B" stroke-width="2"/><circle cx="176" cy="62" r="8" fill="#F2B705" stroke="#1B1F3B" stroke-width="2"/></svg>
+        <span class="etq e-bijou">Bijuteria</span>
+      </div>
+      <div class="prat">
+        <svg viewBox="0 0 220 86"><circle cx="34" cy="56" r="24" fill="#F2B705" stroke="#1B1F3B" stroke-width="3"/><path d="M10 56 h48 M34 32 q14 24 0 48" stroke="#1B1F3B" stroke-width="3" fill="none"/><rect x="74" y="48" width="64" height="20" rx="6" fill="#C7361F"/><path d="M86 48 l10 -14 h26 l8 14z" fill="#C7361F"/><circle cx="90" cy="72" r="8" fill="#1B1F3B"/><circle cx="124" cy="72" r="8" fill="#1B1F3B"/><rect x="152" y="58" width="22" height="22" fill="#0F6E63"/><rect x="176" y="58" width="22" height="22" fill="#A8206F"/><rect x="164" y="36" width="22" height="22" fill="#F2B705" stroke="#1B1F3B" stroke-width="2"/></svg>
+        <span class="etq e-brinq">Brinquedos</span>
+      </div>
+      <p class="pe">Ilustração. As fotos da loja entram aqui.</p>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <ul>
+    <li style="--c:var(--casa)">Utilidades</li>
+    <li style="--c:var(--deco)">Decoração</li>
+    <li style="--c:var(--bijou)">Bijuterias</li>
+    <li style="--c:var(--brinq)">Brinquedos</li>
+  </ul>
+</div>
+
+<section id="tem" aria-labelledby="t-tem">
+  <div class="wrap">
+    <div class="cab surge">
+      <span class="mono">Corredor por corredor</span>
+      <h2 id="t-tem">Tem isso aí?</h2>
+      <p>Escolha a seção, marque o que procura ou escreva com suas palavras. A mensagem sai pronta para o WhatsApp da loja, e dá para mandar a foto do item logo depois.</p>
+    </div>
+
+    <div class="surge">
+      <div class="corredores" role="tablist" aria-label="Seções da loja">
+        <button role="tab" id="tab-casa" data-k="casa" aria-selected="true" aria-controls="painel" style="--c:var(--casa)">Casa e cozinha</button>
+        <button role="tab" id="tab-deco" data-k="deco" aria-selected="false" aria-controls="painel" tabindex="-1" style="--c:var(--deco)">Decoração</button>
+        <button role="tab" id="tab-bijou" data-k="bijou" aria-selected="false" aria-controls="painel" tabindex="-1" style="--c:var(--bijou)">Bijuteria</button>
+        <button role="tab" id="tab-brinq" data-k="brinq" aria-selected="false" aria-controls="painel" tabindex="-1" style="--c:var(--brinq)">Brinquedos</button>
+      </div>
+      <div class="balcao" id="balcao" style="--c:var(--casa)">
+        <div class="lado painel" id="painel" role="tabpanel" aria-labelledby="tab-casa">
+          <div class="painel-topo"><h3 id="painel-titulo">Casa e cozinha</h3><span class="selo">Itens de exemplo</span></div>
+          <p class="aviso">Exemplos para facilitar a pergunta. Quem confirma o que tem é a loja.</p>
+          <div class="itens" id="itens"></div>
+          <label for="t-outro">Ou escreva o que procura</label>
+          <input type="text" id="t-outro" placeholder="Ex.: pote com tampa, tamanho médio" autocomplete="off">
+        </div>
+        <div class="lado">
+          <div class="foto">
+            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="12" width="48" height="36" rx="6" fill="none" stroke="#1B1F3B" stroke-width="3"/><rect x="18" y="6" width="20" height="8" rx="2" fill="#1B1F3B"/><circle cx="28" cy="30" r="10" fill="#F2B705" stroke="#1B1F3B" stroke-width="3"/><text x="28" y="35" text-anchor="middle" font-family="Bowlby One, sans-serif" font-size="13" fill="#1B1F3B">?</text></svg>
+            <p><b>Não sabe o nome da coisa?</b><br>Tire uma foto ou mande um print. Marque abaixo e a mensagem já avisa que a foto vai em seguida.</p>
+          </div>
+          <label class="check"><input type="checkbox" id="t-foto"> Vou mandar uma foto do que procuro</label>
+          <div class="previa-msg" id="t-msg" aria-live="polite"></div>
+          <div class="acoes">
+            <a class="btn btn-zap" id="t-enviar" href="https://wa.me/5531997384294" target="_blank" rel="noopener">Perguntar se tem</a>
+            <button class="btn btn-claro" type="button" id="t-lista">Pôr na lista de separar</button>
+          </div>
+          <p id="t-ok" class="vazia" role="status" style="margin-top:12px"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="separar" id="separar" aria-labelledby="t-sep">
+  <div class="wrap">
+    <div class="cab surge">
+      <span class="mono">Passa e pega</span>
+      <h2 id="t-sep">Separar para buscar na loja</h2>
+      <p>Monte a lista, diga quando pretende passar e mande para a loja. A loja vê a mensagem e responde se dá para separar.</p>
+    </div>
+    <div class="sep-grid">
+      <ol class="passos surge">
+        <li><div><b>Monte a lista</b><span>Use as seções acima ou escreva aqui mesmo.</span></div></li>
+        <li><div><b>Escolha o dia</b><span>Segunda a sexta até 18:30, sábado até 14h.</span></div></li>
+        <li><div><b>Mande pelo WhatsApp</b><span>A mensagem sai pronta, com a lista e o seu nome.</span></div></li>
+      </ol>
+      <div class="bilhete surge">
+        <h3>Minha lista</h3>
+        <ul class="lista" id="lista"></ul>
+        <p class="vazia" id="lista-vazia">Nada na lista ainda.</p>
+        <div class="add">
+          <label for="s-item" class="mono" style="position:absolute;left:-9999px">Adicionar item</label>
+          <input type="text" id="s-item" placeholder="Adicionar item" autocomplete="off">
+          <button type="button" id="s-add">Pôr</button>
+        </div>
+        <label for="s-nome">Seu nome</label>
+        <input type="text" id="s-nome" autocomplete="given-name">
+        <fieldset style="border:0;margin-top:18px">
+          <legend style="font-weight:700;font-size:15px;margin-bottom:6px">Quando pretende passar</legend>
+          <div class="dias" id="dias">
+            <label><input type="radio" name="dia" value="hoje" checked><span>Hoje</span></label>
+            <label><input type="radio" name="dia" value="amanhã"><span>Amanhã</span></label>
+            <label><input type="radio" name="dia" value="no sábado de manhã"><span>Sábado de manhã</span></label>
+            <label><input type="radio" name="dia" value="ainda esta semana"><span>Esta semana</span></label>
+          </div>
+        </fieldset>
+        <div class="previa-msg" id="s-msg" aria-live="polite" style="--c:var(--deco)"></div>
+        <a class="btn btn-zap" id="s-enviar" href="https://wa.me/5531997384294" target="_blank" rel="noopener">Pedir para separar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="aval" aria-label="Avaliação no Google">
+  <div class="wrap surge">
+    <figure>
+      <blockquote>Vc encontra tudo que precisa para sua casa</blockquote>
+      <figcaption><cite>Avaliação no Google</cite></figcaption>
+    </figure>
+    <div><div class="num">5,0</div><p class="vazia">14 avaliações no Google<br>(consulta de 03/12/2026)</p></div>
+  </div>
+</section>
+
+<section id="onde" aria-labelledby="t-onde">
+  <div class="wrap">
+    <div class="cab surge">
+      <span class="mono">Rua Olímpio Moreira, 10</span>
+      <h2 id="t-onde">Aberto agora?</h2>
+      <p>O status abaixo segue o horário do cadastro no Google, pelo relógio de Brasília. Sábado a loja fecha mais cedo, às 14h.</p>
+    </div>
+    <div class="onde-grid">
+      <div class="placa surge">
+        <p class="agora"><span class="ponto" id="ponto"></span><span id="agora">Horário</span></p>
+        <p id="agora-sub">&nbsp;</p>
+        <ul class="horas" id="horas">
+          <li data-d="1-5"><span>Segunda a sexta</span><span>08:30 – 18:30</span></li>
+          <li data-d="6"><span>Sábado</span><span>08:30 – 14:00</span></li>
+          <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+        </ul>
+      </div>
+      <div class="placa surge">
+        <h3>Onde fica</h3>
+        <p class="end">R. Olímpio Moreira, 10 – Centro<br>Paraopeba – MG, 35774-000</p>
+        <div class="acoes">
+          <a class="btn btn-zap" href="https://www.google.com/maps/search/?api=1&amp;query=Loj%C3%A3o%20Paraopeba%2C%20R.%20Ol%C3%ADmpio%20Moreira%2C%2010%2C%20Centro%2C%20Paraopeba%20-%20MG%2C%2035774-000" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-claro" href="https://instagram.com/lojaoparaopeba" target="_blank" rel="noopener">Instagram @lojaoparaopeba</a>
+        </div>
+        <div class="mapa" aria-hidden="true">
+          <svg viewBox="0 0 400 140"><rect width="400" height="140" fill="#E6E1D4"/><path d="M0 84 H400" stroke="#FFFDF8" stroke-width="22"/><path d="M150 0 V140" stroke="#FFFDF8" stroke-width="16"/><path d="M300 0 L340 140" stroke="#FFFDF8" stroke-width="12"/><text x="18" y="89" font-family="DM Mono, monospace" font-size="11" font-weight="700" fill="#4E5270">R. OLÍMPIO MOREIRA</text><g transform="translate(220 40)"><path d="M0 0 a16 16 0 0 1 32 0 c0 14 -16 30 -16 30 s-16 -16 -16 -30z" fill="#C7361F" stroke="#1B1F3B" stroke-width="3"/><circle cx="16" cy="0" r="5" fill="#FFFDF8"/></g></svg>
+        </div>
+        <p class="etiquetas">No cadastro do Google, a loja aparece como “empresa que acolhe a comunidade LGBTQ+” e “se identifica como uma empresa de empreendedoras”.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Lojão Paraopeba</strong>
+    <span>Utilidades, decoração e bijuterias · R. Olímpio Moreira, 10, Centro, Paraopeba – MG</span>
+    <span>Seg a sex 08:30–18:30 · Sáb 08:30–14:00 · Dom fechado</span>
+    <span><a href="https://wa.me/5531997384294?text=Ol%C3%A1%2C%20Loj%C3%A3o%20Paraopeba!" target="_blank" rel="noopener">WhatsApp (31) 99738-4294</a> · <a href="https://instagram.com/lojaoparaopeba" target="_blank" rel="noopener">Instagram</a></span>
+    <span>Demonstração não oficial. Não é o site oficial do Lojão Paraopeba.</span>
+  </div>
+</footer>
+
+<a class="zap-fixo" href="https://wa.me/5531997384294?text=Ol%C3%A1%2C%20Loj%C3%A3o%20Paraopeba!" target="_blank" rel="noopener" aria-label="Conversar com o Lojão Paraopeba no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  var ZAP='5531997384294', NOME='Lojão Paraopeba';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';bm.focus();}});
+
+  // aberto agora (Brasília)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  function fecha(dd){return dd>=1&&dd<=5?18.5:(dd===6?14:null);}
+  var f=fecha(d), aberto=f!==null&&h>=8.5&&h<f, txt, sub;
+  if(aberto){txt='Aberto agora';sub='Fecha hoje às '+(d===6?'14:00':'18:30')+'.';}
+  else{
+    txt='Fechado agora';
+    if(f!==null&&h<8.5) sub='Abre hoje às 08:30.';
+    else{var p=(d+1)%7; if(p===0)p=1; sub='Abre '+(p===(d+1)%7?'amanhã':'segunda')+' às 08:30.';}
+  }
+  ['ponto','ponto-topo'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  document.getElementById('agora').textContent=txt;
+  document.getElementById('agora-sub').textContent=sub;
+  document.getElementById('status-topo').textContent=txt+' · '+sub.replace('.','');
+  var sel=d===0?'0':(d===6?'6':'1-5'); var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li){li.classList.add('hoje');li.setAttribute('aria-current','date');}
+
+  // tem isso aí
+  var SEC={
+    casa:{t:'Casa e cozinha',s:'utilidades de casa e cozinha',c:'var(--casa)',i:['Pote com tampa','Escorredor','Tábua de corte','Garrafa térmica','Organizador','Pano de prato']},
+    deco:{t:'Decoração',s:'decoração',c:'var(--deco)',i:['Vaso','Porta-retrato','Quadro','Vela','Flor artificial','Cesto']},
+    bijou:{t:'Bijuteria',s:'bijuteria',c:'var(--bijou)',i:['Brinco','Colar','Pulseira','Anel','Tiara','Presilha']},
+    brinq:{t:'Brinquedos',s:'brinquedos',c:'var(--brinq)',i:['Carrinho','Boneca','Bola','Quebra-cabeça','Jogo de montar','Massinha']}
+  };
+  var atual='casa', marcados={}, tabs=[].slice.call(document.querySelectorAll('.corredores button'));
+  var itensEl=document.getElementById('itens'), outro=document.getElementById('t-outro'), foto=document.getElementById('t-foto'),
+      msgEl=document.getElementById('t-msg'), env=document.getElementById('t-enviar'), balcao=document.getElementById('balcao');
+  function pedidos(){var l=(marcados[atual]||[]).slice(); if(outro.value.trim()) l.push(outro.value.trim()); return l;}
+  function montaT(){
+    var l=pedidos(), s=SEC[atual], t='Olá, '+NOME+'! Vocês têm '+(l.length?l.join(', ').toLowerCase():'[o que procuro]')+'? É da seção de '+s.s+'.';
+    if(foto.checked) t+='\nVou mandar uma foto do que procuro em seguida.';
+    t+='\nObrigado!';
+    msgEl.textContent=t; env.href=wa(t);
+  }
+  function render(){
+    var s=SEC[atual]; balcao.style.setProperty('--c',s.c); document.getElementById('painel-titulo').textContent=s.t;
+    document.getElementById('painel').setAttribute('aria-labelledby','tab-'+atual);
+    itensEl.innerHTML='';
+    s.i.forEach(function(nm){
+      var b=document.createElement('button'); b.type='button'; b.textContent=nm;
+      var on=(marcados[atual]||[]).indexOf(nm)>-1; b.setAttribute('aria-pressed',on);
+      b.addEventListener('click',function(){
+        var a=marcados[atual]=marcados[atual]||[], k=a.indexOf(nm);
+        if(k>-1)a.splice(k,1); else a.push(nm);
+        b.setAttribute('aria-pressed',k<0); montaT();
+      });
+      itensEl.appendChild(b);
+    });
+    montaT();
+  }
+  function ativa(tab,foca){
+    tabs.forEach(function(t){var on=t===tab;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
+    atual=tab.dataset.k; if(foca)tab.focus(); render();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ativa(t);});
+    t.addEventListener('keydown',function(e){
+      var j=null; if(e.key==='ArrowRight')j=(i+1)%tabs.length; if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;
+      if(j!==null){e.preventDefault();ativa(tabs[j],true);}
+    });
+  });
+  outro.addEventListener('input',montaT); foto.addEventListener('change',montaT);
+  render();
+
+  // lista de separar
+  var lista=[], ul=document.getElementById('lista'), vazia=document.getElementById('lista-vazia'),
+      sItem=document.getElementById('s-item'), sNome=document.getElementById('s-nome'), sMsg=document.getElementById('s-msg'), sEnv=document.getElementById('s-enviar');
+  function montaS(){
+    var dia=document.querySelector('#dias input:checked').value;
+    var t='Olá, '+NOME+'! Vocês conseguem separar para eu buscar na loja?\n'+
+      (lista.length?lista.map(function(x){return '- '+x;}).join('\n'):'- [itens]')+
+      '\nPretendo passar '+dia+'.'+(sNome.value.trim()?'\nMeu nome: '+sNome.value.trim():'')+'\nObrigado!';
+    sMsg.textContent=t; sEnv.href=wa(t);
+  }
+  function desenha(){
+    ul.innerHTML=''; vazia.hidden=lista.length>0;
+    lista.forEach(function(x,i){
+      var li=document.createElement('li'), sp=document.createElement('span'), b=document.createElement('button');
+      sp.textContent=x; b.type='button'; b.textContent='Tirar'; b.setAttribute('aria-label','Tirar '+x+' da lista');
+      b.addEventListener('click',function(){lista.splice(i,1);desenha();});
+      li.appendChild(sp); li.appendChild(b); ul.appendChild(li);
+    });
+    montaS();
+  }
+  function poe(x){x=x.trim(); if(x&&lista.indexOf(x)<0)lista.push(x);}
+  document.getElementById('s-add').addEventListener('click',function(){poe(sItem.value);sItem.value='';desenha();sItem.focus();});
+  sItem.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();poe(sItem.value);sItem.value='';desenha();}});
+  sNome.addEventListener('input',montaS);
+  document.querySelectorAll('#dias input').forEach(function(r){r.addEventListener('change',montaS);});
+  var ok=document.getElementById('t-ok');
+  document.getElementById('t-lista').addEventListener('click',function(){
+    var l=pedidos();
+    if(!l.length){ok.textContent='Marque ou escreva um item primeiro.';return;}
+    l.forEach(poe); desenha(); ok.textContent=l.length+(l.length>1?' itens foram':' item foi')+' para a lista de separar, mais abaixo.';
+  });
+  desenha();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

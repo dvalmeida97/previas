@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Óticas Fusion · Ótica no Centro de Pedro Leopoldo</title>
+<meta name="description" content="Ótica na Rua Comendador Antônio Alves, 1018, Centro de Pedro Leopoldo. Peça orçamento de óculos ou de ajuste pelo WhatsApp com a mensagem já escrita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nevoa:#EDF1F3; --nevoa-2:#DDE5EA; --papel:#FFFFFF; --tinta:#14212B; --suave:#4B5A66;
+  --linha:#C6D2DA; --lente:#7DB3C8; --cobre:#B8461A; --cobre-2:#9E3B14; --brasa:#E8743A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nevoa);color:var(--tinta);font:400 16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:3px;border-radius:4px}
+.previa{background:var(--tinta);color:#F2F5F7;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.serif{font-family:"Newsreader",Georgia,serif}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(237,241,243,.96);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px/1 "Newsreader",serif;letter-spacing:-.01em}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--cobre);color:var(--cobre-2)}
+.btn-menu{display:none;background:none;border:1.5px solid var(--tinta);padding:8px 14px;font:600 14px "Schibsted Grotesk",sans-serif;color:var(--tinta);cursor:pointer;border-radius:2px}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--nevoa);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:6px 20px 18px}
+  nav a{padding:13px 0;border-bottom:1px solid var(--linha);font-size:17px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cobre);color:#fff;font:600 16px "Schibsted Grotesk",sans-serif;text-decoration:none;padding:15px 22px;border:0;border-radius:2px;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--cobre-2)}
+.btn:active{transform:translateY(2px)}
+.btn .seta{transition:transform .2s}
+.btn:hover .seta{transform:translateX(4px)}
+.btn-linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.btn-linha:hover{background:var(--tinta);color:#fff}
+
+.rotulo{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);margin-bottom:14px}
+.exemplo{display:inline-block;font-size:13px;color:#3D4A55;background:var(--papel);border:1px dashed #8A9AA6;padding:6px 10px}
+
+/* capa */
+.capa{padding:56px 0 40px;position:relative}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+.capa h1{font:400 clamp(42px,7.4vw,88px)/.98 "Newsreader",serif;letter-spacing:-.03em;margin:0 0 22px}
+.capa h1 em{font-style:italic;color:var(--cobre)}
+.capa p.lead{font-size:18px;max-width:42ch;margin:0 0 28px;color:#2C3A45}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.lentes{width:100%;max-width:440px;justify-self:center;overflow:visible}
+.lentes .l1{fill:var(--lente);opacity:.75}
+.lentes .l2{fill:var(--brasa);opacity:.7}
+.lentes .aro{fill:none;stroke:var(--tinta);stroke-width:1.2}
+.lentes .mira{stroke:var(--tinta);stroke-width:1;opacity:.5}
+.lentes g.mix{mix-blend-mode:multiply}
+.vai{animation:vai 9s ease-in-out infinite alternate}
+.vem{animation:vem 9s ease-in-out infinite alternate}
+@keyframes vai{from{transform:translateX(-22px)}to{transform:translateX(10px)}}
+@keyframes vem{from{transform:translateX(22px)}to{transform:translateX(-10px)}}
+.fatos{border-top:1px solid var(--tinta);margin-top:44px;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0}
+.fatos > div{padding:18px 36px 0 0;margin-right:36px;border-right:1px solid var(--linha)}
+.fatos > div:last-child{border-right:0;margin-right:0}
+.fatos b{display:block;font:400 40px/1 "Newsreader",serif;letter-spacing:-.02em}
+.fatos small{display:block;color:var(--suave);font-size:14px;margin-top:6px}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr}
+  .lentes{max-width:300px;order:-1;justify-self:start}
+  .fatos{grid-template-columns:1fr;}
+  .fatos > div{border-right:0;margin-right:0;padding:16px 0;border-bottom:1px solid var(--linha)}
+}
+
+/* vitrine exemplo */
+section{padding:72px 0}
+h2{font:400 clamp(32px,5vw,54px)/1.02 "Newsreader",serif;letter-spacing:-.025em;margin:0 0 14px}
+h2 em{font-style:italic}
+.intro{max-width:52ch;color:#2C3A45;margin:0 0 26px}
+.vitrine{background:var(--papel);border-block:1px solid var(--linha)}
+.vitrine .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.lista{list-style:none;margin:0;padding:0;counter-reset:n}
+.lista li{display:grid;grid-template-columns:52px 1fr;gap:6px 14px;padding:20px 0;border-top:1px solid var(--linha);counter-increment:n}
+.lista li:last-child{border-bottom:1px solid var(--linha)}
+.lista li::before{content:"0" counter(n);font:italic 400 22px/1.2 "Newsreader",serif;color:var(--cobre);grid-row:span 2}
+.lista b{font:600 22px/1.2 "Newsreader",serif}
+.lista span{color:var(--suave);font-size:15px}
+@media (max-width:860px){.vitrine .wrap{grid-template-columns:1fr;gap:10px}}
+
+/* orçamento */
+.orcar .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.citacao{margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--tinta)}
+.citacao p{font:italic 400 21px/1.35 "Newsreader",serif;margin:0 0 8px}
+.citacao small{color:var(--suave);font-size:13px}
+form{background:var(--papel);border:1px solid var(--linha);padding:28px;display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:600;font-size:15px;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:10px 14px;border:1.5px solid var(--linha);font-size:15px;transition:border-color .15s,background .15s,color .15s;border-radius:2px;background:var(--nevoa)}
+.chips label:hover span{border-color:var(--tinta)}
+.chips input:checked + span{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.chips input:focus-visible + span{outline:3px solid var(--cobre);outline-offset:2px}
+.campo{display:grid;gap:6px;font-size:15px;font-weight:600}
+.campo input{font:400 16px "Schibsted Grotesk",sans-serif;padding:12px 14px;border:1.5px solid var(--linha);background:var(--nevoa);color:var(--tinta);border-radius:2px;width:100%}
+.campo input:focus{border-color:var(--tinta);outline:none;box-shadow:0 0 0 3px rgba(184,70,26,.25)}
+.nota-form{font-size:14px;color:var(--suave);margin:0;border-left:3px solid var(--lente);padding-left:12px}
+.previa-msg{font-size:14px;background:var(--nevoa);padding:12px 14px;white-space:pre-line;color:#2C3A45;margin:0}
+.previa-msg b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin-bottom:4px}
+@media (max-width:860px){.orcar .wrap{grid-template-columns:1fr;gap:24px}form{padding:22px}}
+
+/* ajuste */
+.ajuste{background:var(--tinta);color:#E9EEF1}
+.ajuste h2{color:#fff}
+.ajuste .intro{color:#C9D4DB}
+.ajuste .rotulo{color:#A9B8C2}
+.ajuste .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.checks{list-style:none;margin:0 0 20px;padding:0}
+.checks li{border-top:1px solid #2E3F4C}
+.checks li:last-child{border-bottom:1px solid #2E3F4C}
+.checks label{display:flex;align-items:center;gap:14px;padding:15px 4px;cursor:pointer;font-size:17px;transition:background .15s}
+.checks label:hover{background:#1C2D3A}
+.checks input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:1.5px solid #A9B8C2;border-radius:50%;margin:0;flex:none;display:grid;place-content:center;cursor:pointer;transition:background .15s,border-color .15s}
+.checks input::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--tinta);transform:scale(0);transition:transform .15s}
+.checks input:checked{background:var(--brasa);border-color:var(--brasa)}
+.checks input:checked::after{transform:scale(1)}
+.checks input:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
+.ajuste .exemplo{background:transparent;color:#C9D4DB;border-color:#6F8291}
+.ajuste .nota-form{color:#C9D4DB;border-color:var(--brasa)}
+.btn-claro{background:#F2F5F7;color:var(--tinta)}
+.btn-claro:hover{background:#fff;color:var(--cobre-2)}
+@media (max-width:860px){.ajuste .wrap{grid-template-columns:1fr;gap:10px}}
+
+/* onde */
+.onde .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid var(--tinta)}
+.onde .bloco{padding:32px;background:var(--papel)}
+.onde .bloco + .bloco{border-left:1px solid var(--tinta);background:var(--nevoa-2)}
+.onde address{font-style:normal;font:400 clamp(24px,3vw,32px)/1.2 "Newsreader",serif;margin:0 0 8px}
+.onde p{margin:0 0 20px;color:#2C3A45}
+.horario{font:600 20px/1.3 "Schibsted Grotesk",sans-serif;margin:0 0 8px}
+.tag{font-size:13px;color:var(--suave);margin-top:22px}
+@media (max-width:860px){.onde .wrap{grid-template-columns:1fr}.onde .bloco + .bloco{border-left:0;border-top:1px solid var(--tinta)}.onde .bloco{padding:24px}}
+
+footer{padding:40px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
+footer b{color:var(--tinta);font:600 22px "Newsreader",serif;display:block;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(20,33,43,.25);display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vai,.vem{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.btn .seta,.chips span,.checks input,.checks input::after,nav a{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Óticas Fusion (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Ótica na Rua Comendador Antônio Alves, 1018, Centro de Pedro Leopoldo. Peça orçamento de óculos ou de ajuste pelo WhatsApp com a mensagem já escrita.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/oticas-fusion-kpf4hy97/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/oticas-fusion-kpf4hy97/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Óticas Fusion">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Óticas Fusion. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Óticas Fusion, início">
+      <svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true"><circle cx="13" cy="12" r="10" fill="#7DB3C8" opacity=".85"/><circle cx="27" cy="12" r="10" fill="#E8743A" opacity=".8" style="mix-blend-mode:multiply"/></svg>
+      Óticas Fusion
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#loja">Na loja</a></li>
+      <li><a href="#orcar">Orçar com receita</a></li>
+      <li><a href="#ajuste">Ajuste e conserto</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa">
+    <div class="wrap">
+      <div>
+        <span class="rotulo">Ótica · Centro · Pedro Leopoldo</span>
+        <h1>Duas lentes,<br>um <em>ponto</em> de encontro.</h1>
+        <p class="lead">A Óticas Fusion fica na Rua Comendador Antônio Alves, no Centro de Pedro Leopoldo. Peça seu orçamento ou pergunte sobre um ajuste pelo WhatsApp, com a mensagem já escrita.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcar">Tenho receita, quero orçar <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-linha" href="#ajuste">Óculos precisando de ajuste</a>
+        </div>
+      </div>
+      <svg class="lentes" viewBox="0 0 440 300" role="img" aria-label="Ilustração: duas lentes circulares se sobrepondo">
+        <g class="mix">
+          <g class="vai"><circle class="l1" cx="160" cy="150" r="112"/><circle class="aro" cx="160" cy="150" r="124"/></g>
+          <g class="vem"><circle class="l2" cx="280" cy="150" r="112"/><circle class="aro" cx="280" cy="150" r="124"/></g>
+        </g>
+        <line class="mira" x1="220" y1="14" x2="220" y2="286"/>
+        <line class="mira" x1="196" y1="150" x2="244" y2="150"/>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="fatos surge" style="grid-column:1/-1">
+        <div><b>5,0</b><small>nota no Google, 122 avaliações<br>(dados de 03/12/2026)</small></div>
+        <div><b>Centro</b><small>R. Comendador Antônio Alves, 1018</small></div>
+        <div><b class="serif" style="font-style:italic">WhatsApp</b><small>(31) 98418-0241</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vitrine" id="loja">
+    <div class="wrap">
+      <div class="surge">
+        <span class="rotulo">O que procurar na loja</span>
+        <h2>Da armação <em>ao ajuste</em>.</h2>
+        <p class="intro">Uma ótica de rua, no Centro. Abaixo, exemplos do que se costuma procurar numa ótica.</p>
+        <span class="exemplo">Lista de exemplo: a Óticas Fusion confirma o que oferece.</span>
+      </div>
+      <ol class="lista surge">
+        <li><b>Armações</b><span>Para montar óculos de grau. Pergunte pelos modelos que estão na loja.</span></li>
+        <li><b>Lentes</b><span>Ficou em dúvida sobre o material? Pergunte à equipe antes de decidir.</span></li>
+        <li><b>Óculos de sol</b><span>Para o dia a dia. Peça para ver as opções disponíveis.</span></li>
+        <li><b>Ajuste e conserto</b><span>Óculos torto, frouxo ou com peça solta: descreva no WhatsApp e pergunte.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="orcar" id="orcar">
+    <div class="wrap">
+      <div class="surge">
+        <span class="rotulo">Orçamento pelo WhatsApp</span>
+        <h2>Tenho receita, <em>quero orçar</em>.</h2>
+        <p class="intro">Marque o que você procura. O WhatsApp da Óticas Fusion abre com a pergunta pronta; depois é só anexar a foto da receita na conversa. A equipe vê e responde.</p>
+        <figure class="citacao">
+          <p>“Atendimento de ótima qualidade. Fiquei em dúvida sobre qual material usar e me esclareceram todas as dúvidas.”</p>
+          <small>Avaliação no Google</small>
+        </figure>
+      </div>
+      <form id="f-orcar" class="surge" onsubmit="return false">
+        <fieldset>
+          <legend>O que você procura?</legend>
+          <div class="chips">
+            <label><input type="radio" name="tipo" value="de óculos de grau" checked><span>Óculos de grau</span></label>
+            <label><input type="radio" name="tipo" value="de óculos de sol"><span>Óculos de sol</span></label>
+            <label><input type="radio" name="tipo" value="só da armação"><span>Só a armação</span></label>
+            <label><input type="radio" name="tipo" value="ainda não sei"><span>Ainda não sei</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Sobre a receita</legend>
+          <div class="chips">
+            <label><input type="radio" name="receita" value="foto" checked><span>Vou mandar a foto</span></label>
+            <label><input type="radio" name="receita" value="levar"><span>Prefiro levar na loja</span></label>
+            <label><input type="radio" name="receita" value="sem"><span>Não se aplica</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Tem alguma dúvida? (opcional)</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="duvida" value="o material das lentes"><span>Material das lentes</span></label>
+            <label><input type="checkbox" name="duvida" value="modelos de armação"><span>Modelos de armação</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">Seu nome (opcional)<input id="o-nome" type="text" autocomplete="given-name" placeholder="Como a equipe pode te chamar"></label>
+        <p class="previa-msg" id="o-previa" aria-live="polite"></p>
+        <a class="btn" id="o-enviar" href="#" target="_blank" rel="noopener">Abrir no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+        <p class="nota-form">A mensagem é uma pergunta: valores e prazos são combinados direto com a equipe.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="ajuste" id="ajuste">
+    <div class="wrap">
+      <div class="surge">
+        <span class="rotulo">Ajuste e conserto</span>
+        <h2>Seus óculos precisam de <em>um ajuste</em>?</h2>
+        <p class="intro">Marque o que está acontecendo. A mensagem sai descrita e você pergunta se dá para levar na loja.</p>
+        <span class="exemplo">Itens de exemplo: a loja confirma o que faz.</span>
+      </div>
+      <div class="surge">
+        <ul class="checks" id="checks">
+          <li><label><input type="checkbox" value="está torto"> Está torto</label></li>
+          <li><label><input type="checkbox" value="está frouxo no rosto"> Está frouxo no rosto</label></li>
+          <li><label><input type="checkbox" value="a plaqueta do nariz soltou ou incomoda"> Plaqueta do nariz solta ou incomodando</label></li>
+          <li><label><input type="checkbox" value="um parafuso soltou"> Parafuso solto ou faltando</label></li>
+          <li><label><input type="checkbox" value="a haste quebrou"> Haste quebrada</label></li>
+          <li><label><input type="checkbox" value="a lente está saindo do aro"> Lente saindo do aro</label></li>
+        </ul>
+        <a class="btn btn-claro" id="a-enviar" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+        <p class="nota-form" style="margin-top:18px">Se puder, mande uma foto dos óculos na conversa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde">
+    <div class="wrap surge">
+      <div class="bloco">
+        <span class="rotulo">Onde fica</span>
+        <address>R. Comendador Antônio Alves, 1018</address>
+        <p>Centro · Pedro Leopoldo · MG · 33600-000</p>
+        <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ticas%20Fusion%20R.%20Comendador%20Ant%C3%B4nio%20Alves%201018%20Centro%20Pedro%20Leopoldo%20MG" target="_blank" rel="noopener">Abrir no mapa <span class="seta" aria-hidden="true">→</span></a>
+        <p class="tag">No cadastro do Google: “Empresa que acolhe a comunidade LGBTQ+”.</p>
+      </div>
+      <div class="bloco">
+        <span class="rotulo">Horário</span>
+        <p class="horario">Horário: pergunte pelo WhatsApp</p>
+        <p>Antes de sair de casa, confirme o horário com a equipe.</p>
+        <a class="btn" id="h-enviar" href="#" target="_blank" rel="noopener">Perguntar o horário <span class="seta" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Óticas Fusion</b>R. Comendador Antônio Alves, 1018 · Centro · Pedro Leopoldo - MG · 33600-000 · WhatsApp (31) 98418-0241</div></footer>
+<a class="btn zap" id="zap" href="https://wa.me/5531984180241?text=Ol%C3%A1%2C%20%C3%93ticas%20Fusion!" target="_blank" rel="noopener" aria-label="Falar com a Óticas Fusion no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531984180241';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // orçamento
+  var f=document.getElementById('f-orcar'),env=document.getElementById('o-enviar'),prev=document.getElementById('o-previa');
+  function monta(){
+    var tipo=f.querySelector('input[name=tipo]:checked').value;
+    var rec=f.querySelector('input[name=receita]:checked').value;
+    var duv=[].map.call(f.querySelectorAll('input[name=duvida]:checked'),function(i){return i.value;});
+    var nome=document.getElementById('o-nome').value.trim();
+    var t='Olá, Óticas Fusion!'+(nome?' Aqui é '+nome+'.':'');
+    t+= tipo==='ainda não sei' ? ' Queria um orçamento, mas ainda não sei se é óculos de grau, de sol ou só a armação.' : ' Queria um orçamento '+tipo+'.';
+    if(rec==='foto') t+='\nPosso mandar a foto da receita por aqui?';
+    else if(rec==='levar') t+='\nPrefiro levar a receita na loja.';
+    if(duv.length) t+='\nTambém tenho dúvida sobre '+duv.join(' e ')+'.';
+    env.href=wa(t);
+    prev.innerHTML='';var b=document.createElement('b');b.textContent='Mensagem';prev.appendChild(b);prev.appendChild(document.createTextNode(t));
+  }
+  f.addEventListener('change',monta);f.addEventListener('input',monta);monta();
+
+  // ajuste
+  var ae=document.getElementById('a-enviar'),cs=document.querySelectorAll('#checks input');
+  function montaA(){
+    var it=[].filter.call(cs,function(c){return c.checked;}).map(function(c){return c.value;});
+    var t='Olá, Óticas Fusion! Meus óculos precisam de um ajuste'+(it.length?': '+it.join('; ')+'.':'.')+'\nVocês conseguem dar uma olhada? Posso levar aí?';
+    ae.href=wa(t);
+  }
+  cs.forEach(function(c){c.addEventListener('change',montaA);});montaA();
+
+  // horário
+  document.getElementById('h-enviar').href=wa('Olá, Óticas Fusion! Qual é o horário de atendimento de vocês? Quero passar na loja.');
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

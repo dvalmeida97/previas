@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Car Magalhães · Autopeças, mecânica e troca de óleo no São Sebastião, Matozinhos</title>
+<meta name="description" content="Car Magalhães, autopeças com mecânica e troca de óleo na Rua Joana Helena, 32, São Sebastião, Matozinhos. Pergunte se tem a peça ou marque a troca de óleo pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Golos+Text:wght@400;500;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kraft:#ECE3CF; --kraft-2:#E1D5BB; --etiqueta:#FBF8F0;
+  --tinta:#1E2421; --tinta-2:#2C3430; --suave:#5A5246; --linha:#CDBF9F;
+  --ambar:#E9A11B; --ambar-2:#F4B53A;
+  --ok:#1D6B3F;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--kraft);color:var(--tinta);font:400 16px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.escuro :focus-visible,.escuro:focus-visible{outline-color:var(--ambar)}
+.previa{background:var(--tinta);color:var(--etiqueta);font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:.02em}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--kraft);border-bottom:2px solid var(--tinta)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca .tag{display:inline-flex;align-items:center;gap:8px;background:var(--etiqueta);border:2px solid var(--tinta);padding:4px 12px 4px 8px;font:700 21px/1 "Zilla Slab",serif;letter-spacing:-.01em;position:relative}
+.marca .tag::before{content:"";width:9px;height:9px;border-radius:50%;border:2px solid var(--tinta);background:var(--kraft)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 12px;border-bottom:3px solid transparent;transition:border-color .2s,background .2s}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--ambar);background:var(--kraft-2)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:var(--etiqueta);padding:7px 14px;font:700 14px "Golos Text";color:var(--tinta);cursor:pointer}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--kraft);border-bottom:2px solid var(--tinta);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:0}
+  nav a{padding:13px 8px;border-bottom:1px dashed var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ambar);color:var(--tinta);font:700 16px "Golos Text",sans-serif;text-decoration:none;padding:14px 22px;border:2px solid var(--tinta);cursor:pointer;box-shadow:4px 4px 0 var(--tinta);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--ambar-2)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+.btn-papel{background:var(--etiqueta)}
+.btn-papel:hover{background:#fff}
+.btn[aria-disabled="true"]{background:var(--kraft-2);color:var(--suave);box-shadow:none;cursor:not-allowed}
+
+/* capa */
+.capa{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;padding:44px 0 56px;align-items:center}
+.cod{display:inline-block;font:700 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;background:var(--tinta);color:var(--etiqueta);padding:4px 10px;margin-bottom:16px}
+h1{font:700 clamp(40px,7.2vw,84px)/.95 "Zilla Slab",serif;letter-spacing:-.025em;margin:0 0 18px;max-width:13ch}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--ambar) 62%)}
+.capa p.lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:var(--tinta-2)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.capa .status{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px}
+.luz{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--tinta);background:var(--etiqueta);padding:5px 12px;font-weight:700}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9a8f7a}
+.ponto.on{background:var(--ok);box-shadow:0 0 0 4px rgba(29,107,63,.2)}
+
+/* arte: etiqueta de prateleira + vareta */
+.arte{position:relative;min-height:360px;padding-left:130px}
+.etq{background:var(--etiqueta);border:2px solid var(--tinta);padding:20px 20px 16px;position:relative;box-shadow:8px 8px 0 var(--tinta);transform:rotate(-2deg);max-width:340px;margin-left:auto;margin-top:30px}
+.etq::before{content:"";position:absolute;top:12px;right:14px;width:14px;height:14px;border-radius:50%;border:2px solid var(--tinta);background:var(--kraft)}
+.etq small{display:block;font:500 12px "JetBrains Mono",monospace;color:var(--suave);letter-spacing:.06em;text-transform:uppercase}
+.etq strong{display:block;font:700 30px/1.05 "Zilla Slab",serif;margin:6px 0 10px;letter-spacing:-.01em}
+.etq dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0 0 12px;font-size:14px}
+.etq dt{font:500 12px "JetBrains Mono",monospace;color:var(--suave);padding-top:2px}
+.etq dd{margin:0;font-weight:500}
+.barras{display:block;width:100%;height:46px}
+.vareta{position:absolute;left:0;bottom:-10px;width:120px;height:330px}
+@media (max-width:860px){
+  .capa{grid-template-columns:1fr;padding-top:30px}
+  .arte{min-height:0;padding:10px 0 0 90px}
+  .vareta{height:250px;width:90px;bottom:auto;top:0}
+  .etq{margin:0;max-width:100%}
+}
+@media (max-width:420px){.arte{padding-left:70px}.vareta{width:70px}}
+.nivel{transform-origin:50% 100%;animation:sobe 2.4s cubic-bezier(.3,.7,.2,1) .3s both}
+@keyframes sobe{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+.gota{animation:pinga 3.6s ease-in 1.2s infinite}
+@keyframes pinga{0%{transform:translateY(0);opacity:0}15%{opacity:1}70%{transform:translateY(26px);opacity:1}100%{transform:translateY(30px);opacity:0}}
+
+/* seções */
+section{padding:72px 0}
+.cab{margin-bottom:26px;max-width:62ch}
+.rotulo{display:inline-block;font:700 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:2px solid currentColor;padding:3px 9px;margin-bottom:12px}
+h2{font:700 clamp(32px,5vw,54px)/1 "Zilla Slab",serif;letter-spacing:-.02em;margin:0 0 12px}
+.cab p{margin:0;color:var(--tinta-2);font-size:17px}
+.exemplo{display:inline-block;font-size:13px;background:#FFF3D6;border:1.5px dashed #9C6A08;padding:6px 10px;color:#5A3D05}
+
+/* tem a peça */
+.peca{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+form{background:var(--etiqueta);border:2px solid var(--tinta);padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+label .dica{font-weight:400;color:var(--suave);font-size:13px}
+input,select,textarea{font:inherit;font-weight:400;padding:12px 12px;border:2px solid var(--linha);background:#fff;color:var(--tinta);min-width:0;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{border-color:var(--tinta);outline:2px solid var(--ambar);outline-offset:0}
+textarea{resize:vertical;min-height:76px}
+.cheio{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:500 14px "Golos Text";background:var(--kraft);border:1.5px solid var(--tinta);padding:7px 12px;cursor:pointer;color:var(--tinta);transition:background .15s}
+.chips button:hover{background:var(--kraft-2)}
+.chips button[aria-pressed="true"]{background:var(--tinta);color:var(--etiqueta)}
+.foto{border-left:4px solid var(--ambar);background:var(--kraft);padding:10px 12px;font-size:14px}
+.previa-etq{position:sticky;top:90px}
+.previa-etq .etq{transform:rotate(1.2deg);max-width:none;margin:0}
+.previa-etq .etq pre{white-space:pre-wrap;font:500 13px/1.55 "JetBrains Mono",monospace;margin:0 0 12px;color:var(--tinta-2);word-break:break-word}
+.previa-etq p{font-size:14px;color:var(--suave);margin:18px 0 0}
+@media (max-width:860px){.peca{grid-template-columns:1fr}.previa-etq{position:static}}
+@media (max-width:560px){form{grid-template-columns:1fr;padding:18px}}
+
+/* oficina: faixa escura */
+.escuro{background:var(--tinta);color:var(--etiqueta)}
+.escuro .cab p{color:#D9D2C2}
+.oficina{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
+.escuro form{background:var(--tinta-2);border-color:#4A544F}
+.escuro label{color:var(--etiqueta)}
+.escuro label .dica{color:#CFC6B4}
+.escuro input,.escuro select{background:var(--tinta);color:var(--etiqueta);border-color:#56615B;color-scheme:dark}
+.escuro input:focus,.escuro select:focus{border-color:var(--ambar)}
+.tipo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tipo label{display:flex;align-items:center;gap:10px;border:2px solid #56615B;padding:14px;cursor:pointer;font-size:16px;transition:border-color .15s,background .15s}
+.tipo input{width:18px;height:18px;accent-color:var(--ambar);flex:none;padding:0}
+.tipo label:has(input:checked){border-color:var(--ambar);background:#3A3420}
+.aviso{font-size:14px;min-height:22px;margin:0;color:var(--ambar-2);font-weight:500}
+.medidor{border:2px solid #4A544F;padding:20px;margin-top:22px}
+.medidor .regua{display:flex;justify-content:space-between;font:500 12px "JetBrains Mono",monospace;color:#CFC6B4;margin-top:8px}
+.trilho{height:14px;background:var(--tinta-2);border:2px solid #56615B;position:relative;overflow:hidden}
+.trilho i{position:absolute;inset:0 auto 0 0;width:40%;background:var(--ambar);transition:width .4s ease}
+.medidor p{margin:12px 0 0;font-size:14px;color:#D9D2C2}
+@media (max-width:860px){.oficina{grid-template-columns:1fr}}
+@media (max-width:460px){.tipo{grid-template-columns:1fr}}
+
+/* prateleira de exemplo */
+.prateleira{display:flex;flex-wrap:wrap;gap:18px 14px;padding:22px 0 30px;border-bottom:10px solid var(--tinta);position:relative}
+.prateleira::after{content:"";position:absolute;left:0;right:0;bottom:-22px;height:12px;background:repeating-linear-gradient(90deg,var(--tinta) 0 8px,transparent 8px 120px)}
+.item{text-decoration:none;background:var(--etiqueta);border:2px solid var(--tinta);padding:12px 14px;min-width:150px;flex:1 1 150px;max-width:230px;transition:transform .2s}
+.item:nth-child(odd){transform:rotate(-1deg)}
+.item:nth-child(3n){transform:rotate(1.2deg)}
+.item:hover{transform:translateY(-4px)}
+.item small{font:500 11px "JetBrains Mono",monospace;color:var(--suave);letter-spacing:.05em}
+.item b{display:block;font:700 19px/1.15 "Zilla Slab",serif;margin:4px 0 6px}
+.item span{font:700 13px "JetBrains Mono",monospace}
+.item.larga{flex-basis:260px;max-width:320px;background:var(--ambar)}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.caixa{background:var(--etiqueta);border:2px solid var(--tinta);padding:26px}
+.caixa h3{font:700 26px/1.1 "Zilla Slab",serif;margin:0 0 8px}
+.horas{list-style:none;margin:14px 0 0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";font:500 12px "JetBrains Mono",monospace;color:var(--suave)}
+.nota{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--tinta);margin-top:22px;padding-top:18px}
+.nota b{font:700 64px/1 "Zilla Slab",serif;letter-spacing:-.03em}
+.nota small{color:var(--suave);font-size:14px}
+blockquote{margin:16px 0 0;padding:14px 16px;background:var(--kraft);border-left:4px solid var(--tinta);font:500 18px/1.4 "Zilla Slab",serif}
+blockquote cite{display:block;font:500 12px "JetBrains Mono",monospace;font-style:normal;color:var(--suave);margin-top:8px}
+@media (max-width:860px){.onde{grid-template-columns:1fr}}
+
+footer{padding:36px 0 110px;border-top:2px solid var(--tinta);font-size:14px;color:var(--suave)}
+footer b{display:block;color:var(--tinta);font:700 22px "Zilla Slab",serif}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+.item.surge.ok:nth-child(odd){transform:rotate(-1deg)}
+.item.surge.ok:nth-child(3n){transform:rotate(1.2deg)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .nivel,.gota{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.item,.trilho i,nav a,.chips button{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Car Magalhães (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Car Magalhães, autopeças com mecânica e troca de óleo na Rua Joana Helena, 32, São Sebastião, Matozinhos. Pergunte se tem a peça ou marque a troca…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/car-magalhaes-pq2m3d2j/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/car-magalhaes-pq2m3d2j/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Car Magalhães">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Car Magalhães. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Car Magalhães, início"><span class="tag">Car Magalhães</span></a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#peca">Tem a peça?</a></li>
+      <li><a href="#oficina">Troca de óleo e mecânica</a></li>
+      <li><a href="#prateleira">Prateleira</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap capa">
+    <div>
+      <span class="cod">Autopeças · mecânica · troca de óleo</span>
+      <h1>Peça no balcão, carro na <em>oficina.</em></h1>
+      <p class="lead">Na Rua Joana Helena, 32, no São Sebastião, em Matozinhos. Pergunte se tem a peça do seu carro ou marque a troca de óleo sem sair de casa: a mensagem já vai pronta para o WhatsApp da loja.</p>
+      <div class="acoes">
+        <a class="btn" href="#peca">Perguntar por uma peça</a>
+        <a class="btn btn-papel" href="#oficina">Marcar troca de óleo</a>
+      </div>
+      <div class="status">
+        <span class="luz"><span class="ponto" id="ponto"></span><span id="status-txt">Horário</span></span>
+        <span id="status-det">Seg a sex, 8h às 18h</span>
+      </div>
+    </div>
+    <div class="arte" aria-hidden="true">
+      <svg class="vareta" viewBox="0 0 120 330">
+        <rect x="44" y="0" width="32" height="34" rx="16" fill="#E9A11B" stroke="#1E2421" stroke-width="3"/>
+        <rect x="55" y="30" width="10" height="290" fill="#FBF8F0" stroke="#1E2421" stroke-width="3"/>
+        <g class="nivel"><rect x="56.5" y="200" width="7" height="118" fill="#C98510"/></g>
+        <line x1="40" y1="215" x2="80" y2="215" stroke="#1E2421" stroke-width="3"/>
+        <line x1="40" y1="290" x2="80" y2="290" stroke="#1E2421" stroke-width="3"/>
+        <text x="84" y="219" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1E2421">MAX</text>
+        <text x="84" y="294" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1E2421">MIN</text>
+        <path class="gota" d="M60 318 C60 318 52 328 52 333 a8 8 0 0 0 16 0 C68 328 60 318 60 318Z" fill="#C98510" stroke="#1E2421" stroke-width="2" transform="translate(0,-14)"/>
+      </svg>
+      <div class="etq">
+        <small>Etiqueta de prateleira</small>
+        <strong>Car Magalhães</strong>
+        <dl>
+          <dt>END.</dt><dd>R. Joana Helena, 32</dd>
+          <dt>BAIRRO</dt><dd>São Sebastião</dd>
+          <dt>CIDADE</dt><dd>Matozinhos · MG</dd>
+          <dt>CEP</dt><dd>35720-000</dd>
+        </dl>
+        <svg class="barras" id="barras" viewBox="0 0 300 46" preserveAspectRatio="none"></svg>
+        <small class="mono" style="margin-top:4px">CM-0032 · SEG–SEX 08:00–18:00</small>
+      </div>
+    </div>
+  </div>
+
+  <section id="peca" style="padding-top:24px">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="rotulo">Problema 1 · Tem a peça?</span>
+        <h2>Pergunte antes de ir até o balcão.</h2>
+        <p>Diga o carro, o ano e a peça. A etiqueta ao lado vira a mensagem; a loja vê no WhatsApp e responde se tem.</p>
+      </div>
+      <div class="peca">
+        <form id="f-peca" class="surge" onsubmit="return false">
+          <label>Carro<input id="p-carro" type="text" placeholder="Ex.: modelo e versão" autocomplete="off"></label>
+          <label>Ano<input id="p-ano" type="text" inputmode="numeric" maxlength="4" placeholder="Ex.: 2015"></label>
+          <div class="cheio" style="display:grid;gap:8px">
+            <span style="font-size:14px;font-weight:700">Peça <span class="dica" style="font-weight:400;color:var(--suave);font-size:13px">(exemplos para tocar; a loja confirma o que tem)</span></span>
+            <div class="chips" id="chips">
+              <button type="button" aria-pressed="false">Pastilha de freio</button>
+              <button type="button" aria-pressed="false">Filtro de óleo</button>
+              <button type="button" aria-pressed="false">Filtro de ar</button>
+              <button type="button" aria-pressed="false">Amortecedor</button>
+              <button type="button" aria-pressed="false">Correia</button>
+              <button type="button" aria-pressed="false">Lâmpada</button>
+            </div>
+          </div>
+          <label class="cheio">Ou escreva a peça<input id="p-peca" type="text" placeholder="Ex.: o nome que está na peça velha"></label>
+          <label class="cheio">Algo mais? <span class="dica">opcional: lado, motor, código escrito na peça</span><textarea id="p-obs" placeholder="Ex.: lado do motorista"></textarea></label>
+          <p class="foto cheio"><b>Tem foto da peça velha?</b> Quando o WhatsApp abrir, mande a foto logo depois da mensagem: ajuda a loja a achar a peça certa.</p>
+          <a class="btn cheio" id="p-enviar" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+        </form>
+        <div class="previa-etq surge">
+          <div class="etq">
+            <small>Sua pergunta · vai assim</small>
+            <strong id="p-titulo">Peça a definir</strong>
+            <pre id="p-texto"></pre>
+            <svg class="barras" id="barras2" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"></svg>
+          </div>
+          <p>Nada é enviado por este site: o botão só abre a conversa com a loja e você decide se manda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oficina" class="escuro">
+    <div class="wrap oficina">
+      <div class="surge">
+        <span class="rotulo" style="color:var(--ambar)">Problema 2 · Agenda da oficina</span>
+        <h2>Troca de óleo ou serviço mecânico, com dia marcado.</h2>
+        <p style="color:#D9D2C2;font-size:17px">Escolha o serviço, o carro, a quilometragem aproximada, o dia e o período. Sábado e domingo a loja fica fechada, então esses dias não entram. A loja vê o pedido e responde se o horário serve.</p>
+        <div class="medidor" aria-live="polite">
+          <span class="mono" style="font-size:12px;color:#CFC6B4">KM APROXIMADO</span>
+          <div class="trilho" style="margin-top:8px"><i id="km-barra"></i></div>
+          <div class="regua"><span>0</span><span>100 mil</span><span>200 mil+</span></div>
+          <p id="km-txt">Mexa no campo de quilometragem para ver aqui.</p>
+        </div>
+      </div>
+      <form id="f-of" class="surge" onsubmit="return false">
+        <fieldset class="cheio" style="border:0;padding:0;margin:0">
+          <legend style="font-size:14px;font-weight:700;margin-bottom:8px">Serviço</legend>
+          <div class="tipo">
+            <label><input type="radio" name="o-tipo" value="troca de óleo" checked> Troca de óleo</label>
+            <label><input type="radio" name="o-tipo" value="serviço mecânico"> Serviço mecânico</label>
+          </div>
+        </fieldset>
+        <label class="cheio" id="o-qual-l" hidden>O que o carro está apresentando? <span class="dica">em poucas palavras</span><input id="o-qual" type="text" placeholder="Ex.: barulho ao frear"></label>
+        <label>Carro e ano<input id="o-carro" type="text" placeholder="Ex.: modelo, 2018"></label>
+        <label>Km aproximado<input id="o-km" type="number" inputmode="numeric" min="0" step="1000" placeholder="Ex.: 85000"></label>
+        <label>Dia<input id="o-dia" type="date"></label>
+        <label>Período<select id="o-per"><option>Manhã</option><option>Tarde</option></select></label>
+        <p class="aviso cheio" id="o-aviso" role="status"></p>
+        <a class="btn cheio" id="o-enviar" href="#" target="_blank" rel="noopener">Pedir horário no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="prateleira">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="rotulo">Prateleira de exemplo</span>
+        <h2>Cada etiqueta, uma pergunta pronta.</h2>
+        <p>Toque numa etiqueta para perguntar por ela no WhatsApp.</p>
+        <p style="margin-top:12px"><span class="exemplo">Itens e preços de exemplo: aqui entram as peças e os serviços que a Car Magalhães quiser mostrar.</span></p>
+      </div>
+      <div class="prateleira" id="prat">
+        <a class="item surge" href="#" data-i="filtro de óleo"><small>EX-001</small><b>Filtro de óleo</b><span>sob consulta</span></a>
+        <a class="item surge" href="#" data-i="pastilha de freio"><small>EX-002</small><b>Pastilha de freio</b><span>sob consulta</span></a>
+        <a class="item larga surge" href="#" data-i="troca de óleo"><small>EX-003 · serviço</small><b>Troca de óleo</b><span>R$ 00,00</span></a>
+        <a class="item surge" href="#" data-i="filtro de ar"><small>EX-004</small><b>Filtro de ar</b><span>sob consulta</span></a>
+        <a class="item surge" href="#" data-i="palheta do limpador"><small>EX-005</small><b>Palheta do limpador</b><span>sob consulta</span></a>
+        <a class="item surge" href="#" data-i="bateria"><small>EX-006</small><b>Bateria</b><span>sob consulta</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:40px">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="rotulo">Problema 3 · Está aberto?</span>
+        <h2>No São Sebastião, em Matozinhos.</h2>
+      </div>
+      <div class="onde">
+        <div class="caixa surge">
+          <h3>R. Joana Helena, 32</h3>
+          <p style="margin:0 0 18px">São Sebastião · Matozinhos · MG · 35720-000</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Car+Magalh%C3%A3es+R.+Joana+Helena+32+S%C3%A3o+Sebasti%C3%A3o+Matozinhos+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-papel" id="w-geral" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          </div>
+          <div class="nota">
+            <b>4,8</b>
+            <small>42 avaliações no Google<br>(consulta de 03/12/2026)</small>
+          </div>
+          <blockquote>“Galera super técnica e muito responsável.”<cite>Avaliação no Google</cite></blockquote>
+        </div>
+        <div class="caixa surge">
+          <h3><span class="ponto" id="ponto2" style="display:inline-block;margin-right:8px;vertical-align:middle"></span><span id="status-2">Horário</span></h3>
+          <p style="margin:0;color:var(--suave)" id="status-3">Horário de Brasília.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span class="mono">08:00–18:00</span></li>
+            <li data-d="6"><span>Sábado</span><span>Fechado</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Car Magalhães</b>Auto peças, mecânica e troca de óleo · R. Joana Helena, 32 · São Sebastião · Matozinhos – MG · (31) 99660-3499</div></footer>
+<a class="btn zap" id="zap" href="#" target="_blank" rel="noopener" aria-label="Falar com a Car Magalhães no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531996603499';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+
+  var geral=wa('Olá, Car Magalhães! Vim pelo site e queria tirar uma dúvida.');
+  $('zap').href=geral; $('w-geral').href=geral;
+
+  // código de barras decorativo
+  function barras(svg,seed){
+    var s='',x=0,n=seed;
+    while(x<296){n=(n*9301+49297)%233280;var w=1+(n%4);if((n>>3)%3){s+='<rect x="'+x+'" y="0" width="'+w+'" height="46" fill="#1E2421"/>';}x+=w+1+((n>>5)%2);}
+    svg.innerHTML=s;
+  }
+  barras($('barras'),32); barras($('barras2'),3499);
+
+  // aberto agora (America/Sao_Paulo)
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60;
+  var util=d>=1&&d<=5, aberto=util&&h>=8&&h<18;
+  var txt,det;
+  if(aberto){txt='Aberto agora';det='Fecha às 18h de hoje';}
+  else if(util&&h<8){txt='Fechado agora';det='Abre hoje às 8h';}
+  else if(d>=1&&d<=4){txt='Fechado agora';det='Abre amanhã às 8h';}
+  else {txt='Fechado agora';det='Abre segunda às 8h';}
+  ['ponto','ponto2'].forEach(function(i){$(i).classList.toggle('on',aberto);});
+  $('status-txt').textContent=txt; $('status-det').textContent=det;
+  $('status-2').textContent=txt; $('status-3').textContent=det+' (horário de Brasília).';
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':d===6?'6':'1-5')+'"]'); if(li) li.classList.add('hoje');
+
+  // problema 1: tem a peça?
+  var chip='';
+  document.querySelectorAll('#chips button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';
+      document.querySelectorAll('#chips button').forEach(function(o){o.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed',on?'true':'false'); chip=on?b.textContent:''; if(on) $('p-peca').value=''; montaPeca();
+    });
+  });
+  function v(i){return $(i).value.trim();}
+  function montaPeca(){
+    var peca=v('p-peca')||chip;
+    var t='Olá, Car Magalhães! Vocês têm esta peça?'
+      +'\nPeça: '+(peca||'(vou descrever)')
+      +'\nCarro: '+(v('p-carro')||'(não informei)')
+      +(v('p-ano')?'\nAno: '+v('p-ano'):'')
+      +(v('p-obs')?'\nDetalhe: '+v('p-obs'):'')
+      +'\nSe precisar, mando foto da peça velha.';
+    $('p-titulo').textContent=peca||'Peça a definir';
+    $('p-texto').textContent=t;
+    $('p-enviar').href=wa(t);
+  }
+  ['p-carro','p-ano','p-peca','p-obs'].forEach(function(i){$(i).addEventListener('input',function(){if(i==='p-peca'&&v('p-peca')){chip='';document.querySelectorAll('#chips button').forEach(function(o){o.setAttribute('aria-pressed','false');});}montaPeca();});});
+  montaPeca();
+
+  // problema 2: troca de óleo / mecânica
+  var dia=$('o-dia'), env=$('o-enviar'), aviso=$('o-aviso');
+  function iso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  var prox=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
+  if(!util||h>=17){do{prox.setDate(prox.getDate()+1);}while(prox.getDay()===0||prox.getDay()===6);}
+  dia.min=iso(new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()));
+  dia.value=iso(prox);
+  var semana=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function tipo(){return document.querySelector('input[name="o-tipo"]:checked').value;}
+  function montaOf(){
+    var mec=tipo()==='serviço mecânico'; $('o-qual-l').hidden=!mec;
+    var km=parseInt($('o-km').value,10);
+    if(!isNaN(km)&&km>=0){
+      $('km-barra').style.width=Math.min(100,km/2000)+'%';
+      $('km-txt').textContent='Cerca de '+km.toLocaleString('pt-BR')+' km. Esse número vai na mensagem para a loja saber do carro.';
+    } else {$('km-barra').style.width='0%';$('km-txt').textContent='Mexa no campo de quilometragem para ver aqui.';}
+    var ok=true, msg='';
+    if(!dia.value){ok=false;msg='Escolha um dia de segunda a sexta.';}
+    else{
+      var p=dia.value.split('-'), dt=new Date(+p[0],+p[1]-1,+p[2]);
+      if(dt.getDay()===0||dt.getDay()===6){ok=false;msg='Sábado e domingo a loja fica fechada. Escolha um dia de segunda a sexta.';}
+      else if(dia.min&&dia.value<dia.min){ok=false;msg='Esse dia já passou. Escolha outro.';}
+      var quando=semana[dt.getDay()]+', '+p[2]+'/'+p[1];
+    }
+    aviso.textContent=msg;
+    env.setAttribute('aria-disabled',ok?'false':'true');
+    var t='Olá, Car Magalhães! Queria marcar '+tipo()+'.'
+      +(mec&&v('o-qual')?'\nO que o carro tem: '+v('o-qual'):'')
+      +'\nCarro: '+(v('o-carro')||'(não informei)')
+      +(!isNaN(km)?'\nKm aproximado: '+km.toLocaleString('pt-BR'):'')
+      +(ok?'\nDia: '+quando+', período da '+$('o-per').value.toLowerCase():'')
+      +'\nEsse horário dá certo?';
+    env.href=ok?wa(t):'#';
+  }
+  env.addEventListener('click',function(e){if(env.getAttribute('aria-disabled')==='true'){e.preventDefault();dia.focus();}});
+  document.querySelectorAll('#f-of input,#f-of select').forEach(function(e){e.addEventListener('input',montaOf);e.addEventListener('change',montaOf);});
+  montaOf();
+
+  // prateleira de exemplo
+  document.querySelectorAll('#prat .item').forEach(function(a){
+    a.href=wa('Olá, Car Magalhães! Vi no site e queria saber sobre '+a.dataset.i+' para o meu carro: modelo ____, ano ____.');
+    a.target='_blank'; a.rel='noopener';
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

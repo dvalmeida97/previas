@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Exatta Marcenaria · Marcenaria na Graça, Matozinhos</title>
+<meta name="description" content="Marcenaria na Rua Teresa Del Boccio Rocha, 60, Graça, Matozinhos. Monte o pedido de orçamento com cômodo e medidas e mande pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Geist:wght@400;500;600&family=Azeret+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nogueira:#2B1E16; --nogueira-2:#3A2A1F; --nogueira-3:#4D3828;
+  --betula:#F4EBDD; --betula-2:#E9DCC7; --chapa:#FBF6EE;
+  --trena:#F5C518; --trena-2:#FFD84A;
+  --texto:#2B1E16; --suave:#66533F; --claro:#D9C8B2; --linha:#CDB89B;
+  --mono:"Azeret Mono",ui-monospace,monospace;
+  --serif:"Bitter",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--betula);color:var(--texto);font:400 16px/1.6 "Geist",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--trena);outline-offset:3px}
+.claro :focus-visible,section :focus-visible{outline-color:var(--nogueira)}
+.previa{background:var(--trena);color:var(--nogueira);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--nogueira);color:var(--betula);border-bottom:1px solid var(--nogueira-3)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px var(--serif);letter-spacing:-.01em}
+.marca small{font:400 11px var(--mono);letter-spacing:.14em;color:var(--claro);text-transform:uppercase;display:block;margin-top:-2px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--trena);color:#fff}
+.btn-menu{display:none;border:1.5px solid var(--betula);background:none;color:var(--betula);padding:7px 14px;font:600 14px "Geist";cursor:pointer}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--nogueira);border-bottom:3px solid var(--trena);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:13px 6px;border-bottom:1px solid var(--nogueira-3)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--trena);color:var(--nogueira);font:600 16px "Geist";text-decoration:none;padding:15px 22px;border:2px solid var(--trena);cursor:pointer;transition:background .2s,transform .12s,box-shadow .2s;box-shadow:4px 4px 0 var(--nogueira-3)}
+.btn:hover{background:var(--trena-2)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--nogueira-3)}
+.btn-linha{background:transparent;color:var(--betula);border-color:var(--claro);box-shadow:none}
+.btn-linha:hover{background:var(--nogueira-2);border-color:var(--trena)}
+.btn-escuro{background:var(--nogueira);color:var(--betula);border-color:var(--nogueira);box-shadow:4px 4px 0 var(--trena)}
+.btn-escuro:hover{background:var(--nogueira-2)}
+
+/* hero */
+.hero{background:var(--nogueira);color:var(--betula);padding:48px 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font:800 clamp(38px,6.4vw,74px)/.98 var(--serif);letter-spacing:-.03em;margin:14px 0 18px;max-width:12ch}
+.hero h1 em{font-style:normal;color:var(--trena)}
+.hero p.lead{font-size:18px;color:var(--claro);max-width:44ch;margin:0 0 26px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.etiqueta{display:inline-flex;gap:10px;align-items:center;color:var(--claro)}
+.etiqueta i{display:inline-block;width:22px;height:2px;background:var(--trena)}
+.fichas{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid var(--nogueira-3)}
+.ficha{padding:16px 22px 18px 0;margin-right:22px}
+.ficha + .ficha{padding-left:22px;border-left:1px solid var(--nogueira-3)}
+.ficha b{display:block;font:700 34px/1 var(--serif);color:#fff}
+.ficha span{font-size:14px;color:var(--claro)}
+.plano{background:var(--chapa);border:1px solid var(--linha);padding:14px 14px 10px;color:var(--texto);position:relative}
+.plano figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--suave);padding-top:8px}
+.plano svg{display:block;width:100%;height:auto}
+.peca{fill:#E7D3B4;stroke:var(--nogueira);stroke-width:1.4}
+.peca.b{fill:#DDC39D}
+.peca.c{fill:#EFE0C8}
+.sobra{fill:url(#hachura);stroke:var(--nogueira);stroke-width:1.4}
+.rot{font:600 11px "Azeret Mono",monospace;fill:var(--nogueira)}
+.cota{font:400 10px "Azeret Mono",monospace;fill:var(--suave)}
+.corte{stroke:#C2410C;stroke-width:1.6;stroke-dasharray:6 4;fill:none}
+.veio path{fill:none;stroke:#B9966B;stroke-width:1;opacity:.55}
+.anima .peca,.anima .sobra{opacity:0;animation:entra .5s ease forwards}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.anima .corte{stroke-dashoffset:300;animation:risca 1.6s .9s ease forwards}
+@keyframes risca{to{stroke-dashoffset:0}}
+
+/* régua (trena) */
+.regua{height:34px;background:
+  repeating-linear-gradient(90deg,var(--nogueira) 0 1px,transparent 1px 10px) bottom/100% 9px no-repeat,
+  repeating-linear-gradient(90deg,var(--nogueira) 0 2px,transparent 2px 50px) bottom/100% 16px no-repeat,
+  repeating-linear-gradient(90deg,var(--nogueira) 0 2px,transparent 2px 100px) bottom/100% 26px no-repeat,
+  var(--trena);margin-top:48px;position:relative;overflow:hidden}
+.regua span{position:absolute;top:3px;font:600 10px var(--mono);color:var(--nogueira)}
+
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero h1{max-width:14ch}}
+
+/* seções */
+section{padding:72px 0}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;margin-bottom:30px}
+.num{font:600 13px var(--mono);color:var(--suave);grid-row:span 2;align-self:start;border:1.5px solid var(--texto);padding:6px 9px;margin-top:6px}
+h2{font:800 clamp(30px,4.6vw,50px)/1.02 var(--serif);letter-spacing:-.025em;margin:0}
+.cab p{margin:0;color:var(--suave);max-width:60ch}
+.exemplo{display:inline-block;font-size:13px;background:#FFF3C4;border:1px dashed #9A7A06;padding:6px 10px;color:#4F3E02}
+
+/* orçamento */
+.orc{display:grid;grid-template-columns:1.15fr .85fr;gap:0;border:1.5px solid var(--texto);background:var(--chapa)}
+.orc form{padding:28px;display:grid;gap:20px;grid-template-columns:1fr 1fr;min-width:0}
+.orc fieldset{border:0;margin:0;padding:0;min-width:0}
+.orc legend,.rotulo{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--suave);margin-bottom:8px;padding:0}
+.orc label{display:grid;gap:8px;min-width:0}
+.cheio{grid-column:1/-1}
+input[type=text],input[type=number],select{font:inherit;width:100%;min-width:0;padding:12px 12px;border:1.5px solid var(--linha);background:#fff;color:var(--texto);border-radius:0}
+input:focus,select:focus{border-color:var(--nogueira);outline:2px solid var(--trena);outline-offset:0}
+.medidas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.medidas label span{font:600 11px var(--mono);color:var(--suave)}
+.medidas.off{opacity:.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-block;cursor:pointer}
+.chips span{display:inline-block;border:1.5px solid var(--texto);padding:8px 13px;font-size:15px;background:#fff;transition:background .15s}
+.chips input:checked + span{background:var(--nogueira);color:var(--betula)}
+.chips input:focus-visible + span{outline:3px solid var(--trena);outline-offset:2px}
+.check{display:flex!important;grid-template-columns:none;align-items:center;gap:10px;font-size:15px;margin-top:10px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--nogueira)}
+.recibo{background:var(--nogueira);color:var(--betula);padding:28px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.recibo h3{font:700 22px var(--serif);margin:0}
+.recibo pre{margin:0;white-space:pre-wrap;word-break:break-word;font:400 14px/1.7 var(--mono);background:var(--nogueira-2);border-left:3px solid var(--trena);padding:16px;color:#F4EBDD;flex:1}
+.recibo .btn{width:100%}
+.recibo small{color:var(--claro);font-size:13px}
+@media (max-width:860px){.orc{grid-template-columns:1fr}}
+@media (max-width:520px){.orc form{grid-template-columns:1fr;padding:20px}.recibo{padding:20px}.medidas{gap:6px}}
+
+/* vocês fazem */
+.lista{border-top:1.5px solid var(--texto)}
+.item{display:grid;grid-template-columns:70px 1fr auto;gap:16px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--linha);transition:background .2s}
+.item:hover{background:var(--chapa)}
+.item .cod{font:600 12px var(--mono);color:var(--suave)}
+.item h3{font:700 22px/1.2 var(--serif);margin:0}
+.item p{margin:2px 0 0;color:var(--suave);font-size:15px}
+.perguntar{background:none;border:1.5px solid var(--texto);color:var(--texto);font:600 15px "Geist";padding:10px 16px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,transform .12s}
+.perguntar:hover{background:var(--nogueira);color:var(--betula)}
+.perguntar:active{transform:scale(.97)}
+.outro{display:grid;grid-template-columns:70px 1fr auto;gap:16px;align-items:center;padding:20px 4px;background:var(--betula-2);margin-top:0}
+.outro label{display:grid;gap:6px}
+@media (max-width:620px){
+  .item,.outro{grid-template-columns:1fr auto;gap:10px 14px;padding-inline:0}
+  .item .cod,.outro .cod{grid-column:1/-1}
+  .outro{padding:16px 12px}
+  .outro label{grid-column:1/-1}
+  .outro .perguntar{grid-column:1/-1}
+}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.2fr .8fr;border:1.5px solid var(--texto)}
+.onde > div{padding:30px;min-width:0}
+.onde .end{background:var(--chapa)}
+.onde h3{font:800 clamp(24px,3.4vw,34px)/1.1 var(--serif);margin:6px 0 10px;letter-spacing:-.02em}
+.onde .hor{background:var(--trena);border-left:1.5px solid var(--texto);display:flex;flex-direction:column;gap:12px}
+.onde .hor h3{font-size:26px}
+.onde .hor p{margin:0}
+.esquadro{display:block;margin-top:20px;width:100%;max-width:340px;height:auto}
+@media (max-width:760px){.onde{grid-template-columns:1fr}.onde .hor{border-left:0;border-top:1.5px solid var(--texto)}.onde > div{padding:22px}}
+
+footer{background:var(--nogueira);color:var(--claro);padding:36px 0 110px;font-size:14px}
+footer b{color:var(--betula);font:800 22px var(--serif);display:block;margin-bottom:6px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30}
+@media (min-width:761px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .surge{opacity:1;transform:none;transition:none}
+  .anima .peca,.anima .sobra{animation:none;opacity:1}
+  .anima .corte{animation:none;stroke-dashoffset:0}
+  .btn,.perguntar,.item,nav a,.chips span{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Exatta Marcenaria (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Marcenaria na Rua Teresa Del Boccio Rocha, 60, Graça, Matozinhos. Monte o pedido de orçamento com cômodo e medidas e mande pelo WhatsApp.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/exatta-marcenaria-a9n8nuk3/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/exatta-marcenaria-a9n8nuk3/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Exatta Marcenaria">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Exatta Marcenaria. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Exatta Marcenaria, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 4h7v19h19v7H4z" fill="#F5C518"/><path d="M11 9h3M11 14h4M11 19h3M16 23v3M21 23v4M26 23v3" stroke="#2B1E16" stroke-width="1.5"/></svg>
+      <span>Exatta<small>Marcenaria · Matozinhos</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#orcamento">Pedir orçamento</a></li>
+      <li><a href="#fazem">Vocês fazem…?</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="etiqueta mono"><i></i>Marcenaria · Graça · Matozinhos</span>
+        <h1>Todo móvel começa com <em>uma medida.</em></h1>
+        <p class="lead">Conte para a Exatta Marcenaria o cômodo, o móvel que você imagina e as medidas que já tiver. O pedido vai pronto pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Montar pedido de orçamento</a>
+          <a class="btn btn-linha" href="#onde">Onde fica</a>
+        </div>
+        <div class="fichas">
+          <div class="ficha"><b>4,9</b><span>18 avaliações no Google<br>(consulta de 03/12/2026)</span></div>
+          <div class="ficha"><b>Graça</b><span>Rua Teresa Del Boccio<br>Rocha, 60</span></div>
+        </div>
+      </div>
+      <figure class="plano surge" style="margin:0">
+        <svg class="anima" viewBox="0 0 400 270" role="img" aria-label="Desenho de um plano de corte de chapa, com peças de um móvel de exemplo">
+          <defs>
+            <pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F4EBDD"/><line x1="0" y1="0" x2="0" y2="8" stroke="#B9966B" stroke-width="2"/></pattern>
+          </defs>
+          <rect x="10" y="20" width="380" height="230" fill="none" stroke="#2B1E16" stroke-width="2"/>
+          <g class="veio"><path d="M10 60c80-10 140 14 220 2s120-8 160 4"/><path d="M10 130c70 12 150-12 230 0s110 10 150-4"/><path d="M10 200c90-8 150 10 230-2s100-6 150 6"/></g>
+          <rect class="peca" x="14" y="24" width="150" height="222" style="animation-delay:.05s"/>
+          <rect class="peca b" x="168" y="24" width="118" height="108" style="animation-delay:.2s"/>
+          <rect class="peca b" x="168" y="136" width="118" height="110" style="animation-delay:.35s"/>
+          <rect class="peca c" x="290" y="24" width="96" height="70" style="animation-delay:.5s"/>
+          <rect class="peca c" x="290" y="98" width="96" height="70" style="animation-delay:.6s"/>
+          <rect class="sobra" x="290" y="172" width="96" height="74" style="animation-delay:.7s"/>
+          <text class="rot" x="28" y="48">LATERAL</text><text class="cota" x="28" y="64">peça 01</text>
+          <text class="rot" x="180" y="48">PORTA</text><text class="cota" x="180" y="64">peça 02</text>
+          <text class="rot" x="180" y="160">PORTA</text><text class="cota" x="180" y="176">peça 03</text>
+          <text class="rot" x="300" y="48">GAVETA</text>
+          <text class="rot" x="300" y="122">GAVETA</text>
+          <text class="rot" x="300" y="214">SOBRA</text>
+          <path class="corte" d="M166 20v230M288 20v230M168 134h118M290 96h96M290 170h96"/>
+          <path d="M10 10h380M10 6v8M390 6v8" stroke="#2B1E16" stroke-width="1"/>
+          <text class="cota" x="170" y="9">chapa inteira</text>
+        </svg>
+        <figcaption class="mono"><span>Plano de corte</span><span>Desenho ilustrativo</span></figcaption>
+      </figure>
+    </div>
+    <div class="regua" aria-hidden="true"><span style="left:4px">0</span><span style="left:104px">10</span><span style="left:204px">20</span><span style="left:304px">30</span><span style="left:404px">40</span><span style="left:504px">50</span><span style="left:604px">60</span><span style="left:704px">70</span><span style="left:804px">80</span><span style="left:904px">90</span><span style="left:1004px">100</span><span style="left:1104px">110</span><span style="left:1204px">120</span></div>
+  </div>
+
+  <section id="orcamento">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">01</span>
+        <h2>Pedido de orçamento, já medido.</h2>
+        <p>Escolha o móvel, o cômodo e anote as medidas aproximadas. Se ainda não mediu, marque e mande assim mesmo. A Exatta vê a mensagem e responde pelo WhatsApp.</p>
+      </div>
+      <div class="orc surge">
+        <form id="f-orc" onsubmit="return false">
+          <fieldset class="cheio">
+            <legend>Móvel <span style="text-transform:none;letter-spacing:0">(exemplos: a marcenaria confirma)</span></legend>
+            <div class="chips" id="moveis">
+              <label><input type="radio" name="movel" value="cozinha" checked><span>Cozinha</span></label>
+              <label><input type="radio" name="movel" value="guarda-roupa"><span>Guarda-roupa</span></label>
+              <label><input type="radio" name="movel" value="painel de TV"><span>Painel de TV</span></label>
+              <label><input type="radio" name="movel" value="outro móvel sob medida"><span>Outro sob medida</span></label>
+              <label><input type="radio" name="movel" value="reparo em móvel"><span>Reparo</span></label>
+            </div>
+          </fieldset>
+          <label>
+            <span class="rotulo">Cômodo</span>
+            <select id="o-comodo"><option>Cozinha</option><option>Quarto</option><option>Sala</option><option>Banheiro</option><option>Área de serviço</option><option>Escritório</option><option>Outro</option></select>
+          </label>
+          <label>
+            <span class="rotulo">Bairro</span>
+            <input id="o-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Graça">
+          </label>
+          <fieldset class="cheio">
+            <legend>Medidas aproximadas (cm)</legend>
+            <div class="medidas" id="medidas">
+              <label><span>LARGURA</span><input id="o-l" type="number" inputmode="numeric" min="0" placeholder="0"></label>
+              <label><span>ALTURA</span><input id="o-a" type="number" inputmode="numeric" min="0" placeholder="0"></label>
+              <label><span>PROFUND.</span><input id="o-p" type="number" inputmode="numeric" min="0" placeholder="0"></label>
+            </div>
+            <label class="check"><input type="checkbox" id="o-sem"> Ainda não tenho as medidas</label>
+          </fieldset>
+          <fieldset class="cheio">
+            <legend>Tem foto do espaço ou projeto?</legend>
+            <div class="chips">
+              <label><input type="radio" name="foto" value="foto" checked><span>Tenho foto do espaço</span></label>
+              <label><input type="radio" name="foto" value="projeto"><span>Tenho projeto ou desenho</span></label>
+              <label><input type="radio" name="foto" value="nao"><span>Ainda não</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <div class="recibo">
+          <span class="mono" style="color:var(--trena)">Sua mensagem</span>
+          <h3>Vai assim no WhatsApp</h3>
+          <pre id="o-previa" aria-live="polite"></pre>
+          <a class="btn" id="o-enviar" href="https://wa.me/5531993780633" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+          <small>Você pode mudar o texto antes de enviar.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fazem" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">02</span>
+        <h2>“Vocês fazem…?”</h2>
+        <p>Toque em perguntar e a mensagem sai com o móvel no texto. <span class="exemplo">Lista de exemplo: a Exatta Marcenaria confirma o que faz.</span></p>
+      </div>
+      <div class="lista surge" id="lista">
+        <div class="item"><span class="cod">PEÇA 01</span><div><h3>Cozinha</h3><p>Pensada para o espaço da sua cozinha.</p></div><button class="perguntar" type="button" data-m="cozinha">Perguntar</button></div>
+        <div class="item"><span class="cod">PEÇA 02</span><div><h3>Guarda-roupa</h3><p>Para quarto, no vão da parede ou de canto.</p></div><button class="perguntar" type="button" data-m="guarda-roupa">Perguntar</button></div>
+        <div class="item"><span class="cod">PEÇA 03</span><div><h3>Painel de TV</h3><p>Para a sala ou o quarto, no tamanho da parede.</p></div><button class="perguntar" type="button" data-m="painel de TV">Perguntar</button></div>
+        <div class="item"><span class="cod">PEÇA 04</span><div><h3>Móveis sob medida</h3><p>Aquele canto que nenhum móvel pronto encaixa.</p></div><button class="perguntar" type="button" data-m="móveis sob medida">Perguntar</button></div>
+        <div class="item"><span class="cod">PEÇA 05</span><div><h3>Reparos</h3><p>Porta desalinhada, gaveta travando, peça para refazer.</p></div><button class="perguntar" type="button" data-m="reparo em móvel">Perguntar</button></div>
+        <div class="outro"><span class="cod mono">OUTRA PEÇA</span><label><span class="rotulo" style="margin:0">Não está na lista? Escreva</span><input id="f-outro" type="text" placeholder="Ex.: estante para livros"></label><button class="perguntar" type="button" id="b-outro">Perguntar</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">03</span>
+        <h2>Onde fica a Exatta.</h2>
+        <p>No bairro Graça, em Matozinhos. Antes de ir, confirme o horário pelo WhatsApp.</p>
+      </div>
+      <div class="onde surge">
+        <div class="end">
+          <span class="mono" style="color:var(--suave)">Endereço</span>
+          <h3>Rua Teresa Del Boccio Rocha, 60</h3>
+          <p style="margin:0 0 20px">Graça · Matozinhos · MG · 35730-000</p>
+          <a class="btn btn-escuro" href="https://www.google.com/maps/search/?api=1&query=Exatta%20Marcenaria%2C%20Rua%20Teresa%20Del%20Boccio%20Rocha%2C%2060%2C%20Gra%C3%A7a%2C%20Matozinhos%20-%20MG%2C%2035730-000" target="_blank" rel="noopener">Abrir no mapa</a>
+          <svg class="esquadro" viewBox="0 0 340 70" aria-hidden="true"><path d="M4 8h12v46h320v12H4z" fill="#F5C518" stroke="#2B1E16" stroke-width="1.5"/><path d="M40 54v7M76 54v5M112 54v7M148 54v5M184 54v7M220 54v5M256 54v7M292 54v5" stroke="#2B1E16" stroke-width="1.5"/><path d="M16 20h-5M16 32h-5M16 44h-5" stroke="#2B1E16" stroke-width="1.5"/></svg>
+        </div>
+        <div class="hor">
+          <span class="mono">Horário</span>
+          <h3>Pergunte pelo WhatsApp</h3>
+          <p>Mande uma mensagem e confirme o horário antes de passar lá.</p>
+          <a class="btn btn-escuro" id="b-horario" href="https://wa.me/5531993780633" target="_blank" rel="noopener" style="margin-top:auto">Perguntar o horário</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Exatta Marcenaria</b>
+    Rua Teresa Del Boccio Rocha, 60 · Graça · Matozinhos - MG · 35730-000<br>
+    WhatsApp (31) 99378-0633 · Horário: pergunte pelo WhatsApp
+  </div>
+</footer>
+<a class="btn zap" id="zap" href="https://wa.me/5531993780633?text=Ol%C3%A1%2C%20Exatta%20Marcenaria!" target="_blank" rel="noopener" aria-label="Falar com a Exatta Marcenaria no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531993780633';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // orçamento
+  var f=document.getElementById('f-orc'),pre=document.getElementById('o-previa'),env=document.getElementById('o-enviar'),sem=document.getElementById('o-sem'),med=document.getElementById('medidas');
+  function v(id){return document.getElementById(id).value.trim();}
+  function marcado(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function monta(){
+    var movel=marcado('movel'),foto=marcado('foto');
+    var l=v('o-l'),a=v('o-a'),p=v('o-p');
+    med.classList.toggle('off',sem.checked);
+    ['o-l','o-a','o-p'].forEach(function(i){document.getElementById(i).disabled=sem.checked;});
+    var t='Olá, Exatta Marcenaria! Queria um orçamento.\nMóvel: '+movel+'\nCômodo: '+v('o-comodo').toLowerCase();
+    if(sem.checked){t+='\nMedidas: ainda não tenho';}
+    else if(l||a||p){t+='\nMedidas aproximadas: '+(l||'?')+' x '+(a||'?')+' x '+(p||'?')+' cm (largura x altura x profundidade)';}
+    else{t+='\nMedidas: ainda vou medir';}
+    if(v('o-bairro')) t+='\nBairro: '+v('o-bairro');
+    if(foto==='foto') t+='\nTenho foto do espaço. Posso mandar por aqui?';
+    else if(foto==='projeto') t+='\nTenho um projeto ou desenho. Posso mandar por aqui?';
+    else t+='\nAinda não tenho foto nem projeto.';
+    pre.textContent=t; env.href=wa(t);
+  }
+  f.addEventListener('input',monta); f.addEventListener('change',monta); monta();
+
+  // vocês fazem
+  document.querySelectorAll('#lista .perguntar[data-m]').forEach(function(b){
+    b.addEventListener('click',function(){window.open(wa('Olá, Exatta Marcenaria! Vocês fazem '+b.dataset.m+'? Queria saber como funciona o orçamento.'),'_blank','noopener');});
+  });
+  var io2=document.getElementById('f-outro');
+  document.getElementById('b-outro').addEventListener('click',function(){
+    var x=io2.value.trim();
+    if(!x){io2.focus();io2.placeholder='Escreva o móvel aqui';return;}
+    window.open(wa('Olá, Exatta Marcenaria! Vocês fazem '+x+'? Queria saber como funciona o orçamento.'),'_blank','noopener');
+  });
+
+  // horário e botão fixo
+  document.getElementById('b-horario').href=wa('Olá, Exatta Marcenaria! Qual o horário de atendimento? Queria passar aí na Rua Teresa Del Boccio Rocha, 60.');
+  document.getElementById('zap').href=wa('Olá, Exatta Marcenaria! Queria tirar uma dúvida sobre um móvel.');
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

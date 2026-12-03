@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Inovar Construções e Acabamentos · Material de construção no Centro de Paraopeba</title>
+<meta name="description" content="Loja de materiais de construção na Av. Getúlio Vargas, 178, Centro, Paraopeba. Monte a lista de material, pergunte por um piso ou revestimento e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;800;900&family=Commissioner:wght@400;500;600;700&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cimento:#E3E0D8; --cimento-2:#D4D0C6; --peca:#F6F4EF;
+  --ardosia:#22312E; --ardosia-2:#2E403C; --ardosia-3:#3D524D;
+  --ceramica:#EE7B3F; --ceramica-2:#F49363;
+  --texto:#171A19; --suave:#4B524F; --rejunte:#BDB8AC;
+  --mono:"Martian Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cimento);color:var(--texto);font:400 16px/1.6 "Commissioner",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--ardosia);outline-offset:3px}
+.escuro :focus-visible,.escuro:focus-visible{outline-color:var(--ceramica)}
+.previa{background:var(--texto);color:#F6F4EF;font-size:13px;text-align:center;padding:8px 16px;margin:0}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--cimento);border-bottom:2px solid var(--texto)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 17px/1.05 "Epilogue",sans-serif;letter-spacing:-.02em;text-transform:uppercase}
+.marca small{display:block;font:600 10px var(--mono);letter-spacing:.08em;color:var(--suave)}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border:2px solid transparent;transition:border-color .2s,background .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--texto);background:var(--peca)}
+.btn-menu{display:none;border:2px solid var(--texto);background:var(--peca);padding:8px 14px;font:700 14px "Commissioner";color:var(--texto);cursor:pointer}
+.btn-menu:active{transform:translateY(2px)}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--cimento);border-bottom:2px solid var(--texto);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:13px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ceramica);color:var(--texto);font:700 16px "Commissioner",sans-serif;text-decoration:none;padding:15px 22px;border:2px solid var(--texto);cursor:pointer;box-shadow:5px 5px 0 var(--texto);transition:transform .12s ease,box-shadow .12s ease,background .2s;text-align:center}
+.btn:hover{background:var(--ceramica-2)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--texto)}
+.btn-peca{background:var(--peca)}
+.btn-peca:hover{background:#fff}
+.escuro .btn{border-color:var(--peca);box-shadow:5px 5px 0 var(--peca)}
+.escuro .btn:active{box-shadow:0 0 0 var(--peca)}
+
+/* régua de obra */
+.regua{height:26px;border-top:2px solid var(--texto);border-bottom:2px solid var(--texto);background:
+  repeating-linear-gradient(90deg,var(--texto) 0 2px,transparent 2px 50px) top left/100% 13px no-repeat,
+  repeating-linear-gradient(90deg,var(--texto) 0 1px,transparent 1px 10px) top left/100% 7px no-repeat,
+  var(--peca);position:relative}
+.regua span{position:absolute;right:12px;bottom:2px;font:600 10px var(--mono);letter-spacing:.08em}
+
+/* capa */
+.capa{padding:40px 0 56px}
+.capa .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.capa .etq{display:inline-flex;gap:10px;align-items:center;border:2px solid var(--texto);background:var(--peca);padding:5px 10px;margin-bottom:18px}
+.capa h1{font:900 clamp(38px,6.4vw,76px)/.95 "Epilogue",sans-serif;letter-spacing:-.045em;margin:0 0 20px;text-wrap:balance}
+.capa h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--ceramica) 62% 92%,transparent 92%)}
+.capa p.lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:var(--suave)}
+.capa p.lead b{color:var(--texto)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.fichas{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:32px;border:2px solid var(--texto);background:var(--peca)}
+.fichas>div{padding:16px 18px}
+.fichas>div+div{border-left:2px solid var(--texto)}
+.fichas b{display:block;font:800 26px/1.1 "Epilogue";letter-spacing:-.03em;margin:4px 0 2px}
+.fichas small{color:var(--suave);font-size:13px;line-height:1.4;display:block}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8E2B12;margin-right:6px;vertical-align:1px}
+.ponto.on{background:#13703A;box-shadow:0 0 0 4px rgba(19,112,58,.2)}
+@media (max-width:420px){.fichas{grid-template-columns:1fr}.fichas>div+div{border-left:0;border-top:2px solid var(--texto)}}
+
+.arte{position:relative}
+.arte svg.pagina{display:block;width:100%;height:auto;border:2px solid var(--texto);background:var(--rejunte)}
+.arte .cota{display:flex;justify-content:space-between;margin-top:8px;color:var(--suave)}
+.arte .prumo{position:absolute;top:-28px;right:22%;width:24px;height:150px;transform-origin:12px 0;animation:balanca 5s ease-in-out infinite;pointer-events:none}
+@keyframes balanca{0%,100%{transform:rotate(2.2deg)}50%{transform:rotate(-2.2deg)}}
+.pagina .pc{opacity:0;animation:assenta .5s ease forwards}
+@keyframes assenta{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.citacao{margin:22px 0 0;padding:16px 18px;border-left:6px solid var(--ceramica);background:var(--peca);border-top:2px solid var(--texto);border-right:2px solid var(--texto);border-bottom:2px solid var(--texto)}
+.citacao p{margin:0 0 6px;font-weight:500}
+.citacao cite{font-style:normal;color:var(--suave);font-size:13px}
+@media (max-width:900px){.capa .wrap{grid-template-columns:1fr}.arte .prumo{right:12%}}
+
+/* seções */
+section{padding:72px 0}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:end;margin-bottom:28px}
+.cab .num{grid-row:span 2;font:900 clamp(56px,9vw,104px)/.8 "Epilogue";letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--texto)}
+@media (max-width:600px){.cab{grid-template-columns:1fr}.cab .num{grid-row:auto;font-size:56px}}
+.escuro .cab .num{-webkit-text-stroke-color:var(--ceramica)}
+h2{font:800 clamp(30px,4.6vw,52px)/1 "Epilogue",sans-serif;letter-spacing:-.04em;margin:0;text-wrap:balance}
+.cab p{margin:0;color:var(--suave);max-width:60ch}
+.escuro .cab p{color:#C9D3D0}
+.exemplo{display:inline-block;font-size:13px;line-height:1.4;background:#FFF0D9;border:2px dashed #9A4A16;padding:6px 10px;color:#5A2A08}
+.escuro .exemplo{background:transparent;border-color:var(--ceramica-2);color:#FFD9C2}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select{font:inherit;font-weight:400;padding:12px 12px;border:2px solid var(--texto);background:var(--peca);color:var(--texto);border-radius:0;min-width:0;width:100%}
+input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
+
+/* 01 lista de material */
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--texto);background:var(--peca)}
+.lista>div{padding:26px;min-width:0}
+.lista>div+div{border-left:2px solid var(--texto);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}
+.chips button{font:600 14px "Commissioner";background:var(--cimento);color:var(--texto);border:2px solid var(--texto);padding:8px 12px;cursor:pointer;transition:background .15s,transform .12s}
+.chips button:hover,.chips button:focus-visible{background:var(--ceramica-2)}
+.chips button:active{transform:scale(.96)}
+.add{display:grid;grid-template-columns:1fr 88px 120px;gap:10px;align-items:end}
+.add .btn{grid-column:1/-1;box-shadow:4px 4px 0 var(--texto)}
+.itens{list-style:none;margin:10px 0 18px;padding:0;border-top:2px solid var(--texto)}
+.itens li{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--rejunte)}
+.itens .n{font:600 11px var(--mono);color:var(--suave)}
+.itens .q{font:600 13px var(--mono);white-space:nowrap}
+.itens button{background:none;border:2px solid transparent;font:700 13px "Commissioner";color:#8E2B12;cursor:pointer;padding:4px 6px}
+.itens button:hover,.itens button:focus-visible{border-color:#8E2B12}
+.vazio{color:var(--suave);font-size:15px;padding:14px 0;border-bottom:1px dashed var(--rejunte)}
+.modo{display:grid;gap:8px;margin:0 0 18px;padding:0;border:0}
+.modo legend{font-size:14px;font-weight:600;margin-bottom:6px;padding:0}
+.modo label{display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px;border:2px solid var(--texto);padding:10px 12px;cursor:pointer;background:var(--peca)}
+.modo input{width:auto;accent-color:var(--ardosia)}
+.modo label:has(input:checked){background:var(--ardosia);color:#fff}
+#l-enviar[aria-disabled="true"]{opacity:.55;pointer-events:none}
+@media (max-width:860px){.lista{grid-template-columns:1fr}.lista>div+div{border-left:0;border-top:2px solid var(--texto)}}
+@media (max-width:480px){.lista>div{padding:20px 16px}.add{grid-template-columns:1fr 1fr}.add label:first-child{grid-column:1/-1}}
+
+/* 02 revestimento */
+.escuro{background:var(--ardosia);color:#F6F4EF}
+.mostruario{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;background:var(--rejunte);padding:6px;border:2px solid var(--peca)}
+.amostra{position:relative;border:0;padding:0;background:var(--peca);cursor:pointer;aspect-ratio:1;display:block;overflow:hidden}
+.amostra svg{display:block;width:100%;height:100%}
+.amostra span{position:absolute;left:0;right:0;bottom:0;background:var(--texto);color:#fff;font:600 11px/1.3 "Commissioner";padding:6px 8px;text-align:left}
+.amostra:hover svg{transform:scale(1.05)}
+.amostra svg{transition:transform .3s ease}
+.amostra[aria-pressed="true"]{outline:4px solid var(--ceramica);outline-offset:-4px}
+.amostra[aria-pressed="true"] span{background:var(--ceramica);color:var(--texto)}
+.rev{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start;margin-top:8px}
+.rev form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--ardosia-2);border:2px solid var(--ardosia-3);padding:24px}
+.rev form .cheio{grid-column:1/-1}
+.rev label{color:#F6F4EF}
+.area{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:2px dashed var(--ardosia-3);padding-top:12px}
+.area b{font:800 30px "Epilogue";letter-spacing:-.03em;color:var(--ceramica-2)}
+.area small{color:#C9D3D0;font-size:13px;max-width:34ch}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--ceramica)}
+@media (max-width:900px){.rev{grid-template-columns:1fr}.mostruario{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.rev form{grid-template-columns:1fr;padding:18px}}
+
+/* 03 aberto agora */
+.agora{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--texto)}
+.agora>div{padding:28px;min-width:0}
+.painel{background:var(--peca)}
+.painel .estado{font:900 clamp(40px,7vw,72px)/.95 "Epilogue";letter-spacing:-.05em;margin:12px 0 10px}
+.painel .estado.on{color:#13703A}
+.painel .estado.off{color:#8E2B12}
+.painel p{margin:0 0 20px;font-size:17px}
+.horas{list-style:none;margin:0;padding:0;border-top:2px solid var(--texto)}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--rejunte)}
+.horas li span:last-child{font:600 13px var(--mono)}
+.horas li.hoje{font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#9A4A16;font-weight:600}
+.endereco{background:#fff;border-left:2px solid var(--texto);display:flex;flex-direction:column;gap:14px}
+.endereco h3{font:800 clamp(26px,3.4vw,36px)/1.05 "Epilogue";letter-spacing:-.03em;margin:0}
+.endereco p{margin:0;color:var(--suave)}
+.planta{width:100%;height:auto;border:2px solid var(--texto);background:var(--cimento)}
+.perguntas{display:flex;flex-wrap:wrap;gap:8px}
+.perguntas a{font-size:14px;font-weight:600;text-decoration:none;border:2px solid var(--texto);padding:8px 12px;background:var(--cimento);transition:background .15s}
+.perguntas a:hover,.perguntas a:focus-visible{background:var(--ceramica-2)}
+@media (max-width:860px){.agora{grid-template-columns:1fr}.endereco{border-left:0;border-top:2px solid var(--texto)}}
+@media (max-width:480px){.agora>div{padding:20px 16px}}
+
+footer{background:var(--texto);color:#D9D6CE;padding:36px 0 110px;font-size:14px}
+footer b{color:#fff;font:900 20px "Epilogue";display:block;letter-spacing:-.02em;margin-bottom:6px}
+footer a{color:#fff}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;padding:13px 18px}
+@media (min-width:821px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .arte .prumo{animation:none}
+  .pagina .pc{animation:none;opacity:1}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chips button,.amostra svg{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Inovar Construções e Acabamentos (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Loja de materiais de construção na Av. Getúlio Vargas, 178, Centro, Paraopeba. Monte a lista de material, pergunte por um piso ou revestimento e…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/inovar-construcoes-w4803z45/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/inovar-construcoes-w4803z45/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Inovar Construções e Acabamentos">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Inovar Construções e Acabamentos. Não é o site oficial.</div>
+
+<!-- padrões de revestimento (desenho próprio, usados na capa e no mostruário) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="p-marmore" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#F1EFEA"/>
+      <path d="M-10 30 C20 20 35 55 60 48 S100 20 130 36" fill="none" stroke="#A9A49A" stroke-width="1.4"/>
+      <path d="M-10 90 C25 70 50 105 80 86 S115 70 130 80" fill="none" stroke="#C2BDB2" stroke-width="1"/>
+      <path d="M40 0 C46 30 30 60 52 120" fill="none" stroke="#D3CFC6" stroke-width=".8"/>
+    </pattern>
+    <pattern id="p-madeira" width="60" height="120" patternUnits="userSpaceOnUse">
+      <rect width="60" height="120" fill="#A8774C"/>
+      <rect x="0" width="20" height="120" fill="#B3835A"/>
+      <rect x="40" width="20" height="120" fill="#9A6A42"/>
+      <path d="M5 0 C8 40 3 80 6 120M14 0 C11 50 16 70 13 120M27 0 C30 40 25 90 28 120M47 0 C44 30 50 80 46 120" stroke="#7E5434" stroke-width=".8" fill="none" opacity=".7"/>
+      <path d="M20 0V120M40 0V120M0 70H20M20 30H40M40 95H60" stroke="#6B4529" stroke-width="1"/>
+    </pattern>
+    <pattern id="p-hidraulico" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#F1EADB"/>
+      <path d="M30 6 L38 22 L54 30 L38 38 L30 54 L22 38 L6 30 L22 22Z" fill="#22312E"/>
+      <circle cx="30" cy="30" r="6" fill="#EE7B3F"/>
+      <path d="M0 0h10L0 10ZM60 0H50L60 10ZM0 60h10L0 50ZM60 60H50L60 50Z" fill="#EE7B3F"/>
+    </pattern>
+    <pattern id="p-metro" width="40" height="20" patternUnits="userSpaceOnUse">
+      <rect width="40" height="20" fill="#C9C4B8"/>
+      <rect x="1" y="1" width="38" height="8" fill="#FAFAF7"/>
+      <rect x="-19" y="11" width="38" height="8" fill="#F3F2EE"/>
+      <rect x="21" y="11" width="38" height="8" fill="#F3F2EE"/>
+    </pattern>
+    <pattern id="p-pastilha" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#E7E5DF"/>
+      <rect x="1" y="1" width="12" height="12" fill="#3F7C74"/>
+    </pattern>
+    <pattern id="p-pastilha-b" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="url(#p-pastilha)"/>
+      <rect x="15" y="1" width="12" height="12" fill="#5D9A90"/>
+      <rect x="1" y="15" width="12" height="12" fill="#2F635C"/>
+    </pattern>
+    <pattern id="p-cimenticio" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#9C9A94"/>
+      <circle cx="6" cy="8" r="1" fill="#85837D"/><circle cx="25" cy="14" r="1.3" fill="#B1AFA9"/>
+      <circle cx="33" cy="31" r="1" fill="#85837D"/><circle cx="14" cy="29" r="1.2" fill="#B1AFA9"/>
+      <circle cx="20" cy="4" r=".8" fill="#7A7872"/>
+    </pattern>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Inovar Construções e Acabamentos, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="#22312E"/><rect x="19" y="1" width="16" height="16" fill="#EE7B3F"/><rect x="1" y="19" width="16" height="16" fill="#EE7B3F"/><rect x="19" y="19" width="16" height="16" fill="#22312E"/></svg>
+      <span>Inovar<small>Construções e Acabamentos</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#lista">Lista de material</a></li>
+      <li><a href="#revestimento">Piso e revestimento</a></li>
+      <li><a href="#agora">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="etq mono">Av. Getúlio Vargas, 178 · Centro · Paraopeba</span>
+        <h1 id="t-capa">Material de construção e <em>acabamento</em> no Centro de Paraopeba.</h1>
+        <p class="lead">Monte a lista do que a obra precisa, pergunte por um piso ou revestimento e mande tudo pelo WhatsApp. <b>A loja vê e responde.</b></p>
+        <div class="acoes">
+          <a class="btn" href="#lista">Montar lista de material</a>
+          <a class="btn btn-peca" href="#revestimento">Procurar um revestimento</a>
+        </div>
+        <div class="fichas">
+          <div>
+            <span class="mono" id="f-status"><span class="ponto" id="f-ponto"></span><span id="f-status-t">Horário</span></span>
+            <b id="f-status-b">Seg a sex, 7h às 18h</b>
+            <small id="f-status-s">Sábado, 7h ao meio-dia · domingo fechado</small>
+          </div>
+          <div>
+            <span class="mono">Nota no Google</span>
+            <b>4,8</b>
+            <small>90 avaliações (consulta de 03/12/2026)</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="arte" aria-hidden="true">
+        <svg class="prumo" viewBox="0 0 24 150"><line x1="12" y1="0" x2="12" y2="118" stroke="#171A19" stroke-width="1.5"/><path d="M5 118h14l-7 30z" fill="#EE7B3F" stroke="#171A19" stroke-width="1.5"/></svg>
+        <svg class="pagina" viewBox="0 0 484 364">
+          <!-- paginação: peças de 76 x 76 com junta de 4 -->
+          <g id="g-pecas"></g>
+        </svg>
+        <div class="cota mono"><span>Paginação de exemplo</span><span>junta 4 mm</span></div>
+        <blockquote class="citacao">
+          <p>“Ótimo atendimento, trabalham com produtos maravilhosos, super recomendo”</p>
+          <cite>Avaliação no Google</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <div class="regua" aria-hidden="true"><span>0 — 100 cm</span></div>
+
+  <section id="lista" aria-labelledby="t-lista">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num" aria-hidden="true">01</span>
+        <h2 id="t-lista">Sua lista de material, pronta para orçar.</h2>
+        <p>Toque nos itens ou escreva o seu, diga a quantidade e mande. A mensagem chega no WhatsApp da loja já organizada, item por item.</p>
+      </div>
+      <div class="lista surge">
+        <div>
+          <span class="exemplo">Itens de exemplo: a loja confirma o que tem.</span>
+          <div class="chips" id="chips" aria-label="Itens de exemplo para adicionar">
+            <button type="button" data-i="Argamassa" data-u="sacos">+ Argamassa</button>
+            <button type="button" data-i="Rejunte" data-u="kg">+ Rejunte</button>
+            <button type="button" data-i="Piso cerâmico" data-u="m²">+ Piso cerâmico</button>
+            <button type="button" data-i="Porcelanato" data-u="m²">+ Porcelanato</button>
+            <button type="button" data-i="Revestimento de parede" data-u="m²">+ Revestimento de parede</button>
+            <button type="button" data-i="Tinta" data-u="latas">+ Tinta</button>
+            <button type="button" data-i="Massa corrida" data-u="latas">+ Massa corrida</button>
+            <button type="button" data-i="Vaso sanitário" data-u="unid.">+ Louça (vaso, pia)</button>
+            <button type="button" data-i="Torneira / registro" data-u="unid.">+ Metais (torneira, registro)</button>
+          </div>
+          <form class="add" id="f-add" novalidate>
+            <label>Item<input id="a-item" type="text" placeholder="Ex.: argamassa para porcelanato" autocomplete="off"></label>
+            <label>Qtd.<input id="a-qtd" type="number" min="1" step="1" inputmode="numeric" placeholder="0"></label>
+            <label>Medida<select id="a-un"><option>unid.</option><option>m²</option><option>sacos</option><option>latas</option><option>kg</option><option>metros</option><option>não sei</option></select></label>
+            <button class="btn btn-peca" type="submit">Pôr na lista</button>
+          </form>
+        </div>
+        <div>
+          <span class="mono">Lista para orçamento</span>
+          <ul class="itens" id="itens"></ul>
+          <p class="vazio" id="vazio">Nenhum item ainda. Comece tocando em um exemplo ao lado.</p>
+          <fieldset class="modo">
+            <legend>Como você pensa em levar?</legend>
+            <label><input type="radio" name="modo" value="buscar" checked> Vou buscar na loja</label>
+            <label><input type="radio" name="modo" value="entrega"> Quero perguntar se vocês entregam</label>
+          </fieldset>
+          <a class="btn" id="l-enviar" href="#" target="_blank" rel="noopener" aria-disabled="true" style="width:100%">Mandar a lista no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="revestimento" class="escuro" aria-labelledby="t-rev">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num" aria-hidden="true">02</span>
+        <h2 id="t-rev">Tem esse piso? Pergunte antes de sair de casa.</h2>
+        <p>Escolha o estilo mais parecido com o que você procura, ponha as medidas do cômodo e diga se tem foto da referência. A loja vê e responde.</p>
+      </div>
+      <div class="rev">
+        <div class="surge">
+          <p style="margin:0 0 12px"><span class="exemplo">Amostras de exemplo, desenhadas para a prévia: aqui entram as fotos dos revestimentos da loja.</span></p>
+          <div class="mostruario" id="mostruario" role="group" aria-label="Estilos de revestimento">
+            <button type="button" class="amostra" data-r="porcelanato marmorizado" aria-pressed="true"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-marmore)"/></svg><span>Marmorizado</span></button>
+            <button type="button" class="amostra" data-r="piso amadeirado" aria-pressed="false"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-madeira)"/></svg><span>Amadeirado</span></button>
+            <button type="button" class="amostra" data-r="ladrilho estilo hidráulico" aria-pressed="false"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-hidraulico)"/></svg><span>Hidráulico</span></button>
+            <button type="button" class="amostra" data-r="revestimento tipo metrô (subway)" aria-pressed="false"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-metro)"/></svg><span>Metrô</span></button>
+            <button type="button" class="amostra" data-r="pastilha" aria-pressed="false"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-pastilha-b)"/></svg><span>Pastilha</span></button>
+            <button type="button" class="amostra" data-r="piso cimentício / acetinado cinza" aria-pressed="false"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="url(#p-cimenticio)"/></svg><span>Cimentício</span></button>
+          </div>
+        </div>
+        <form class="surge" id="f-rev" onsubmit="return false">
+          <label class="cheio">Onde vai<select id="r-onde"><option>Piso</option><option>Parede</option><option>Piso e parede</option></select></label>
+          <label class="cheio">Cômodo<select id="r-comodo"><option>Sala</option><option>Quarto</option><option>Cozinha</option><option>Banheiro</option><option>Área externa / varanda</option><option>Outro</option></select></label>
+          <label>Largura (m)<input id="r-larg" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 3,20"></label>
+          <label>Comprimento ou altura (m)<input id="r-comp" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 4"></label>
+          <div class="area" aria-live="polite"><span><span class="mono">Área aproximada</span><br><b id="r-area">— m²</b></span><small>Conta simples (largura × comprimento). A quantidade certa, com sobra para recorte, a loja confere.</small></div>
+          <label class="check cheio"><input type="checkbox" id="r-foto" checked> Tenho foto da referência para mandar na conversa</label>
+          <a class="btn cheio" id="r-enviar" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="regua" aria-hidden="true"><span>prumo · nível · esquadro</span></div>
+
+  <section id="agora" aria-labelledby="t-agora">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num" aria-hidden="true">03</span>
+        <h2 id="t-agora">Está aberto agora?</h2>
+        <p>O horário abaixo segue o de Brasília. Sábado a loja fecha ao meio-dia.</p>
+      </div>
+      <div class="agora surge">
+        <div class="painel">
+          <span class="mono"><span class="ponto" id="a-ponto"></span>Agora, em Paraopeba</span>
+          <div class="estado" id="a-estado">Horário</div>
+          <p id="a-detalhe">Seg a sex, 7h às 18h. Sábado, 7h às 12h.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>07:00–18:00</span></li>
+            <li data-d="6"><span>Sábado</span><span>07:00–12:00</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="endereco">
+          <span class="mono">Endereço</span>
+          <h3>Av. Getúlio Vargas, 178</h3>
+          <p>Centro · Paraopeba · MG · 35774-000</p>
+          <svg class="planta" viewBox="0 0 320 120" aria-hidden="true">
+            <rect x="0" y="52" width="320" height="18" fill="#F6F4EF" stroke="#171A19" stroke-width="2"/>
+            <path d="M0 61H320" stroke="#BDB8AC" stroke-width="2" stroke-dasharray="10 8"/>
+            <rect x="196" y="14" width="40" height="34" fill="#EE7B3F" stroke="#171A19" stroke-width="2"/>
+            <text x="216" y="36" text-anchor="middle" font-family="Martian Mono, monospace" font-size="11" font-weight="600" fill="#171A19">178</text>
+            <rect x="40" y="18" width="46" height="30" fill="#D4D0C6"/><rect x="100" y="18" width="80" height="30" fill="#D4D0C6"/><rect x="250" y="18" width="60" height="30" fill="#D4D0C6"/>
+            <rect x="30" y="76" width="70" height="30" fill="#D4D0C6"/><rect x="120" y="76" width="54" height="30" fill="#D4D0C6"/><rect x="196" y="76" width="96" height="30" fill="#D4D0C6"/>
+            <text x="12" y="116" font-family="Martian Mono, monospace" font-size="9" fill="#4B524F">AV. GETÚLIO VARGAS · ESQUEMA SEM ESCALA</text>
+          </svg>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Inovar%20Constru%C3%A7%C3%B5es%20e%20Acabamentos%2C%20Av.%20Get%C3%BAlio%20Vargas%2C%20178%2C%20Centro%2C%20Paraopeba%20-%20MG%2C%2035774-000" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-peca" id="a-zap" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          </div>
+          <div>
+            <span class="mono" style="display:block;margin-bottom:8px">Perguntas rápidas</span>
+            <div class="perguntas" id="perguntas">
+              <a href="#" target="_blank" rel="noopener" data-t="Vocês estão abertos agora? Queria passar aí na loja.">Estão abertos agora?</a>
+              <a href="#" target="_blank" rel="noopener" data-t="Tem lugar para parar o carro perto da loja para carregar material?">Dá para parar e carregar?</a>
+              <a href="#" target="_blank" rel="noopener" data-t="Vocês indicam alguém para fazer a obra ou assentar o piso?">Vocês indicam quem faz a obra?</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Inovar Construções e Acabamentos</b>Loja de materiais de construção · Av. Getúlio Vargas, 178 · Centro · Paraopeba · MG · WhatsApp (31) 99951-9571<br>Seg a sex 07:00–18:00 · sáb 07:00–12:00 · dom fechado</div></footer>
+<a class="btn zap" id="zap" href="https://wa.me/5531999519571?text=Ol%C3%A1%2C%20Inovar%20Constru%C3%A7%C3%B5es%20e%20Acabamentos!" target="_blank" rel="noopener" aria-label="Falar com a Inovar Construções e Acabamentos no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531999519571', NOME='Olá, Inovar Construções e Acabamentos!';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+
+  // paginação da capa
+  var pads=['p-marmore','p-marmore','p-cimenticio','p-marmore','p-hidraulico','p-marmore','p-madeira','p-marmore','p-cimenticio','p-marmore','p-marmore','p-hidraulico','p-marmore','p-madeira','p-metro','p-marmore','p-pastilha-b','p-marmore','p-hidraulico','p-marmore','p-madeira','p-marmore','p-marmore','p-cimenticio'];
+  var g=$('g-pecas'),ns='http://www.w3.org/2000/svg';
+  for(var k=0;k<24;k++){
+    var r=document.createElementNS(ns,'rect'),c=k%6,l=Math.floor(k/6);
+    r.setAttribute('x',4+c*80);r.setAttribute('y',4+l*90);r.setAttribute('width',76);r.setAttribute('height',86);
+    r.setAttribute('fill','url(#'+pads[k]+')');r.setAttribute('class','pc');r.style.animationDelay=(k*45)+'ms';
+    g.appendChild(r);
+  }
+
+  // aberto agora (fuso de Brasília)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  function fecha(dia){return dia>=1&&dia<=5?18:(dia===6?12:0);}
+  var aberto=fecha(d)>0&&h>=7&&h<fecha(d);
+  var prox='';
+  if(!aberto){
+    if(fecha(d)>0&&h<7) prox='Abre hoje às 7h.';
+    else { var nd=(d+1)%7; prox=nd===0?'Abre segunda às 7h.':'Abre amanhã às 7h.'; }
+  }
+  var falta=aberto?(fecha(d)-h):0;
+  var detalhe=aberto?('Fecha às '+fecha(d)+'h'+(falta<1?' — falta menos de 1 hora.':'.')):prox;
+  $('a-ponto').classList.toggle('on',aberto);$('f-ponto').classList.toggle('on',aberto);
+  $('a-estado').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('a-estado').className='estado '+(aberto?'on':'off');
+  $('a-detalhe').textContent=detalhe;
+  $('f-status-t').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('f-status-b').textContent=aberto?('Até as '+fecha(d)+'h'):prox.replace('.','');
+  var sel=d===0?'0':(d===6?'6':'1-5');var li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // WhatsApp simples e perguntas rápidas
+  $('a-zap').href=wa(NOME+' Queria falar com a loja.');
+  $('zap').href=wa(NOME+' Queria tirar uma dúvida sobre material.');
+  document.querySelectorAll('#perguntas a').forEach(function(a){a.href=wa(NOME+' '+a.dataset.t);});
+
+  // 01 lista de material
+  var itens=[],ul=$('itens'),vazio=$('vazio'),env=$('l-enviar');
+  function fmtQ(it){return it.u==='não sei'?(it.q?it.q+' (medida a confirmar)':'quantidade a confirmar'):(it.q?it.q+' '+it.u:'? '+it.u);}
+  function render(){
+    ul.innerHTML='';
+    itens.forEach(function(it,i){
+      var li=document.createElement('li');
+      li.innerHTML='<span class="n">'+String(i+1).padStart(2,'0')+'</span><span></span><span class="q"></span><button type="button">Tirar</button>';
+      li.children[1].textContent=it.n;li.children[2].textContent=fmtQ(it);
+      li.querySelector('button').setAttribute('aria-label','Tirar '+it.n+' da lista');
+      li.querySelector('button').addEventListener('click',function(){itens.splice(i,1);render();});
+      ul.appendChild(li);
+    });
+    vazio.hidden=itens.length>0;
+    env.setAttribute('aria-disabled',itens.length?'false':'true');
+    var modo=document.querySelector('input[name="modo"]:checked').value;
+    var t=NOME+' Queria um orçamento destes itens:\n'+itens.map(function(it,i){return (i+1)+'. '+it.n+' — '+fmtQ(it);}).join('\n')
+      +'\n'+(modo==='buscar'?'Vou buscar na loja.':'Vocês entregam? Se sim, como funciona?')+'\nObrigado!';
+    env.href=wa(t);
+  }
+  document.querySelectorAll('input[name="modo"]').forEach(function(r){r.addEventListener('change',render);});
+  document.querySelectorAll('#chips button').forEach(function(b){
+    b.addEventListener('click',function(){
+      $('a-item').value=b.dataset.i;$('a-un').value=b.dataset.u;$('a-qtd').focus();
+    });
+  });
+  $('f-add').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nI=$('a-item').value.trim();if(!nI){$('a-item').focus();return;}
+    var q=$('a-qtd').value.trim();
+    itens.push({n:nI,q:q,u:$('a-un').value});
+    $('a-item').value='';$('a-qtd').value='';$('a-item').focus();
+    render();
+  });
+  render();
+
+  // 02 revestimento
+  var estilo='porcelanato marmorizado';
+  document.querySelectorAll('#mostruario .amostra').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('#mostruario .amostra').forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');estilo=b.dataset.r;rev();
+    });
+  });
+  function num(i){var v=parseFloat(String($(i).value).replace(',','.'));return isFinite(v)&&v>0?v:0;}
+  function br(v){return v.toLocaleString('pt-BR',{maximumFractionDigits:2});}
+  function rev(){
+    var a=num('r-larg')*num('r-comp');
+    $('r-area').textContent=a?br(a)+' m²':'— m²';
+    var t=NOME+' Vocês têm '+estilo+' (ou algo parecido)?\nÉ para: '+$('r-onde').value.toLowerCase()+' — '+$('r-comodo').value.toLowerCase()
+      +(a?'\nMedidas: '+br(num('r-larg'))+' m × '+br(num('r-comp'))+' m (uns '+br(a)+' m²)':'')
+      +($('r-foto').checked?'\nTenho uma foto da referência, posso mandar aqui?':'')
+      +'\nPode me dizer o que vocês têm?';
+    $('r-enviar').href=wa(t);
+  }
+  ['r-onde','r-comodo','r-larg','r-comp','r-foto'].forEach(function(i){$(i).addEventListener('input',rev);$(i).addEventListener('change',rev);});
+  rev();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

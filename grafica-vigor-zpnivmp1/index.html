@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gráfica Vigor · Serviços gráficos no Boa Vista, Sete Lagoas</title>
+<meta name="description" content="Gráfica Vigor, serviços gráficos na Rua Santa Catarina, 1504A, Boa Vista, Sete Lagoas. Monte o pedido de orçamento e mande pelo WhatsApp. Seg a sex, 8h às 18h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --chapa:#EEF1F3;      /* fundo: chapa de prova, cinza frio */
+  --folha:#FFFFFF;
+  --k:#111318;          /* preto de registro */
+  --k-2:#1D2027;
+  --suave:#4A5058;
+  --linha:#C9CFD5;
+  --m:#C2006A;          /* destaque: magenta, só em ação */
+  --m-esc:#9C0055;
+  --c:#00A3D9;          /* ciano e amarelo: só faixa e marcas */
+  --y:#FFD800;
+  --mono:'Space Mono',ui-monospace,monospace;
+  --tit:'Dela Gothic One',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--chapa);color:var(--k);font:400 17px/1.6 'Familjen Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+.previa{background:var(--k);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--tit);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,5.4vw,50px)}
+h3{font-size:20px}
+.slug{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+.exemplo{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.04em;line-height:1.5;border:1px dashed var(--suave);padding:6px 10px;color:var(--k);background:var(--folha)}
+
+/* faixa de cor (barra de controle) */
+.barra{display:flex;height:10px}
+.barra i{flex:1}
+.barra i:nth-child(1){background:var(--c)}
+.barra i:nth-child(2){background:var(--m)}
+.barra i:nth-child(3){background:var(--y)}
+.barra i:nth-child(4){background:var(--k)}
+.barra i:nth-child(5){background:#3a3d44}
+.barra i:nth-child(6){background:#7a7e86}
+.barra i:nth-child(7){background:#b7bbc1}
+.barra i:nth-child(8){background:#2E3192}
+.barra i:nth-child(9){background:#E2231A}
+.barra i:nth-child(10){background:#00A651}
+
+/* marcas de corte */
+.corte{position:relative}
+.corte::before{content:"";position:absolute;inset:-12px;pointer-events:none;
+  background:
+   linear-gradient(var(--k),var(--k)) 0 12px/8px 1px no-repeat,
+   linear-gradient(var(--k),var(--k)) 12px 0/1px 8px no-repeat,
+   linear-gradient(var(--k),var(--k)) 100% 12px/8px 1px no-repeat,
+   linear-gradient(var(--k),var(--k)) calc(100% - 12px) 0/1px 8px no-repeat,
+   linear-gradient(var(--k),var(--k)) 0 calc(100% - 12px)/8px 1px no-repeat,
+   linear-gradient(var(--k),var(--k)) 12px 100%/1px 8px no-repeat,
+   linear-gradient(var(--k),var(--k)) 100% calc(100% - 12px)/8px 1px no-repeat,
+   linear-gradient(var(--k),var(--k)) calc(100% - 12px) 100%/1px 8px no-repeat}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--chapa);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--tit);font-size:19px;letter-spacing:.01em}
+.marca span{position:relative}
+.marca:hover span{text-shadow:2px 0 var(--c),-2px 0 var(--m)}
+.btn-menu{font:600 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--k);color:#fff;border:0;padding:11px 14px;cursor:pointer;min-height:44px}
+.btn-menu:active{transform:translateY(1px)}
+nav ul{list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:700;display:block;padding:12px 0}
+nav a:hover{color:var(--m)}
+@media (max-width:819px){
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--folha);border-bottom:2px solid var(--k);padding:6px 22px 14px;display:none}
+  nav.aberto{display:block}
+  nav li+li{border-top:1px solid var(--linha)}
+}
+@media (min-width:820px){
+  .btn-menu{display:none}
+  nav ul{display:flex;gap:28px}
+  nav a{padding:8px 0;font-size:15px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+  nav a:hover{border-color:var(--m)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;background:var(--m);color:#fff;text-decoration:none;font-weight:800;font-size:16px;border:2px solid var(--m);cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;box-shadow:4px 4px 0 var(--k)}
+.btn:hover{background:var(--m-esc);border-color:var(--m-esc)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--k)}
+.btn-k{background:var(--folha);color:var(--k);border-color:var(--k)}
+.btn-k:hover{background:var(--k);color:#fff;border-color:var(--k)}
+
+/* capa */
+.capa{padding:44px 0 64px}
+.capa .wrap{display:grid;gap:44px}
+.capa .slug{margin-bottom:16px;display:block}
+.capa h1{font-size:clamp(31px,7.4vw,66px)}
+.capa h1 em{font-style:normal;color:var(--m)}
+.capa .lead{font-size:19px;max-width:34ch;margin:20px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:16px}
+.selo{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--linha);align-items:flex-start}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:700}
+.ponto{width:12px;height:12px;border-radius:50%;background:#8A9098;box-shadow:0 0 0 3px #d6dade}
+.ponto.on{background:#0E8A4A;box-shadow:0 0 0 3px #BFE6CF}
+.nota b{font-family:var(--tit);font-size:26px;font-weight:400;margin-right:6px}
+.nota small{display:block;font-size:13px;color:var(--suave)}
+.estrelas{color:var(--k);letter-spacing:2px;font-size:15px}
+
+.prova{background:var(--folha);padding:18px 18px 14px;border:1px solid var(--linha);max-width:520px;width:100%;justify-self:center}
+.prova svg{width:100%;height:auto}
+.prova .slug{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:12px 0 0;font-size:10px}
+.cir{mix-blend-mode:multiply;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.cir.c{transform:translate(-14px,6px)}.cir.m{transform:translate(12px,-8px)}.cir.y{transform:translate(4px,12px)}
+.registrado .cir{transform:none}
+.citacao{margin:16px 0 0;padding:14px 16px;background:var(--chapa);border-left:4px solid var(--c)}
+.citacao p{margin:0;font-weight:500}
+.citacao cite{display:block;margin-top:6px;font:normal 11px var(--mono);color:var(--suave)}
+
+@media (min-width:900px){
+  .capa{padding:72px 0 96px}
+  .capa .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}
+}
+
+/* seções */
+section{padding:72px 0}
+.cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;margin-bottom:34px}
+.cab .slug{display:block;margin-bottom:12px}
+.cab p{max-width:44ch;margin:12px 0 0;color:var(--suave)}
+
+/* orçamento */
+#orcamento{background:var(--folha);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.orc{display:grid;gap:40px}
+form{display:grid;gap:18px}
+label,.grupo legend{font-weight:700;font-size:15px}
+label{display:grid;gap:6px}
+input[type=text],select,textarea{font:inherit;font-size:16px;color:var(--k);background:var(--chapa);border:2px solid var(--k);padding:12px 12px;min-height:50px;width:100%;border-radius:0}
+textarea{min-height:90px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--m);outline-offset:1px}
+.dica{font-weight:400;font-size:14px;color:var(--suave)}
+fieldset.grupo{border:0;margin:0;padding:0;min-width:0}
+.grupo legend{padding:0;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:block;cursor:pointer}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-block;border:2px solid var(--k);padding:10px 14px;font-weight:600;font-size:15px;background:var(--folha);transition:background .15s,color .15s}
+.opts input:checked+span{background:var(--k);color:#fff}
+.opts input:focus-visible+span{outline:3px solid var(--m);outline-offset:2px}
+.opts span:hover{background:var(--chapa)}
+.opts input:checked+span:hover{background:var(--k)}
+.aviso-arq{display:none;margin:0;padding:12px 14px;border:2px dashed var(--c);font-size:15px}
+.aviso-arq.on{display:block}
+.ticket{background:var(--chapa);padding:22px 20px;border:1px solid var(--linha);align-self:start}
+.ticket .slug{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--suave);padding-bottom:10px;margin-bottom:14px}
+.ticket pre{margin:0 0 20px;white-space:pre-wrap;word-break:break-word;font:400 13px/1.75 var(--mono);color:var(--k)}
+.ticket .btn{width:100%}
+.ticket small{display:block;margin-top:14px;color:var(--suave);font-size:14px}
+@media (min-width:900px){.orc{grid-template-columns:1.15fr .85fr;gap:56px}.ticket{position:sticky;top:90px}}
+.duas{display:grid;gap:18px}
+@media (min-width:600px){.duas{grid-template-columns:1fr 1fr}}
+
+/* vitrine */
+.vitrine{display:grid;gap:26px;grid-template-columns:1fr}
+.peca{background:var(--folha);padding:20px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--linha);transition:transform .2s}
+.peca:hover{transform:translateY(-3px)}
+.peca:hover h3{text-shadow:2px 0 var(--c),-2px 0 var(--m)}
+.peca svg{height:120px;width:100%}
+.peca .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.peca .acts .btn{min-height:44px;padding:8px 14px;font-size:15px;box-shadow:3px 3px 0 var(--k)}
+.peca .usa{background:none;border:0;font:600 14px 'Familjen Grotesk',sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 2px;color:var(--k);min-height:44px}
+.peca .usa:hover{color:var(--m)}
+.peca p{margin:0;color:var(--suave);font-size:15px}
+.outro{background:var(--k);color:#fff;padding:22px;display:grid;gap:12px;border:0}
+.outro label{color:#fff}
+.outro input{background:#fff}
+.outro .btn{box-shadow:4px 4px 0 var(--c)}
+@media (min-width:640px){.vitrine{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){
+  .vitrine{grid-template-columns:repeat(6,1fr)}
+  .p-cartao{grid-column:span 2}.p-panfleto{grid-column:span 2}.p-adesivo{grid-column:span 2}
+  .p-banner{grid-column:span 3;grid-row:span 1}.p-convite{grid-column:span 3}
+  .outro{grid-column:1/-1;grid-template-columns:1fr 1.2fr auto;align-items:end}
+}
+
+/* onde */
+#onde{background:var(--k);color:#eef1f3}
+#onde .slug{color:#b7bdc4}
+#onde .cab p{color:#c6ccd2}
+.onde{display:grid;gap:26px}
+.cartela{border:1px solid #3a3f48;padding:24px;position:relative}
+.cartela.corte::before{filter:invert(1)}
+.agora{font-family:var(--tit);font-size:clamp(26px,5vw,40px);display:flex;align-items:center;gap:14px;margin:6px 0}
+.agora .ponto{width:16px;height:16px;flex:none}
+#proxima{color:#c6ccd2;margin:0 0 18px}
+.horas{list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:13px}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 10px;border-top:1px solid #3a3f48}
+.horas li.hoje{background:var(--y);color:var(--k);font-weight:600}
+.end{font-size:20px;font-weight:700;margin:6px 0 4px}
+.cartela p{margin:0 0 18px}
+.cartela .btn{box-shadow:4px 4px 0 var(--c)}
+.cartela .btn-k{background:transparent;color:#fff;border-color:#fff;box-shadow:none}
+.cartela .btn-k:hover{background:#fff;color:var(--k)}
+.cartela .acoes{gap:14px}
+@media (min-width:860px){.onde{grid-template-columns:1fr 1fr}}
+
+footer{padding:30px 0 100px;font-size:14px;color:var(--suave)}
+footer b{color:var(--k);font-family:var(--tit);font-weight:400;margin-right:8px}
+@media (min-width:820px){footer{padding-bottom:34px}}
+
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:3px 3px 0 var(--k)}
+@media (min-width:820px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .surge{opacity:1;transform:none;transition:none}
+  .cir{transform:none!important;transition:none}
+  .btn,.peca,nav a,.opts span{transition:none}
+  .peca:hover{transform:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Gráfica Vigor (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Gráfica Vigor, serviços gráficos na Rua Santa Catarina, 1504A, Boa Vista, Sete Lagoas. Monte o pedido de orçamento e mande pelo WhatsApp. Seg a…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/grafica-vigor-zpnivmp1/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/grafica-vigor-zpnivmp1/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Gráfica Vigor">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Gráfica Vigor. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Gráfica Vigor, início">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="8" fill="none" stroke="#111318" stroke-width="2"/><path d="M15 1v28M1 15h28" stroke="#111318" stroke-width="2"/><circle cx="15" cy="15" r="3" fill="#C2006A"/></svg>
+      <span>Gráfica Vigor</span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#orcamento">Pedir orçamento</a></li>
+      <li><a href="#fazem">Vocês fazem…?</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+  <div class="barra" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="slug">Serviços gráficos · Boa Vista · Sete Lagoas</span>
+        <h1 id="t-capa">Do arquivo ao papel, <em>na Rua Santa Catarina.</em></h1>
+        <p class="lead">Conte o que precisa imprimir, monte o pedido aqui e mande pronto para o WhatsApp da Gráfica Vigor.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Montar orçamento</a>
+          <a class="btn btn-k" href="#onde">Ver horário</a>
+        </div>
+        <div class="selo">
+          <span class="status"><span class="ponto" id="ponto-capa"></span><span id="status-capa">Seg a sex, 8h às 18h</span></span>
+          <div class="nota"><b>5,0</b><span class="estrelas" aria-hidden="true">★★★★★</span><small>11 avaliações no Google (consulta de 03/12/2026)</small></div>
+        </div>
+      </div>
+
+      <figure class="prova corte surge" style="margin:0">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustração de uma prova de impressão com marcas de registro, círculos ciano, magenta e amarelo sobrepostos e barra de cores">
+          <!-- marcas de registro -->
+          <g stroke="#111318" stroke-width="1.4" fill="none">
+            <g transform="translate(22 150)"><circle r="9"/><path d="M-15 0h30M0-15v30"/></g>
+            <g transform="translate(378 150)"><circle r="9"/><path d="M-15 0h30M0-15v30"/></g>
+            <g transform="translate(200 16)"><circle r="7"/><path d="M-12 0h24M0-12v24"/></g>
+          </g>
+          <!-- área do impresso -->
+          <rect x="52" y="40" width="296" height="200" fill="#fff" stroke="#C9CFD5"/>
+          <g class="cirs">
+            <circle class="cir c" cx="170" cy="125" r="56" fill="#00A3D9"/>
+            <circle class="cir m" cx="230" cy="125" r="56" fill="#E0007A"/>
+            <circle class="cir y" cx="200" cy="175" r="56" fill="#FFD800"/>
+          </g>
+          <text x="66" y="226" font-family="Dela Gothic One, sans-serif" font-size="20" fill="#111318">VIGOR</text>
+          <text x="334" y="226" text-anchor="end" font-family="Space Mono, monospace" font-size="8" fill="#4A5058">C M Y K</text>
+          <!-- barra de cores -->
+          <g transform="translate(52 258)">
+            <rect width="37" height="14" fill="#00A3D9"/><rect x="37" width="37" height="14" fill="#E0007A"/><rect x="74" width="37" height="14" fill="#FFD800"/><rect x="111" width="37" height="14" fill="#111318"/>
+            <rect x="148" width="37" height="14" fill="#3a3d44"/><rect x="185" width="37" height="14" fill="#7a7e86"/><rect x="222" width="37" height="14" fill="#b7bbc1"/><rect x="259" width="37" height="14" fill="#e3e6e9"/>
+          </g>
+        </svg>
+        <figcaption>
+          <span class="slug"><span>Gráfica Vigor · prova 01</span><span>Sete Lagoas · MG</span></span>
+          <blockquote class="citacao">
+            <p>“Ótimo atendimento, agilidade no serviço. Indico muito.”</p>
+            <cite>Avaliação no Google</cite>
+          </blockquote>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="orcamento" aria-labelledby="t-orc">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="slug">01 · Ordem de serviço</span>
+          <h2 id="t-orc">Monte o pedido de orçamento.</h2>
+          <p>Preencha o que já souber. A mensagem fica pronta ao lado e abre no WhatsApp da gráfica, que vê o pedido e responde por lá.</p>
+        </div>
+        <span class="exemplo">Produtos da lista são exemplos: a gráfica confirma.</span>
+      </div>
+
+      <div class="orc">
+        <form id="f-orc" class="surge" onsubmit="return false" novalidate>
+          <label>O que você quer imprimir?
+            <select id="o-prod">
+              <option>Cartão de visita</option>
+              <option>Panfleto</option>
+              <option>Adesivo</option>
+              <option>Banner</option>
+              <option>Convite</option>
+              <option value="">Outro (escrevo abaixo)</option>
+            </select>
+          </label>
+          <label id="l-outro" hidden>Qual impresso?
+            <input id="o-outro" type="text" placeholder="Ex.: etiqueta, cardápio, bloco">
+          </label>
+          <div class="duas">
+            <label>Quantidade aproximada
+              <input id="o-qtd" type="text" placeholder="Ex.: umas 200 ou ainda não sei">
+            </label>
+            <label>Tamanho
+              <input id="o-tam" type="text" placeholder="Ex.: o tamanho comum ou ainda não sei">
+            </label>
+          </div>
+          <fieldset class="grupo">
+            <legend>Você já tem a arte?</legend>
+            <div class="opts">
+              <label><input type="radio" name="arte" value="tenho" checked><span>Já tenho a arte</span></label>
+              <label><input type="radio" name="arte" value="preciso"><span>Preciso de arte</span></label>
+              <label><input type="radio" name="arte" value="nao-sei"><span>Ainda não sei</span></label>
+            </div>
+          </fieldset>
+          <p class="aviso-arq on" id="aviso-arq">Quando a conversa abrir no WhatsApp, anexe o arquivo (PDF ou imagem) ali mesmo, depois da mensagem.</p>
+          <label>Algum detalhe a mais? <span class="dica">(opcional)</span>
+            <textarea id="o-obs" placeholder="Ex.: cor, papel, frente e verso, data que você precisa"></textarea>
+          </label>
+        </form>
+
+        <aside class="ticket corte surge" aria-labelledby="t-ticket">
+          <div class="slug"><span id="t-ticket">Sua mensagem</span><span>Para: Gráfica Vigor</span></div>
+          <pre id="o-previa" aria-live="polite"></pre>
+          <a class="btn" id="o-enviar" href="https://wa.me/5531995493074" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+          <small>Nada é enviado por este site: o texto só abre no seu WhatsApp, e você revisa antes de mandar.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="fazem" aria-labelledby="t-fazem">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="slug">02 · Vitrine</span>
+          <h2 id="t-fazem">Vocês fazem…?</h2>
+          <p>Toque num impresso para perguntar direto à gráfica, ou leve ele para o pedido de orçamento.</p>
+        </div>
+        <span class="exemplo">Produtos de exemplo: a Gráfica Vigor confirma o que faz.</span>
+      </div>
+
+      <div class="vitrine">
+        <article class="peca p-cartao surge">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><rect x="40" y="26" width="120" height="70" fill="#EEF1F3" stroke="#111318" stroke-width="1.5"/><rect x="52" y="40" width="40" height="6" fill="#111318"/><rect x="52" y="52" width="60" height="3" fill="#4A5058"/><rect x="52" y="78" width="50" height="3" fill="#4A5058"/><circle cx="140" cy="46" r="8" fill="#C2006A"/><path d="M34 26h-8M40 20v-8M166 96h8M160 102v8" stroke="#111318"/></svg>
+          <h3>Cartão de visita</h3>
+          <div class="acts"><button class="btn" type="button" data-p="cartão de visita">Vocês fazem?</button><button class="usa" type="button" data-u="Cartão de visita">Usar no orçamento</button></div>
+        </article>
+        <article class="peca p-panfleto surge">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><rect x="66" y="8" width="72" height="104" fill="#EEF1F3" stroke="#111318" stroke-width="1.5"/><rect x="74" y="16" width="56" height="34" fill="#00A3D9"/><rect x="74" y="58" width="44" height="6" fill="#111318"/><rect x="74" y="70" width="56" height="3" fill="#4A5058"/><rect x="74" y="78" width="56" height="3" fill="#4A5058"/><rect x="74" y="86" width="40" height="3" fill="#4A5058"/></svg>
+          <h3>Panfleto</h3>
+          <div class="acts"><button class="btn" type="button" data-p="panfleto">Vocês fazem?</button><button class="usa" type="button" data-u="Panfleto">Usar no orçamento</button></div>
+        </article>
+        <article class="peca p-adesivo surge">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="100" cy="60" r="44" fill="#FFD800" stroke="#111318" stroke-width="1.5"/><circle cx="100" cy="60" r="50" fill="none" stroke="#111318" stroke-dasharray="4 4"/><rect x="76" y="54" width="48" height="8" fill="#111318"/></svg>
+          <h3>Adesivo</h3>
+          <div class="acts"><button class="btn" type="button" data-p="adesivo">Vocês fazem?</button><button class="usa" type="button" data-u="Adesivo">Usar no orçamento</button></div>
+        </article>
+        <article class="peca p-banner surge">
+          <svg viewBox="0 0 300 120" aria-hidden="true"><path d="M30 14h240" stroke="#111318" stroke-width="3"/><rect x="40" y="18" width="220" height="86" fill="#C2006A"/><rect x="58" y="38" width="120" height="14" fill="#fff"/><rect x="58" y="60" width="80" height="6" fill="#fff" opacity=".8"/><circle cx="226" cy="62" r="18" fill="#FFD800"/><path d="M40 112h220M40 108v8M260 108v8" stroke="#4A5058"/></svg>
+          <h3>Banner</h3>
+          <div class="acts"><button class="btn" type="button" data-p="banner">Vocês fazem?</button><button class="usa" type="button" data-u="Banner">Usar no orçamento</button></div>
+        </article>
+        <article class="peca p-convite surge">
+          <svg viewBox="0 0 300 120" aria-hidden="true"><rect x="70" y="20" width="160" height="88" fill="#EEF1F3" stroke="#111318" stroke-width="1.5"/><path d="M70 20l80 50 80-50" fill="none" stroke="#111318" stroke-width="1.5"/><rect x="96" y="6" width="108" height="50" fill="#fff" stroke="#111318" stroke-width="1.5"/><rect x="118" y="20" width="64" height="6" fill="#00A3D9"/><rect x="128" y="32" width="44" height="3" fill="#4A5058"/></svg>
+          <h3>Convite</h3>
+          <div class="acts"><button class="btn" type="button" data-p="convite">Vocês fazem?</button><button class="usa" type="button" data-u="Convite">Usar no orçamento</button></div>
+        </article>
+        <div class="peca outro surge">
+          <div><h3>Não está na lista?</h3><p style="color:#c6ccd2">Escreva o impresso e pergunte.</p></div>
+          <label for="pergunta">Qual impresso?<input id="pergunta" type="text" placeholder="Ex.: etiqueta, cardápio, crachá"></label>
+          <a class="btn" id="pergunta-btn" href="https://wa.me/5531995493074" target="_blank" rel="noopener">Perguntar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="slug">03 · Balcão</span>
+          <h2 id="t-onde">Está aberto agora?</h2>
+          <p>O horário abaixo segue o relógio de Sete Lagoas. Fim de semana a gráfica fica fechada.</p>
+        </div>
+      </div>
+      <div class="onde">
+        <div class="cartela corte surge">
+          <span class="slug">Horário de Brasília</span>
+          <p class="agora"><span class="ponto" id="ponto"></span><span id="status">Horário</span></p>
+          <p id="proxima">Segunda a sexta, das 8h às 18h.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>08:00–18:00</span></li>
+            <li data-d="6"><span>Sábado</span><span>Fechado</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="cartela corte surge">
+          <span class="slug">Endereço</span>
+          <p class="end">R. Santa Catarina, 1504A</p>
+          <p>Boa Vista · Sete Lagoas · MG · 35700-086</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Gr%C3%A1fica+Vigor+R.+Santa+Catarina+1504A+Boa+Vista+Sete+Lagoas+MG+35700-086" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-k" id="vou" href="https://wa.me/5531995493074" target="_blank" rel="noopener">Avisar que vou passar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Gráfica Vigor</b>Serviços gráficos · R. Santa Catarina, 1504A · Boa Vista · Sete Lagoas · MG · (31) 99549-3074</div></footer>
+<a class="btn zap" href="https://wa.me/5531995493074?text=Ol%C3%A1%2C%20Gr%C3%A1fica%20Vigor!" target="_blank" rel="noopener" aria-label="Falar com a Gráfica Vigor no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531995493074';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,util=d>=1&&d<=5;
+  var aberto=util&&h>=8&&h<18, prox;
+  if(aberto) prox='Fecha hoje às 18h.';
+  else if(util&&h<8) prox='Abre hoje às 8h.';
+  else if(d>=1&&d<=4) prox='Abre amanhã às 8h.';
+  else prox='Abre segunda-feira às 8h.';
+  $('status').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('proxima').textContent=prox+' Segunda a sexta, das 8h às 18h.';
+  $('ponto').classList.toggle('on',aberto);
+  $('ponto-capa').classList.toggle('on',aberto);
+  $('status-capa').textContent=(aberto?'Aberto agora':'Fechado agora')+' · '+prox.replace('.','');
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':(d===6?'6':'1-5'))+'"]'); if(li) li.classList.add('hoje');
+  $('vou').href=wa(aberto?'Olá, Gráfica Vigor! Estou indo aí na Rua Santa Catarina agora. Queria ver um impresso com vocês.':'Olá, Gráfica Vigor! Queria passar aí na Rua Santa Catarina para ver um impresso. Posso ir no próximo dia útil?');
+
+  // orçamento
+  var prod=$('o-prod'),outroL=$('l-outro'),env=$('o-enviar'),prev=$('o-previa'),aviso=$('aviso-arq');
+  function v(i){return $(i).value.trim();}
+  function arte(){return document.querySelector('input[name="arte"]:checked').value;}
+  function monta(){
+    var p=prod.value||v('o-outro')||'(vou explicar)';
+    outroL.hidden=prod.value!=='';
+    var a=arte();
+    aviso.classList.toggle('on',a==='tenho');
+    var t='Olá, Gráfica Vigor! Queria um orçamento.\n\nProduto: '+p
+      +'\nQuantidade aproximada: '+(v('o-qtd')||'ainda não sei')
+      +'\nTamanho: '+(v('o-tam')||'ainda não sei')
+      +'\nArte: '+(a==='tenho'?'já tenho a arte, vou mandar o arquivo aqui na conversa.':a==='preciso'?'ainda não tenho. Vocês fazem a arte também?':'ainda não sei se tenho.')
+      +(v('o-obs')?'\nDetalhes: '+v('o-obs'):'')
+      +'\n\nPode me passar o valor?';
+    prev.textContent=t; env.href=wa(t);
+  }
+  document.querySelectorAll('#f-orc input,#f-orc select,#f-orc textarea').forEach(function(e){e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  monta();
+
+  // vitrine
+  document.querySelectorAll('[data-p]').forEach(function(b){
+    b.addEventListener('click',function(){window.open(wa('Olá, Gráfica Vigor! Vocês fazem '+b.dataset.p+'? Queria saber como funciona.'),'_blank','noopener');});
+  });
+  document.querySelectorAll('[data-u]').forEach(function(b){
+    b.addEventListener('click',function(){prod.value=b.dataset.u;monta();$('orcamento').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});prod.focus({preventScroll:true});});
+  });
+  var pq=$('pergunta'),pb=$('pergunta-btn');
+  function perg(){var x=pq.value.trim();pb.href=wa(x?'Olá, Gráfica Vigor! Vocês fazem '+x+'? Queria saber como funciona.':'Olá, Gráfica Vigor! Queria saber se vocês fazem um impresso.');}
+  pq.addEventListener('input',perg); perg();
+
+  // registro das cores + revelação
+  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cirs=document.querySelector('.cirs');
+  if(reduz) cirs.classList.add('registrado'); else setTimeout(function(){cirs.classList.add('registrado');},350);
+  if('IntersectionObserver' in window && !reduz){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

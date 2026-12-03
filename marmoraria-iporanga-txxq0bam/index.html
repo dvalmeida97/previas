@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marmoraria Iporanga · Marmoraria na Av. Pref. Alberto Moura, Sete Lagoas</title>
+<meta name="description" content="Marmoraria no Iporanga, Sete Lagoas. Monte o pedido de orçamento com a peça e as medidas aproximadas e mande pelo WhatsApp. Seg a sex 7h às 17h, sábado 7h às 13h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --travertino:#ECE6DC; --travertino-2:#E1D9CB; --calcita:#F8F5EF;
+  --nero:#1C2024; --nero-2:#2A2F34; --veio:#A79A84;
+  --guatemala:#1D6A50; --guatemala-2:#15553F;
+  --texto:#1C2024; --suave:#59554E; --linha:#D3C9B8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--travertino);color:var(--texto);font:400 16px/1.6 "Spline Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--guatemala);outline-offset:3px}
+.previa{background:var(--nero);color:#F3EFE8;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--travertino);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca b{font:400 23px/1 "Libre Caslon Display",serif;letter-spacing:.01em}
+.marca small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:9px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover{border-color:var(--veio)}
+.btn-menu{display:none;background:var(--nero);color:#fff;border:0;padding:10px 16px;font:600 14px "Spline Sans",sans-serif;cursor:pointer;letter-spacing:.04em}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--travertino);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 18px}
+  nav a{padding:13px 4px;border-bottom:1px solid var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:14px 24px;background:var(--guatemala);color:#fff;font:600 16px "Spline Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--guatemala-2)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--texto);box-shadow:inset 0 0 0 1.5px var(--texto)}
+.btn-linha:hover{background:var(--calcita)}
+.etq{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);margin-bottom:14px}
+.exemplo{display:inline-block;font-size:13px;line-height:1.45;background:var(--calcita);border:1px dashed var(--veio);padding:7px 11px;color:#4A463F}
+
+/* capa */
+.capa{padding:48px 0 72px}
+.capa .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.capa h1{font-size:clamp(40px,6.4vw,78px);line-height:1.02;max-width:13ch}
+.capa h1 em{font-style:normal;color:var(--guatemala)}
+.capa p.lead{font-size:18px;max-width:46ch;color:#3B3832;margin:22px 0 28px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.fatos{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid var(--linha)}
+.fatos div{padding:14px 22px 0 0;margin-right:22px}
+.fatos div+div{border-left:1px solid var(--linha);padding-left:22px}
+.fatos b{display:block;font:400 30px/1.1 "Libre Caslon Display",serif}
+.fatos span{font-size:13px;color:var(--suave)}
+.ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8C857A;margin-right:7px;vertical-align:middle}
+.ponto.on{background:var(--guatemala);box-shadow:0 0 0 4px rgba(29,106,80,.18)}
+
+.laje{position:relative;aspect-ratio:4/5;max-height:620px;width:100%;justify-self:end}
+.laje svg{width:100%;height:100%}
+.laje .borda{position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(28,32,36,.12),18px 18px 0 var(--travertino-2)}
+.laje .rot{position:absolute;left:-14px;bottom:28px;background:var(--nero);color:#F3EFE8;padding:12px 16px;font-size:13px;line-height:1.4;max-width:220px}
+.laje .rot b{display:block;font:400 19px "Libre Caslon Display",serif}
+.veio-anim{stroke-dasharray:1400;stroke-dashoffset:1400;animation:traça 3.2s cubic-bezier(.3,.6,.2,1) forwards}
+.veio-anim.v2{animation-delay:.35s}.veio-anim.v3{animation-delay:.7s}.veio-anim.v4{animation-delay:1s}
+@keyframes traça{to{stroke-dashoffset:0}}
+@media (max-width:900px){
+  .capa .wrap{grid-template-columns:1fr;gap:36px}
+  .laje{justify-self:stretch;aspect-ratio:16/11}
+  .laje .rot{left:12px;bottom:12px}
+}
+@media (max-width:520px){.laje .borda{box-shadow:inset 0 0 0 1px rgba(28,32,36,.12),8px 8px 0 var(--travertino-2)}.fatos{flex-direction:column}.fatos div{margin-right:0;padding-right:0}.fatos div+div{border-left:0;padding-left:0;margin-top:12px;padding-top:12px;border-top:1px solid var(--linha)}}
+
+section{padding:80px 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(34px,4.8vw,56px);line-height:1.05}
+.cab p{max-width:44ch;margin:12px 0 0;color:#3B3832}
+
+/* orçamento */
+#orcamento{background:var(--calcita);border-block:1px solid var(--linha)}
+.orc{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:start}
+form.ficha{display:grid;gap:26px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.rot-campo{font-weight:600;font-size:15px;margin-bottom:10px;padding:0;display:flex;gap:10px;align-items:baseline}
+legend i,.rot-campo i{font-style:normal;font:400 14px "Libre Caslon Display",serif;color:var(--veio);min-width:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:block;padding:10px 16px;border:1.5px solid var(--linha);background:#fff;font-size:15px;transition:border-color .15s,background .15s,color .15s;cursor:pointer}
+.chips label:hover span{border-color:var(--veio)}
+.chips input:checked+span{background:var(--nero);border-color:var(--nero);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--guatemala);outline-offset:2px}
+.nota-ex{font-size:13px;color:var(--suave);margin-top:8px}
+.medidas{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end}
+.medidas .x{padding-bottom:13px;color:var(--suave);font-family:"Libre Caslon Display",serif;font-size:20px}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:500}
+.campo input,.campo select,.campo textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--linha);background:#fff;color:var(--texto);border-radius:0;width:100%}
+.campo textarea{min-height:84px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--guatemala);box-shadow:0 0 0 3px rgba(29,106,80,.15)}
+.linha2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.check{display:flex;gap:10px;align-items:center;font-size:15px;margin-top:10px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--guatemala)}
+.oculto{display:none}
+.recibo{position:sticky;top:92px;background:var(--nero);color:#EDE8DF;padding:26px}
+.recibo h3{font-size:26px;color:#fff;margin-bottom:6px}
+.recibo .sub{font-size:13px;color:#BDB6AA;margin:0 0 16px}
+.recibo pre{white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Spline Sans",sans-serif;background:var(--nero-2);padding:16px;margin:0 0 18px;border-left:3px solid var(--veio);min-height:160px}
+.recibo .btn{width:100%}
+.recibo .fina{font-size:13px;color:#BDB6AA;margin:12px 0 0}
+@media (max-width:900px){.orc{grid-template-columns:1fr}.recibo{position:static}}
+@media (max-width:520px){.linha2{grid-template-columns:1fr}}
+
+/* amostras */
+.chapas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chapa{background:#fff;border:1px solid var(--linha);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.chapa:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(28,32,36,.45)}
+.chapa .amostra{aspect-ratio:4/3;overflow:hidden;background:var(--travertino-2)}
+.chapa .amostra svg{width:100%;height:100%}
+.chapa .info{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.chapa h3{font-size:23px;line-height:1.1}
+.chapa .tipo{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);margin:0}
+.perg{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--guatemala);text-decoration:none;border-bottom:1.5px solid currentColor;align-self:flex-start;padding:2px 0;margin-top:auto}
+.perg:hover{color:var(--guatemala-2)}
+.usar{background:none;border:0;padding:4px 0;font:500 14px "Spline Sans",sans-serif;color:var(--suave);text-decoration:underline;text-underline-offset:3px;cursor:pointer;align-self:flex-start}
+.usar:hover{color:var(--texto)}
+.chapa.grande{grid-column:span 2;grid-row:span 2}
+.chapa.grande .amostra{aspect-ratio:auto;flex:1;min-height:260px}
+.chapa.grande h3{font-size:32px}
+.chapa.grande .info{flex:none}
+.chapa.dupla{grid-column:span 2}
+.chapa.dupla .amostra{aspect-ratio:8/3}
+.nao-achou{grid-column:span 2;background:var(--nero);color:#EDE8DF;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.nao-achou h3{color:#fff;font-size:28px}
+.nao-achou p{margin:0;color:#CFC8BC}
+.nao-achou .btn{align-self:flex-start}
+@media (max-width:900px){
+  .chapas{grid-template-columns:1fr 1fr}
+  .chapa.grande{grid-column:span 2;grid-row:auto}
+  .chapa.grande .amostra{aspect-ratio:16/9;min-height:0}
+}
+@media (max-width:560px){
+  .chapas{grid-template-columns:1fr}
+  .chapa.grande,.chapa.dupla,.nao-achou{grid-column:auto}
+  .chapa{flex-direction:row}
+  .chapa .amostra,.chapa.dupla .amostra{aspect-ratio:auto;width:38%;flex:none;min-height:150px}
+  .chapa.grande{flex-direction:column}
+  .chapa.grande .amostra{width:100%;aspect-ratio:16/10}
+  .chapa h3{font-size:21px}
+}
+
+/* visita */
+.visita{background:var(--nero);color:#EDE8DF;position:relative;overflow:hidden}
+.visita .fundo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.5}
+.visita .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visita h2{color:#fff}
+.agora{font:400 clamp(40px,6vw,68px)/1 "Libre Caslon Display",serif;color:#fff;margin:14px 0 8px}
+.agora-sub{color:#CFC8BC;margin:0 0 26px;font-size:17px}
+.visita .etq{color:#BDB6AA}
+.horas{list-style:none;margin:0;padding:0;border-top:1px solid #3A4046}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #3A4046}
+.horas li.hoje{color:#fff;font-weight:600}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#9FD3BF;font-weight:500}
+.end{background:var(--calcita);color:var(--texto);padding:30px}
+.end h3{font-size:30px;line-height:1.1;margin-bottom:8px}
+.end p{margin:0 0 22px;color:#3B3832}
+.end .acoes{margin-bottom:26px}
+.nota{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--linha);padding-top:20px}
+.nota b{font:400 56px/1 "Libre Caslon Display",serif}
+.nota span{font-size:14px;color:var(--suave)}
+@media (max-width:900px){.visita .wrap{grid-template-columns:1fr;gap:36px}}
+@media (max-width:520px){.end{padding:22px}}
+
+footer{padding:36px 0 110px;font-size:14px;color:var(--suave)}
+footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--texto);margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+@media (min-width:821px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .veio-anim{animation:none;stroke-dashoffset:0}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chapa,.chips span,nav a{transition:none}
+  .chapa:hover{transform:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Marmoraria Iporanga (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Marmoraria no Iporanga, Sete Lagoas. Monte o pedido de orçamento com a peça e as medidas aproximadas e mande pelo WhatsApp. Seg a sex 7h às 17h,…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/marmoraria-iporanga-txxq0bam/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/marmoraria-iporanga-txxq0bam/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Marmoraria Iporanga">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Marmoraria Iporanga. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Marmoraria Iporanga, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" fill="#F8F5EF" stroke="#1C2024" stroke-width="1.5"/>
+        <path d="M2 24 C 10 20, 14 26, 22 15 S 32 9, 34 6" fill="none" stroke="#A79A84" stroke-width="1.6"/>
+        <path d="M8 34 C 12 28, 20 30, 34 22" fill="none" stroke="#1D6A50" stroke-width="1.4"/>
+      </svg>
+      <span><b>Marmoraria Iporanga</b><small>Sete Lagoas · MG</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#orcamento">Pedir orçamento</a></li>
+      <li><a href="#amostras">Amostras</a></li>
+      <li><a href="#visita">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa">
+    <div class="wrap">
+      <div>
+        <span class="etq">Marmoraria · Iporanga</span>
+        <h1>Sua peça de pedra começa por <em>uma mensagem.</em></h1>
+        <p class="lead">Na Av. Pref. Alberto Moura, 2280. Conte qual é a peça e as medidas aproximadas: o pedido chega escrito no WhatsApp da marmoraria, que vê e responde.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Montar pedido de orçamento</a>
+          <a class="btn btn-linha" href="#visita">Ver horário e endereço</a>
+        </div>
+        <div class="fatos">
+          <div><b id="capa-status"><span class="ponto" id="capa-ponto"></span>Horário</b><span id="capa-sub">Seg a sex 7h–17h · sáb 7h–13h</span></div>
+          <div><b>4,7</b><span>12 avaliações no Google<br>(consulta de 03/12/2026)</span></div>
+        </div>
+      </div>
+      <div class="laje" aria-hidden="true">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="g-base" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F6F2EB"/><stop offset=".55" stop-color="#ECE5DA"/><stop offset="1" stop-color="#DDD4C5"/>
+            </linearGradient>
+            <linearGradient id="g-veio" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#8E8473" stop-opacity=".2"/><stop offset=".5" stop-color="#7C7262"/><stop offset="1" stop-color="#8E8473" stop-opacity=".3"/>
+            </linearGradient>
+            <linearGradient id="g-ouro" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#B49A6E" stop-opacity="0"/><stop offset=".4" stop-color="#B49A6E"/><stop offset="1" stop-color="#C9B48E" stop-opacity=".2"/>
+            </linearGradient>
+            <filter id="f-suave"><feGaussianBlur stdDeviation="1.4"/></filter>
+            <filter id="f-nuvem"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <rect width="400" height="500" fill="url(#g-base)"/>
+          <g filter="url(#f-nuvem)" opacity=".55">
+            <ellipse cx="300" cy="120" rx="120" ry="40" fill="#D6CCBB" transform="rotate(-28 300 120)"/>
+            <ellipse cx="90" cy="380" rx="140" ry="36" fill="#E2D9CA" transform="rotate(-22 90 380)"/>
+          </g>
+          <g fill="none" stroke-linecap="round">
+            <path class="veio-anim" d="M-20 330 C 60 300, 90 340, 150 270 S 250 210, 290 150 S 360 70, 430 40" stroke="url(#g-veio)" stroke-width="5" filter="url(#f-suave)"/>
+            <path class="veio-anim v2" d="M-20 330 C 60 300, 90 340, 150 270 S 250 210, 290 150 S 360 70, 430 40" stroke="#6F6657" stroke-width="1.2" opacity=".8"/>
+            <path class="veio-anim v2" d="M150 270 C 170 300, 160 360, 210 400 S 300 450, 330 520" stroke="url(#g-veio)" stroke-width="2.2" opacity=".7"/>
+            <path class="veio-anim v3" d="M-10 140 C 50 160, 80 120, 140 150 S 220 120, 250 90 S 300 30, 320 -20" stroke="#8E8473" stroke-width="1" opacity=".55"/>
+            <path class="veio-anim v3" d="M60 520 C 90 460, 140 470, 180 430 S 260 380, 300 330 S 380 290, 420 300" stroke="url(#g-ouro)" stroke-width="3" opacity=".8"/>
+            <path class="veio-anim v4" d="M250 210 C 280 230, 330 220, 360 250 S 400 300, 430 290" stroke="#8E8473" stroke-width=".8" opacity=".6"/>
+            <path class="veio-anim v4" d="M90 340 C 100 380, 70 420, 40 470" stroke="#8E8473" stroke-width=".7" opacity=".5"/>
+          </g>
+        </svg>
+        <div class="borda"></div>
+        <div class="rot"><b>Chapa ilustrativa</b>Desenho de veio feito para esta prévia, não é foto de pedra da loja.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="orcamento">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="etq">Pedido de orçamento</span><h2>Conte a peça. A gente escreve a mensagem.</h2></div>
+        <p>Preencha o que você já sabe; medida aproximada serve. O texto à direita vai pronto para o WhatsApp da Marmoraria Iporanga, que vê e responde.</p>
+      </div>
+      <div class="orc">
+        <form class="ficha surge" id="ficha" onsubmit="return false">
+          <fieldset>
+            <legend><i>01</i>Qual é a peça?</legend>
+            <div class="chips" id="pecas">
+              <label><input type="radio" name="peca" value="Bancada de cozinha" checked><span>Bancada de cozinha</span></label>
+              <label><input type="radio" name="peca" value="Bancada de banheiro"><span>Bancada de banheiro</span></label>
+              <label><input type="radio" name="peca" value="Soleira"><span>Soleira</span></label>
+              <label><input type="radio" name="peca" value="Escada"><span>Escada</span></label>
+              <label><input type="radio" name="peca" value="Outra"><span>Outra peça</span></label>
+            </div>
+            <p class="nota-ex">Peças de exemplo: a marmoraria confirma o que faz.</p>
+            <label class="campo oculto" id="outra-wrap" style="margin-top:10px">Qual peça?<input id="outra" type="text" placeholder="Ex.: tampo de mesa"></label>
+          </fieldset>
+
+          <fieldset>
+            <legend><i>02</i>Medidas aproximadas</legend>
+            <div class="medidas">
+              <label class="campo">Comprimento (cm)<input id="comp" type="number" inputmode="numeric" min="0" placeholder="Ex.: 180"></label>
+              <span class="x" aria-hidden="true">×</span>
+              <label class="campo">Largura (cm)<input id="larg" type="number" inputmode="numeric" min="0" placeholder="Ex.: 60"></label>
+            </div>
+            <label class="check"><input type="checkbox" id="sem-medida"> Ainda não tenho as medidas</label>
+          </fieldset>
+
+          <fieldset>
+            <legend><i>03</i>Pedra e lugar</legend>
+            <div class="linha2">
+              <label class="campo">Pedra que você tem em mente
+                <select id="pedra">
+                  <option>Ainda não sei</option>
+                  <option>Mármore claro</option>
+                  <option>Granito escuro</option>
+                  <option>Quartzo branco</option>
+                  <option>Granito bege</option>
+                  <option>Mármore escuro</option>
+                  <option>Granito verde</option>
+                  <option>Outra</option>
+                </select>
+              </label>
+              <label class="campo">Bairro<input id="bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Iporanga"></label>
+            </div>
+            <p class="nota-ex">Nomes de pedra de exemplo: a marmoraria confirma o que trabalha.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend><i>04</i>Tem foto ou projeto?</legend>
+            <div class="chips">
+              <label><input type="radio" name="foto" value="sim" checked><span>Tenho, quero mandar</span></label>
+              <label><input type="radio" name="foto" value="nao"><span>Não tenho</span></label>
+            </div>
+            <label class="campo" style="margin-top:16px">Mais alguma coisa? (opcional)<textarea id="obs" placeholder="Ex.: a cuba já está comprada"></textarea></label>
+          </fieldset>
+        </form>
+
+        <aside class="recibo surge" aria-labelledby="rec-tit">
+          <h3 id="rec-tit">Sua mensagem</h3>
+          <p class="sub">Atualiza enquanto você preenche.</p>
+          <pre id="previa-msg" aria-live="polite"></pre>
+          <a class="btn" id="enviar" href="https://wa.me/5531995154130?text=Ol%C3%A1%2C%20Marmoraria%20Iporanga!" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+          <p class="fina">Abre o WhatsApp com o texto pronto. Você pode mudar o que quiser antes de enviar.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="amostras">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="etq">Amostras</span><h2>Viu uma cor que gostou? Pergunte.</h2></div>
+        <span class="exemplo">Amostras de exemplo, desenhadas para a prévia: a marmoraria confirma quais pedras e cores tem.</span>
+      </div>
+      <div class="chapas" id="chapas">
+        <article class="chapa grande surge" data-nome="mármore claro" data-op="Mármore claro">
+          <div class="amostra" data-tipo="veio" data-c="#F4F0E9,#E0D8CB,#857B6B"></div>
+          <div class="info"><p class="tipo">Exemplo · mármore</p><h3>Mármore claro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com mármore claro?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <article class="chapa surge" data-nome="granito escuro" data-op="Granito escuro">
+          <div class="amostra" data-tipo="grao" data-c="#2A2C2F,#17191B,#8C8880,#CFC7B8"></div>
+          <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito escuro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito escuro?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <article class="chapa surge" data-nome="quartzo branco" data-op="Quartzo branco">
+          <div class="amostra" data-tipo="fino" data-c="#F7F6F3,#ECE9E3,#C9C4BA,#DAD5CC"></div>
+          <div class="info"><p class="tipo">Exemplo · quartzo</p><h3>Quartzo branco</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com quartzo branco?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <article class="chapa surge" data-nome="granito bege" data-op="Granito bege">
+          <div class="amostra" data-tipo="grao" data-c="#DCCAA9,#C6AF8B,#7A6A52,#F2E8D6"></div>
+          <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito bege</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito bege?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <article class="chapa surge" data-nome="mármore escuro" data-op="Mármore escuro">
+          <div class="amostra" data-tipo="veio" data-c="#2E3235,#1D2023,#D9D2C4"></div>
+          <div class="info"><p class="tipo">Exemplo · mármore</p><h3>Mármore escuro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com mármore escuro?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <article class="chapa dupla surge" data-nome="granito verde" data-op="Granito verde">
+          <div class="amostra" data-tipo="grao" data-c="#22413A,#132A24,#7E9C8C,#0B1A16"></div>
+          <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito verde</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito verde?</a><button type="button" class="usar">Usar no orçamento</button></div>
+        </article>
+        <div class="nao-achou surge">
+          <h3>Tem outra cor em mente?</h3>
+          <p>Descreva ou mande a foto de referência. A marmoraria vê e responde.</p>
+          <a class="btn" id="outra-cor" href="https://wa.me/5531995154130?text=Ol%C3%A1%2C%20Marmoraria%20Iporanga!" target="_blank" rel="noopener">Perguntar pela cor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visita" class="visita">
+    <svg class="fundo" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke-linecap="round">
+        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#3B4248" stroke-width="2"/>
+        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#575049" stroke-width=".8"/>
+        <path d="M520 430 C 600 380, 640 250, 760 200 S 1000 80, 1220 60" stroke="#3B4248" stroke-width="1.2"/>
+        <path d="M100 -10 C 160 90, 120 160, 220 240" stroke="#33393E" stroke-width="1"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="surge">
+        <span class="etq">Visite a loja</span>
+        <p class="agora" id="agora"><span class="ponto" id="v-ponto"></span>Horário</p>
+        <p class="agora-sub" id="agora-sub">Seg a sex, 7h às 17h · sábado, 7h às 13h.</p>
+        <ul class="horas" id="horas">
+          <li data-d="1-5"><span>Segunda a sexta</span><span>7h às 17h</span></li>
+          <li data-d="6"><span>Sábado</span><span>7h às 13h</span></li>
+          <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+        </ul>
+      </div>
+      <div class="end surge">
+        <span class="etq">Endereço</span>
+        <h3>Av. Pref. Alberto Moura, 2280</h3>
+        <p>Iporanga · Sete Lagoas · MG · 35701-217</p>
+        <div class="acoes">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Marmoraria%20Iporanga%2C%20Av.%20Pref.%20Alberto%20Moura%2C%202280%2C%20Iporanga%2C%20Sete%20Lagoas%20-%20MG%2C%2035701-217" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-linha" id="aviso-ida" href="https://wa.me/5531995154130?text=Ol%C3%A1%2C%20Marmoraria%20Iporanga!" target="_blank" rel="noopener">Avisar que vou passar</a>
+        </div>
+        <div class="nota"><b>4,7</b><span>Nota no Google, 12 avaliações<br>(consulta de 03/12/2026)</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Marmoraria Iporanga</b>Av. Pref. Alberto Moura, 2280 · Iporanga · Sete Lagoas · MG · WhatsApp (31) 99515-4130</div></footer>
+<a class="btn zap" href="https://wa.me/5531995154130?text=Ol%C3%A1%2C%20Marmoraria%20Iporanga!%20Vi%20a%20pr%C3%A9via%20do%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar com a Marmoraria Iporanga no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531995154130', NOME='Marmoraria Iporanga';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  function fechaAs(dia){return dia>=1&&dia<=5?17:(dia===6?13:0);}
+  var aberto=fechaAs(d)>0&&h>=7&&h<fechaAs(d);
+  var titulo,sub;
+  if(aberto){titulo='Aberto agora';sub='Hoje até as '+fechaAs(d)+'h.';}
+  else{
+    titulo='Fechado agora';
+    if(fechaAs(d)>0&&h<7) sub='Abre hoje às 7h.';
+    else if(d>=0&&d<=5) sub=(d===0?'Abre amanhã, segunda, às 7h.':(d===5?'Abre amanhã, sábado, às 7h.':'Abre amanhã às 7h.'));
+    else sub='Abre segunda às 7h.';
+  }
+  ['capa','v'].forEach(function(k){var p=$(k+'-ponto');if(p)p.classList.toggle('on',aberto);});
+  $('capa-status').lastChild.textContent=titulo;
+  $('capa-sub').textContent=sub+' Seg a sex 7h–17h · sáb 7h–13h';
+  $('agora').lastChild.textContent=titulo;
+  $('agora-sub').textContent=sub;
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+  $('aviso-ida').href=wa('Olá, '+NOME+'! Estou pensando em passar aí na loja. Queria conversar sobre uma peça.');
+
+  // pedido de orçamento
+  var ficha=$('ficha'),prev=$('previa-msg'),env=$('enviar');
+  function v(i){return $(i).value.trim();}
+  function radio(n){var r=ficha.querySelector('input[name="'+n+'"]:checked');return r?r.value:'';}
+  function monta(){
+    var peca=radio('peca'); if(peca==='Outra'){peca=v('outra')||'outra peça (explico aqui)';}
+    $('outra-wrap').classList.toggle('oculto',radio('peca')!=='Outra');
+    var sem=$('sem-medida').checked; $('comp').disabled=sem; $('larg').disabled=sem;
+    var med;
+    if(sem) med='ainda não tenho as medidas';
+    else if(v('comp')&&v('larg')) med=v('comp')+' × '+v('larg')+' cm (aproximado)';
+    else if(v('comp')||v('larg')) med=(v('comp')?'comprimento '+v('comp')+' cm':'largura '+v('larg')+' cm')+' (aproximado)';
+    else med='ainda vou medir';
+    var t='Olá, '+NOME+'! Queria pedir um orçamento.\n\nPeça: '+peca+'\nMedidas: '+med;
+    var p=v('pedra'); t+='\nPedra: '+(p==='Ainda não sei'?'ainda não sei, queria ver as opções':(p==='Outra'?'outra (explico aqui)':p+' (vi como exemplo no site; vocês trabalham com essa?)'));
+    if(v('bairro')) t+='\nBairro: '+v('bairro');
+    if(radio('foto')==='sim') t+='\n\nTenho foto/projeto. Posso mandar por aqui?';
+    if(v('obs')) t+='\n\nObs.: '+v('obs');
+    prev.textContent=t; env.href=wa(t);
+  }
+  ficha.addEventListener('input',monta); ficha.addEventListener('change',monta); monta();
+
+  // amostras desenhadas em SVG
+  var seed=7; function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
+  function arte(tipo,c,id){
+    var s='<svg viewBox="0 0 300 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="b'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient><filter id="s'+id+'"><feGaussianBlur stdDeviation="1.1"/></filter></defs><rect width="300" height="225" fill="url(#b'+id+')"/>';
+    var i,x,y;
+    if(tipo==='veio'){
+      for(i=0;i<4;i++){
+        var y0=40+rnd()*160,y1=rnd()*225,y2=rnd()*225,y3=rnd()*225,w=(i===0?3.2:0.6+rnd()*1.4);
+        var dd='M-10 '+y0.toFixed(1)+' C 80 '+y1.toFixed(1)+', 160 '+y2.toFixed(1)+', 310 '+y3.toFixed(1);
+        s+='<path d="'+dd+'" fill="none" stroke="'+c[2]+'" stroke-width="'+w.toFixed(1)+'" opacity="'+(i===0?.45:.75)+'"'+(i===0?' filter="url(#s'+id+')"':'')+'/>';
+        if(i===0) s+='<path d="'+dd+'" fill="none" stroke="'+c[2]+'" stroke-width=".7"/>';
+      }
+    } else {
+      var qt=tipo==='fino'?260:420;
+      for(i=0;i<qt;i++){
+        x=rnd()*300;y=rnd()*225;var r=tipo==='fino'?0.4+rnd()*0.9:0.6+rnd()*2.4;
+        s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+c[2+(i%(c.length-2))]+'" opacity="'+(0.35+rnd()*0.55).toFixed(2)+'"/>';
+      }
+    }
+    return s+'</svg>';
+  }
+  var sel2=$('pedra');
+  document.querySelectorAll('#chapas .chapa').forEach(function(ch,k){
+    var a=ch.querySelector('.amostra'); a.innerHTML=arte(a.dataset.tipo,a.dataset.c.split(','),k);
+    ch.querySelector('.perg').href=wa('Olá, '+NOME+'! Vocês trabalham com '+ch.dataset.nome+'? Vi como exemplo na prévia do site.');
+    ch.querySelector('.usar').addEventListener('click',function(){sel2.value=ch.dataset.op;monta();$('orcamento').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});sel2.focus({preventScroll:true});});
+  });
+  $('outra-cor').href=wa('Olá, '+NOME+'! Estou procurando uma pedra de outra cor. Vou descrever (ou mandar foto de referência): ');
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>
