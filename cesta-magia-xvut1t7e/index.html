@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cesta Magia · Cestas de presente e café da manhã no Montreal, Sete Lagoas</title>
+<meta name="description" content="Cestas de presente e de café da manhã com entrega em Sete Lagoas. Monte o pedido para outra pessoa, escolha a data e mande pelo WhatsApp. Abre às 6h, inclusive domingo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --manteiga:#FFF3C9; --manteiga-2:#FBE6A2; --creme:#FFFBEC;
+  --cafe:#3B2418; --cafe-2:#5A3826; --suave:#6B4A36;
+  --cereja:#B8102B; --cereja-2:#94091F;
+  --palha:#D9A35B; --palha-2:#B07A36; --borda:#EED79A; --raio:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--manteiga);color:var(--cafe);font:400 16px/1.6 "Figtree",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--cereja);outline-offset:3px;border-radius:10px}
+.previa{background:var(--cafe);color:#FFF3C9;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Fredoka",system-ui,sans-serif;font-weight:600;margin:0}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:rgba(255,243,201,.96);border-bottom:2px dashed var(--borda)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Fredoka",sans-serif;letter-spacing:-.01em}
+.marca small{display:block;font:500 12px "Figtree";letter-spacing:.08em;text-transform:uppercase;color:var(--suave);margin-top:-4px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--manteiga-2)}
+.btn-menu{display:none;border:2px solid var(--cafe);background:var(--creme);border-radius:999px;padding:7px 16px;font:700 14px "Figtree";color:var(--cafe);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--manteiga);border-bottom:2px dashed var(--borda);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 18px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cereja);color:#fff;font:600 17px "Fredoka",sans-serif;letter-spacing:.01em;text-decoration:none;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 5px 0 var(--cereja-2);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:#A00D25}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--cereja-2)}
+.btn-linha{background:transparent;color:var(--cafe);border:2px solid var(--cafe);box-shadow:0 5px 0 var(--cafe)}
+.btn-linha:hover{background:var(--creme)}
+.btn-linha:active{box-shadow:0 0 0 var(--cafe)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{padding:44px 0 30px;position:relative}
+.capa .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:8px;background:var(--creme);border:2px solid var(--cafe);border-radius:999px;padding:5px 14px 5px 10px;font-size:14px;font-weight:700}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9b8a7c;display:inline-block}
+.ponto.on{background:#1C7A3C;box-shadow:0 0 0 4px rgba(28,122,60,.2)}
+.capa h1{font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-.02em;margin:18px 0 18px;font-weight:700}
+.capa h1 em{font-style:normal;color:var(--cereja);position:relative;white-space:nowrap}
+.capa h1 em::after{content:"";position:absolute;left:2%;right:2%;bottom:-.06em;height:.14em;background:var(--palha);border-radius:99px;z-index:-1;opacity:.75}
+.capa .lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:var(--cafe-2)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:14px 12px}
+.fatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px 20px;margin-top:30px;padding-top:20px;border-top:2px dashed var(--borda)}
+.fatos div{font-size:14px;color:var(--suave);line-height:1.3}
+.fatos b{display:block;font:700 26px/1.1 "Fredoka";color:var(--cafe)}
+.arte{position:relative}
+.arte svg{display:block;width:100%;height:auto}
+.vapor path{stroke-dasharray:8 10;animation:sobe 3.2s linear infinite}
+.vapor path:nth-child(2){animation-delay:-1.1s}
+.vapor path:nth-child(3){animation-delay:-2.1s}
+@keyframes sobe{to{stroke-dashoffset:-36}}
+.raios{transform-origin:300px 120px;animation:gira 40s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.etiqueta{position:absolute;left:4%;bottom:8%;background:var(--creme);border:2px solid var(--cafe);border-radius:14px;padding:10px 14px;font:600 15px/1.2 "Fredoka";transform:rotate(-5deg);box-shadow:4px 4px 0 var(--cafe);max-width:220px}
+.etiqueta span{display:block;font:500 12px "Figtree";color:var(--suave)}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.arte{max-width:460px;margin-inline:auto;width:100%}}
+
+/* seções */
+section{padding:72px 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:16px 28px;flex-wrap:wrap;margin-bottom:28px}
+.sobre{display:inline-block;font:700 13px "Figtree";letter-spacing:.1em;text-transform:uppercase;color:var(--cereja);margin-bottom:8px}
+h2{font-size:clamp(32px,5vw,52px);line-height:1;letter-spacing:-.02em}
+.cab p{margin:10px 0 0;max-width:52ch;color:var(--cafe-2)}
+.exemplo{font-size:13px;background:var(--creme);border:1.5px dashed var(--palha-2);padding:7px 12px;border-radius:12px;color:#5a3c14;max-width:340px}
+
+/* vitrine */
+.vitrine{background:var(--cafe);color:var(--manteiga);border-radius:40px 40px 0 0;margin-top:20px}
+.vitrine h2{color:#FFF3C9}
+.vitrine .cab p{color:#EBD9B4}
+.vitrine .sobre{color:#FFB3BE}
+.vitrine .exemplo{background:#4a2e20;border-color:#C9A36A;color:#F7E3B8}
+.modelos{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.modelo{background:var(--creme);color:var(--cafe);border-radius:var(--raio);padding:20px;display:flex;flex-direction:column;gap:10px;position:relative;transition:transform .25s ease}
+.modelo:hover{transform:translateY(-4px) rotate(-.4deg)}
+.modelo .fig{border-radius:18px;display:grid;place-items:center;padding:12px}
+.modelo .fig svg{width:100%;max-width:260px;height:auto}
+.modelo h3{font-size:24px;line-height:1.1}
+.modelo p{margin:0;color:var(--suave);font-size:15px}
+.modelo .pe{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px;border-top:1.5px dashed var(--borda)}
+.preco{font:600 15px "Fredoka";color:var(--cafe)}
+.preco small{display:block;font:500 12px "Figtree";color:var(--suave)}
+.escolher{background:none;border:2px solid var(--cafe);border-radius:999px;padding:8px 16px;font:600 15px "Fredoka";color:var(--cafe);cursor:pointer;transition:background .2s,color .2s}
+.escolher:hover,.escolher:focus-visible{background:var(--cafe);color:var(--manteiga)}
+.escolher:active{transform:scale(.96)}
+.m1{grid-column:span 7;grid-row:span 2}
+.m1 .fig{background:var(--manteiga-2);flex:1}
+.m1 .fig svg{max-width:360px}
+.m2{grid-column:span 5}
+.m3{grid-column:span 5}
+.m2 .fig,.m3 .fig{display:none}
+.m2,.m3{padding-left:150px;min-height:180px}
+.mini{position:absolute;left:16px;top:20px;width:118px;height:118px;border-radius:18px;display:grid;place-items:center}
+.m2 .mini{background:#FFE0E4}
+.m3 .mini{background:#F3E3C8}
+.m4{grid-column:span 12;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;background:var(--manteiga)}
+.m4 .mini{position:static;width:110px;height:110px;background:var(--creme);border:2px dashed var(--palha-2)}
+.m4 .pe{border:0;margin:0;padding:0}
+@media (max-width:860px){
+  .m1,.m2,.m3{grid-column:span 12}
+  .m4{grid-template-columns:auto 1fr}
+  .m4 .pe{grid-column:1/-1}
+}
+@media (max-width:480px){
+  .m2,.m3{padding-left:20px;padding-top:150px}
+  .m4{grid-template-columns:1fr}
+}
+
+/* montador */
+.montar{background:var(--cafe);padding-top:10px}
+.montar .caixa{background:var(--manteiga);border-radius:40px;padding:40px;display:grid;grid-template-columns:1.25fr .75fr;gap:34px}
+.passos{display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.rot{font:600 19px "Fredoka";margin-bottom:10px;padding:0;display:flex;align-items:center;gap:10px}
+.n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cafe);color:var(--manteiga);font:600 14px "Fredoka";flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:block;border:2px solid var(--cafe);border-radius:999px;padding:8px 16px;font-weight:500;background:var(--creme);transition:background .15s,color .15s}
+.chips input:checked+span{background:var(--cafe);color:var(--manteiga)}
+.chips input:focus-visible+span{outline:3px solid var(--cereja);outline-offset:2px}
+.chips label:hover span{background:var(--manteiga-2)}
+.chips label:hover input:checked+span{background:var(--cafe-2)}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:700;min-width:0}
+.campo .dica{font-weight:400;color:var(--suave)}
+input[type=text],input[type=date],select,textarea{font:inherit;font-weight:400;padding:12px 14px;border:2px solid var(--borda);border-radius:14px;background:var(--creme);color:var(--cafe);width:100%;min-width:0;max-width:100%}
+input[type=text]:focus,input[type=date]:focus,select:focus,textarea:focus{border-color:var(--cafe);outline:none;box-shadow:0 0 0 3px rgba(184,16,43,.25)}
+textarea{resize:vertical;min-height:92px}
+.aviso-data{font-size:14px;margin:0;color:var(--cafe-2);min-height:1.4em}
+.aviso-data.alerta{color:var(--cereja);font-weight:700}
+@media (max-width:860px){.montar .caixa{grid-template-columns:1fr;padding:26px 20px;border-radius:30px}}
+@media (max-width:520px){.grade{grid-template-columns:1fr}}
+
+/* cartão de prévia */
+.cartao{position:sticky;top:90px;align-self:start}
+.tag{background:var(--creme);border:2px solid var(--cafe);border-radius:20px;padding:26px 22px 22px;position:relative;box-shadow:6px 6px 0 var(--cafe);transform:rotate(1.2deg)}
+.tag::before{content:"";position:absolute;top:14px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--cafe);background:var(--manteiga)}
+.tag h3{font-size:15px;font-family:"Figtree";font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cereja);margin:12px 0 12px;text-align:center}
+.tag dl{margin:0;display:grid;gap:8px}
+.tag dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1.5px dashed var(--borda);padding-bottom:6px;font-size:15px}
+.tag dt{color:var(--suave)}
+.tag dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.recado{font:500 20px/1.3 "Fredoka";margin:16px 0 4px;min-height:52px;overflow-wrap:anywhere;color:var(--cafe-2)}
+.recado.vazio{color:#9b7e66}
+.cartao .btn{width:100%;margin-top:22px}
+.cartao .obs{font-size:13px;color:var(--suave);margin:14px 0 0}
+@media (max-width:860px){.cartao{position:static}.tag{transform:none}}
+
+/* manhã: régua do dia */
+.manha .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+.status-grande{font:700 clamp(28px,4vw,40px)/1.05 "Fredoka";margin:18px 0 6px;display:flex;align-items:center;gap:12px}
+.status-grande .ponto{width:14px;height:14px}
+.manha .txt p{color:var(--cafe-2);max-width:42ch}
+.regua{background:var(--creme);border:2px solid var(--cafe);border-radius:var(--raio);padding:24px 22px 18px}
+.dia{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:center;padding:8px 0}
+.dia .nome{font-weight:700;font-size:15px}
+.dia.hoje .nome{color:var(--cereja)}
+.trilho{position:relative;height:30px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/18 - 1px),#efdca9 calc(100%/18 - 1px) calc(100%/18));border-radius:10px;background-color:#FFF6DA}
+.barra{position:absolute;top:3px;bottom:3px;left:0;border-radius:8px;background:var(--palha);display:flex;align-items:center;padding:0 10px;font:600 13px "Fredoka";color:var(--cafe);white-space:nowrap;overflow:hidden;transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.dia.hoje .barra{background:var(--cereja);color:#fff}
+.regua.fechada .barra{transform:scaleX(0)}
+.agora{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--cafe);border-radius:3px;display:none}
+.agora::after{content:"agora";position:absolute;top:-18px;left:50%;transform:translateX(-50%);font:700 10px "Figtree";letter-spacing:.06em;text-transform:uppercase}
+.escala{display:grid;grid-template-columns:76px 1fr;gap:12px;font-size:12px;color:var(--suave);margin-top:4px}
+.escala div{display:flex;justify-content:space-between}
+.legenda{margin:14px 0 0;font-size:14px;color:var(--suave)}
+@media (max-width:860px){.manha .wrap{grid-template-columns:1fr}}
+@media (max-width:420px){.dia,.escala{grid-template-columns:58px 1fr}.dia .nome{font-size:14px}.barra{font-size:11px;padding:0 6px}}
+
+/* onde */
+.onde{background:var(--manteiga-2);border-radius:40px 40px 0 0}
+.onde .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.endereco{background:var(--creme);border-radius:var(--raio);padding:30px;border:2px solid var(--cafe)}
+.endereco h3{font-size:30px;line-height:1.05;margin:6px 0 8px}
+.endereco p{margin:0 0 20px;color:var(--cafe-2)}
+.endereco .acoes{display:flex;flex-wrap:wrap;gap:14px 12px}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.check li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;background:var(--manteiga);border-radius:18px;padding:16px}
+.check li b{display:block;font:600 18px "Fredoka"}
+.check li span{color:var(--cafe-2);font-size:15px}
+.check svg{margin-top:2px}
+@media (max-width:860px){.onde .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--cafe);color:#EBD9B4;padding:40px 0 110px;font-size:14px}
+footer b{color:var(--manteiga);font:700 24px "Fredoka";display:block;margin-bottom:6px}
+footer a{color:#FFF3C9}
+.zap{position:fixed;right:16px;bottom:18px;z-index:30;display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vapor path,.raios{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.modelo,.barra,.escolher,.chips span{transition:none}
+  .modelo:hover{transform:none}
+  .regua.fechada .barra{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Cesta Magia Sete Lagoas. Ainda não é o site oficial.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cesto" viewBox="0 0 200 150">
+      <path d="M40 70 Q100 -10 160 70" fill="none" stroke="#B07A36" stroke-width="9" stroke-linecap="round"/>
+      <path d="M22 78 H178 L162 142 Q160 148 152 148 H48 Q40 148 38 142 Z" fill="#D9A35B"/>
+      <g stroke="#B07A36" stroke-width="3" fill="none" opacity=".8">
+        <path d="M30 96 H170 M34 114 H166 M38 132 H162"/>
+        <path d="M60 80 L64 146 M90 80 L91 146 M120 80 L119 146 M148 80 L144 146"/>
+      </g>
+      <rect x="14" y="68" width="172" height="16" rx="8" fill="#B07A36"/>
+    </symbol>
+    <symbol id="xicara" viewBox="0 0 60 50">
+      <path d="M6 10 H44 V30 Q44 44 25 44 Q6 44 6 30 Z" fill="#fff" stroke="#3B2418" stroke-width="3"/>
+      <path d="M44 16 Q56 16 54 26 Q52 33 43 32" fill="none" stroke="#3B2418" stroke-width="3"/>
+      <rect x="6" y="20" width="38" height="5" fill="#B8102B"/>
+      <ellipse cx="25" cy="10" rx="19" ry="3.5" fill="#6B3E22" stroke="#3B2418" stroke-width="3"/>
+    </symbol>
+    <symbol id="laco" viewBox="0 0 60 36">
+      <path d="M30 18 L6 4 Q0 18 6 32 Z M30 18 L54 4 Q60 18 54 32 Z" fill="#B8102B"/>
+      <circle cx="30" cy="18" r="7" fill="#94091F"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Cesta Magia Sete Lagoas, início">
+      <svg width="40" height="34" viewBox="0 0 200 150" aria-hidden="true"><use href="#cesto"/></svg>
+      <span>Cesta Magia<small>Sete Lagoas</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#modelos">Modelos</a></li>
+      <li><a href="#montar">Montar pedido</a></li>
+      <li><a href="#horario">Horário</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="selo"><span class="ponto" id="ponto-capa"></span><span id="status-capa">Abre às 6h, todos os dias</span></span>
+        <h1 id="t-capa">Acorde alguém com uma <em>cesta</em> na porta.</h1>
+        <p class="lead">Cestas de presente e de café da manhã da Cesta Magia, com entrega em Sete Lagoas. Você escolhe a data, escreve o recado e combina tudo pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#montar">Montar minha cesta</a>
+          <a class="btn btn-linha" href="#modelos">Ver modelos</a>
+        </div>
+        <div class="fatos">
+          <div><b>4,9 no Google</b>59 avaliações (consulta de 03/12/2026)</div>
+          <div><b>6h</b>abre cedo, até no domingo</div>
+          <div><b>Entrega</b>pedido pelo WhatsApp</div>
+        </div>
+      </div>
+
+      <div class="arte">
+        <svg viewBox="0 0 420 380" role="img" aria-label="Ilustração de uma cesta de café da manhã com xícara fumegante, pão e laço vermelho, com o sol nascendo atrás">
+          <g class="raios" stroke="#F2C14E" stroke-width="6" stroke-linecap="round" opacity=".7">
+            <path d="M300 20 V44 M300 196 V220 M200 120 H224 M376 120 H400 M229 49 L246 66 M354 174 L371 191 M229 191 L246 174 M354 66 L371 49"/>
+          </g>
+          <circle cx="300" cy="120" r="62" fill="#F7CF5E"/>
+          <circle cx="300" cy="120" r="44" fill="#FBDD82"/>
+          <ellipse cx="210" cy="352" rx="170" ry="16" fill="#E9CF86"/>
+          <!-- itens atrás -->
+          <rect x="110" y="128" width="40" height="70" rx="8" fill="#fff" stroke="#3B2418" stroke-width="3"/>
+          <rect x="110" y="150" width="40" height="22" fill="#FBE6A2" stroke="#3B2418" stroke-width="3"/>
+          <rect x="116" y="116" width="28" height="16" rx="4" fill="#B8102B" stroke="#3B2418" stroke-width="3"/>
+          <path d="M250 190 Q270 110 300 150 Q320 120 330 190 Z" fill="#E8A3A9" stroke="#3B2418" stroke-width="3"/>
+          <circle cx="282" cy="150" r="14" fill="#B8102B" stroke="#3B2418" stroke-width="3"/>
+          <circle cx="312" cy="160" r="11" fill="#fff" stroke="#3B2418" stroke-width="3"/>
+          <path d="M282 164 V196 M312 171 V196" stroke="#4E7A3A" stroke-width="4"/>
+          <!-- pão -->
+          <path d="M160 190 Q170 150 214 158 Q252 164 246 196 Z" fill="#E7A24C" stroke="#3B2418" stroke-width="3"/>
+          <path d="M184 168 Q190 180 186 192 M206 164 Q212 178 208 194 M228 168 Q232 180 228 194" stroke="#B5701F" stroke-width="3" fill="none"/>
+          <!-- cesto -->
+          <use href="#cesto" x="30" y="128" width="360" height="236"/>
+          <!-- xícara -->
+          <use href="#xicara" x="270" y="150" width="96" height="80"/>
+          <g class="vapor" fill="none" stroke="#6B4A36" stroke-width="4" stroke-linecap="round" opacity=".7">
+            <path d="M296 146 q-10 -14 0 -28 q10 -14 0 -28"/>
+            <path d="M312 146 q-10 -14 0 -28 q10 -14 0 -28"/>
+            <path d="M328 146 q-10 -14 0 -28 q10 -14 0 -28"/>
+          </g>
+          <use href="#laco" x="60" y="230" width="84" height="50"/>
+        </svg>
+        <div class="etiqueta" aria-hidden="true"><span>Para: alguém especial</span>Bom dia! Isso é pra você.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vitrine" id="modelos" aria-labelledby="t-modelos">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="sobre">Antes de pedir</span>
+          <h2 id="t-modelos">Escolha pelo jeito da cesta.</h2>
+          <p>Toque em "Quero essa" e o modelo já entra no seu pedido logo abaixo. Valor, itens e disponibilidade a loja confirma pelo WhatsApp.</p>
+        </div>
+        <span class="exemplo">Modelos, itens e preços de exemplo: aqui entram as fotos e as cestas reais da Cesta Magia.</span>
+      </div>
+
+      <div class="modelos">
+        <article class="modelo m1 surge">
+          <div class="fig">
+            <svg viewBox="0 0 260 200" role="img" aria-label="Desenho de cesta de café da manhã com xícara, pão e suco">
+              <rect x="70" y="40" width="34" height="62" rx="6" fill="#FFB347" stroke="#3B2418" stroke-width="3"/>
+              <rect x="76" y="30" width="22" height="14" rx="3" fill="#fff" stroke="#3B2418" stroke-width="3"/>
+              <path d="M110 92 Q118 54 150 60 Q182 66 176 96 Z" fill="#E7A24C" stroke="#3B2418" stroke-width="3"/>
+              <use href="#cesto" x="20" y="54" width="220" height="146"/>
+              <use href="#xicara" x="160" y="50" width="70" height="58"/>
+            </svg>
+          </div>
+          <h3>Café da manhã completo</h3>
+          <p>Para quem merece começar o dia sem levantar da cama: café, pão, suco e um bilhete seu.</p>
+          <div class="pe"><span class="preco">Sob consulta<small>exemplo</small></span><button class="escolher" type="button" data-tipo="Café da manhã completo">Quero essa</button></div>
+        </article>
+
+        <article class="modelo m2 surge">
+          <span class="mini" aria-hidden="true">
+            <svg viewBox="0 0 120 110" width="100" height="92"><path d="M40 40 Q60 0 80 40" fill="#E8A3A9" stroke="#3B2418" stroke-width="3"/><circle cx="50" cy="32" r="10" fill="#B8102B" stroke="#3B2418" stroke-width="3"/><circle cx="72" cy="30" r="9" fill="#fff" stroke="#3B2418" stroke-width="3"/><use href="#cesto" x="8" y="30" width="104" height="78"/><use href="#laco" x="38" y="70" width="44" height="26"/></svg>
+          </span>
+          <h3>Romântica</h3>
+          <p>Flores, chocolate e o recado que você não teve coragem de falar.</p>
+          <div class="pe"><span class="preco">Sob consulta<small>exemplo</small></span><button class="escolher" type="button" data-tipo="Romântica">Quero essa</button></div>
+        </article>
+
+        <article class="modelo m3 surge">
+          <span class="mini" aria-hidden="true">
+            <svg viewBox="0 0 120 110" width="100" height="92"><rect x="44" y="12" width="32" height="30" rx="4" fill="#B8102B" stroke="#3B2418" stroke-width="3"/><path d="M60 12 V42 M44 26 H76" stroke="#FBE6A2" stroke-width="4"/><circle cx="60" cy="10" r="5" fill="#F7CF5E" stroke="#3B2418" stroke-width="2.5"/><use href="#cesto" x="8" y="30" width="104" height="78"/></svg>
+          </span>
+          <h3>Aniversário</h3>
+          <p>Uma cesta que chega cedo, antes de a pessoa abrir o celular e ver as mensagens.</p>
+          <div class="pe"><span class="preco">Sob consulta<small>exemplo</small></span><button class="escolher" type="button" data-tipo="Aniversário">Quero essa</button></div>
+        </article>
+
+        <article class="modelo m4 surge">
+          <span class="mini" aria-hidden="true">
+            <svg viewBox="0 0 120 110" width="96" height="88"><use href="#cesto" x="8" y="30" width="104" height="78"/><path d="M60 8 v22 M49 19 h22" stroke="#B8102B" stroke-width="6" stroke-linecap="round"/></svg>
+          </span>
+          <div>
+            <h3>Do seu jeito</h3>
+            <p>Já sabe o que a pessoa gosta? Diga os itens e a loja monta uma cesta sob medida.</p>
+          </div>
+          <div class="pe"><button class="escolher" type="button" data-tipo="Montada do meu jeito">Quero montar</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="montar" id="montar" aria-labelledby="t-montar">
+    <div class="wrap">
+      <div class="caixa">
+        <form class="passos" id="pedido" onsubmit="return false">
+          <div class="surge">
+            <span class="sobre">Presente para outra pessoa</span>
+            <h2 id="t-montar">Monte o pedido em 1 minuto.</h2>
+          </div>
+
+          <fieldset class="surge">
+            <legend><span class="n">1</span>Qual é a ocasião?</legend>
+            <div class="chips" id="ocasioes">
+              <label><input type="radio" name="ocasiao" value="Aniversário" checked><span>Aniversário</span></label>
+              <label><input type="radio" name="ocasiao" value="Namoro"><span>Namoro</span></label>
+              <label><input type="radio" name="ocasiao" value="Agradecimento"><span>Agradecimento</span></label>
+              <label><input type="radio" name="ocasiao" value="Melhoras"><span>Melhoras</span></label>
+              <label><input type="radio" name="ocasiao" value="Só para agradar"><span>Só para agradar</span></label>
+            </div>
+          </fieldset>
+
+          <div class="surge">
+            <label class="campo" for="tipo"><span class="rot"><span class="n">2</span>Tipo de cesta <span class="dica">(exemplos)</span></span>
+              <select id="tipo">
+                <option>Café da manhã completo</option>
+                <option>Romântica</option>
+                <option>Aniversário</option>
+                <option>Montada do meu jeito</option>
+                <option>Ainda não sei, quero sugestões</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="surge">
+            <legend><span class="n">3</span>Quando e onde entregar</legend>
+            <div class="grade">
+              <label class="campo" for="data">Data da entrega<input type="date" id="data"></label>
+              <label class="campo" for="periodo">Período
+                <select id="periodo">
+                  <option>Logo cedo</option>
+                  <option>Meio da manhã</option>
+                  <option>Outro horário, combino com a loja</option>
+                </select>
+              </label>
+              <label class="campo" for="bairro">Bairro da entrega<input type="text" id="bairro" autocomplete="address-level3" placeholder="Ex.: Montreal"></label>
+              <label class="campo" for="quem">Quem vai receber <span class="dica">(opcional)</span><input type="text" id="quem" autocomplete="off" placeholder="Nome da pessoa"></label>
+            </div>
+            <p class="aviso-data" id="aviso-data" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="surge">
+            <label class="campo" for="recado"><span class="rot"><span class="n">4</span>Recado do cartão <span class="dica">(opcional)</span></span>
+              <textarea id="recado" maxlength="240" placeholder="Ex.: Feliz aniversário! Que o seu dia comece doce."></textarea>
+            </label>
+          </div>
+        </form>
+
+        <aside class="cartao surge" aria-label="Resumo do pedido">
+          <div class="tag">
+            <h3>Seu pedido</h3>
+            <dl>
+              <div><dt>Ocasião</dt><dd id="p-ocasiao">Aniversário</dd></div>
+              <div><dt>Cesta</dt><dd id="p-tipo">Café da manhã completo</dd></div>
+              <div><dt>Entrega</dt><dd id="p-data">escolha a data</dd></div>
+              <div><dt>Bairro</dt><dd id="p-bairro">a informar</dd></div>
+              <div><dt>Para</dt><dd id="p-quem">surpresa</dd></div>
+            </dl>
+            <p class="recado vazio" id="p-recado">Seu recado aparece aqui.</p>
+          </div>
+          <a class="btn" id="enviar" href="https://wa.me/5531987071811" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+            Enviar pedido no WhatsApp
+          </a>
+          <p class="obs">Nada é cobrado aqui. A mensagem abre pronta no WhatsApp da Cesta Magia, e a loja confirma valor, itens e horário da entrega.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="manha" id="horario" aria-labelledby="t-horario">
+    <div class="wrap">
+      <div class="txt surge">
+        <span class="sobre">A loja acorda cedo</span>
+        <h2 id="t-horario">Às 6h já tem gente trabalhando. Domingo também.</h2>
+        <p class="status-grande"><span class="ponto" id="ponto"></span><span id="status-b">Horário</span></p>
+        <p id="status-det">Segunda a sexta, das 6h às 18h.</p>
+        <p>Domingo de manhã é dia de café com calma: a Cesta Magia funciona das 6h ao meio-dia. Para uma data especial, faça o pedido com antecedência e combine o horário pelo WhatsApp.</p>
+        <a class="btn btn-linha" href="https://wa.me/5531987071811?text=Ol%C3%A1%2C%20Cesta%20Magia!%20Queria%20saber%20se%20d%C3%A1%20para%20entregar%20uma%20cesta%20bem%20cedo%20no%20dia%20que%20eu%20preciso." target="_blank" rel="noopener">Perguntar sobre o horário</a>
+      </div>
+
+      <div class="regua fechada surge" id="regua" role="table" aria-label="Horário de funcionamento por dia">
+        <div class="dia" role="row" data-d="1-5"><span class="nome" role="rowheader">Seg a sex</span><div class="trilho" role="cell"><div class="barra" style="left:0;width:66.67%">6h às 18h</div></div></div>
+        <div class="dia" role="row" data-d="6"><span class="nome" role="rowheader">Sábado</span><div class="trilho" role="cell"><div class="barra" style="left:0;width:50%">6h às 15h</div></div></div>
+        <div class="dia" role="row" data-d="0"><span class="nome" role="rowheader">Domingo</span><div class="trilho" role="cell"><div class="barra" style="left:0;width:33.33%">6h às 12h</div><span class="agora" id="agora" aria-hidden="true"></span></div></div>
+        <div class="escala" aria-hidden="true"><span></span><div><span>6h</span><span>12h</span><span>18h</span><span>24h</span></div></div>
+        <p class="legenda">A barra mostra o funcionamento entre 6h e meia-noite. Em vermelho, o dia de hoje (horário de Brasília).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="endereco surge">
+        <span class="sobre">Endereço</span>
+        <h3 id="t-onde">Rua das Palmas, 485</h3>
+        <p>Montreal · Sete Lagoas · MG</p>
+        <div class="acoes">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cesta+Magia+Rua+das+Palmas+485+Montreal+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-linha" href="https://wa.me/5531987071811?text=Ol%C3%A1%2C%20Cesta%20Magia!%20Queria%20confirmar%20se%20voc%C3%AAs%20entregam%20no%20meu%20bairro." target="_blank" rel="noopener">Entregam no meu bairro?</a>
+        </div>
+      </div>
+      <ul class="check surge">
+        <li>
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#B8102B"/><path d="M9 15.5l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><b>Endereço completo de quem recebe</b><span>Rua, número e um ponto de referência ajudam a cesta a chegar na hora certa.</span></div>
+        </li>
+        <li>
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#B8102B"/><path d="M9 15.5l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><b>Surpresa ou combinado?</b><span>Avise se a pessoa não pode saber, e deixe um telefone de alguém da casa.</span></div>
+        </li>
+        <li>
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#B8102B"/><path d="M9 15.5l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><b>WhatsApp (31) 98707-1811</b><span>É por lá que a loja confirma o pedido, o valor e o horário.</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Cesta Magia Sete Lagoas</b>
+    Cestas de presente e de café da manhã · Rua das Palmas, 485 · Montreal · Sete Lagoas · MG<br>
+    WhatsApp <a href="https://wa.me/5531987071811?text=Ol%C3%A1%2C%20Cesta%20Magia!" target="_blank" rel="noopener">(31) 98707-1811</a> · Seg a sex 6h às 18h · Sáb 6h às 15h · Dom 6h às 12h
+  </div>
+</footer>
+<a class="btn zap" href="https://wa.me/5531987071811?text=Ol%C3%A1%2C%20Cesta%20Magia!%20Queria%20encomendar%20uma%20cesta." target="_blank" rel="noopener" aria-label="Falar com a Cesta Magia no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531987071811';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (America/Sao_Paulo)
+  var HOR={0:[6,12],1:[6,18],2:[6,18],3:[6,18],4:[6,18],5:[6,18],6:[6,15]};
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hj=HOR[d];
+  var aberto=h>=hj[0]&&h<hj[1];
+  var nomes=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var txt,det;
+  if(aberto){txt='Aberto agora';det='Hoje fecha às '+hj[1]+'h.';}
+  else if(h<hj[0]){txt='Abre hoje às 6h';det='Hoje, '+nomes[d]+', das 6h às '+hj[1]+'h.';}
+  else{var am=(d+1)%7;txt='Fechado agora';det='Abre amanhã, '+nomes[am]+', às 6h (até '+HOR[am][1]+'h).';}
+  $('ponto').classList.toggle('on',aberto);$('ponto-capa').classList.toggle('on',aberto);
+  $('status-b').textContent=txt;$('status-det').textContent=det;
+  $('status-capa').textContent=aberto?'Aberto agora · até '+hj[1]+'h':'Abre às 6h, até no domingo';
+  var sel=d===0?'0':(d===6?'6':'1-5'),linha=document.querySelector('.dia[data-d="'+sel+'"]');
+  if(linha){
+    linha.classList.add('hoje');
+    var ag=$('agora');linha.querySelector('.trilho').appendChild(ag);
+    if(h>=6){ag.style.left='calc('+((h-6)/18*100).toFixed(2)+'% - 1px)';ag.style.display='block';}
+  }
+
+  // montador
+  var hoje=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  function iso(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');}
+  $('data').min=iso(hoje);
+  var envio=$('enviar');
+  function v(i){return $(i).value.trim();}
+  function oc(){var r=document.querySelector('input[name=ocasiao]:checked');return r?r.value:'';}
+  function dataTxt(){
+    if(!v('data'))return '';
+    var p=v('data').split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);
+    return nomes[dt.getDay()]+', '+p[2]+'/'+p[1]+'/'+p[0];
+  }
+  function avisoData(){
+    var a=$('aviso-data');a.classList.remove('alerta');
+    if(!v('data')){a.textContent='';return;}
+    var p=v('data').split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]),w=dt.getDay(),diff=Math.round((dt-hoje)/864e5);
+    if(diff<0){a.textContent='Essa data já passou. Escolha outra.';a.classList.add('alerta');return;}
+    var msg='Nesse dia a loja funciona das 6h às '+HOR[w][1]+'h.';
+    if(diff===0)msg='Para hoje: a loja confirma pelo WhatsApp se ainda dá tempo. '+msg;
+    if(w===0)msg='Domingo: a loja funciona das 6h ao meio-dia, ótimo para um café da manhã.';
+    a.textContent=msg;
+  }
+  function monta(){
+    var t='Olá, Cesta Magia! Quero encomendar uma cesta para outra pessoa.'
+      +'\nOcasião: '+oc()
+      +'\nCesta: '+v('tipo')
+      +'\nData da entrega: '+(dataTxt()||'a combinar')
+      +'\nPeríodo: '+v('periodo')
+      +'\nBairro: '+(v('bairro')||'vou informar')
+      +(v('quem')?'\nQuem recebe: '+v('quem'):'')
+      +(v('recado')?'\nRecado do cartão: "'+v('recado')+'"':'')
+      +'\nPode me passar o valor e confirmar a entrega?';
+    envio.href=wa(t);
+    $('p-ocasiao').textContent=oc();
+    $('p-tipo').textContent=v('tipo');
+    $('p-data').textContent=dataTxt()?dataTxt()+' · '+v('periodo').toLowerCase():'escolha a data';
+    $('p-bairro').textContent=v('bairro')||'a informar';
+    $('p-quem').textContent=v('quem')||'surpresa';
+    var r=$('p-recado');r.textContent=v('recado')?'“'+v('recado')+'”':'Seu recado aparece aqui.';r.classList.toggle('vazio',!v('recado'));
+    avisoData();
+  }
+  $('pedido').addEventListener('input',monta);$('pedido').addEventListener('change',monta);
+  monta();
+
+  // vitrine -> montador
+  document.querySelectorAll('.escolher').forEach(function(b){
+    b.addEventListener('click',function(){
+      $('tipo').value=b.dataset.tipo;monta();
+      var alvo=$('montar');alvo.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      setTimeout(function(){$('data').focus({preventScroll:true});},400);
+    });
+  });
+
+  // revelação ao rolar
+  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !reduz){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');if(e.target.id==='regua')e.target.classList.remove('fechada');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');el.classList.remove('fechada');});
+})();
+</script>
+</body>
+</html>

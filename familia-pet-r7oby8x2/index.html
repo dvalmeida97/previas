@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Família Pet · Loja pet na Nova Cidade, Sete Lagoas · Pedido com entrega</title>
+<meta name="description" content="Família Pet, loja pet na Av. José Sérvulo Soalheiro, 2519, Nova Cidade, Sete Lagoas. Monte o pedido de ração e produtos e mande pelo WhatsApp para entregar ou buscar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F7F0E1; --papel:#FFFBF2; --folha:#24502F; --folha-2:#2F6640; --musgo:#DCE7CF;
+  --terra:#B4461F; --terra-hover:#9A3A18; --tinta:#1E2A20; --suave:#4F5B50; --linha:#E2D6BC;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 17px/1.6 "Figtree",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+.previa{background:var(--tinta);color:#F7F0E1;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 36px);margin-inline:auto}
+.serif{font-family:"Fraunces",Georgia,serif;font-variation-settings:"SOFT" 100}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--creme);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px/1 "Fraunces",serif;font-variation-settings:"SOFT" 100;letter-spacing:-.01em;color:var(--folha)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:10px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--musgo);color:var(--folha)}
+.btn-menu{display:none;align-items:center;gap:8px;border:1.5px solid var(--folha);background:none;border-radius:10px;padding:8px 14px;font:600 15px "Figtree",sans-serif;color:var(--folha);cursor:pointer}
+.btn-menu i{display:block;width:16px;height:2px;background:currentColor;position:relative;transition:transform .2s}
+.btn-menu i::before,.btn-menu i::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor;transition:transform .2s,top .2s}
+.btn-menu i::before{top:-5px}.btn-menu i::after{top:5px}
+.btn-menu[aria-expanded="true"] i{background:transparent}
+.btn-menu[aria-expanded="true"] i::before{top:0;transform:rotate(45deg)}
+.btn-menu[aria-expanded="true"] i::after{top:0;transform:rotate(-45deg)}
+@media (max-width:780px){
+  .btn-menu{display:inline-flex}
+  nav{position:absolute;inset:68px 0 auto;background:var(--creme);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 18px 18px;gap:2px}
+  nav a{padding:13px 12px;font-size:17px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--terra);color:#fff;font:700 16px "Figtree",sans-serif;text-decoration:none;padding:15px 24px;border-radius:14px;border:0;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--terra-hover)}
+.btn:active{transform:scale(.97)}
+.btn-linha{background:transparent;color:var(--folha);box-shadow:inset 0 0 0 1.5px var(--folha)}
+.btn-linha:hover{background:var(--musgo);color:var(--folha)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{padding:44px 0 40px;position:relative}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.sobre{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--folha-2);margin:0 0 16px;display:flex;align-items:center;gap:10px}
+.sobre::before{content:"";width:28px;height:2px;background:var(--terra)}
+h1{font:700 clamp(40px,7vw,80px)/.98 "Fraunces",Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.03em;margin:0 0 20px;color:var(--folha)}
+h1 em{font-style:italic;font-weight:500;color:var(--terra)}
+.capa p.lead{font-size:19px;max-width:40ch;margin:0 0 26px;color:var(--suave)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.arte{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:end}
+.arte svg{width:100%;height:auto;display:block}
+.folha-balanca{transform-origin:300px 330px;animation:balanca 6s ease-in-out infinite}
+@keyframes balanca{50%{transform:rotate(-4deg)}}
+.rabo{transform-origin:118px 300px;animation:abana 1.4s ease-in-out infinite}
+@keyframes abana{50%{transform:rotate(14deg)}}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.arte{justify-self:center;max-width:330px;order:-1}}
+
+/* faixa de fatos */
+.fatos{border-block:1px solid var(--linha);background:var(--papel)}
+.fatos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.fatos li{flex:1 1 200px;padding:18px 20px;border-right:1px solid var(--linha);font-size:15px;color:var(--suave)}
+.fatos li:last-child{border-right:0}
+.fatos b{display:block;font:700 19px/1.2 "Fraunces",serif;font-variation-settings:"SOFT" 100;color:var(--tinta);margin-bottom:2px}
+.fatos .ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8a8a8a;margin-right:8px;vertical-align:middle}
+.fatos .ponto.on{background:#2E8B4A;box-shadow:0 0 0 4px rgba(46,139,74,.2)}
+@media (max-width:620px){.fatos li{flex-basis:50%;border-bottom:1px solid var(--linha)}.fatos li:nth-child(2n){border-right:0}}
+
+section{padding:76px 0}
+.rotulo{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+h2{font:700 clamp(32px,5vw,52px)/1.02 "Fraunces",Georgia,serif;font-variation-settings:"SOFT" 100,"opsz" 120;letter-spacing:-.025em;margin:0 0 14px;color:var(--folha)}
+h2 em{font-style:italic;font-weight:500}
+.exemplo{display:inline-block;font-size:14px;background:#FBE9D6;border:1px dashed #B4461F;padding:7px 12px;border-radius:8px;color:#6B2A10}
+
+/* pedido */
+.pedido{background:var(--folha);color:#F3EEDF}
+.pedido h2{color:#fff}
+.pedido .rotulo{color:#F2B48F}
+.pedido .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.pedido .intro p{color:#D9E4D3;max-width:42ch}
+.passos{list-style:none;padding:0;margin:26px 0 0;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:14px;padding:12px 0;border-top:1px solid #3E7350;color:#E8EFE2}
+.passos li::before{content:counter(p);font:700 22px/1 "Fraunces",serif;color:#F2B48F;min-width:22px}
+form.f{background:var(--papel);color:var(--tinta);border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.f label{font-size:14px;font-weight:700;color:var(--tinta);margin-bottom:8px;padding:0}
+.f label{display:grid;gap:8px}
+.f .cheio{grid-column:1/-1}
+.f input,.f select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #CBBE9F;border-radius:12px;background:#fff;color:var(--tinta);width:100%;min-width:0}
+.f input:focus,.f select:focus{border-color:var(--folha);outline:2px solid var(--folha);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;margin:0}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:9px 15px;border:1.5px solid #CBBE9F;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;background:#fff;transition:background .15s,border-color .15s,color .15s}
+.chips input:checked+span{background:var(--folha);border-color:var(--folha);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--terra);outline-offset:2px}
+.chips span:hover{border-color:var(--folha)}
+.bilhete{grid-column:1/-1;background:#F1EBDA;border-left:4px solid var(--terra);border-radius:4px 12px 12px 4px;padding:14px 16px;font-size:15px;white-space:pre-line;color:var(--suave);min-height:90px}
+.bilhete strong{display:block;color:var(--tinta);font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.f .btn{grid-column:1/-1}
+@media (max-width:860px){.pedido .wrap{grid-template-columns:1fr;gap:28px}}
+@media (max-width:520px){form.f{grid-template-columns:1fr;padding:20px}}
+
+/* catálogo */
+.cat-cab{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.cat-cab p{margin:0;max-width:46ch;color:var(--suave)}
+.indice{list-style:none;margin:0;padding:0;border-top:2px solid var(--folha)}
+.indice li{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--linha);transition:background .2s,padding .2s}
+.indice li:hover{background:var(--papel)}
+.indice .n{font:500 28px/1 "Fraunces",serif;font-style:italic;color:var(--terra)}
+.indice h3{font:700 24px/1.15 "Fraunces",serif;font-variation-settings:"SOFT" 100;margin:0 0 4px;color:var(--tinta)}
+.indice p{margin:0;font-size:15px;color:var(--suave)}
+.indice .preco{font-size:13px;color:var(--suave);margin-top:4px;display:block}
+.quero{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;color:var(--folha);padding:10px 16px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--folha);white-space:nowrap;transition:background .2s,color .2s,transform .12s}
+.quero:hover{background:var(--folha);color:#fff}
+.quero:active{transform:scale(.96)}
+@media (max-width:620px){
+  .indice li{grid-template-columns:40px 1fr;gap:6px 14px}
+  .indice .n{font-size:22px}
+  .indice .quero{grid-column:2;justify-self:start;margin-top:8px}
+}
+
+/* horário */
+.horario .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.agora{background:var(--papel);border:1px solid var(--linha);border-radius:20px;padding:26px}
+.agora .estado{font:700 34px/1.05 "Fraunces",serif;font-variation-settings:"SOFT" 100;color:var(--folha);margin:6px 0 8px}
+.agora .estado.fechado{color:var(--terra)}
+.agora p{margin:0;color:var(--suave)}
+.sab{margin-top:18px;padding-top:16px;border-top:1px dashed var(--linha);font-size:16px}
+.sab b{color:var(--tinta)}
+.grade{list-style:none;margin:0;padding:0}
+.grade li{display:grid;grid-template-columns:96px 1fr 104px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.grade li.hoje{font-weight:700}
+.grade li.hoje .dia::after{content:"hoje";margin-left:6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--terra);color:#fff;padding:2px 6px;border-radius:5px;vertical-align:2px}
+.trilho{position:relative;height:12px;background:#ECE3CF;border-radius:6px}
+.trilho .faixa{position:absolute;top:0;bottom:0;background:var(--folha-2);border-radius:6px}
+.trilho .agora-m{position:absolute;top:-5px;bottom:-5px;width:3px;background:var(--terra);border-radius:2px}
+.grade .h{text-align:right;color:var(--suave)}
+.grade li.hoje .h{color:var(--tinta)}
+.escala{display:grid;grid-template-columns:96px 1fr 104px;gap:14px;font-size:12px;color:var(--suave);margin-top:8px}
+.escala div{display:flex;justify-content:space-between}
+@media (max-width:860px){.horario .wrap{grid-template-columns:1fr;gap:28px}}
+@media (max-width:480px){.grade li,.escala{grid-template-columns:62px 1fr 84px;gap:10px}.grade li{font-size:14px}}
+
+/* onde */
+.onde{background:var(--musgo)}
+.onde .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.onde address{font-style:normal;font:600 clamp(24px,3.4vw,34px)/1.2 "Fraunces",serif;font-variation-settings:"SOFT" 100;color:var(--tinta);margin:0 0 8px}
+.onde p{color:var(--suave);margin:0 0 24px}
+.onde .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.mapinha{width:100%;max-width:420px;justify-self:end}
+@media (max-width:860px){.onde .wrap{grid-template-columns:1fr}.mapinha{justify-self:center;max-width:320px}}
+
+footer{padding:40px 0 110px;font-size:15px;color:var(--suave)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:end}
+footer b{display:block;font:700 22px "Fraunces",serif;color:var(--folha)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(30,42,32,.25)}
+@media (min-width:861px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .folha-balanca,.rabo{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.quero,.chips span,nav a,.indice li{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Família Pet. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Família Pet, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 31C7 26 4 17 9 8c6 2 10 7 8 23z" fill="#24502F"/><path d="M17 31c10-5 13-14 8-23-6 2-10 7-8 23z" fill="#2F6640"/><circle cx="17" cy="14" r="3.2" fill="#B4461F"/></svg>
+      Família Pet
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i><span>Menu</span></button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#pedido">Fazer pedido</a></li>
+      <li><a href="#loja">O que tem na loja</a></li>
+      <li><a href="#horario">Horário</a></li>
+      <li><a href="#onde">Como chegar</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap">
+      <div>
+        <p class="sobre">Loja pet · Nova Cidade · Sete Lagoas</p>
+        <h1 class="serif">A ração acabou? <em>A gente leva</em> até você.</h1>
+        <p class="lead">A Família Pet fica na Av. José Sérvulo Soalheiro, 2519. Compre na loja, retire no balcão ou peça com entrega, tudo combinado pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#pedido">Montar meu pedido</a>
+          <a class="btn btn-linha" href="#horario">Está aberto agora?</a>
+        </div>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 440 440">
+          <circle cx="220" cy="220" r="200" fill="#DCE7CF"/>
+          <g class="folha-balanca">
+            <path d="M300 330C250 260 262 150 352 96c38 84 18 190-52 234z" fill="#2F6640"/>
+            <path d="M300 330c10-74 24-150 52-234" stroke="#DCE7CF" stroke-width="3" fill="none"/>
+          </g>
+          <path d="M96 344c-14-60 4-120 56-150 10 66-8 118-56 150z" fill="#24502F" opacity=".85"/>
+          <!-- saco de ração -->
+          <path d="M178 150h112l14 210H164z" fill="#FFFBF2" stroke="#1E2A20" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M178 150l10-22h92l10 22" fill="#B4461F" stroke="#1E2A20" stroke-width="4" stroke-linejoin="round"/>
+          <rect x="196" y="200" width="76" height="76" rx="38" fill="#24502F"/>
+          <g fill="#FFFBF2"><ellipse cx="234" cy="248" rx="13" ry="11"/><circle cx="218" cy="228" r="5.5"/><circle cx="230" cy="220" r="5.5"/><circle cx="242" cy="220" r="5.5"/><circle cx="252" cy="230" r="5.5"/></g>
+          <path d="M190 300h88M196 318h76" stroke="#CBBE9F" stroke-width="5" stroke-linecap="round"/>
+          <!-- cão -->
+          <g>
+            <path class="rabo" d="M118 300c-22-10-30-30-24-46" stroke="#B4461F" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <path d="M112 360c-6-46 6-74 40-78 22-3 34 10 34 30v48z" fill="#B4461F"/>
+            <circle cx="158" cy="262" r="26" fill="#B4461F"/>
+            <path d="M138 250c-10 6-14 22-8 32 8-4 12-16 8-32z" fill="#7E2F14"/>
+            <circle cx="166" cy="258" r="3.5" fill="#1E2A20"/>
+            <ellipse cx="182" cy="268" rx="6" ry="4.5" fill="#1E2A20"/>
+          </g>
+          <!-- gato -->
+          <g>
+            <path d="M318 362c-4-40 0-62 26-68 26 6 30 28 26 68z" fill="#1E2A20"/>
+            <circle cx="344" cy="276" r="22" fill="#1E2A20"/>
+            <path d="M326 262l-4-22 16 12zM362 262l4-22-16 12z" fill="#1E2A20"/>
+            <circle cx="336" cy="276" r="3" fill="#F2B48F"/><circle cx="352" cy="276" r="3" fill="#F2B48F"/>
+            <path d="M370 352c22 0 30-16 22-34" stroke="#1E2A20" stroke-width="8" stroke-linecap="round" fill="none"/>
+          </g>
+          <path d="M70 362h300" stroke="#1E2A20" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="fatos">
+    <ul class="wrap">
+      <li><b><span class="ponto" id="f-ponto"></span><span id="f-status">Horário</span></b><span id="f-detalhe">Seg a sex 8h às 17h30</span></li>
+      <li><b>Sábado até 13h</b>Abre às 8h. Domingo fechado.</li>
+      <li><b>5,0 no Google</b>27 avaliações (consulta de 03/12/2026)</li>
+      <li><b>Na loja, retirada ou entrega</b>Uma empresa de empreendedoras</li>
+    </ul>
+  </div>
+
+  <section class="pedido" id="pedido">
+    <div class="wrap">
+      <div class="intro surge">
+        <p class="rotulo">Pedido sem ligação</p>
+        <h2>Monte o pedido. <em>O WhatsApp abre pronto.</em></h2>
+        <p>Diga para quem é, o que precisa e se é para entregar ou buscar. A mensagem chega na Família Pet do jeito que você escreveu, e a loja responde com valor e combinação da entrega.</p>
+        <ol class="passos">
+          <li>Escolha o pet e o porte.</li>
+          <li>Escreva o produto ou a marca que ele já usa.</li>
+          <li>Diga se é entrega ou retirada, e o bairro.</li>
+        </ol>
+      </div>
+      <form class="f surge" id="f-pedido" onsubmit="return false" aria-label="Montar pedido para a Família Pet">
+        <fieldset class="cheio">
+          <legend>Para quem é?</legend>
+          <div class="chips">
+            <label><input type="radio" name="pet" value="cachorro" checked><span>Cachorro</span></label>
+            <label><input type="radio" name="pet" value="gato"><span>Gato</span></label>
+            <label><input type="radio" name="pet" value="outro pet"><span>Outro</span></label>
+          </div>
+        </fieldset>
+        <label>Porte
+          <select id="p-porte"><option>Filhote</option><option selected>Pequeno</option><option>Médio</option><option>Grande</option><option>Não se aplica</option></select>
+        </label>
+        <label>Entregar ou buscar?
+          <select id="p-modo"><option value="entrega">Quero com entrega</option><option value="retirada">Vou retirar na loja</option></select>
+        </label>
+        <label class="cheio">Produto ou marca
+          <input id="p-produto" type="text" placeholder="Ex.: a ração que ele já come, 10 kg">
+        </label>
+        <label class="cheio" id="l-bairro">Bairro para entrega
+          <input id="p-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Nova Cidade">
+        </label>
+        <div class="bilhete" aria-live="polite"><strong>Sua mensagem</strong><span id="p-previa"></span></div>
+        <a class="btn" id="p-enviar" href="https://wa.me/5531995498074" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1l-.8 1c-.1.1-.3.2-.5 0a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.2.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2c0 1.2.9 2.3 1 2.5s1.7 2.6 4.2 3.7c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1s.2-1 .1-1.1l-.5-.3z"/></svg>
+          Mandar pedido no WhatsApp
+        </a>
+      </form>
+    </div>
+  </section>
+
+  <section id="loja">
+    <div class="wrap">
+      <div class="cat-cab surge">
+        <div>
+          <p class="rotulo">O que tem na loja</p>
+          <h2>Corredor por corredor.</h2>
+        </div>
+        <div>
+          <p style="margin-bottom:12px">Toque em “Quero este” e pergunte direto o que tem para o seu pet naquela categoria.</p>
+          <span class="exemplo">Categorias de exemplo: aqui entram as da Família Pet. Preços sob consulta.</span>
+        </div>
+      </div>
+      <ul class="indice" id="indice">
+        <li class="surge"><span class="n">01</span><div><h3>Rações</h3><p>Para cães e gatos, filhote, adulto e sênior.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="rações" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+        <li class="surge"><span class="n">02</span><div><h3>Petiscos e sachês</h3><p>Para agradar, treinar ou variar o pote.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="petiscos e sachês" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+        <li class="surge"><span class="n">03</span><div><h3>Areia e tapete higiênico</h3><p>O que precisa repor toda semana.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="areia e tapete higiênico" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+        <li class="surge"><span class="n">04</span><div><h3>Higiene e cuidado</h3><p>Shampoo, escova, produtos para o dia a dia.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="higiene e cuidado" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+        <li class="surge"><span class="n">05</span><div><h3>Coleiras, guias e peitorais</h3><p>Do primeiro passeio à troca de tamanho.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="coleiras, guias e peitorais" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+        <li class="surge"><span class="n">06</span><div><h3>Camas, brinquedos e comedouros</h3><p>Conforto e distração dentro de casa.</p><span class="preco">Preço sob consulta</span></div><a class="quero" data-c="camas, brinquedos e comedouros" href="#">Quero este <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="horario" id="horario" style="padding-top:0">
+    <div class="wrap">
+      <div class="surge">
+        <p class="rotulo">Horário</p>
+        <h2>Antes de sair de casa, <em>confira aqui.</em></h2>
+        <div class="agora">
+          <span style="font-size:14px;color:var(--suave)">Agora, no horário de Sete Lagoas</span>
+          <div class="estado" id="h-estado">Horário da loja</div>
+          <p id="h-detalhe">Segunda a sexta, 8h às 17h30.</p>
+          <div class="sab"><b>Sábado a loja fecha mais cedo:</b> das 8h às 13h. Domingo fechado.</div>
+        </div>
+      </div>
+      <div class="surge">
+        <ul class="grade" id="grade" aria-label="Horário da semana"></ul>
+        <div class="escala" aria-hidden="true"><span></span><div><span>7h</span><span>13h</span><span>19h</span></div><span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde">
+    <div class="wrap">
+      <div class="surge">
+        <p class="rotulo">Como chegar</p>
+        <address>Av. José Sérvulo Soalheiro, 2519</address>
+        <p>Nova Cidade · Sete Lagoas · MG. Compre na loja ou retire o pedido no balcão.</p>
+        <div class="acoes">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Fam%C3%ADlia%20Pet%20Av.%20Jos%C3%A9%20S%C3%A9rvulo%20Soalheiro%2C%202519%2C%20Nova%20Cidade%2C%20Sete%20Lagoas%20-%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-linha" id="zap-onde" href="https://wa.me/5531995498074" target="_blank" rel="noopener">Pedir para retirar</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/familiapetlojaoficial/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <svg class="mapinha surge" viewBox="0 0 400 300" role="img" aria-label="Ilustração de mapa com o marcador da Família Pet na avenida">
+        <rect width="400" height="300" rx="20" fill="#FFFBF2"/>
+        <path d="M0 200 C120 170 260 210 400 150" stroke="#E2D6BC" stroke-width="34" fill="none"/>
+        <path d="M0 200 C120 170 260 210 400 150" stroke="#FFFBF2" stroke-width="2" stroke-dasharray="10 10" fill="none"/>
+        <path d="M120 0v300M290 0v300" stroke="#ECE3CF" stroke-width="14"/>
+        <rect x="30" y="40" width="70" height="60" rx="8" fill="#DCE7CF"/><rect x="140" y="30" width="130" height="70" rx="8" fill="#DCE7CF"/>
+        <rect x="310" y="40" width="70" height="80" rx="8" fill="#DCE7CF"/><rect x="30" y="240" width="70" height="40" rx="8" fill="#DCE7CF"/>
+        <rect x="310" y="210" width="70" height="70" rx="8" fill="#DCE7CF"/>
+        <path d="M210 176c-22 0-36-17-36-36a36 36 0 0 1 72 0c0 19-14 36-36 36z" fill="#B4461F" transform="translate(0 -20)"/>
+        <path d="M210 196l-14-28h28z" fill="#B4461F" transform="translate(0 -20)"/>
+        <circle cx="210" cy="120" r="13" fill="#FFFBF2"/>
+        <text x="210" y="248" text-anchor="middle" font-family="Figtree,sans-serif" font-size="15" font-weight="700" fill="#1E2A20">Av. José Sérvulo Soalheiro</text>
+      </svg>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Família Pet</b>Av. José Sérvulo Soalheiro, 2519 · Nova Cidade · Sete Lagoas, MG</div>
+    <div>WhatsApp (31) 99549-8074 · <a href="https://www.instagram.com/familiapetlojaoficial/" target="_blank" rel="noopener">@familiapetlojaoficial</a></div>
+  </div>
+</footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531995498074?text=Ol%C3%A1%2C%20Fam%C3%ADlia%20Pet!" target="_blank" rel="noopener" aria-label="Falar com a Família Pet no WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var ZAP='5531995498074';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav'),bmt=bm.querySelector('span');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bmt.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bmt.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (America/Sao_Paulo)
+  var HOR={0:null,1:[8,17.5],2:[8,17.5],3:[8,17.5],4:[8,17.5],5:[8,17.5],6:[8,13]};
+  var NOMES=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+  function fmt(h){var m=Math.round((h%1)*60);return Math.floor(h)+'h'+(m?String(m).padStart(2,'0'):'');}
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  var titulo,detalhe;
+  if(aberto){
+    titulo='Aberto agora';
+    var falta=hj[1]-h;
+    detalhe='Fecha às '+fmt(hj[1])+' hoje'+(falta<=1?' (falta pouco: menos de 1 hora).':'.');
+  }else{
+    titulo='Fechado agora';
+    if(hj&&h<hj[0]){detalhe='Abre hoje às '+fmt(hj[0])+'.';}
+    else{
+      var k=1;while(!HOR[(d+k)%7])k++;
+      var dd=(d+k)%7;
+      detalhe='Abre '+(k===1?'amanhã':(NOMES[dd].toLowerCase()))+' às '+fmt(HOR[dd][0])+'. Pelo WhatsApp você já deixa o pedido.';
+    }
+  }
+  var est=document.getElementById('h-estado');
+  est.textContent=titulo; est.classList.toggle('fechado',!aberto);
+  document.getElementById('h-detalhe').textContent=detalhe;
+  document.getElementById('f-ponto').classList.toggle('on',aberto);
+  document.getElementById('f-status').textContent=titulo;
+  document.getElementById('f-detalhe').textContent=aberto?('Fecha às '+fmt(hj[1])+' hoje'):detalhe.split('.')[0];
+
+  var ES0=7,ES1=19,grade=document.getElementById('grade');
+  [1,2,3,4,5,6,0].forEach(function(i){
+    var li=document.createElement('li'),r=HOR[i];
+    if(i===d) li.className='hoje';
+    var faixa=r?'<span class="faixa" style="left:'+((r[0]-ES0)/(ES1-ES0)*100)+'%;width:'+((r[1]-r[0])/(ES1-ES0)*100)+'%"></span>':'';
+    var marca=(i===d&&h>=ES0&&h<=ES1)?'<span class="agora-m" style="left:calc('+((h-ES0)/(ES1-ES0)*100)+'% - 1px)" title="agora"></span>':'';
+    li.innerHTML='<span class="dia">'+NOMES[i].slice(0,3)+'</span><span class="trilho" aria-hidden="true">'+faixa+marca+'</span><span class="h">'+(r?fmt(r[0])+' às '+fmt(r[1]):'Fechado')+'</span>';
+    li.setAttribute('aria-label',NOMES[i]+': '+(r?fmt(r[0])+' às '+fmt(r[1]):'fechado'));
+    grade.appendChild(li);
+  });
+
+  // pedido
+  var env=document.getElementById('p-enviar'),prev=document.getElementById('p-previa'),lb=document.getElementById('l-bairro');
+  function v(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var pet=document.querySelector('input[name="pet"]:checked').value,porte=v('p-porte'),modo=v('p-modo');
+    var t='Olá, Família Pet! Queria fazer um pedido.\nPara: '+pet+(porte!=='Não se aplica'?' (porte '+porte.toLowerCase()+')':'')
+      +'\nProduto: '+(v('p-produto')||'ainda vou dizer qual')
+      +'\n'+(modo==='entrega'?'Quero com entrega'+(v('p-bairro')?' no bairro '+v('p-bairro'):'')+'.':'Vou retirar na loja.')
+      +'\nPode me passar o valor?';
+    lb.style.display=modo==='entrega'?'':'none';
+    prev.textContent=t; env.href=wa(t);
+  }
+  document.getElementById('f-pedido').addEventListener('input',monta);
+  document.getElementById('f-pedido').addEventListener('change',monta);
+  monta();
+
+  // catálogo
+  document.querySelectorAll('#indice .quero').forEach(function(a){
+    a.href=wa('Olá, Família Pet! Quero ver o que vocês têm de '+a.dataset.c+' para o meu pet. Pode me mandar as opções e os valores?');
+    a.target='_blank'; a.rel='noopener';
+  });
+  document.getElementById('zap-onde').href=wa('Olá, Família Pet! Quero separar um pedido para retirar na loja. Pode me ajudar?');
+  document.getElementById('zap-fixo').href=wa('Olá, Família Pet! Vim pelo site e queria fazer um pedido.');
+
+  // revelação
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>
