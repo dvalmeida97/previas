@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GRM Serralheria e Móveis Industriais · Portões, grades e móveis de ferro no São Geraldo, Sete Lagoas</title>
+<meta name="description" content="Serralheria no São Geraldo, Sete Lagoas: portões, grades, estruturas e móveis industriais de ferro. Monte o pedido de orçamento com tipo, medidas e bairro e mande pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cimento:#E7E4DE; --cimento-2:#D8D4CC; --chapa:#F4F2EE;
+  --aco:#1E1C1A; --aco-2:#2B2825; --aco-3:#3A3632;
+  --oxido:#F26B21; --oxido-hover:#FF8A45; --ferrugem:#A63D0A;
+  --texto:#1E1C1A; --suave:#57524C; --claro:#C9C3BA; --risco:#B9B3A9;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cimento);color:var(--texto);font:400 16px/1.6 "Archivo",system-ui,sans-serif;font-stretch:100%;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oxido);outline-offset:3px}
+.previa{background:var(--oxido);color:var(--aco);font:500 13px/1.4 var(--mono);text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.mono{font-family:var(--mono)}
+.etq{display:inline-block;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border:1.5px solid currentColor}
+.exemplo{display:inline-block;font:500 12.5px/1.45 var(--mono);background:var(--chapa);color:var(--texto);border:1.5px dashed var(--ferrugem);padding:8px 12px;max-width:46ch}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--aco);color:var(--chapa);border-bottom:3px solid var(--oxido)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.marca b{font:900 24px/1 "Archivo";font-stretch:70%;letter-spacing:.02em}
+.marca span{font:500 11px/1.2 var(--mono);color:var(--claro);text-transform:uppercase;letter-spacing:.06em}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font:500 13px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:10px 12px;border:1.5px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--oxido);color:var(--oxido-hover)}
+.btn-menu{display:none;background:none;color:var(--chapa);border:1.5px solid var(--chapa);padding:9px 14px;font:500 13px var(--mono);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.btn-menu:hover{border-color:var(--oxido);color:var(--oxido-hover)}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--aco);border-bottom:3px solid var(--oxido);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:14px 12px;font-size:14px}
+  .marca span{display:none}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--oxido);color:var(--aco);font:800 16px/1.2 "Archivo";font-stretch:88%;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;padding:16px 22px;border:2px solid var(--aco);box-shadow:5px 5px 0 var(--aco);cursor:pointer;transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--oxido-hover)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--aco)}
+.btn-linha{background:transparent;color:var(--chapa);border-color:var(--chapa);box-shadow:5px 5px 0 var(--oxido)}
+.btn-linha:hover{background:var(--aco-3)}
+.btn-linha:active{box-shadow:0 0 0 var(--oxido)}
+.btn-claro{background:var(--chapa)}
+.btn-claro:hover{background:#fff}
+.seta{font-family:var(--mono);font-weight:600}
+
+/* capa */
+.capa{background:var(--aco);color:var(--chapa);position:relative;overflow:hidden;border-bottom:3px solid var(--aco)}
+.capa::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--aco-2) 1px,transparent 1px),linear-gradient(90deg,var(--aco-2) 1px,transparent 1px);background-size:32px 32px;opacity:.7;pointer-events:none}
+.capa .heroi{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:56px 0 64px}
+.capa .etq{color:var(--oxido)}
+.capa h1{font:900 clamp(44px,8.4vw,104px)/.88 "Archivo";font-stretch:64%;text-transform:uppercase;letter-spacing:-.005em;margin:20px 0 22px;overflow-wrap:break-word}
+.capa h1 em{font-style:normal;color:var(--oxido)}
+.capa h1 .fino{display:block;font-weight:400;font-stretch:100%;font-size:.36em;line-height:1.15;letter-spacing:0;text-transform:none;color:var(--claro);margin-top:14px}
+.capa p.lead{font-size:18px;max-width:46ch;color:#E2DDD5;margin:0 0 28px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:16px 18px}
+.desenho{position:relative}
+.desenho svg{display:block;width:100%;height:auto}
+.cota{stroke:var(--claro);stroke-width:1}
+.cota-txt{fill:var(--claro);font:500 12px var(--mono)}
+.solda circle{fill:var(--oxido)}
+.faisca{fill:#FFC79E;animation:faisca 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.faisca:nth-of-type(2){animation-delay:.3s}.faisca:nth-of-type(3){animation-delay:.7s}.faisca:nth-of-type(4){animation-delay:1.1s}.faisca:nth-of-type(5){animation-delay:.5s}
+@keyframes faisca{0%{opacity:0;transform:translate(0,0) scale(1)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3)}}
+.brilho{animation:brilho 1.6s ease-in-out infinite}
+@keyframes brilho{50%{opacity:.35}}
+
+/* ficha da capa */
+.ficha{position:relative;display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--aco-3)}
+.ficha>div{padding:20px 20px 22px;border-right:1.5px solid var(--aco-3)}
+.ficha>div:last-child{border-right:0}
+.ficha small{display:block;font:500 11.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--claro);margin-bottom:8px}
+.ficha b{display:block;font:800 26px/1.05 "Archivo";font-stretch:75%;text-transform:uppercase}
+.ficha span.det{display:block;font:400 13px/1.4 var(--mono);color:var(--claro);margin-top:6px}
+.luz{display:inline-block;width:11px;height:11px;margin-right:8px;background:var(--risco);vertical-align:1px}
+.luz.on{background:#5BD17A;box-shadow:0 0 0 4px rgba(91,209,122,.22)}
+@media (max-width:900px){
+  .capa .heroi{grid-template-columns:1fr;padding:40px 0 44px;gap:28px}
+  .desenho{max-width:520px}
+  .ficha{grid-template-columns:1fr}
+  .ficha>div{border-right:0;border-bottom:1.5px solid var(--aco-3);padding:16px 0}
+  .ficha>div:last-child{border-bottom:0}
+}
+
+/* faixa de solda */
+.cordao{height:18px;background:radial-gradient(circle at 9px 9px,#C2BCB2 0 6px,transparent 7px) 0 0/14px 18px repeat-x,var(--cimento-2);border-bottom:1.5px solid var(--risco)}
+
+section{padding:76px 0}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-items:end;margin-bottom:34px}
+.cab .num{font:600 13px var(--mono);color:var(--ferrugem);grid-row:span 2;align-self:start;padding-top:10px;border-top:3px solid var(--ferrugem)}
+h2{font:900 clamp(34px,5.6vw,64px)/.92 "Archivo";font-stretch:66%;text-transform:uppercase;letter-spacing:0;margin:0}
+.cab p{margin:0;max-width:60ch;color:var(--suave);font-size:17px}
+@media (max-width:620px){.cab{grid-template-columns:1fr}.cab .num{grid-row:auto;justify-self:start}}
+
+/* catálogo de desenhos */
+.catalogo{display:grid;grid-template-columns:320px 1fr;border:2px solid var(--aco);background:var(--chapa)}
+.abas{display:flex;flex-direction:column;border-right:2px solid var(--aco)}
+.abas button{display:grid;grid-template-columns:42px 1fr;align-items:center;text-align:left;background:none;border:0;border-bottom:1.5px solid var(--risco);padding:18px 18px;cursor:pointer;color:var(--texto);font:800 20px/1.1 "Archivo";font-stretch:75%;text-transform:uppercase;letter-spacing:.01em;transition:background .2s,color .2s}
+.abas button:last-child{border-bottom:0}
+.abas button span{font:500 12px var(--mono);color:var(--suave)}
+.abas button:hover{background:var(--cimento)}
+.abas button[aria-selected="true"]{background:var(--aco);color:var(--chapa)}
+.abas button[aria-selected="true"] span{color:var(--oxido)}
+.painel{display:grid;grid-template-columns:1.1fr .9fr;gap:0}
+.painel[hidden]{display:none}
+.prancha{background:var(--aco);padding:22px;display:flex;align-items:center;justify-content:center;min-height:340px;position:relative}
+.prancha::after{content:attr(data-ref);position:absolute;left:14px;bottom:10px;font:500 11px var(--mono);color:var(--claro);letter-spacing:.06em}
+.prancha svg{width:100%;max-width:420px;height:auto}
+.prancha .peca{fill:none;stroke:var(--chapa);stroke-width:4;stroke-linejoin:round;stroke-linecap:square}
+.prancha .peca.fina{stroke-width:2.5}
+.prancha .madeira{fill:var(--ferrugem);stroke:var(--chapa);stroke-width:3}
+.prancha .ox{stroke:var(--oxido)}
+.desc{padding:28px 26px;display:flex;flex-direction:column;gap:16px}
+.desc h3{font:900 34px/.95 "Archivo";font-stretch:70%;text-transform:uppercase;margin:0}
+.desc p{margin:0;color:var(--suave)}
+.desc ul{margin:0;padding:0;list-style:none;font:400 14px/1.5 var(--mono)}
+.desc li{padding:8px 0;border-bottom:1px dashed var(--risco)}
+.desc li::before{content:"— ";color:var(--ferrugem)}
+.desc .btn{align-self:flex-start;margin-top:auto}
+.nota-ex{margin-top:16px}
+@media (max-width:980px){.painel{grid-template-columns:1fr}.prancha{min-height:260px}}
+@media (max-width:760px){
+  .catalogo{grid-template-columns:1fr}
+  .abas{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:2px solid var(--aco);scrollbar-width:thin}
+  .abas button{flex:none;grid-template-columns:auto;gap:2px;border-bottom:0;border-right:1.5px solid var(--risco);padding:14px 16px;font-size:17px}
+}
+
+/* ordem de serviço */
+.os-sec{background:var(--aco);color:var(--chapa)}
+.os-sec h2{color:var(--chapa)}
+.os-sec .cab p{color:var(--claro)}
+.os-sec .cab .num{color:var(--oxido);border-color:var(--oxido)}
+.os{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+.os form{display:grid;gap:26px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.rot{font:600 12.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--oxido);margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:block;padding:11px 14px;border:1.5px solid var(--claro);font:600 15px "Archivo";cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.chips label:hover span{border-color:var(--chapa)}
+.chips input:checked+span{background:var(--oxido);border-color:var(--oxido);color:var(--aco)}
+.chips input:focus-visible+span{outline:3px solid var(--chapa);outline-offset:3px}
+.medidas{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.campo{display:grid;gap:7px;font:500 14px "Archivo";color:#E2DDD5}
+.campo input,.campo textarea{width:100%;font:500 16px var(--mono);color:var(--chapa);background:var(--aco-2);border:1.5px solid var(--aco-3);border-bottom:2px solid var(--claro);padding:12px 12px;border-radius:0}
+.campo textarea{min-height:84px;resize:vertical;font-family:"Archivo"}
+.campo input::placeholder,.campo textarea::placeholder{color:#9C958B}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--oxido);background:var(--aco-3)}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:#E2DDD5;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--oxido);margin:2px 0 0;flex:none}
+.dica{font:400 13px/1.5 var(--mono);color:var(--claro);margin:10px 0 0}
+@media (max-width:560px){.medidas{grid-template-columns:1fr 1fr}.medidas .campo:last-child{grid-column:1/-1}}
+
+.via{background:var(--chapa);color:var(--texto);padding:24px 22px 22px;position:sticky;top:88px;border:2px solid var(--chapa);box-shadow:8px 8px 0 var(--oxido)}
+.via header{all:unset;display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:2px solid var(--aco);padding-bottom:10px;margin-bottom:14px}
+.via header b{font:900 22px/1 "Archivo";font-stretch:70%;text-transform:uppercase}
+.via header span{font:500 11px var(--mono);color:var(--suave)}
+.via pre{margin:0 0 18px;white-space:pre-wrap;word-break:break-word;font:400 14px/1.6 var(--mono);min-height:150px}
+.via .btn{width:100%}
+.via small{display:block;font:400 12px/1.5 var(--mono);color:var(--suave);margin-top:14px}
+@media (max-width:900px){.os{grid-template-columns:1fr}.via{position:static}}
+
+/* avaliações */
+.aval{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;border:2px solid var(--aco);background:var(--chapa)}
+.placa{background:var(--oxido);padding:30px 28px;border-right:2px solid var(--aco);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.placa .grande{margin-bottom:22px;font:900 clamp(88px,13vw,150px)/.8 "Archivo";font-stretch:62%;letter-spacing:-.01em}
+.placa p{margin:0;font:500 14px/1.5 var(--mono)}
+.placa .emp{border-top:2px solid var(--aco);padding-top:16px;font:800 20px/1.15 "Archivo";font-stretch:80%;text-transform:uppercase}
+.falas{display:grid}
+.falas blockquote{margin:0;padding:30px 30px 26px;border-bottom:1.5px solid var(--risco)}
+.falas blockquote:last-child{border-bottom:0}
+.falas p{margin:0 0 14px;font:700 clamp(21px,2.5vw,27px)/1.25 "Archivo";font-stretch:90%;letter-spacing:-.01em}
+.falas p::before{content:"“";color:var(--ferrugem)}
+.falas p::after{content:"”";color:var(--ferrugem)}
+.falas cite{font:400 12.5px/1.4 var(--mono);font-style:normal;color:var(--suave)}
+@media (max-width:820px){.aval{grid-template-columns:1fr}.placa{border-right:0;border-bottom:2px solid var(--aco)}}
+
+/* onde e horário */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bloco{border:2px solid var(--aco);background:var(--chapa);padding:28px 26px}
+.bloco h3{font:900 30px/1 "Archivo";font-stretch:70%;text-transform:uppercase;margin:0 0 12px}
+.end{font-size:18px;margin:0 0 22px}
+.end span{display:block;font:400 14px/1.5 var(--mono);color:var(--suave);margin-top:4px}
+.mapa{margin:0 0 24px;border:1.5px solid var(--risco);background:var(--cimento)}
+.mapa svg{display:block;width:100%;height:auto}
+.horas{list-style:none;margin:0 0 18px;padding:0;font-family:var(--mono);font-size:15px}
+.horas li{display:flex;justify-content:space-between;gap:10px;padding:12px 10px;border-bottom:1.5px solid var(--cimento-2)}
+.horas li.hoje{background:var(--aco);color:var(--chapa);font-weight:600}
+.horas li.hoje span:last-child{color:var(--oxido)}
+.agora{display:flex;align-items:center;gap:10px;font:600 15px var(--mono);padding:14px;background:var(--cimento);border-left:5px solid var(--ferrugem)}
+.agora .luz.on{background:#1F8A43;box-shadow:0 0 0 4px rgba(31,138,67,.2)}
+.alerta{margin:16px 0 0;font-size:15px;color:var(--suave)}
+.alerta b{color:var(--texto)}
+@media (max-width:820px){.onde{grid-template-columns:1fr}}
+
+footer{background:var(--aco);color:var(--claro);padding:40px 0 110px;font:400 14px/1.7 var(--mono)}
+footer b{display:block;color:var(--chapa);font:900 28px/1 "Archivo";font-stretch:66%;text-transform:uppercase;margin-bottom:10px}
+footer a{color:var(--chapa)}
+.zap{position:fixed;right:16px;bottom:18px;z-index:30;padding:14px 18px;font-size:15px}
+@media (min-width:821px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .faisca,.brilho{animation:none}
+  .faisca{opacity:0}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.abas button,nav a,.chips span{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a GRM Serralheria e Móveis Industriais. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="GRM Serralheria, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="2" width="30" height="30" fill="none" stroke="#F4F2EE" stroke-width="2.5"/><path d="M9 2v30M17 2v30M25 2v30" stroke="#F4F2EE" stroke-width="2"/><path d="M2 17h30" stroke="#F26B21" stroke-width="3"/></svg>
+      <div><b>GRM</b><br><span>Serralheria e móveis industriais</span></div>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#trabalhos">O que fazemos</a></li>
+      <li><a href="#orcamento">Orçamento</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#onde">Endereço e horário</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" style="padding:0" aria-labelledby="titulo">
+    <div class="wrap heroi">
+      <div>
+        <span class="etq">São Geraldo · Sete Lagoas · MG</span>
+        <h1 id="titulo">Portão, grade, estrutura <em>e móvel de ferro.</em><span class="fino">Feitos na oficina da GRM, do desenho à solda.</span></h1>
+        <p class="lead">Mande o tipo de peça, as medidas aproximadas e o bairro. Se não souber medir, uma foto do lugar já ajuda a começar o orçamento.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Montar pedido de orçamento <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-linha" href="#trabalhos">Ver o que fazemos</a>
+        </div>
+      </div>
+      <div class="desenho" aria-hidden="true">
+        <svg viewBox="0 0 420 360">
+          <!-- cotas -->
+          <line class="cota" x1="40" y1="24" x2="380" y2="24"/><line class="cota" x1="40" y1="16" x2="40" y2="32"/><line class="cota" x1="380" y1="16" x2="380" y2="32"/>
+          <text class="cota-txt" x="186" y="16">L = ? m</text>
+          <line class="cota" x1="398" y1="50" x2="398" y2="300"/><line class="cota" x1="390" y1="50" x2="406" y2="50"/><line class="cota" x1="390" y1="300" x2="406" y2="300"/>
+          <text class="cota-txt" x="404" y="182" transform="rotate(90 404 182)">A = ? m</text>
+          <!-- portão -->
+          <rect x="40" y="50" width="340" height="250" fill="none" stroke="#F4F2EE" stroke-width="6"/>
+          <line x1="40" y1="110" x2="380" y2="110" stroke="#F4F2EE" stroke-width="4"/>
+          <line x1="40" y1="250" x2="380" y2="250" stroke="#F4F2EE" stroke-width="4"/>
+          <g stroke="#F4F2EE" stroke-width="3">
+            <line x1="68" y1="50" x2="68" y2="300"/><line x1="96" y1="50" x2="96" y2="300"/><line x1="124" y1="50" x2="124" y2="300"/><line x1="152" y1="50" x2="152" y2="300"/><line x1="180" y1="50" x2="180" y2="300"/><line x1="208" y1="50" x2="208" y2="300"/><line x1="236" y1="50" x2="236" y2="300"/><line x1="264" y1="50" x2="264" y2="300"/><line x1="292" y1="50" x2="292" y2="300"/><line x1="320" y1="50" x2="320" y2="300"/><line x1="348" y1="50" x2="348" y2="300"/>
+          </g>
+          <rect x="40" y="250" width="340" height="50" fill="#2B2825" stroke="#F4F2EE" stroke-width="4"/>
+          <!-- trilho e roldanas -->
+          <line x1="20" y1="322" x2="400" y2="322" stroke="#C9C3BA" stroke-width="3" stroke-dasharray="10 6"/>
+          <circle cx="90" cy="310" r="10" fill="#1E1C1A" stroke="#F4F2EE" stroke-width="3"/><circle cx="330" cy="310" r="10" fill="#1E1C1A" stroke="#F4F2EE" stroke-width="3"/>
+          <!-- cordão de solda -->
+          <g class="solda"><circle cx="172" cy="110" r="4"/><circle cx="177" cy="110" r="4"/><circle cx="182" cy="110" r="4"/><circle cx="187" cy="110" r="4"/><circle cx="192" cy="110" r="4" class="brilho"/></g>
+          <circle cx="196" cy="110" r="7" fill="#FFE2CC" class="brilho"/>
+          <circle class="faisca" cx="196" cy="110" r="2.5" style="--dx:30px;--dy:-38px"/>
+          <circle class="faisca" cx="196" cy="110" r="2" style="--dx:-26px;--dy:-30px"/>
+          <circle class="faisca" cx="196" cy="110" r="2.5" style="--dx:42px;--dy:-12px"/>
+          <circle class="faisca" cx="196" cy="110" r="2" style="--dx:14px;--dy:-50px"/>
+          <circle class="faisca" cx="196" cy="110" r="1.8" style="--dx:-40px;--dy:-8px"/>
+          <text class="cota-txt" x="40" y="350">REF. PORTÃO DE CORRER · DESENHO ILUSTRATIVO</text>
+        </svg>
+      </div>
+    </div>
+    <div class="wrap ficha">
+      <div>
+        <small>Agora</small>
+        <b><span class="luz" id="luz"></span><span id="status-b">Horário</span></b>
+        <span class="det" id="status-det">Seg a qui 7h30–18h · sex 7h30–17h</span>
+      </div>
+      <div>
+        <small>Google Maps</small>
+        <b>Nota 5,0</b>
+        <span class="det">47 avaliações (consulta de 03/12/2026)</span>
+      </div>
+      <div>
+        <small>Quem toca a oficina</small>
+        <b>Empresa de empreendedoras</b>
+        <span class="det">R. Cel. Antônio Andrade, 1270</span>
+      </div>
+    </div>
+  </section>
+  <div class="cordao" aria-hidden="true"></div>
+
+  <section id="trabalhos">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">01</span>
+        <h2>O que sai da oficina.</h2>
+        <p>Escolha o tipo de peça para ver o desenho e mandar o pedido já com o tipo marcado.</p>
+      </div>
+      <div class="catalogo surge">
+        <div class="abas" role="tablist" aria-label="Tipos de peça">
+          <button role="tab" id="t-portao" aria-controls="p-portao" aria-selected="true" data-tipo="Portão"><span>01</span>Portão</button>
+          <button role="tab" id="t-grade" aria-controls="p-grade" aria-selected="false" tabindex="-1" data-tipo="Grade"><span>02</span>Grade</button>
+          <button role="tab" id="t-guarda" aria-controls="p-guarda" aria-selected="false" tabindex="-1" data-tipo="Guarda-corpo"><span>03</span>Guarda-corpo</button>
+          <button role="tab" id="t-estrutura" aria-controls="p-estrutura" aria-selected="false" tabindex="-1" data-tipo="Estrutura metálica"><span>04</span>Estrutura</button>
+          <button role="tab" id="t-movel" aria-controls="p-movel" aria-selected="false" tabindex="-1" data-tipo="Móvel industrial"><span>05</span>Móvel industrial</button>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-portao" aria-labelledby="t-portao">
+          <div class="prancha" data-ref="REF. 01 · ILUSTRATIVO">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><rect class="peca" x="40" y="30" width="150" height="200"/><rect class="peca" x="210" y="30" width="150" height="200"/><path class="peca fina" d="M65 30v200M90 30v200M115 30v200M140 30v200M165 30v200M235 30v200M260 30v200M285 30v200M310 30v200M335 30v200"/><path class="peca ox" d="M40 90h150M210 90h150"/><circle class="peca ox" cx="200" cy="140" r="5"/></svg>
+          </div>
+          <div class="desc">
+            <h3>Portões</h3>
+            <p>Para garagem, entrada social ou galpão. O formato e a abertura dependem do espaço que você tem.</p>
+            <ul aria-label="Variações de exemplo"><li>De correr ou de abrir</li><li>Basculante</li><li>Social, de pedestre</li></ul>
+            <button class="btn" type="button" data-orcar="Portão">Orçar um portão <span class="seta" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-grade" aria-labelledby="t-grade" hidden>
+          <div class="prancha" data-ref="REF. 02 · ILUSTRATIVO">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><rect class="peca" x="90" y="30" width="220" height="200"/><path class="peca fina" d="M126 30v200M163 30v200M200 30v200M237 30v200M274 30v200M90 96h220M90 163h220"/><path class="peca ox" d="M70 30v200M330 30v200" stroke-dasharray="6 8"/></svg>
+          </div>
+          <div class="desc">
+            <h3>Grades</h3>
+            <p>Para janela, porta, muro ou área de serviço, feitas na medida do vão.</p>
+            <ul aria-label="Variações de exemplo"><li>Grade de janela</li><li>Grade de proteção para porta</li><li>Fechamento de muro ou área</li></ul>
+            <button class="btn" type="button" data-orcar="Grade">Orçar uma grade <span class="seta" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-guarda" aria-labelledby="t-guarda" hidden>
+          <div class="prancha" data-ref="REF. 03 · ILUSTRATIVO">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><path class="peca fina" d="M30 230h60v-30h60v-30h60v-30h60v-30h60v-30h40" stroke="#C9C3BA"/><path class="peca" d="M40 150L370 40"/><path class="peca ox" d="M40 150v80M370 40v40"/><path class="peca fina" d="M95 132v98M150 113v87M205 95v75M260 77v63M315 58v52"/></svg>
+          </div>
+          <div class="desc">
+            <h3>Guarda-corpo</h3>
+            <p>Para escada, mezanino, sacada ou laje. Conte a altura e o comprimento aproximados.</p>
+            <ul aria-label="Variações de exemplo"><li>Guarda-corpo de escada</li><li>Corrimão</li><li>Sacada e varanda</li></ul>
+            <button class="btn" type="button" data-orcar="Guarda-corpo">Orçar um guarda-corpo <span class="seta" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-estrutura" aria-labelledby="t-estrutura" hidden>
+          <div class="prancha" data-ref="REF. 04 · ILUSTRATIVO">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><path class="peca" d="M30 90L200 30L370 90H30z"/><path class="peca fina" d="M30 90L87 70L115 90L143 60L172 90L200 30L228 90L257 60L285 90L313 70L370 90"/><path class="peca" d="M50 90v150M350 90v150"/><path class="peca ox" d="M20 240h360"/></svg>
+          </div>
+          <div class="desc">
+            <h3>Estruturas</h3>
+            <p>Estruturas de ferro para cobertura, mezanino ou suporte. Descreva o uso e o tamanho do espaço.</p>
+            <ul aria-label="Variações de exemplo"><li>Estrutura de cobertura</li><li>Mezanino</li><li>Suportes e bases</li></ul>
+            <button class="btn" type="button" data-orcar="Estrutura metálica">Orçar uma estrutura <span class="seta" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-movel" aria-labelledby="t-movel" hidden>
+          <div class="prancha" data-ref="REF. 05 · ILUSTRATIVO">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><rect class="madeira" x="30" y="70" width="200" height="16"/><path class="peca" d="M45 86v140M215 86v140M45 200h170"/><rect class="madeira" x="260" y="30" width="110" height="12"/><rect class="madeira" x="260" y="100" width="110" height="12"/><rect class="madeira" x="260" y="170" width="110" height="12"/><path class="peca" d="M265 20v206M365 20v206"/><path class="peca ox fina" d="M265 42L365 100M365 112L265 170"/></svg>
+          </div>
+          <div class="desc">
+            <h3>Móveis industriais</h3>
+            <p>Ferro com tampo ou prateleira, para casa, loja ou escritório.</p>
+            <ul aria-label="Variações de exemplo"><li>Mesa</li><li>Estante e prateleira</li><li>Banco</li></ul>
+            <button class="btn" type="button" data-orcar="Móvel industrial">Orçar um móvel <span class="seta" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+      <p class="nota-ex"><span class="exemplo">Tipos e desenhos de exemplo: aqui entram as fotos das obras da GRM. Sem preço e sem prazo, que dependem de cada pedido.</span></p>
+    </div>
+  </section>
+
+  <section id="orcamento" class="os-sec">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">02</span>
+        <h2>Pedido de orçamento.</h2>
+        <p>Quanto mais completo, menos vai e volta no WhatsApp. Medida aproximada já serve.</p>
+      </div>
+      <div class="os">
+        <form id="f-os" class="surge" onsubmit="return false" novalidate>
+          <fieldset>
+            <legend>1 · O que você precisa</legend>
+            <div class="chips" id="tipos">
+              <label><input type="radio" name="tipo" value="Portão" checked><span>Portão</span></label>
+              <label><input type="radio" name="tipo" value="Grade"><span>Grade</span></label>
+              <label><input type="radio" name="tipo" value="Guarda-corpo"><span>Guarda-corpo</span></label>
+              <label><input type="radio" name="tipo" value="Estrutura metálica"><span>Estrutura</span></label>
+              <label><input type="radio" name="tipo" value="Móvel industrial"><span>Móvel industrial</span></label>
+              <label><input type="radio" name="tipo" value="Outra peça"><span>Outra coisa</span></label>
+            </div>
+            <p class="dica">Lista de exemplo, para facilitar. Se for outra peça, explique no campo de detalhes.</p>
+          </fieldset>
+          <fieldset>
+            <legend>2 · Medidas aproximadas</legend>
+            <div class="medidas">
+              <label class="campo">Largura (m)<input id="o-larg" type="text" inputmode="decimal" placeholder="Ex.: 3,00"></label>
+              <label class="campo">Altura (m)<input id="o-alt" type="text" inputmode="decimal" placeholder="Ex.: 2,20"></label>
+              <label class="campo">Quantidade<input id="o-qtd" type="text" inputmode="numeric" placeholder="Ex.: 1"></label>
+            </div>
+            <p class="dica">Não tem trena agora? Deixe em branco e mande uma foto do local.</p>
+          </fieldset>
+          <fieldset>
+            <legend>3 · Onde é</legend>
+            <label class="campo">Bairro (em Sete Lagoas ou cidade vizinha)<input id="o-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: São Geraldo"></label>
+          </fieldset>
+          <fieldset>
+            <legend>4 · Detalhes</legend>
+            <label class="campo">Conte o que imagina (opcional)<textarea id="o-det" placeholder="Ex.: portão de correr para garagem, com portinha de pedestre"></textarea></label>
+          </fieldset>
+          <label class="check"><input type="checkbox" id="o-foto" checked> Posso mandar foto do local ou de um modelo que eu gosto</label>
+        </form>
+
+        <aside class="via surge" aria-label="Prévia da mensagem">
+          <header><b>Sua mensagem</b><span>vai para (31) 97168-4797</span></header>
+          <pre id="o-prev" aria-live="polite"></pre>
+          <a class="btn" id="o-enviar" href="https://wa.me/5531971684797" target="_blank" rel="noopener">Mandar no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+          <small>O WhatsApp abre com o texto pronto. Você ainda pode editar antes de enviar. Valor e prazo a GRM informa depois de ver o pedido.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">03</span>
+        <h2>Quem já pediu.</h2>
+        <p>Trechos de avaliações públicas no Google Maps, como foram escritas.</p>
+      </div>
+      <div class="aval surge">
+        <div class="placa">
+          <div>
+            <div class="grande">5,0</div>
+            <p>Nota no Google com 47 avaliações<br>(consulta de 03/12/2026)</p>
+          </div>
+          <div class="emp">Serralheria tocada por empreendedoras, no São Geraldo.</div>
+        </div>
+        <div class="falas">
+          <blockquote>
+            <p>Passando para agradecer pelo excelente trabalho e atendimento, o meu portão ficou perfeito</p>
+            <cite>Avaliação pública no Google Maps · consultada em 03/12/2026</cite>
+          </blockquote>
+          <blockquote>
+            <p>Produto de excelente qualidade, entrega super rápida, e um atendimento diferenciado</p>
+            <cite>Avaliação pública no Google Maps · consultada em 03/12/2026</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">04</span>
+        <h2>Oficina e horário.</h2>
+        <p>Sexta a oficina fecha às 17h. Sábado e domingo, fechado.</p>
+      </div>
+      <div class="onde">
+        <div class="bloco surge">
+          <h3>Onde fica</h3>
+          <div class="mapa" aria-hidden="true">
+            <svg viewBox="0 0 400 150">
+              <path d="M0 40h400M0 112h400M90 0v150M250 0v150M330 0v150" stroke="#D8D4CC" stroke-width="14"/>
+              <path d="M0 76h400" stroke="#1E1C1A" stroke-width="16"/>
+              <path d="M0 76h400" stroke="#F4F2EE" stroke-width="1.5" stroke-dasharray="10 8"/>
+              <rect x="186" y="44" width="28" height="22" fill="#F26B21" stroke="#1E1C1A" stroke-width="2"/>
+              <text x="222" y="60" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#1E1C1A">GRM · 1270</text>
+              <text x="12" y="104" font-family="IBM Plex Mono, monospace" font-size="11" fill="#57524C">R. CEL. ANTÔNIO ANDRADE</text>
+            </svg>
+          </div>
+          <p class="end">R. Cel. Antônio Andrade, 1270<span>São Geraldo · Sete Lagoas · MG</span></p>
+          <a class="btn btn-claro" href="https://www.google.com/maps/search/?api=1&query=GRM+Serralheria+R.+Cel.+Ant%C3%B4nio+Andrade+1270+S%C3%A3o+Geraldo+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+        <div class="bloco surge">
+          <h3>Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="1-4"><span>Segunda a quinta</span><span>7h30 às 18h</span></li>
+            <li data-d="5"><span>Sexta</span><span>7h30 às 17h</span></li>
+            <li data-d="6"><span>Sábado</span><span>Fechado</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <div class="agora"><span class="luz" id="luz2"></span><span id="agora-txt">Horário de Brasília</span></div>
+          <p class="alerta"><b>Pode mandar o pedido a qualquer hora.</b> Fora do expediente, a mensagem fica no WhatsApp e é lida no próximo dia útil.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>GRM Serralheria e Móveis Industriais</b>
+    R. Cel. Antônio Andrade, 1270 · São Geraldo · Sete Lagoas · MG<br>
+    WhatsApp <a href="https://wa.me/5531971684797?text=Ol%C3%A1%2C%20GRM%20Serralheria!" target="_blank" rel="noopener">(31) 97168-4797</a> · Seg a qui 7h30–18h · Sex 7h30–17h
+  </div>
+</footer>
+<a class="btn zap" href="https://wa.me/5531971684797?text=Ol%C3%A1%2C%20GRM%20Serralheria!%20Queria%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar com a GRM Serralheria no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531971684797';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  function fim(dia){return dia>=1&&dia<=4?18:(dia===5?17:0);}
+  var aberto=fim(d)>0&&h>=7.5&&h<fim(d);
+  var b=document.getElementById('status-b'),det=document.getElementById('status-det'),ag=document.getElementById('agora-txt');
+  var prox;
+  if(aberto){
+    b.textContent='Aberto agora';
+    prox='Fecha hoje às '+fim(d)+'h';
+  } else {
+    b.textContent='Fechado agora';
+    if(fim(d)>0&&h<7.5) prox='Abre hoje às 7h30';
+    else if(d>=1&&d<=4) prox='Abre amanhã às 7h30';
+    else prox='Abre segunda às 7h30';
+  }
+  det.textContent=prox+' · horário de Brasília';
+  ag.textContent=(aberto?'Aberto agora. ':'Fechado agora. ')+prox+'.';
+  ['luz','luz2'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  var sel=(d>=1&&d<=4)?'1-4':String(d); var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // abas do catálogo
+  var abas=[].slice.call(document.querySelectorAll('[role="tab"]'));
+  function ativa(t,foco){
+    abas.forEach(function(a){var s=a===t;a.setAttribute('aria-selected',String(s));a.tabIndex=s?0:-1;document.getElementById(a.getAttribute('aria-controls')).hidden=!s;});
+    if(foco) t.focus();
+  }
+  abas.forEach(function(t,i){
+    t.addEventListener('click',function(){ativa(t);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,j=null;
+      if(k==='ArrowDown'||k==='ArrowRight') j=(i+1)%abas.length;
+      else if(k==='ArrowUp'||k==='ArrowLeft') j=(i-1+abas.length)%abas.length;
+      else if(k==='Home') j=0; else if(k==='End') j=abas.length-1;
+      if(j!==null){e.preventDefault();ativa(abas[j],true);}
+    });
+  });
+
+  // pedido de orçamento
+  var f=document.getElementById('f-os'),prev=document.getElementById('o-prev'),env=document.getElementById('o-enviar');
+  function v(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var tipo=f.querySelector('input[name="tipo"]:checked').value;
+    var L=v('o-larg'),A=v('o-alt'),q=v('o-qtd'),bairro=v('o-bairro'),det=v('o-det');
+    var t='Olá, GRM Serralheria! Queria um orçamento.\nTipo: '+tipo;
+    if(L||A){
+      var m=[]; if(L) m.push(L.replace(/\s*m$/i,'')+' m de largura'); if(A) m.push(A.replace(/\s*m$/i,'')+' m de altura');
+      t+='\nMedidas aproximadas: '+m.join(' x ');
+    } else t+='\nMedidas: ainda não tenho';
+    if(q) t+='\nQuantidade: '+q;
+    t+='\nBairro: '+(bairro||'(vou informar)');
+    if(det) t+='\nDetalhes: '+det;
+    if(document.getElementById('o-foto').checked) t+='\nPosso mandar foto do local por aqui.';
+    prev.textContent=t;
+    env.href=wa(t);
+  }
+  f.addEventListener('input',monta); f.addEventListener('change',monta); monta();
+
+  document.querySelectorAll('[data-orcar]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var r=f.querySelector('input[name="tipo"][value="'+btn.dataset.orcar+'"]');
+      if(r){r.checked=true;monta();}
+      document.getElementById('orcamento').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      setTimeout(function(){document.getElementById('o-larg').focus({preventScroll:true});},450);
+    });
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

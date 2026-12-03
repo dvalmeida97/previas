@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Auto Elétrica Louzada · Autoelétrica de carro e moto no São Vicente, Sete Lagoas</title>
+<meta name="description" content="Autoelétrica na Av. Sabará, 145, São Vicente, Sete Lagoas. Conte o defeito elétrico do carro ou da moto e combine pelo WhatsApp quando levar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#0A1420;      /* fundo dominante: azul-noite */
+  --painel:#132335;     /* superfície */
+  --painel-2:#1A2F46;
+  --trilha:#2A4560;     /* linhas de circuito */
+  --faisca:#B8F34A;     /* destaque: verde-elétrico, só em ação e foco */
+  --faisca-2:#CFFF73;
+  --texto:#E9EFF5; --suave:#A3B4C6; --tinta:#0A1420;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:var(--texto);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--faisca);outline-offset:3px;border-radius:4px}
+.previa{background:var(--faisca);color:var(--tinta);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.mono{font:500 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+h1,h2,h3{font-family:"Chakra Petch",sans-serif;letter-spacing:-.01em;margin:0}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--noite);border-bottom:1px solid var(--trilha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px "Chakra Petch",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.marca small{display:block;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.14em;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border:1px solid transparent;border-radius:4px;transition:border-color .2s,color .2s}
+nav a:hover{border-color:var(--trilha);color:var(--faisca)}
+.btn-menu{display:none;background:none;border:1px solid var(--suave);color:var(--texto);border-radius:4px;padding:8px 14px;font:600 14px "IBM Plex Sans";cursor:pointer}
+.btn-menu:hover{border-color:var(--faisca)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--painel);border-bottom:1px solid var(--trilha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:13px 12px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--faisca);color:var(--tinta);font:700 16px "Chakra Petch",sans-serif;letter-spacing:.02em;text-decoration:none;padding:14px 22px;border:0;border-radius:4px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));transition:background .2s,transform .12s}
+.btn:hover{background:var(--faisca-2)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--texto);border:1px solid var(--suave);clip-path:none}
+.btn-linha:hover{background:var(--painel-2);border-color:var(--faisca)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{position:relative;padding:56px 0 64px;overflow:hidden;border-bottom:1px solid var(--trilha)}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:1}
+.capa h1{font-size:clamp(38px,6.4vw,76px);line-height:.98;font-weight:700;text-transform:uppercase;margin:14px 0 18px}
+.capa h1 em{font-style:normal;color:var(--faisca)}
+.capa p.lead{font-size:18px;color:var(--suave);max-width:46ch;margin:0 0 26px}
+.capa p.lead b{color:var(--texto);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.leituras{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.leitura{border:1px solid var(--trilha);background:var(--painel);padding:10px 14px;border-radius:4px;display:flex;align-items:center;gap:10px;font-size:14px}
+.leitura b{font:700 20px "Chakra Petch";color:var(--texto)}
+.led{width:10px;height:10px;border-radius:50%;background:#55697d;flex:none}
+.led.on{background:var(--faisca);box-shadow:0 0 0 4px rgba(184,243,74,.18)}
+.circuito{width:100%;height:auto;display:block}
+.circuito .fio{fill:none;stroke:var(--trilha);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.circuito .corrente{fill:none;stroke:var(--faisca);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28 520;animation:corre 3.6s linear infinite}
+.circuito .c2{animation-delay:-1.8s}
+.circuito .no{fill:var(--noite);stroke:var(--suave);stroke-width:2}
+.circuito .comp{fill:var(--painel);stroke:var(--suave);stroke-width:2}
+.circuito text{font:500 11px "IBM Plex Mono",monospace;fill:var(--suave);letter-spacing:.08em}
+@keyframes corre{from{stroke-dashoffset:548}to{stroke-dashoffset:0}}
+.grade{position:absolute;inset:0;background-image:linear-gradient(var(--painel) 1px,transparent 1px),linear-gradient(90deg,var(--painel) 1px,transparent 1px);background-size:40px 40px;opacity:.55;pointer-events:none}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.capa .desenho{max-width:440px}}
+
+section{padding:72px 0}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:end;margin-bottom:28px}
+.cab .num{font:700 15px "IBM Plex Mono",monospace;color:var(--tinta);background:var(--faisca);padding:4px 8px;border-radius:3px;align-self:start;margin-top:6px}
+.cab h2{font-size:clamp(30px,4.6vw,50px);line-height:1.02;text-transform:uppercase}
+.cab p{grid-column:2;margin:6px 0 0;color:var(--suave);max-width:58ch}
+@media (max-width:560px){.cab{grid-template-columns:1fr}.cab p{grid-column:1}.cab .num{justify-self:start}}
+.exemplo{display:inline-block;font-size:13px;color:var(--texto);border:1px dashed var(--suave);padding:6px 10px;border-radius:4px}
+.exemplo::before{content:"EXEMPLO · ";font:500 11px "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--faisca)}
+
+/* ficha do defeito */
+.ficha{display:grid;grid-template-columns:1.25fr .75fr;gap:0;border:1px solid var(--trilha);border-radius:6px;overflow:hidden}
+.ficha form{background:var(--painel);padding:28px;display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;margin-bottom:10px;font:600 15px "IBM Plex Sans"}
+legend .mono{margin-right:8px;color:var(--faisca)}
+.seg{display:inline-flex;border:1px solid var(--trilha);border-radius:4px;overflow:hidden}
+.seg label,.chips label{position:relative;cursor:pointer}
+.seg input,.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:flex;align-items:center;gap:8px;padding:11px 20px;font-weight:600;transition:background .2s,color .2s}
+.seg input:checked+span{background:var(--faisca);color:var(--tinta)}
+.seg input:focus-visible+span,.chips input:focus-visible+span{outline:3px solid var(--faisca);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{display:block;padding:9px 14px;border:1px solid var(--trilha);border-radius:4px;font-size:15px;background:var(--noite);transition:border-color .2s,background .2s,color .2s}
+.chips label:hover span{border-color:var(--suave)}
+.chips input:checked+span{background:var(--painel-2);border-color:var(--faisca);color:var(--faisca)}
+.chips input:checked+span::before{content:"● ";font-size:11px}
+.campo{display:grid;gap:6px;font-weight:600;font-size:15px}
+.campo input,.campo select,.campo textarea{font:400 16px "IBM Plex Sans";color:var(--texto);background:var(--noite);border:1px solid var(--trilha);border-radius:4px;padding:12px 14px;width:100%}
+.campo textarea{resize:vertical;min-height:74px}
+.campo input::placeholder,.campo textarea::placeholder{color:#7f92a6}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--faisca);outline:none;box-shadow:0 0 0 3px rgba(184,243,74,.2)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.duas{grid-template-columns:1fr}.ficha form{padding:22px 18px}}
+.saida{background:var(--noite);padding:28px;display:flex;flex-direction:column;gap:16px;border-left:1px dashed var(--trilha)}
+.ticket{background:var(--painel);border:1px solid var(--trilha);border-radius:4px;padding:16px;font:500 14px/1.6 "IBM Plex Mono",monospace;white-space:pre-wrap;word-break:break-word;color:var(--texto);min-height:180px}
+.saida .btn{width:100%}
+.saida small{color:var(--suave);font-size:13px}
+@media (max-width:860px){.ficha{grid-template-columns:1fr}.saida{border-left:0;border-top:1px dashed var(--trilha)}}
+
+/* quadro de fusíveis */
+.quadro{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:var(--painel);border:1px solid var(--trilha);border-radius:6px;padding:16px}
+.fusivel{display:flex;flex-direction:column;gap:10px;text-align:left;background:var(--noite);color:var(--texto);border:1px solid var(--trilha);border-radius:4px;padding:16px;font:inherit;cursor:pointer;transition:border-color .2s,transform .12s,background .2s;min-height:150px}
+.fusivel:hover{border-color:var(--faisca);background:#0d1a29}
+.fusivel:active{transform:scale(.98)}
+.fusivel .topo{display:flex;justify-content:space-between;align-items:center}
+.fusivel .topo .mono{color:var(--faisca)}
+.fusivel h3{font-size:20px;line-height:1.1;text-transform:uppercase}
+.fusivel p{margin:0;color:var(--suave);font-size:14px;line-height:1.45}
+.fusivel .ir{margin-top:auto;font-size:13px;font-weight:600;color:var(--texto)}
+.fusivel:hover .ir{color:var(--faisca)}
+.fusivel.largo{grid-column:span 2}
+@media (max-width:900px){.quadro{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.quadro{grid-template-columns:1fr}.fusivel.largo{grid-column:auto}.fusivel{min-height:0}}
+.nota-quadro{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-top:16px}
+
+/* quem atende */
+.quem{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}
+.quem .bloco{border:1px solid var(--trilha);border-radius:6px;padding:28px}
+.quem .selo{background:var(--painel)}
+.quem .selo h2{font-size:clamp(28px,3.8vw,40px);line-height:1.05;text-transform:uppercase;margin:12px 0 14px}
+.quem .selo p{color:var(--suave);margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{border:1px solid var(--suave);padding:6px 12px;border-radius:4px;font-size:14px;font-weight:500}
+.nota{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.nota b{font:700 clamp(64px,9vw,96px)/.9 "Chakra Petch";color:var(--faisca)}
+.nota span{color:var(--suave);font-size:15px}
+blockquote{margin:22px 0 0;padding:18px 0 0;border-top:1px dashed var(--trilha);font:600 clamp(20px,2.4vw,26px)/1.3 "Chakra Petch";letter-spacing:0}
+blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suave)}
+@media (max-width:860px){.quem{grid-template-columns:1fr}}
+
+/* onde e quando */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.onde .bloco{border:1px solid var(--trilha);border-radius:6px;padding:28px;background:var(--painel)}
+.onde h3{font-size:26px;text-transform:uppercase;margin:8px 0 10px}
+.onde p{margin:0 0 18px;color:var(--suave)}
+.status{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--noite);border:1px solid var(--trilha);border-radius:4px;margin-bottom:18px}
+.status b{font:700 20px "Chakra Petch";display:block;line-height:1.1}
+.status span{color:var(--suave);font-size:14px}
+.horas{list-style:none;margin:0;padding:0;font-variant-numeric:tabular-nums}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--trilha)}
+.horas li.hoje{color:var(--faisca);font-weight:600}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:400}
+.mapa-svg{width:100%;height:auto;display:block;margin-bottom:18px;border:1px solid var(--trilha);border-radius:4px;background:var(--noite)}
+@media (max-width:780px){.onde{grid-template-columns:1fr}.onde .bloco{padding:22px 18px}}
+
+.rodape{padding:36px 0 110px;border-top:1px solid var(--trilha);color:var(--suave);font-size:14px}
+.rodape b{display:block;color:var(--texto);font:700 20px "Chakra Petch";text-transform:uppercase;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media (min-width:781px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .circuito .corrente{animation:none;stroke-dasharray:none;opacity:.5}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.fusivel,.chips span,.seg span,nav a{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Auto Elétrica Louzada. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#132335" stroke="#2A4560" stroke-width="2"/><path d="M19 5 10 19h6l-2 10 10-15h-6z" fill="#B8F34A"/></svg>
+      <span>Auto Elétrica Louzada<small>São Vicente · Sete Lagoas</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#defeito">Contar o defeito</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#quem">Quem atende</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="grade" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <span class="mono">Autoelétrica · carro e moto · Av. Sabará, 145</span>
+        <h1>Não deu partida? <em>Conta o sintoma</em> pra gente.</h1>
+        <p class="lead">Bateria, luz do painel acesa, farol, vidro elétrico: descreva o que está acontecendo e <b>combine pelo WhatsApp</b> o melhor dia para levar o carro ou a moto até o São Vicente.</p>
+        <div class="acoes">
+          <a class="btn" href="#defeito">Descrever o defeito</a>
+          <a class="btn btn-linha" href="#onde">Ver horário e endereço</a>
+        </div>
+        <div class="leituras">
+          <div class="leitura"><span class="led" id="led-capa"></span><span id="status-capa">Seg a sex 8h às 18h · sáb 8h às 12h</span></div>
+          <div class="leitura"><b>5,0</b><span>36 avaliações no Google<br><span style="font-size:12px">(consulta de 03/12/2026)</span></span></div>
+        </div>
+      </div>
+      <div class="desenho" aria-hidden="true">
+        <svg class="circuito" viewBox="0 0 420 380">
+          <path class="fio" d="M40 60H180V150H300V60H380"/>
+          <path class="fio" d="M40 320H140V230H260V320H380"/>
+          <path class="fio" d="M180 150V230"/>
+          <path class="fio" d="M300 150V230H260"/>
+          <path class="corrente" d="M40 60H180V150H300V60H380"/>
+          <path class="corrente c2" d="M40 320H140V230H260V320H380"/>
+          <!-- bateria -->
+          <rect class="comp" x="16" y="34" width="48" height="52" rx="4"/>
+          <path d="M28 46h8M32 42v8M44 46h8" stroke="#B8F34A" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="16" y="104">BAT</text>
+          <!-- fusível -->
+          <rect class="comp" x="212" y="136" width="56" height="28" rx="14"/>
+          <path d="M224 150h32" stroke="#A3B4C6" stroke-width="2" stroke-dasharray="4 4"/>
+          <text x="222" y="186">F07</text>
+          <!-- farol -->
+          <circle class="comp" cx="380" cy="60" r="24"/>
+          <path d="M370 52l20 16M370 68l20-16" stroke="#A3B4C6" stroke-width="2"/>
+          <text x="352" y="104">FAROL</text>
+          <!-- motor de partida -->
+          <rect class="comp" x="352" y="292" width="56" height="56" rx="6"/>
+          <circle cx="380" cy="320" r="14" fill="none" stroke="#B8F34A" stroke-width="2.5"/>
+          <text x="352" y="368">PARTIDA</text>
+          <!-- relé -->
+          <rect class="comp" x="150" y="206" width="56" height="48" rx="4"/>
+          <path d="M162 238q8-14 16 0t16 0" fill="none" stroke="#A3B4C6" stroke-width="2"/>
+          <text x="156" y="274">RELÉ</text>
+          <!-- terra -->
+          <path d="M40 320v18M28 338h24M33 345h14M38 352h4" stroke="#A3B4C6" stroke-width="2" stroke-linecap="round"/>
+          <circle class="no" cx="180" cy="150" r="5"/><circle class="no" cx="300" cy="150" r="5"/><circle class="no" cx="260" cy="230" r="5"/><circle class="no" cx="140" cy="320" r="5"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section id="defeito">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">01</span>
+        <h2>Ficha do defeito</h2>
+        <p>Marque o que você sabe. A mensagem vai pronta para o WhatsApp da Louzada, e a equipe responde para avaliar e combinar quando você pode levar.</p>
+      </div>
+      <div class="ficha surge">
+        <form id="f" onsubmit="return false">
+          <fieldset>
+            <legend><span class="mono">A</span>É carro ou moto?</legend>
+            <div class="seg">
+              <label><input type="radio" name="veiculo" value="carro" checked><span>Carro</span></label>
+              <label><input type="radio" name="veiculo" value="moto"><span>Moto</span></label>
+            </div>
+          </fieldset>
+          <div class="duas">
+            <label class="campo">Marca<input id="marca" type="text" placeholder="Ex.: Fiat, Honda"></label>
+            <label class="campo">Modelo e ano<input id="modelo" type="text" placeholder="Ex.: Uno 2012, CG 160"></label>
+          </div>
+          <fieldset>
+            <legend><span class="mono">B</span>O que está acontecendo? <span style="font-weight:400;color:var(--suave);font-size:14px">(pode marcar mais de um)</span></legend>
+            <div class="chips" id="sintomas">
+              <label><input type="checkbox" value="não dá partida"><span>Não dá partida</span></label>
+              <label><input type="checkbox" value="problema na bateria"><span>Bateria</span></label>
+              <label><input type="checkbox" value="luz acesa no painel"><span>Luz do painel</span></label>
+              <label><input type="checkbox" value="farol ou lanterna"><span>Farol</span></label>
+              <label><input type="checkbox" value="vidro elétrico"><span>Vidro elétrico</span></label>
+              <label><input type="checkbox" value="som"><span>Som</span></label>
+              <label><input type="checkbox" value="outro problema"><span>Outro</span></label>
+            </div>
+          </fieldset>
+          <label class="campo">Conte com suas palavras<textarea id="obs" placeholder="Ex.: de manhã ela gira fraco e só pega na terceira tentativa"></textarea></label>
+          <label class="campo">Quando você pode levar?
+            <select id="quando">
+              <option>O quanto antes</option>
+              <option>Durante a semana, de manhã</option>
+              <option>Durante a semana, à tarde</option>
+              <option>Sábado de manhã</option>
+              <option>Quero combinar com vocês</option>
+            </select>
+          </label>
+        </form>
+        <div class="saida">
+          <span class="mono">Mensagem que vai ser enviada</span>
+          <div class="ticket" id="ticket" aria-live="polite"></div>
+          <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+            Enviar no WhatsApp
+          </a>
+          <small>Os sintomas da lista são exemplos para facilitar. A avaliação e o valor são combinados direto com a equipe.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">02</span>
+        <h2>Quadro de serviços</h2>
+        <p>Toque num item para perguntar se a Louzada faz no seu carro ou moto. A mensagem já sai com o assunto.</p>
+      </div>
+      <div class="quadro surge" id="quadro">
+        <button type="button" class="fusivel largo" data-s="partida e bateria">
+          <span class="topo"><span class="mono">F01</span><span class="mono">12V</span></span>
+          <h3>Partida e bateria</h3>
+          <p>Carro que não pega, bateria que descarrega parada, motor de partida e carga do alternador.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+        <button type="button" class="fusivel" data-s="luz acesa no painel">
+          <span class="topo"><span class="mono">F02</span></span>
+          <h3>Luz no painel</h3>
+          <p>Alguma luz acendeu e não apaga.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+        <button type="button" class="fusivel" data-s="farol e lanterna">
+          <span class="topo"><span class="mono">F03</span></span>
+          <h3>Farol e lanterna</h3>
+          <p>Lâmpada, fiação e luz que falha.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+        <button type="button" class="fusivel" data-s="vidro e trava elétrica">
+          <span class="topo"><span class="mono">F04</span></span>
+          <h3>Vidro e trava</h3>
+          <p>Vidro que não sobe, trava que não responde.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+        <button type="button" class="fusivel" data-s="som e acessórios">
+          <span class="topo"><span class="mono">F05</span></span>
+          <h3>Som e acessórios</h3>
+          <p>Instalação e mau contato.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+        <button type="button" class="fusivel largo" data-s="parte elétrica de moto">
+          <span class="topo"><span class="mono">F06</span><span class="mono">Moto</span></span>
+          <h3>Elétrica de moto</h3>
+          <p>Partida, carga da bateria, farol e chicote de motos.</p>
+          <span class="ir">Perguntar →</span>
+        </button>
+      </div>
+      <div class="nota-quadro">
+        <span class="exemplo">Lista de exemplo: aqui entram os serviços que a Louzada confirma.</span>
+        <a class="btn btn-linha" href="#defeito">Não achou? Descreva o defeito</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="quem" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">03</span>
+        <h2>Quem atende</h2>
+      </div>
+      <div class="quem">
+        <div class="bloco selo surge">
+          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="#2A4560" stroke-width="2"/><path d="M14 28h8l4-10 6 20 4-10h6" fill="none" stroke="#B8F34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h2>Uma autoelétrica de empreendedoras.</h2>
+          <p>A Auto Elétrica Louzada se apresenta como empresa de empreendedoras e como um lugar que acolhe a comunidade LGBTQ+.</p>
+          <p>Aqui você explica o problema do seu jeito e é atendido com respeito.</p>
+          <div class="tags"><span>Empresa de empreendedoras</span><span>Acolhe a comunidade LGBTQ+</span></div>
+        </div>
+        <div class="bloco surge">
+          <div class="nota"><b>5,0</b><span>de 5 no Google, com 36 avaliações<br>(consulta de 03/12/2026)</span></div>
+          <blockquote>
+            “Os profissionais são excelentes, resolvem o problema de maneira rápida e com preços justos.”
+            <footer>Avaliação pública no Google Maps · consultada em 03/12/2026</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">04</span>
+        <h2>Horário e endereço</h2>
+        <p>Sábado o atendimento vai só até o meio-dia. Domingo fechado.</p>
+      </div>
+      <div class="onde">
+        <div class="bloco surge">
+          <div class="status"><span class="led" id="led"></span><div><b id="st-b">Horário</b><span id="st-s">Seg a sex 8h às 18h</span></div></div>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="bloco surge">
+          <svg class="mapa-svg" viewBox="0 0 400 150" aria-hidden="true">
+            <path d="M0 96H400" stroke="#2A4560" stroke-width="16"/>
+            <path d="M0 96H400" stroke="#0A1420" stroke-width="2" stroke-dasharray="12 10"/>
+            <path d="M120 0V150M290 0V150" stroke="#1A2F46" stroke-width="10"/>
+            <text x="14" y="128" font-family="IBM Plex Mono,monospace" font-size="11" fill="#A3B4C6" letter-spacing="1">AV. SABARÁ</text>
+            <path d="M205 82c0-14 22-14 22 0 0 10-11 20-11 20s-11-10-11-20z" fill="#B8F34A"/>
+            <circle cx="216" cy="82" r="4" fill="#0A1420"/>
+            <text x="234" y="72" font-family="IBM Plex Mono,monospace" font-size="11" fill="#E9EFF5" letter-spacing="1">Nº 145</text>
+          </svg>
+          <span class="mono">Endereço</span>
+          <h3>Av. Sabará, 145</h3>
+          <p>São Vicente · Sete Lagoas · MG</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Auto%20El%C3%A9trica%20Louzada%2C%20Av.%20Sabar%C3%A1%2C%20145%2C%20S%C3%A3o%20Vicente%2C%20Sete%20Lagoas%20-%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="zap-ir" href="#" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap"><b>Auto Elétrica Louzada</b>Av. Sabará, 145 · São Vicente · Sete Lagoas - MG · WhatsApp (31) 99527-6746</div></footer>
+<a class="btn zap" id="zap-fixo" href="#" target="_blank" rel="noopener" aria-label="Falar com a Auto Elétrica Louzada no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531995276746', NOME='Olá, Auto Elétrica Louzada!';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  document.getElementById('zap-fixo').href=wa(NOME+' Queria tirar uma dúvida sobre a parte elétrica do meu veículo.');
+  document.getElementById('zap-ir').href=wa(NOME+' Estou indo até a oficina na Av. Sabará, 145. Vocês conseguem me atender?');
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var fim=(d>=1&&d<=5)?18:(d===6?12:0);
+  var aberto=fim>0&&h>=8&&h<fim;
+  var titulo,sub;
+  if(aberto){titulo='Aberto agora';sub='Hoje até as '+fim+'h';}
+  else{
+    titulo='Fechado agora';
+    if(fim>0&&h<8) sub='Abre hoje às 8h';
+    else if(d>=0&&d<=4) sub='Abre amanhã às 8h'; // dom a qui -> dia seguinte útil
+    else if(d===5) sub='Abre sábado às 8h, até o meio-dia';
+    else sub='Abre segunda às 8h';
+  }
+  ['led','led-capa'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  document.getElementById('st-b').textContent=titulo;
+  document.getElementById('st-s').textContent=sub;
+  document.getElementById('status-capa').textContent=titulo+' · '+sub;
+  var sel=d===0?'0':(d===6?'6':'1-5'); var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // ficha do defeito
+  var f=document.getElementById('f'),tk=document.getElementById('ticket'),env=document.getElementById('enviar');
+  function val(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var veic=f.querySelector('input[name=veiculo]:checked').value;
+    var sint=[].map.call(f.querySelectorAll('#sintomas input:checked'),function(i){return i.value;});
+    var mm=[val('marca'),val('modelo')].filter(Boolean).join(' ');
+    var t=NOME+' Queria uma avaliação na parte elétrica d'+(veic==='moto'?'a minha moto':'o meu carro')+(mm?' ('+mm+')':'')+'.';
+    if(sint.length) t+='\nO problema: '+sint.join(', ')+'.';
+    if(val('obs')) t+='\nDetalhes: '+val('obs');
+    t+='\nQuando posso levar: '+val('quando').toLowerCase()+'.';
+    t+='\nVocês conseguem dar uma olhada?';
+    tk.textContent=t; env.href=wa(t);
+  }
+  f.addEventListener('input',monta); f.addEventListener('change',monta); monta();
+
+  // quadro de serviços
+  document.querySelectorAll('#quadro .fusivel').forEach(function(b){
+    b.addEventListener('click',function(){window.open(wa(NOME+' Vocês fazem '+b.dataset.s+'? Queria saber como funciona para levar o meu veículo.'),'_blank','noopener');});
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

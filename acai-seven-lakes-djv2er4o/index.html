@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Açaí Seven Lakes · Monte seu copo e peça no WhatsApp · São Vicente, Sete Lagoas</title>
+<meta name="description" content="Loja de açaí na Av. Sabará, 510c, São Vicente, Sete Lagoas. Monte o copo, escolha retirar na porta ou entrega sem contato e mande o pedido pronto no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --banana:#FFF4D6; --banana-2:#FBE7B0; --acai:#230E26; --acai-2:#3A1A3E; --acai-3:#55285A;
+  --limao:#C8F135; --limao-2:#B3E019; --tinta:#230E26; --suave:#5E4560; --claro:#E9DCE8; --linha:#EED9A2;
+  --raio:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--banana);color:var(--tinta);font:400 16px/1.6 "Onest",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acai-3);outline-offset:3px;border-radius:8px}
+.escuro :focus-visible,.escuro:focus-visible{outline-color:var(--limao)}
+.previa{background:var(--limao);color:var(--acai);font-size:13px;font-weight:500;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.gorda{font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;letter-spacing:-.01em}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--banana);border-bottom:2px solid var(--acai)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 22px/1 "Bagel Fat One",sans-serif}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--acai);color:var(--banana)}
+.btn-menu{display:none;border:2px solid var(--acai);background:var(--banana);border-radius:999px;padding:7px 16px;font:700 14px "Onest";color:var(--acai);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--banana);border-bottom:2px solid var(--acai);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--limao);color:var(--acai);font:700 16px "Onest",sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--acai);cursor:pointer;box-shadow:0 5px 0 var(--acai);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:#d6f866}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--acai)}
+.btn-linha{background:transparent;color:var(--banana);border-color:var(--banana);box-shadow:0 5px 0 var(--banana)}
+.btn-linha:hover{background:var(--acai-2)}
+.btn-linha:active{box-shadow:0 0 0 var(--banana)}
+
+/* capa */
+.capa{background:var(--acai);color:var(--banana);position:relative;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center;padding:56px 0 72px}
+.status{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--banana);border-radius:999px;padding:6px 14px 6px 10px;font-weight:500;font-size:15px}
+.ponto{width:12px;height:12px;border-radius:50%;background:#FF8FA3;flex:none}
+.ponto.on{background:var(--limao);box-shadow:0 0 0 5px rgba(200,241,53,.22)}
+.capa h1{font:400 clamp(44px,8.4vw,96px)/.92 "Bagel Fat One",sans-serif;margin:22px 0 18px;letter-spacing:-.015em}
+.capa h1 em{font-style:normal;color:var(--limao)}
+.capa p.lead{font-size:18px;max-width:42ch;margin:0 0 28px;color:var(--claro)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:14px}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;padding:0;list-style:none}
+.selos li{font-size:14px;border:1.5px solid var(--acai-3);background:var(--acai-2);border-radius:999px;padding:5px 12px}
+.arco{display:inline-block;width:22px;height:8px;border-radius:4px;margin-right:6px;vertical-align:middle;background:linear-gradient(90deg,#E40303 0 16.6%,#FF8C00 0 33.3%,#FFED00 0 50%,#008026 0 66.6%,#004DFF 0 83.3%,#750787 0)}
+.arte{position:relative;justify-self:center;width:min(380px,100%)}
+.arte svg{width:100%;height:auto;display:block}
+.flutua{animation:flutua 5s ease-in-out infinite;transform-origin:50% 80%}
+@keyframes flutua{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.capa .onda{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:40px;display:block}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr;padding:40px 0 70px}
+  .arte{width:min(260px,70%);order:-1}
+}
+
+/* faixa de opções */
+.modos{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;padding:26px 0 6px;margin:0;list-style:none;font-weight:700}
+.modos li{display:flex;align-items:center;gap:8px}
+.modos li::before{content:"";width:10px;height:10px;background:var(--acai);border-radius:3px;transform:rotate(45deg)}
+
+section{padding:72px 0}
+.olho{display:inline-block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px}
+h2{font:400 clamp(36px,5.6vw,60px)/.98 "Bagel Fat One",sans-serif;margin:0 0 14px;letter-spacing:-.01em}
+.exemplo{display:inline-block;font-size:13.5px;background:#fff;border:1.5px dashed var(--acai-3);padding:7px 12px;border-radius:12px;color:var(--acai)}
+
+/* montador */
+.montador{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start;margin-top:28px}
+.passo{border-top:2px solid var(--acai);padding:22px 0 26px}
+.passo h3{display:flex;align-items:baseline;gap:12px;margin:0 0 14px;font:700 20px "Onest"}
+.passo h3 .n{font:400 30px/1 "Bagel Fat One";color:var(--acai-3)}
+.passo h3 small{font-weight:500;font-size:14px;color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip label{display:flex;flex-direction:column;gap:2px;border:2px solid var(--acai);background:#fff;border-radius:16px;padding:10px 16px;cursor:pointer;min-width:120px;transition:background .15s,transform .12s,box-shadow .15s;user-select:none}
+.chip label b{font-weight:700}
+.chip label span{font-size:13px;color:var(--suave)}
+.chip label:hover{background:var(--banana-2)}
+.chip label:active{transform:scale(.97)}
+.chip input:checked+label{background:var(--acai);color:var(--banana);box-shadow:4px 4px 0 var(--limao-2)}
+.chip input:checked+label span{color:var(--claro)}
+.chip input:focus-visible+label{outline:3px solid var(--acai-3);outline-offset:3px}
+.chips.redondo .chip label{min-width:0;border-radius:999px;flex-direction:row;align-items:center;gap:8px;padding:9px 16px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.campos label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.campos input,.campos textarea{font:inherit;padding:12px 14px;border:2px solid var(--acai);border-radius:14px;background:#fff;color:var(--tinta);width:100%}
+.campos textarea{resize:vertical;min-height:52px}
+.campos input:focus,.campos textarea:focus{outline:3px solid var(--acai-3);outline-offset:2px}
+.campos .cheio{grid-column:1/-1}
+.qtd{display:inline-flex;align-items:center;border:2px solid var(--acai);border-radius:999px;background:#fff;overflow:hidden}
+.qtd button{width:44px;height:44px;border:0;background:none;font:700 22px "Onest";color:var(--acai);cursor:pointer}
+.qtd button:hover{background:var(--banana-2)}
+.qtd output{min-width:36px;text-align:center;font-weight:700;font-size:18px}
+.oculto{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.copo{position:sticky;top:84px;background:var(--acai);color:var(--banana);border-radius:var(--raio);padding:24px;display:grid;gap:16px}
+.copo svg{width:150px;height:auto;justify-self:center}
+.copo h3{font:400 26px/1 "Bagel Fat One";margin:0}
+.resumo{list-style:none;margin:0;padding:0;font-size:15px}
+.resumo li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--acai-3)}
+.resumo li span:first-child{color:var(--claro)}
+.resumo li span:last-child{text-align:right;font-weight:500}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.total b{font:400 26px "Bagel Fat One";color:var(--limao)}
+.copo .nota{font-size:13px;color:var(--claro);margin:0}
+.copo .btn{width:100%}
+#cobertura-calda,.cob-gota,.topo-item{transition:opacity .3s ease}
+#recheio{transition:y .35s ease,height .35s ease}
+@media (max-width:900px){.montador{grid-template-columns:1fr}.copo{position:static}}
+@media (max-width:520px){.campos{grid-template-columns:1fr}.chip label{min-width:0}}
+
+/* horário */
+.horario{background:var(--acai);color:var(--banana);border-radius:var(--raio);padding:36px;display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center}
+.horario h2 em{font-style:normal;color:var(--limao)}
+.horario p{color:var(--claro);margin:0}
+.agora{font:700 19px "Onest";color:var(--banana)!important;margin:6px 0 10px!important;display:flex;align-items:center;gap:10px}
+.semana{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.semana li{background:var(--acai-2);border:2px solid var(--acai-3);border-radius:18px;padding:14px 6px;text-align:center;display:grid;gap:6px;align-content:start;min-height:132px}
+.semana .dia{font:400 20px "Bagel Fat One"}
+.semana .h{font-size:13px;line-height:1.35;color:var(--claro)}
+.semana li.fechado{background:transparent;border-style:dashed}
+.semana li.fechado .h{color:#FFB3C1;font-weight:700}
+.semana li.longo{border-color:var(--limao)}
+.semana li.hoje{background:var(--limao);border-color:var(--limao);color:var(--acai)}
+.semana li.hoje .h{color:var(--acai);font-weight:700}
+.semana li.hoje.fechado{background:#FFB3C1;border-color:#FFB3C1}
+.legenda{font-size:13.5px;color:var(--claro);margin-top:12px!important}
+@media (max-width:900px){.horario{grid-template-columns:1fr;padding:28px 20px}}
+@media (max-width:600px){
+  .semana{grid-template-columns:1fr;gap:6px}
+  .semana li{grid-template-columns:70px 1fr;text-align:left;min-height:0;padding:10px 14px;align-items:center;border-radius:14px}
+}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.endereco{border:2px solid var(--acai);border-radius:var(--raio);padding:30px;background:#fff;display:flex;flex-direction:column;gap:14px}
+.endereco .rua{font:400 clamp(30px,4.4vw,44px)/1 "Bagel Fat One";margin:0}
+.endereco p{margin:0;color:var(--suave)}
+.endereco .btn{align-self:flex-start;margin-top:auto}
+.mapa{border-radius:var(--raio);overflow:hidden;border:2px solid var(--acai);background:var(--banana-2);min-height:260px}
+.mapa svg{width:100%;height:100%;display:block}
+@media (max-width:760px){.onde{grid-template-columns:1fr}.mapa{min-height:220px}}
+
+/* quem faz */
+.quem{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border-top:2px solid var(--acai);padding-top:40px}
+.nota5{background:var(--limao);border:2px solid var(--acai);border-radius:50%;width:196px;height:196px;display:grid;place-content:center;text-align:center;transform:rotate(-6deg)}
+.nota5 b{font:400 56px/1 "Bagel Fat One"}
+.nota5 small{font-size:12px;line-height:1.3;display:block;padding:0 28px;margin-top:4px}
+.quem p{font-size:clamp(20px,2.6vw,28px);line-height:1.3;margin:0;max-width:30ch;font-weight:500}
+.quem p strong{background:var(--acai);color:var(--banana);padding:0 8px;border-radius:8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (max-width:600px){.quem{grid-template-columns:1fr;justify-items:start}.nota5{width:180px;height:180px}}
+
+footer{background:var(--acai);color:var(--claro);padding:40px 0 110px;font-size:14px;margin-top:40px}
+footer b{color:var(--banana);font:400 26px "Bagel Fat One";display:block;margin-bottom:6px}
+footer a{color:var(--limao)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:760px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .flutua{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip label,nav a,#recheio,#cobertura-calda,.cob-gota,.topo-item{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para o Açaí Seven Lakes. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Açaí Seven Lakes, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 10h22l-3 20H9z" fill="#230E26"/><path d="M5 8c3-5 21-5 24 0z" fill="#C8F135" stroke="#230E26" stroke-width="2"/><circle cx="13" cy="5" r="2.5" fill="#230E26"/></svg>
+      Açaí Seven Lakes
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#monte">Monte o copo</a></li>
+      <li><a href="#horario">Horário</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa escuro">
+    <div class="wrap">
+      <div>
+        <span class="status" id="status-capa"><span class="ponto" id="ponto-capa"></span><span id="status-capa-txt">Horário de hoje</span></span>
+        <h1>Açaí gelado, <em>do seu jeito,</em> no São Vicente.</h1>
+        <p class="lead">Escolha tamanho, base e o que vai por cima aqui mesmo. O WhatsApp abre com o pedido escrito: é só enviar. Retire na porta da Av. Sabará ou receba com entrega sem contato.</p>
+        <div class="acoes">
+          <a class="btn" href="#monte">Montar meu açaí</a>
+          <a class="btn btn-linha" id="zap-capa" href="https://wa.me/5531971344669?text=Ol%C3%A1%2C%20A%C3%A7a%C3%AD%20Seven%20Lakes!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+        <ul class="selos" aria-label="Sobre a loja">
+          <li>Empresa de empreendedoras</li>
+          <li><span class="arco" aria-hidden="true"></span>Acolhe a comunidade LGBTQ+</li>
+          <li>5,0 no Google · 10 avaliações</li>
+        </ul>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 320 380" class="flutua">
+          <ellipse cx="160" cy="360" rx="96" ry="12" fill="#3A1A3E"/>
+          <path d="M62 120h196l-26 230H88z" fill="#FFF4D6"/>
+          <path d="M70 150h180l-21 196H91z" fill="#55285A"/>
+          <path d="M70 150h180l-4 34H74z" fill="#C8F135"/>
+          <path d="M80 236h160l-3 26H83z" fill="#FBE7B0"/>
+          <path d="M52 112c0-42 216-42 216 0" fill="#3A1A3E"/>
+          <path d="M52 112c18 0 18 22 36 22s18-22 36-22 18 26 36 26 18-26 36-26 18 22 36 22 18-22 36-22" fill="#3A1A3E"/>
+          <path d="M86 118c10 0 12 30 6 46" stroke="#3A1A3E" stroke-width="14" stroke-linecap="round" fill="none"/>
+          <path d="M226 120c-6 0-8 24-2 40" stroke="#3A1A3E" stroke-width="12" stroke-linecap="round" fill="none"/>
+          <path d="M70 92c40-30 70 10 100-12s60 10 80 4" stroke="#FF6F91" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <g><ellipse cx="118" cy="66" rx="24" ry="14" fill="#FBE7B0" stroke="#230E26" stroke-width="3"/><ellipse cx="190" cy="60" rx="22" ry="13" fill="#FBE7B0" stroke="#230E26" stroke-width="3" transform="rotate(-14 190 60)"/></g>
+          <path d="M150 40c-10-14 6-30 18-18 10-10 26 2 18 16-4 12-22 20-24 22-4-4-10-10-12-20z" fill="#FF6F91" stroke="#230E26" stroke-width="3"/>
+          <path d="M162 28l4-12" stroke="#C8F135" stroke-width="5" stroke-linecap="round"/>
+          <g fill="#C8F135"><circle cx="92" cy="96" r="4"/><circle cx="240" cy="94" r="4"/><circle cx="222" cy="78" r="3"/><circle cx="102" cy="82" r="3"/></g>
+          <rect x="200" y="0" width="14" height="120" rx="7" fill="#C8F135" stroke="#230E26" stroke-width="3" transform="rotate(14 207 60)"/>
+        </svg>
+      </div>
+    </div>
+    <svg class="onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V20c100-26 200 26 300 0s200 26 300 0 200 26 300 0 200 26 300 0v20z" fill="#FFF4D6"/></svg>
+  </div>
+
+  <ul class="wrap modos" aria-label="Formas de pedir">
+    <li>Pedido on-line</li><li>Comer no local</li><li>Retirada na porta</li><li>Entrega sem contato</li>
+  </ul>
+
+  <section id="monte">
+    <div class="wrap">
+      <div class="surge">
+        <span class="olho">Sem troca de mensagens</span>
+        <h2>Monte o copo.<br>Mande pronto.</h2>
+        <p style="max-width:56ch;margin:0 0 14px">Marque as opções, diga se vai retirar ou receber e o bairro. A loja recebe tudo escrito e só confirma o valor.</p>
+        <span class="exemplo">Tamanhos, bases, acompanhamentos e preços de exemplo: aqui entram os do Açaí Seven Lakes.</span>
+      </div>
+
+      <div class="montador">
+        <form id="form" onsubmit="return false" aria-label="Montar pedido de açaí">
+          <fieldset class="passo surge" style="border-left:0;border-right:0;border-bottom:0;margin:0;min-width:0">
+            <legend class="sr">Tamanho</legend>
+            <h3 aria-hidden="true"><span class="n">1</span>Tamanho <small>escolha um</small></h3>
+            <div class="chips" id="g-tam">
+              <div class="chip"><input type="radio" name="tam" id="t1" value="300 ml" data-f=".55"><label for="t1"><b>300 ml</b><span>R$ 00,00</span></label></div>
+              <div class="chip"><input type="radio" name="tam" id="t2" value="500 ml" data-f=".75" checked><label for="t2"><b>500 ml</b><span>R$ 00,00</span></label></div>
+              <div class="chip"><input type="radio" name="tam" id="t3" value="700 ml" data-f=".92"><label for="t3"><b>700 ml</b><span>R$ 00,00</span></label></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="passo surge" style="border-left:0;border-right:0;border-bottom:0;margin:0;min-width:0">
+            <legend class="sr">Base</legend>
+            <h3 aria-hidden="true"><span class="n">2</span>Base <small>escolha uma</small></h3>
+            <div class="chips">
+              <div class="chip"><input type="radio" name="base" id="b1" value="Açaí puro" data-c="#55285A" checked><label for="b1"><b>Açaí puro</b><span>exemplo</span></label></div>
+              <div class="chip"><input type="radio" name="base" id="b2" value="Açaí com banana" data-c="#6E3A63"><label for="b2"><b>Açaí com banana</b><span>exemplo</span></label></div>
+              <div class="chip"><input type="radio" name="base" id="b3" value="Açaí com morango" data-c="#7A2F55"><label for="b3"><b>Açaí com morango</b><span>exemplo</span></label></div>
+              <div class="chip"><input type="radio" name="base" id="b4" value="Cupuaçu" data-c="#E8D2A6"><label for="b4"><b>Cupuaçu</b><span>exemplo</span></label></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="passo surge" style="border-left:0;border-right:0;border-bottom:0;margin:0;min-width:0">
+            <legend class="sr">Acompanhamentos</legend>
+            <h3 aria-hidden="true"><span class="n">3</span>Acompanhamentos <small>marque quantos quiser</small></h3>
+            <div class="chips redondo" id="g-acomp">
+              <div class="chip"><input type="checkbox" name="acomp" id="a1" value="Granola"><label for="a1">Granola</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a2" value="Banana"><label for="a2">Banana</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a3" value="Morango"><label for="a3">Morango</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a4" value="Leite em pó"><label for="a4">Leite em pó</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a5" value="Paçoca"><label for="a5">Paçoca</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a6" value="Kiwi"><label for="a6">Kiwi</label></div>
+              <div class="chip"><input type="checkbox" name="acomp" id="a7" value="Confete"><label for="a7">Confete</label></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="passo surge" style="border-left:0;border-right:0;border-bottom:0;margin:0;min-width:0">
+            <legend class="sr">Coberturas</legend>
+            <h3 aria-hidden="true"><span class="n">4</span>Coberturas <small>marque quantas quiser</small></h3>
+            <div class="chips redondo" id="g-cob">
+              <div class="chip"><input type="checkbox" name="cob" id="c1" value="Leite condensado" data-c="#FFF4D6"><label for="c1">Leite condensado</label></div>
+              <div class="chip"><input type="checkbox" name="cob" id="c2" value="Calda de chocolate" data-c="#5A2E1A"><label for="c2">Calda de chocolate</label></div>
+              <div class="chip"><input type="checkbox" name="cob" id="c3" value="Calda de morango" data-c="#FF6F91"><label for="c3">Calda de morango</label></div>
+              <div class="chip"><input type="checkbox" name="cob" id="c4" value="Mel" data-c="#F2B544"><label for="c4">Mel</label></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="passo surge" style="border-left:0;border-right:0;border-bottom:0;margin:0;min-width:0">
+            <legend class="sr">Entrega ou retirada</legend>
+            <h3 aria-hidden="true"><span class="n">5</span>Como vai chegar até você</h3>
+            <div class="chips">
+              <div class="chip"><input type="radio" name="modo" id="m1" value="entrega" checked><label for="m1"><b>Entrega sem contato</b><span>informe o bairro</span></label></div>
+              <div class="chip"><input type="radio" name="modo" id="m2" value="retirada"><label for="m2"><b>Retiro na porta</b><span>Av. Sabará, 510c</span></label></div>
+            </div>
+            <div class="campos">
+              <label id="l-bairro">Bairro<input id="bairro" type="text" autocomplete="address-level3" placeholder="Ex.: São Vicente"></label>
+              <div style="display:grid;gap:6px;font-size:14px;font-weight:500"><span id="qtd-rot">Quantos copos iguais</span>
+                <div class="qtd" role="group" aria-labelledby="qtd-rot"><button type="button" id="menos" aria-label="Menos um copo">−</button><output id="qtd" aria-live="polite">1</output><button type="button" id="mais" aria-label="Mais um copo">+</button></div>
+              </div>
+              <label class="cheio">Alguma observação? (opcional)<textarea id="obs" rows="2" placeholder="Ex.: cobertura à parte, sem granola, troco para..."></textarea></label>
+            </div>
+          </fieldset>
+        </form>
+
+        <aside class="copo escuro" aria-label="Seu pedido">
+          <svg viewBox="0 0 160 200" aria-hidden="true">
+            <defs><clipPath id="corpo"><path d="M20 40h120l-14 150H34z"/></clipPath></defs>
+            <path d="M20 40h120l-14 150H34z" fill="#3A1A3E" stroke="#FFF4D6" stroke-width="3"/>
+            <g clip-path="url(#corpo)">
+              <rect id="recheio" x="0" y="80" width="160" height="120" fill="#55285A"/>
+              <rect id="faixa-acomp" x="0" y="0" width="160" height="10" fill="#FBE7B0" opacity="0"/>
+            </g>
+            <g id="topos"></g>
+            <path id="cobertura-calda" d="M30 82c12 6 22-4 34 2s22-4 34 2 22-4 34 0" stroke="#FFF4D6" stroke-width="6" stroke-linecap="round" fill="none" opacity="0"/>
+            <rect x="18" y="34" width="124" height="8" rx="4" fill="#FFF4D6"/>
+          </svg>
+          <h3>Seu copo</h3>
+          <ul class="resumo" id="resumo"></ul>
+          <div class="total"><span>Valor</span><b>R$ 00,00</b></div>
+          <p class="nota">Preço de exemplo. A loja confirma o valor certo pelo WhatsApp.</p>
+          <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario" style="padding-top:0">
+    <div class="wrap horario escuro surge">
+      <div>
+        <span class="olho" style="color:var(--limao)">Antes de sair de casa</span>
+        <h2>Tá aberto <em>agora?</em></h2>
+        <p class="agora"><span class="ponto" id="ponto-h"></span><span id="agora-txt">Confira o horário ao lado</span></p>
+        <p id="proxima">Quarta a loja fecha. Domingo abre mais tarde e vai até as 21h.</p>
+      </div>
+      <div>
+        <ul class="semana" id="semana">
+          <li data-d="1"><span class="dia">Seg</span><span class="h">12h às 19h30</span></li>
+          <li data-d="2"><span class="dia">Ter</span><span class="h">12h às 19h30</span></li>
+          <li data-d="3" class="fechado"><span class="dia">Qua</span><span class="h">Fechado</span></li>
+          <li data-d="4"><span class="dia">Qui</span><span class="h">12h às 19h30</span></li>
+          <li data-d="5"><span class="dia">Sex</span><span class="h">12h às 19h30</span></li>
+          <li data-d="6"><span class="dia">Sáb</span><span class="h">12h às 19h30</span></li>
+          <li data-d="0" class="longo"><span class="dia">Dom</span><span class="h">13h às 21h</span></li>
+        </ul>
+        <p class="legenda">Horário de Brasília, conforme o cadastro da loja no Google. O dia de hoje fica destacado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="surge"><span class="olho">Onde fica</span><h2>No São Vicente,<br>na Av. Sabará.</h2></div>
+      <div class="onde" style="margin-top:24px">
+        <div class="endereco surge">
+          <p class="rua">Av. Sabará, 510c</p>
+          <p>São Vicente · Sete Lagoas · MG</p>
+          <p>Dá para comer no local, retirar na porta ou pedir entrega sem contato.</p>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=A%C3%A7a%C3%AD+Seven+Lakes+Av.+Sabar%C3%A1+510c+S%C3%A3o+Vicente+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+        <div class="mapa surge" aria-hidden="true">
+          <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="280" fill="#FBE7B0"/>
+            <g stroke="#FFF4D6" stroke-width="16" fill="none">
+              <path d="M-20 70L420 120"/><path d="M-20 210L420 250"/><path d="M90 -20L60 300"/><path d="M300 -20L330 300"/>
+            </g>
+            <path d="M-20 150C100 130 220 170 420 140" stroke="#230E26" stroke-width="22" fill="none"/>
+            <path d="M-20 150C100 130 220 170 420 140" stroke="#C8F135" stroke-width="3" stroke-dasharray="12 10" fill="none"/>
+            <text x="24" y="128" font-family="Onest,sans-serif" font-weight="700" font-size="14" fill="#230E26">Av. Sabará</text>
+            <g transform="translate(200 150)">
+              <path d="M0 0c-22-26-30-38-30-52a30 30 0 0160 0c0 14-8 26-30 52z" fill="#230E26"/>
+              <circle cx="0" cy="-52" r="12" fill="#C8F135"/>
+            </g>
+            <text x="230" y="214" font-family="Onest,sans-serif" font-weight="700" font-size="13" fill="#5E4560">São Vicente</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap quem surge">
+      <div class="nota5"><b>5,0</b><small>10 avaliações no Google (consulta de 03/12/2026)</small></div>
+      <p>Uma loja de <strong>empreendedoras</strong>, que <strong>acolhe a comunidade LGBTQ+</strong>. Pode chegar, sentar e montar o seu.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="escuro"><div class="wrap"><b>Açaí Seven Lakes</b>Av. Sabará, 510c · São Vicente · Sete Lagoas · MG · WhatsApp <a href="https://wa.me/5531971344669?text=Ol%C3%A1%2C%20A%C3%A7a%C3%AD%20Seven%20Lakes!" target="_blank" rel="noopener">(31) 97134-4669</a><br>Seg, ter, qui, sex e sáb 12h às 19h30 · Quarta fechado · Domingo 13h às 21h</div></footer>
+<a class="btn zap" href="https://wa.me/5531971344669?text=Ol%C3%A1%2C%20A%C3%A7a%C3%AD%20Seven%20Lakes!%20Queria%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Falar com o Açaí Seven Lakes no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531971344669';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(s){return document.querySelector(s);}
+  function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s));}
+
+  // menu
+  var bm=$('.btn-menu'),nav=$('#nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var H={0:[13,21],1:[12,19.5],2:[12,19.5],3:null,4:[12,19.5],5:[12,19.5],6:[12,19.5]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function fmt(h){var m=Math.round((h%1)*60);return Math.floor(h)+'h'+(m?String(m).padStart(2,'0'):'');}
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hoje=H[d];
+  var aberto=!!(hoje&&h>=hoje[0]&&h<hoje[1]);
+  var txt,prox;
+  if(aberto){
+    txt='Aberto agora';
+    prox='Hoje fecha às '+fmt(hoje[1])+'. Dá tempo de pedir.';
+  }else{
+    txt='Fechado agora';
+    if(hoje&&h<hoje[0]){prox='Hoje abre às '+fmt(hoje[0])+'.';}
+    else{
+      for(var i=1;i<=7;i++){var dd=(d+i)%7;if(H[dd]){prox='Abre '+(i===1?'amanhã ('+NOMES[dd]+')':NOMES[dd])+' às '+fmt(H[dd][0])+'.';break;}}
+    }
+    if(d===3)prox='Quarta é dia de folga. '+prox;
+  }
+  ['ponto-capa','ponto-h'].forEach(function(id){$('#'+id).classList.toggle('on',aberto);});
+  $('#agora-txt').textContent=txt;
+  $('#proxima').textContent=prox;
+  $('#status-capa-txt').textContent=txt+' · '+(aberto?'até '+fmt(hoje[1]):prox.replace(/^Quarta é dia de folga\. /,'').replace(/\.$/,''));
+  var li=$('#semana li[data-d="'+d+'"]'); if(li){li.classList.add('hoje');li.setAttribute('aria-current','date');}
+
+  // montador
+  var qtd=1,envia=$('#enviar'),resumo=$('#resumo'),SVGNS='http://www.w3.org/2000/svg';
+  function marcado(nm){var e=document.querySelector('input[name="'+nm+'"]:checked');return e;}
+  function lista(nm){return $$('input[name="'+nm+'"]:checked');}
+  function item(a,b){var l=document.createElement('li');var x=document.createElement('span');x.textContent=a;var y=document.createElement('span');y.textContent=b;l.appendChild(x);l.appendChild(y);return l;}
+  function desenha(){
+    var t=marcado('tam'),b=marcado('base'),ac=lista('acomp'),cb=lista('cob');
+    var f=parseFloat(t.dataset.f),top=190-150*f;
+    var r=$('#recheio');r.setAttribute('y',top);r.setAttribute('height',200-top);r.setAttribute('fill',b.dataset.c);
+    var fa=$('#faixa-acomp');fa.setAttribute('y',top+(190-top)*0.5);fa.setAttribute('opacity',ac.length?1:0);
+    var cal=$('#cobertura-calda');
+    if(cb.length){cal.setAttribute('opacity',1);cal.setAttribute('stroke',cb[cb.length-1].dataset.c);cal.setAttribute('transform','translate(0 '+(top-80)+')');}else cal.setAttribute('opacity',0);
+    var g=$('#topos');while(g.firstChild)g.removeChild(g.firstChild);
+    var cores=['#C8F135','#FF6F91','#FBE7B0','#FFF4D6','#F2B544','#9AD94A','#FF9EB3'];
+    ac.forEach(function(el,i){
+      var c=document.createElementNS(SVGNS,'circle');
+      c.setAttribute('cx',38+((i*29)%88));c.setAttribute('cy',top-4-(i%2)*7);c.setAttribute('r',7);
+      c.setAttribute('fill',cores[$$('input[name="acomp"]').indexOf(el)%cores.length]);c.setAttribute('stroke','#230E26');c.setAttribute('stroke-width','2');c.setAttribute('class','topo-item');
+      g.appendChild(c);
+    });
+  }
+  function monta(){
+    var t=marcado('tam').value,b=marcado('base').value,ac=lista('acomp').map(function(e){return e.value;}),cb=lista('cob').map(function(e){return e.value;});
+    var modo=marcado('modo').value,bairro=$('#bairro').value.trim(),obs=$('#obs').value.trim();
+    $('#l-bairro').classList.toggle('oculto',modo!=='entrega');
+    resumo.innerHTML='';
+    resumo.appendChild(item('Copos',qtd+' × '+t));
+    resumo.appendChild(item('Base',b));
+    resumo.appendChild(item('Acompanhamentos',ac.length?ac.join(', '):'nenhum'));
+    resumo.appendChild(item('Coberturas',cb.length?cb.join(', '):'nenhuma'));
+    resumo.appendChild(item(modo==='entrega'?'Entrega sem contato':'Retirada','' +(modo==='entrega'?(bairro||'bairro?'):'na porta')));
+    var m='Olá, Açaí Seven Lakes! Quero pedir '+(qtd>1?qtd+' copos iguais':'um açaí')+':'
+      +'\nTamanho: '+t+'\nBase: '+b
+      +'\nAcompanhamentos: '+(ac.length?ac.join(', '):'nenhum')
+      +'\nCoberturas: '+(cb.length?cb.join(', '):'nenhuma')
+      +(modo==='entrega'?'\nQuero entrega sem contato'+(bairro?' no bairro '+bairro:'')+'.':'\nVou retirar na porta, na Av. Sabará.')
+      +(obs?'\nObservação: '+obs:'')
+      +'\nPode me confirmar o valor?';
+    envia.href=wa(m);
+    desenha();
+  }
+  $$('#form input,#form textarea').forEach(function(e){e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  $('#mais').addEventListener('click',function(){if(qtd<20){qtd++;$('#qtd').textContent=qtd;monta();}});
+  $('#menos').addEventListener('click',function(){if(qtd>1){qtd--;$('#qtd').textContent=qtd;monta();}});
+  monta();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    $$('.surge').forEach(function(el){io.observe(el);});
+  } else $$('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Starbike Bicicletaria · Oficina de bicicleta no São Geraldo, Sete Lagoas</title>
+<meta name="description" content="Oficina e loja de bicicleta na Rua Dr. Sebastião Mascarenhas, 287, São Geraldo, Sete Lagoas. Descreva o problema da bike e combine pelo WhatsApp quando levar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --petroleo:#0E2A2F; --petroleo-2:#143840; --linha:#2B4D54;
+  --papel:#E9EDE6; --papel-2:#DCE3DB; --laranja:#FF7A1A; --laranja-2:#FF9445;
+  --claro:#E9EDE6; --suave-escuro:#A9BDBB; --texto:#0E2A2F; --suave:#47595C;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--petroleo);color:var(--claro);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.claro :focus-visible{outline-color:var(--texto)}
+.previa{background:var(--laranja);color:var(--texto);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.mono{font:500 12px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font-family:"Unbounded",sans-serif;margin:0;overflow-wrap:break-word}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--petroleo);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px "Unbounded",sans-serif;letter-spacing:-.01em}
+.marca small{display:block;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--suave-escuro);text-transform:uppercase}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--laranja);color:#fff}
+.btn-menu{display:none;background:none;border:1.5px solid var(--claro);color:var(--claro);padding:8px 14px;font:500 13px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.btn-menu:active{transform:translateY(1px)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--petroleo);border-bottom:2px solid var(--laranja);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:13px 4px;border-bottom:1px solid var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--laranja);color:var(--texto);font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;padding:15px 22px;border:0;cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));transition:background .2s,transform .12s}
+.btn:hover{background:var(--laranja-2)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:none;color:var(--claro);box-shadow:inset 0 0 0 1.5px var(--claro);clip-path:none}
+.btn-linha:hover{background:var(--petroleo-2)}
+.claro .btn-linha{color:var(--texto);box-shadow:inset 0 0 0 1.5px var(--texto)}
+.claro .btn-linha:hover{background:var(--papel-2)}
+
+/* capa */
+.capa{position:relative;padding:40px 0 56px;background-image:linear-gradient(var(--linha) 1px,transparent 1px),linear-gradient(90deg,var(--linha) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px}
+.capa::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,42,47,.55),rgba(14,42,47,.92) 70%,var(--petroleo));pointer-events:none}
+.capa .wrap{position:relative;display:grid;grid-template-columns:1fr;gap:28px}
+.capa h1{font-weight:800;font-size:clamp(29px,6.6vw,62px);line-height:1.04;letter-spacing:-.03em;max-width:15ch}
+.capa h1 em{font-style:normal;color:var(--laranja)}
+.capa .lead{font-size:18px;color:#CFDAD7;max-width:44ch;margin:18px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.fichas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.ficha{border:1px solid var(--linha);background:var(--petroleo);padding:10px 14px;display:flex;align-items:center;gap:10px;font-size:14px}
+.ficha b{font:800 20px "Unbounded",sans-serif;color:#fff}
+.led{width:10px;height:10px;border-radius:50%;background:#8a9a98;flex:none}
+.led.on{background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+.led.pausa{background:var(--laranja);box-shadow:0 0 0 4px rgba(255,122,26,.2)}
+
+.prancheta{position:relative;border:1px solid var(--linha);background:rgba(14,42,47,.85);padding:16px 16px 12px}
+.prancheta .topo{display:flex;justify-content:space-between;color:var(--suave-escuro);margin-bottom:6px}
+.desenho{position:relative}
+.desenho svg{display:block;width:100%;height:auto}
+.desenho .tr{fill:none;stroke:var(--claro);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.desenho .fino{fill:none;stroke:var(--suave-escuro);stroke-width:1.2}
+.desenho .cota{fill:none;stroke:var(--laranja);stroke-width:1.2}
+.desenho text{font:500 11px "IBM Plex Mono",monospace;fill:var(--suave-escuro);letter-spacing:.06em}
+.gira{transform-box:fill-box;transform-origin:center;animation:gira 9s linear infinite}
+.gira-r{transform-box:fill-box;transform-origin:center;animation:gira 3.6s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.ponto{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;border:2px solid var(--laranja);background:var(--petroleo);color:var(--laranja);font:500 13px "IBM Plex Mono",monospace;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s,transform .15s}
+.ponto:hover,.ponto:focus-visible{background:var(--laranja);color:var(--texto);transform:translate(-50%,-50%) scale(1.1)}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--suave-escuro)}
+.legenda span b{color:var(--laranja);font-weight:500}
+@media (min-width:900px){
+  .capa{padding:64px 0 80px}
+  .capa .wrap{grid-template-columns:1fr 1.05fr;align-items:center;gap:40px}
+}
+
+/* seções */
+section{padding:72px 0}
+.etiqueta{display:inline-block;color:var(--laranja);margin-bottom:12px}
+.claro .etiqueta{color:#B34A00}
+h2{font-weight:800;font-size:clamp(26px,4.6vw,46px);line-height:1.06;letter-spacing:-.03em}
+.claro{background:var(--papel);color:var(--texto)}
+.exemplo{display:inline-block;font-size:13px;border:1px dashed currentColor;padding:6px 10px;color:var(--suave)}
+.escuro .exemplo{color:var(--suave-escuro)}
+
+/* ordem de serviço */
+.os{display:grid;gap:24px;grid-template-columns:1fr}
+.os-intro p{color:var(--suave);max-width:42ch}
+.form-os{background:#fff;border:1.5px solid var(--texto);padding:22px;display:grid;gap:22px}
+.form-os fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+.form-os legend{font:600 15px "IBM Plex Sans",sans-serif;margin-bottom:10px;padding:0}
+.form-os legend .mono{color:#B34A00;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:block;padding:9px 14px;border:1.5px solid #9AA8A6;font-size:15px;cursor:pointer;transition:background .15s,border-color .15s,color .15s;user-select:none}
+.chip span:hover{border-color:var(--texto)}
+.chip input:checked+span{background:var(--texto);border-color:var(--texto);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--laranja);outline-offset:2px}
+.form-os textarea,.form-os select{font:inherit;width:100%;padding:12px 14px;border:1.5px solid #9AA8A6;background:var(--papel);color:var(--texto);border-radius:0}
+.form-os textarea{min-height:86px;resize:vertical}
+.form-os textarea:focus,.form-os select:focus{border-color:var(--texto);outline:2px solid var(--laranja);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--texto);margin-top:2px;flex:none}
+.recibo{background:var(--petroleo);color:var(--claro);padding:20px;font:500 14px/1.6 "IBM Plex Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-left:4px solid var(--laranja);margin:0}
+.recibo-cab{display:flex;justify-content:space-between;color:var(--suave);margin-bottom:8px}
+@media (min-width:900px){.os{grid-template-columns:.8fr 1.2fr;gap:40px}.os-intro{position:sticky;top:96px;align-self:start}}
+
+/* serviços */
+.servicos-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha);counter-reset:item}
+.lista li{display:grid;grid-template-columns:48px 1fr;gap:6px 14px;padding:18px 0;border-bottom:1px solid var(--linha);align-items:baseline;transition:background .2s}
+.lista li:hover{background:var(--petroleo-2)}
+.lista li::before{counter-increment:item;content:counter(item,decimal-leading-zero);font:500 13px "IBM Plex Mono",monospace;color:var(--laranja);padding-left:4px}
+.lista h3{font-weight:600;font-size:clamp(17px,2.4vw,22px);letter-spacing:-.01em}
+.lista p{grid-column:2;margin:0;color:var(--suave-escuro);font-size:15px}
+.lista a{grid-column:2;justify-self:start;font-size:14px;font-weight:600;color:var(--laranja);text-underline-offset:4px}
+@media (min-width:860px){
+  .lista li{grid-template-columns:64px 1.1fr 1.4fr auto;align-items:center}
+  .lista p,.lista a{grid-column:auto}
+}
+.loja{margin-top:36px;display:grid;gap:16px;grid-template-columns:1fr;border:1px solid var(--laranja);padding:22px}
+.loja h3{font-weight:600;font-size:20px}
+.loja p{margin:6px 0 0;color:#CFDAD7}
+@media (min-width:760px){.loja{grid-template-columns:1fr auto;align-items:center}}
+
+/* avaliação */
+.voz{display:grid;gap:24px;grid-template-columns:1fr;align-items:center}
+.nota-g{display:flex;align-items:baseline;gap:12px}
+.nota-g b{font:800 clamp(64px,12vw,112px)/1 "Unbounded",sans-serif;letter-spacing:-.05em}
+.nota-g span{color:var(--suave);font-size:15px}
+blockquote{margin:0;border-left:4px solid var(--laranja);padding:4px 0 4px 20px}
+blockquote p{font:600 clamp(20px,2.8vw,28px)/1.35 "IBM Plex Sans",sans-serif;margin:0 0 12px}
+blockquote footer{color:var(--suave);font-size:14px}
+.selo{margin-top:16px;font-size:15px;color:var(--suave)}
+@media (min-width:860px){.voz{grid-template-columns:.8fr 1.2fr;gap:48px}}
+
+/* horário e endereço */
+.onde{display:grid;gap:18px;grid-template-columns:1fr}
+.painel{border:1px solid var(--linha);padding:24px}
+.status{display:flex;align-items:center;gap:12px;font:800 clamp(20px,3vw,28px)/1.2 "Unbounded",sans-serif;margin:8px 0 6px}
+.status-sub{color:var(--suave-escuro);margin:0 0 22px}
+.regua{position:relative;height:44px;border:1px solid var(--linha);background:repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 1px),var(--linha) calc(100%/12 - 1px) calc(100%/12))}
+.faixa{position:absolute;top:6px;bottom:6px;background:var(--claro)}
+.faixa.almoco{background:repeating-linear-gradient(135deg,var(--laranja) 0 4px,transparent 4px 9px);opacity:.9}
+.agora{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--laranja)}
+.agora::after{content:"agora";position:absolute;top:-18px;left:50%;transform:translateX(-50%);font:500 11px "IBM Plex Mono",monospace;color:var(--laranja)}
+.regua-n{display:flex;justify-content:space-between;color:var(--suave-escuro);margin-top:6px}
+.legenda-r{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:14px;color:var(--suave-escuro)}
+.legenda-r i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle;background:var(--claro)}
+.legenda-r i.al{background:repeating-linear-gradient(135deg,var(--laranja) 0 3px,transparent 3px 6px)}
+.horas{list-style:none;margin:24px 0 0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--linha);flex-wrap:wrap}
+.horas li span:last-child{text-align:right}
+.horas li.hoje{color:#fff;font-weight:600}
+.horas li.hoje span:first-child::after{content:" · hoje";color:var(--laranja);font-weight:500}
+.endereco h3{font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.15;letter-spacing:-.02em;margin:8px 0 10px}
+.endereco p{color:#CFDAD7;margin:0 0 20px}
+.mapa-art{margin:0 0 20px;border:1px solid var(--linha)}
+.mapa-art svg{display:block;width:100%;height:auto}
+@media (min-width:900px){.onde{grid-template-columns:1.2fr 1fr}}
+
+footer.rodape{border-top:1px solid var(--linha);padding:32px 0 110px;color:var(--suave-escuro);font-size:14px}
+footer.rodape b{display:block;color:#fff;font:800 18px "Unbounded",sans-serif;margin-bottom:6px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@media (min-width:900px){.zap{display:none}footer.rodape{padding-bottom:40px}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .gira,.gira-r{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.ponto,.chip span,nav a,.lista li{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Starbike Bicicletaria. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Starbike Bicicletaria, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="13" fill="none" stroke="#FF7A1A" stroke-width="4" stroke-dasharray="3 2.2"/><circle cx="18" cy="18" r="6" fill="#E9EDE6"/></svg>
+      <span>Starbike<small>Oficina · Bicicletaria</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#diagnostico">Levar a bike</a></li>
+      <li><a href="#servicos">O que a oficina faz</a></li>
+      <li><a href="#horario">Horário</a></li>
+      <li><a href="#endereco">Endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="mono etiqueta">Oficina e loja de bicicleta · São Geraldo · Sete Lagoas</span>
+        <h1 id="t-capa">Conta o que a bike tem. <em>A oficina resolve.</em></h1>
+        <p class="lead">Freio, marcha, pneu ou corrente: descreva o problema aqui, mande foto ou vídeo pelo WhatsApp e combine o melhor horário para levar.</p>
+        <div class="acoes">
+          <a class="btn" href="#diagnostico">Descrever o problema</a>
+          <a class="btn btn-linha" href="#horario">Ver horário de hoje</a>
+        </div>
+        <div class="fichas">
+          <div class="ficha"><span class="led" id="led-capa"></span><span id="status-capa">Horário</span></div>
+          <div class="ficha"><b>5,0</b><span>124 avaliações no Google<br><small>(consulta de 03/12/2026)</small></span></div>
+          <div class="ficha"><span>Empresa de empreendedoras</span></div>
+        </div>
+      </div>
+
+      <figure class="prancheta" style="margin:0">
+        <div class="topo mono"><span>Fig. 01 · onde dói?</span><span>toque num número</span></div>
+        <div class="desenho">
+          <svg viewBox="0 0 600 390" role="img" aria-label="Desenho técnico de uma bicicleta com pontos numerados: freio, marcha, pneu e corrente">
+            <!-- cotas -->
+            <path class="cota" d="M140 372 H460 M140 364 v16 M460 364 v16" />
+            <text x="262" y="362">entre-eixos</text>
+            <path class="fino" d="M30 270 H580" stroke-dasharray="4 6"/>
+            <!-- rodas -->
+            <g class="gira-r"><circle class="fino" cx="140" cy="270" r="80" stroke-dasharray="2 9"/><path class="fino" d="M140 190 V350 M60 270 H220 M83 213 L197 327 M197 213 L83 327"/></g>
+            <g class="gira-r"><circle class="fino" cx="460" cy="270" r="80" stroke-dasharray="2 9"/><path class="fino" d="M460 190 V350 M380 270 H540 M403 213 L517 327 M517 213 L403 327"/></g>
+            <circle class="tr" cx="140" cy="270" r="92"/><circle class="fino" cx="140" cy="270" r="84"/>
+            <circle class="tr" cx="460" cy="270" r="92"/><circle class="fino" cx="460" cy="270" r="84"/>
+            <!-- quadro -->
+            <path class="tr" d="M140 270 L282 272 L250 132 Z"/>
+            <path class="tr" d="M250 132 L418 124 L282 272"/>
+            <path class="tr" d="M418 124 L430 168 L460 270"/>
+            <path class="tr" d="M250 132 L242 100 M214 96 H268"/>
+            <path class="tr" d="M418 124 L412 96 L452 90"/>
+            <!-- transmissão -->
+            <path class="fino" d="M282 246 L140 258 M282 298 L140 282" stroke="#FF7A1A" stroke-width="1.6"/>
+            <g class="gira"><circle cx="282" cy="272" r="26" fill="none" stroke="#E9EDE6" stroke-width="5" stroke-dasharray="4 3"/></g>
+            <circle cx="282" cy="272" r="6" fill="#E9EDE6"/>
+            <path class="tr" d="M282 272 L304 300 M298 304 H314"/>
+            <circle cx="140" cy="270" r="12" fill="none" stroke="#E9EDE6" stroke-width="3" stroke-dasharray="3 2"/>
+            <path class="tr" d="M140 270 L150 300 L138 312" stroke-width="2.4"/>
+            <!-- freio -->
+            <path class="cota" d="M436 182 l14 -6 M438 192 l14 -6" stroke-width="2.2"/>
+            <text x="20" y="30">STARBIKE / OFICINA</text>
+            <text x="470" y="30">ESC. 1:12</text>
+          </svg>
+          <button class="ponto" type="button" style="left:75%;top:46%" data-p="Freio" aria-label="Marcar problema: freio">1</button>
+          <button class="ponto" type="button" style="left:23.5%;top:84%" data-p="Marcha" aria-label="Marcar problema: marcha">2</button>
+          <button class="ponto" type="button" style="left:92%;top:83%" data-p="Pneu ou câmara" aria-label="Marcar problema: pneu ou câmara">3</button>
+          <button class="ponto" type="button" style="left:35%;top:66%" data-p="Corrente" aria-label="Marcar problema: corrente">4</button>
+        </div>
+        <figcaption class="legenda mono"><span><b>1</b> freio</span><span><b>2</b> marcha</span><span><b>3</b> pneu</span><span><b>4</b> corrente</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="diagnostico" class="claro" aria-labelledby="t-diag">
+    <div class="wrap os">
+      <div class="os-intro surge">
+        <span class="mono etiqueta">Ordem de serviço · passo 1</span>
+        <h2 id="t-diag">Antes de levar, conta o que está acontecendo.</h2>
+        <p>Marque o tipo de bike, o problema e quando você pode passar na oficina. O WhatsApp da Starbike abre com tudo escrito. Se der, mande uma foto ou um vídeo curto do defeito: ajuda a entender antes de a bike chegar.</p>
+        <p class="exemplo">As opções abaixo são exemplos. A Starbike ajusta a lista como preferir.</p>
+      </div>
+
+      <form class="form-os surge" id="f-os" onsubmit="return false" aria-describedby="recibo">
+        <fieldset>
+          <legend><span class="mono">01</span>Que bike é?</legend>
+          <div class="chips" id="tipo">
+            <label class="chip"><input type="radio" name="tipo" value="Urbana / passeio" checked><span>Urbana / passeio</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="Mountain bike"><span>Mountain bike</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="Speed / estrada"><span>Speed / estrada</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="Infantil"><span>Infantil</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="Elétrica"><span>Elétrica</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="Outra"><span>Outra</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="mono">02</span>O que está acontecendo? <small style="font-weight:400">(pode marcar mais de um)</small></legend>
+          <div class="chips" id="prob">
+            <label class="chip"><input type="checkbox" value="Freio"><span>Freio</span></label>
+            <label class="chip"><input type="checkbox" value="Marcha"><span>Marcha</span></label>
+            <label class="chip"><input type="checkbox" value="Pneu ou câmara"><span>Pneu ou câmara</span></label>
+            <label class="chip"><input type="checkbox" value="Corrente"><span>Corrente</span></label>
+            <label class="chip"><input type="checkbox" value="Barulho estranho"><span>Barulho estranho</span></label>
+            <label class="chip"><input type="checkbox" value="Revisão geral"><span>Revisão geral</span></label>
+            <label class="chip"><input type="checkbox" value="Outro"><span>Outro</span></label>
+          </div>
+          <label for="detalhe" class="mono" style="margin-top:6px;color:var(--suave)">Detalhe, se quiser</label>
+          <textarea id="detalhe" placeholder="Ex.: o freio de trás está fraco e a corrente pula na subida"></textarea>
+        </fieldset>
+        <fieldset>
+          <legend><span class="mono">03</span>Quando você pode levar?</legend>
+          <select id="quando" aria-label="Quando você pode levar a bike">
+            <option>Hoje</option><option>Amanhã</option><option>Ainda esta semana</option><option>Sábado de manhã</option><option>Prefiro combinar</option>
+          </select>
+          <label class="check"><input type="checkbox" id="foto" checked> Posso mandar foto ou vídeo do problema pelo WhatsApp</label>
+        </fieldset>
+        <div>
+          <div class="recibo-cab mono"><span>Mensagem que vai</span><span id="os-n">OS · rascunho</span></div>
+          <pre class="recibo" id="recibo" aria-live="polite"></pre>
+        </div>
+        <a class="btn" id="os-enviar" href="https://wa.me/5531988721395" target="_blank" rel="noopener">Enviar para a oficina no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="servicos" class="escuro" aria-labelledby="t-serv">
+    <div class="wrap">
+      <div class="servicos-cab surge">
+        <div><span class="mono etiqueta">Bancada · o que passa por aqui</span><h2 id="t-serv">O que a oficina faz.</h2></div>
+        <p class="exemplo">Lista de exemplo, sem preço e sem prazo: a Starbike confirma os serviços dela. O orçamento sai depois de ver a bike.</p>
+      </div>
+      <ul class="lista surge">
+        <li><h3>Freios</h3><p>Regulagem, troca de pastilha ou sapata, cabo frouxo.</p><a href="#" data-s="o freio">Perguntar sobre freio</a></li>
+        <li><h3>Câmbio e marchas</h3><p>Marcha que pula, não entra ou fica fazendo barulho.</p><a href="#" data-s="as marchas">Perguntar sobre marcha</a></li>
+        <li><h3>Pneu e câmara</h3><p>Furo, pneu gasto, troca de câmara.</p><a href="#" data-s="o pneu">Perguntar sobre pneu</a></li>
+        <li><h3>Corrente e transmissão</h3><p>Corrente que cai, ressecada ou esticada.</p><a href="#" data-s="a corrente">Perguntar sobre corrente</a></li>
+        <li><h3>Revisão geral</h3><p>Aquela olhada completa antes de voltar a pedalar.</p><a href="#" data-s="uma revisão geral">Perguntar sobre revisão</a></li>
+        <li><h3>Rodas e raios</h3><p>Roda torta, raio quebrado, folga no cubo.</p><a href="#" data-s="a roda">Perguntar sobre roda</a></li>
+      </ul>
+      <div class="loja surge">
+        <div>
+          <span class="mono etiqueta">Também é loja</span>
+          <h3>Precisa de uma peça ou acessório?</h3>
+          <p>Dá para comprar na loja ou pedir e retirar na porta. Pergunte pelo WhatsApp se tem o que você procura.</p>
+        </div>
+        <a class="btn" id="loja-zap" href="https://wa.me/5531988721395" target="_blank" rel="noopener">Perguntar se tem</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro" aria-label="Avaliações no Google">
+    <div class="wrap voz">
+      <div class="surge">
+        <span class="mono etiqueta">Quem já levou a bike</span>
+        <div class="nota-g"><b>5,0</b><span>124 avaliações<br>no Google</span></div>
+        <p class="selo">Nota consultada em 03/12/2026.</p>
+      </div>
+      <blockquote class="surge">
+        <span class="mono" style="display:block;margin-bottom:14px;color:var(--suave)">Uma das avaliações</span>
+        <p>“Muita clareza e eficiência na resolução do problema que eu estava na bike.”</p>
+        <footer>Avaliação pública no Google Maps · consultada em 03/12/2026</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="horario" aria-labelledby="t-hor">
+    <div class="wrap">
+      <span class="mono etiqueta surge">Horário e endereço</span>
+      <h2 id="t-hor" class="surge" style="margin-bottom:28px">Atenção à pausa do almoço.</h2>
+      <div class="onde">
+        <div class="painel surge">
+          <span class="mono" style="color:var(--suave-escuro)" id="hoje-nome">Hoje</span>
+          <p class="status"><span class="led" id="led"></span><span id="status-t">Carregando horário</span></p>
+          <p class="status-sub" id="status-s">Segunda a sexta, 8h às 11h e 13h às 18h.</p>
+          <div class="regua" id="regua" aria-hidden="true"></div>
+          <div class="regua-n mono" aria-hidden="true"><span>7h</span><span>10h</span><span>13h</span><span>16h</span><span>19h</span></div>
+          <div class="legenda-r"><span><i></i>Aberto</span><span><i class="al"></i>Almoço (fechado)</span></div>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 11h · 13h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="painel endereco surge" id="endereco">
+          <span class="mono" style="color:var(--suave-escuro)">Onde fica</span>
+          <h3>R. Dr. Sebastião Mascarenhas, 287</h3>
+          <p>São Geraldo · Sete Lagoas · MG<br>Compras na loja e retirada na porta.</p>
+          <div class="mapa-art" aria-hidden="true">
+            <svg viewBox="0 0 400 170">
+              <rect width="400" height="170" fill="#143840"/>
+              <path d="M0 52 H400 M0 128 H400 M92 0 V170 M232 0 V170 M330 0 V170" stroke="#2B4D54" stroke-width="14"/>
+              <path d="M0 90 C120 84 250 98 400 88" stroke="#E9EDE6" stroke-width="6" fill="none"/>
+              <circle cx="182" cy="90" r="16" fill="none" stroke="#FF7A1A" stroke-width="3"/>
+              <circle cx="182" cy="90" r="6" fill="#FF7A1A"/>
+              <text x="206" y="80" fill="#E9EDE6" font-family="IBM Plex Mono, monospace" font-size="12">nº 287</text>
+              <text x="12" y="160" fill="#A9BDBB" font-family="IBM Plex Mono, monospace" font-size="11">SÃO GERALDO · ilustração</text>
+            </svg>
+          </div>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Starbike+Bicicletaria+R.+Dr.+Sebasti%C3%A3o+Mascarenhas+287+S%C3%A3o+Geraldo+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="chegando" href="https://wa.me/5531988721395" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap"><b>Starbike Bicicletaria</b>Oficina e loja de bicicleta · R. Dr. Sebastião Mascarenhas, 287 · São Geraldo · Sete Lagoas · MG · WhatsApp (31) 98872-1395</div></footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531988721395" target="_blank" rel="noopener" aria-label="Falar com a Starbike no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531988721395';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a?'true':'false');bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // links simples
+  document.getElementById('zap-fixo').href=wa('Olá, Starbike! Queria falar com a oficina sobre a minha bike.');
+  document.getElementById('loja-zap').href=wa('Olá, Starbike! Vocês têm esta peça/acessório para bike: ');
+  document.getElementById('chegando').href=wa('Olá, Starbike! Estou indo levar a minha bike na oficina agora.');
+  document.querySelectorAll('.lista a').forEach(function(a){
+    a.href=wa('Olá, Starbike! Queria saber sobre '+a.dataset.s+' da minha bike. Posso mandar foto?');
+    a.target='_blank';a.rel='noopener';
+  });
+
+  // horário com pausa do almoço (Brasília)
+  var GRADE={0:[],1:[[8,11],[13,18]],2:[[8,11],[13,18]],3:[[8,11],[13,18]],4:[[8,11],[13,18]],5:[[8,11],[13,18]],6:[[8,12]]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function hh(x){var h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'');}
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,g=GRADE[d];
+  var estado='fechado',titulo,sub;
+  var atual=g.filter(function(f){return h>=f[0]&&h<f[1];})[0];
+  if(atual){
+    estado='aberto';titulo='Aberto agora';
+    var prox=g.filter(function(f){return f[0]>=atual[1];})[0];
+    sub=prox?'Fecha para o almoço às '+hh(atual[1])+' e reabre às '+hh(prox[0])+'.':'Fecha hoje às '+hh(atual[1])+'.';
+  } else {
+    var depois=g.filter(function(f){return f[0]>h;})[0];
+    if(depois&&g.some(function(f){return f[1]<=h;})){estado='pausa';titulo='Pausa do almoço';sub='Reabre hoje às '+hh(depois[0])+'. Dá para deixar a mensagem no WhatsApp agora.';}
+    else if(depois){titulo='Fechado agora';sub='Abre hoje às '+hh(depois[0])+'.';}
+    else{
+      titulo='Fechado agora';
+      for(var i=1;i<=7;i++){var dd=(d+i)%7;if(GRADE[dd].length){sub='Abre '+(i===1?'amanhã ('+DIAS[dd]+')':DIAS[dd])+' às '+hh(GRADE[dd][0][0])+'. A mensagem pode ir antes, pelo WhatsApp.';break;}}
+    }
+  }
+  ['led','led-capa'].forEach(function(id){var l=document.getElementById(id);l.classList.toggle('on',estado==='aberto');l.classList.toggle('pausa',estado==='pausa');});
+  document.getElementById('status-t').textContent=titulo;
+  document.getElementById('status-s').textContent=sub;
+  document.getElementById('status-capa').textContent=titulo+(estado==='pausa'?' · volta às 13h':'');
+  document.getElementById('hoje-nome').textContent='Hoje, '+DIAS[d];
+  var sel=d===0?'0':(d===6?'6':'1-5');var li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // régua do dia: 7h a 19h
+  var r=document.getElementById('regua'),A=7,B=19;
+  function pct(x){return ((x-A)/(B-A)*100)+'%';}
+  g.forEach(function(f,i){
+    var s=document.createElement('span');s.className='faixa';s.style.left=pct(f[0]);s.style.width='calc('+pct(f[1])+' - '+pct(f[0])+')';r.appendChild(s);
+    var nx=g[i+1];if(nx){var a=document.createElement('span');a.className='faixa almoco';a.style.left=pct(f[1]);a.style.width='calc('+pct(nx[0])+' - '+pct(f[1])+')';r.appendChild(a);}
+  });
+  if(h>=A&&h<=B){var m=document.createElement('span');m.className='agora';m.style.left='calc('+pct(h)+' - 1px)';r.appendChild(m);}
+
+  // ordem de serviço
+  var f=document.getElementById('f-os'),rec=document.getElementById('recibo'),env=document.getElementById('os-enviar');
+  function monta(){
+    var tipo=(f.querySelector('input[name="tipo"]:checked')||{}).value||'';
+    var probs=[].map.call(document.querySelectorAll('#prob input:checked'),function(c){return c.value.toLowerCase();});
+    var det=document.getElementById('detalhe').value.trim(),q=document.getElementById('quando').value,foto=document.getElementById('foto').checked;
+    var t='Olá, Starbike! Minha bike precisa de oficina.'
+      +'\nBike: '+tipo
+      +'\nO que está acontecendo: '+(probs.length?probs.join(', '):'ainda não sei dizer')
+      +(det?'\nDetalhe: '+det:'')
+      +'\nQuando posso levar: '+q.toLowerCase()
+      +(foto?'\nPosso mandar foto ou vídeo do problema aqui.':'')
+      +'\nVocês conseguem dar uma olhada?';
+    rec.textContent=t;env.href=wa(t);
+  }
+  f.addEventListener('input',monta);f.addEventListener('change',monta);monta();
+
+  // pontos do desenho marcam o problema
+  document.querySelectorAll('.ponto').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=document.querySelector('#prob input[value="'+b.dataset.p+'"]');
+      if(c){c.checked=true;monta();}
+      document.getElementById('diagnostico').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      setTimeout(function(){if(c)c.focus({preventScroll:true});},500);
+    });
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

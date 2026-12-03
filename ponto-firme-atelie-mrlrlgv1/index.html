@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ponto Firme ateliê · Ajustes e consertos de roupas no Centro de Sete Lagoas</title>
+<meta name="description" content="Ajustes e consertos de roupas na R. Benedito Valadares, 179, Centro, Sete Lagoas. Peça valor e prazo pelo WhatsApp, com foto da peça, e combine o dia de deixar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --linho:#ECE5D8; --papel:#F8F4EC; --tinta:#1B1E27; --suave:#585246;
+  --cobalto:#1E3DB8; --cobalto-esc:#162D8A; --cobalto-claro:#DCE2F6;
+  --linha:#CFC5B2; --fita:#E9C46A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--linho);color:var(--tinta);font:400 16px/1.6 "Karla",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background-image:repeating-linear-gradient(0deg,rgba(27,30,39,.018) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(27,30,39,.018) 0 1px,transparent 1px 3px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalto);outline-offset:3px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;margin:0;letter-spacing:-.01em}
+.rot{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cobalto)}
+.costura{height:0;border-top:2px dashed var(--cobalto);opacity:.75}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(236,229,216,.96);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 24px/1 "Cormorant Garamond",serif}
+.marca em{font-style:italic;font-weight:300;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover{border-bottom-color:var(--cobalto);color:var(--cobalto)}
+.btn-menu{display:none;border:1.5px solid var(--tinta);background:none;padding:7px 14px;font:700 14px "Karla",sans-serif;color:var(--tinta);cursor:pointer}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--papel);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:0}
+  nav a{padding:13px 4px;border-bottom:1px dashed var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cobalto);color:#fff;font:700 16px "Karla",sans-serif;text-decoration:none;padding:15px 24px;border:1.5px solid var(--cobalto);cursor:pointer;position:relative;transition:background .2s,transform .12s}
+.btn::after{content:"";position:absolute;inset:4px;border:1px dashed rgba(255,255,255,.55);pointer-events:none}
+.btn:hover{background:var(--cobalto-esc)}
+.btn:active{transform:translateY(2px)}
+.btn-lin{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.btn-lin::after{border-color:rgba(27,30,39,.35)}
+.btn-lin:hover{background:var(--papel)}
+
+/* capa */
+.capa{padding:44px 0 0}
+.capa-grade{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end}
+.capa h1{font-size:clamp(44px,8.4vw,104px);line-height:.92;letter-spacing:-.025em;margin:14px 0 22px}
+.capa h1 i{font-weight:500;color:var(--cobalto)}
+.capa .lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:#2d2f36}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.ficha{background:var(--papel);border:1px solid var(--linha);padding:22px 22px 18px;position:relative}
+.ficha::before{content:"";position:absolute;inset:8px;border:1.5px dashed var(--linha);pointer-events:none}
+.ficha .linha-f{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--linha);position:relative}
+.ficha .linha-f:last-child{border-bottom:0}
+.ficha small{font-size:13px;color:var(--suave)}
+.nota{font:500 54px/1 "Cormorant Garamond",serif}
+.estado{font-weight:700;display:flex;align-items:center;gap:8px}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9a9283;flex:none}
+.ponto.on{background:#1C7A44;box-shadow:0 0 0 4px rgba(28,122,68,.18)}
+@media (max-width:860px){.capa-grade{grid-template-columns:1fr;gap:28px}}
+
+/* fita métrica */
+.fita{margin:44px 0 0;height:56px;background:var(--fita);border-block:1px solid #b8933c;overflow:hidden;position:relative}
+.fita svg{display:block;height:56px;width:100%}
+.fita .t{stroke:#2a2418;stroke-width:1}
+.fita text{font:700 10px "Karla",sans-serif;fill:#2a2418}
+.agulha{position:absolute;right:8%;top:-6px;height:68px;width:auto}
+
+/* seções */
+section{padding:80px 0}
+.cab{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;margin-bottom:34px}
+.cab .num{font:300 italic clamp(64px,10vw,120px)/.8 "Cormorant Garamond",serif;color:var(--cobalto);grid-row:span 2}
+.cab h2{font-size:clamp(34px,5vw,58px);line-height:1}
+.cab p{margin:0;color:var(--suave);max-width:58ch}
+@media (max-width:520px){.cab{grid-template-columns:1fr}.cab .num{grid-row:auto}}
+
+/* montador */
+.mont{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.passo{border:0;margin:0 0 26px;padding:0}
+.passo legend{font:600 22px "Cormorant Garamond",serif;padding:0;margin-bottom:12px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.passo legend span{font:700 12px "Karla";letter-spacing:.14em;text-transform:uppercase;color:var(--cobalto)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip label{display:inline-block;padding:10px 16px;border:1.5px solid var(--tinta);background:var(--papel);cursor:pointer;font-weight:500;transition:background .15s,color .15s}
+.chip label:hover{background:var(--cobalto-claro)}
+.chip input:checked+label{background:var(--tinta);color:#fff}
+.chip input:focus-visible+label{outline:3px solid var(--cobalto);outline-offset:3px}
+.exemplo{display:inline-block;font:500 13px "Karla";background:#fff;border:1px dashed var(--suave);padding:3px 9px;color:var(--suave)}
+textarea,input[type=text],input[type=date],select{width:100%;font:inherit;color:var(--tinta);padding:12px 14px;border:1.5px solid var(--linha);background:var(--papel);border-radius:0}
+textarea:focus,input:focus,select:focus{border-color:var(--cobalto);outline:none}
+textarea{min-height:88px;resize:vertical}
+.campo{display:grid;gap:6px;font-weight:500;font-size:15px}
+.foto{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1.5px dashed var(--cobalto);background:var(--papel);cursor:pointer;margin-top:18px}
+.foto input{width:20px;height:20px;accent-color:var(--cobalto);margin:2px 0 0;flex:none}
+.foto small{display:block;color:var(--suave)}
+.etiqueta{background:var(--papel);border:1px solid var(--linha);padding:26px 24px 24px;position:sticky;top:88px}
+.etiqueta::before{content:"";position:absolute;top:-1px;left:50%;width:18px;height:18px;border-radius:50%;background:var(--linho);border:1px solid var(--linha);transform:translate(-50%,-50%)}
+.etiqueta h3{font-size:28px;font-weight:500;margin-bottom:6px}
+.msg{white-space:pre-wrap;font-size:15px;background:#fff;border-left:3px solid var(--cobalto);padding:14px 16px;margin:14px 0 18px;min-height:120px}
+.etiqueta .btn{width:100%}
+.obs{font-size:14px;color:var(--suave);margin:14px 0 0}
+@media (max-width:860px){.mont{grid-template-columns:1fr}.etiqueta{position:static}}
+
+/* deixar e buscar */
+.agenda{background:var(--tinta);color:#F2EDE3}
+.agenda .cab p{color:#c9c2b3}
+.agenda .cab .num{color:#AFC0F5}
+.ag-grade{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.ag-form{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.ag-form .cheio{grid-column:1/-1}
+.agenda .campo{color:#F2EDE3}
+.agenda input,.agenda select{background:#262a35;border-color:#4a4f5d;color:#fff;color-scheme:dark}
+.agenda input:focus,.agenda select:focus{border-color:#AFC0F5}
+.agenda :focus-visible{outline-color:#AFC0F5}
+.aviso{grid-column:1/-1;font-size:15px;padding:12px 14px;border:1.5px dashed #AFC0F5;color:#e6e9f7;min-height:48px}
+.aviso.alerta{border-color:var(--fita);color:#f6e3b3}
+.agenda .btn{background:#F2EDE3;color:var(--tinta);border-color:#F2EDE3}
+.agenda .btn::after{border-color:rgba(27,30,39,.35)}
+.agenda .btn:hover{background:#fff}
+.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;padding:16px 0 16px 54px;border-bottom:1px dashed #4a4f5d;position:relative}
+.passos li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:10px;font:300 italic 34px "Cormorant Garamond",serif;color:#AFC0F5}
+.passos b{display:block;font-size:17px}
+.passos span{color:#c9c2b3;font-size:15px}
+@media (max-width:860px){.ag-grade{grid-template-columns:1fr}}
+@media (max-width:480px){.ag-form{grid-template-columns:1fr}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid var(--linha);background:var(--papel)}
+.onde>div{padding:30px}
+.onde>div+div{border-left:1.5px dashed var(--linha)}
+.onde h3{font-size:34px;font-weight:500;line-height:1.05;margin-bottom:8px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{font-weight:700;color:var(--cobalto)}
+.horas li.hoje span:first-child::after{content:" · hoje"}
+.mapa-art{margin:22px 0;max-width:100%;height:auto;display:block}
+@media (max-width:760px){.onde{grid-template-columns:1fr}.onde>div+div{border-left:0;border-top:1.5px dashed var(--linha)}.onde>div{padding:24px}}
+
+footer{padding:40px 0 110px;font-size:14px;color:var(--suave);border-top:1px solid var(--linha)}
+footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tinta)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 6px 18px rgba(27,30,39,.25)}
+@media (max-width:760px){.zap{display:inline-flex}}
+
+/* movimento */
+.linha-viva{stroke-dasharray:6 6;animation:anda 18s linear infinite}
+@keyframes anda{to{stroke-dashoffset:-240}}
+.surge{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .linha-viva{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip label,nav a{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para o Ponto Firme ateliê. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#1B1E27" stroke-width="1.5"/><circle cx="11" cy="11" r="1.8" fill="#1E3DB8"/><circle cx="19" cy="11" r="1.8" fill="#1E3DB8"/><circle cx="11" cy="19" r="1.8" fill="#1E3DB8"/><circle cx="19" cy="19" r="1.8" fill="#1E3DB8"/><path d="M11 11L19 19M19 11L11 19" stroke="#1E3DB8" stroke-width="1.2"/></svg>
+      <span>Ponto Firme <em>ateliê</em></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#orcamento">Pedir valor</a></li>
+      <li><a href="#deixar">Deixar e buscar</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap capa-grade">
+      <div>
+        <span class="rot">Ajustes e consertos de roupas · Centro, Sete Lagoas</span>
+        <h1>A roupa que você já tem, <i>do seu tamanho.</i></h1>
+        <p class="lead">Barra, cintura, zíper, apertar uma peça. Conte o que precisa e mande uma foto pelo WhatsApp: o ateliê responde com valor e prazo antes de você sair de casa.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Pedir valor e prazo</a>
+          <a class="btn btn-lin" href="#deixar">Combinar quando deixar</a>
+        </div>
+      </div>
+      <aside class="ficha surge" aria-label="Resumo do ateliê">
+        <div class="linha-f"><span class="estado"><span class="ponto" id="ponto"></span><span id="status-txt">Horário</span></span><small id="status-sub">Seg a sex, 8h às 18h</small></div>
+        <div class="linha-f"><span class="nota">4,3</span><small style="text-align:right">nota no Google, 12 avaliações<br>(consulta de 03/12/2026)</small></div>
+        <div class="linha-f"><span>R. Benedito Valadares, 179</span><small>Centro</small></div>
+      </aside>
+    </div>
+    <div class="fita" aria-hidden="true">
+      <svg id="fita-svg" preserveAspectRatio="xMinYMid slice"></svg>
+      <svg class="agulha" viewBox="0 0 40 68"><path d="M30 2 L12 62" stroke="#1B1E27" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="28.6" cy="7" rx="1.6" ry="3.6" transform="rotate(18 28.6 7)" fill="#E9C46A" stroke="#1B1E27" stroke-width="1.2"/><path class="linha-viva" d="M28 8 C 8 20, 40 38, 2 66" fill="none" stroke="#1E3DB8" stroke-width="1.8"/></svg>
+    </div>
+  </div>
+
+  <section id="orcamento">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">i.</span>
+        <h2>Faz esse ajuste? Quanto fica?</h2>
+        <p>Monte o pedido em três toques. O WhatsApp do ateliê abre com a mensagem pronta, e quem diz valor e prazo é o ateliê, depois de ver a peça ou a foto.</p>
+      </div>
+      <div class="mont">
+        <form id="f-orc" onsubmit="return false" class="surge">
+          <fieldset class="passo">
+            <legend><span>Passo 1</span> Qual é a peça?</legend>
+            <div class="chips" id="pecas">
+              <div class="chip"><input type="radio" name="peca" id="p1" value="uma calça" checked><label for="p1">Calça</label></div>
+              <div class="chip"><input type="radio" name="peca" id="p2" value="um vestido"><label for="p2">Vestido</label></div>
+              <div class="chip"><input type="radio" name="peca" id="p3" value="uma camisa"><label for="p3">Camisa</label></div>
+              <div class="chip"><input type="radio" name="peca" id="p4" value="um terno"><label for="p4">Terno</label></div>
+              <div class="chip"><input type="radio" name="peca" id="p5" value="outra peça"><label for="p5">Outro</label></div>
+            </div>
+          </fieldset>
+          <fieldset class="passo">
+            <legend><span>Passo 2</span> O que precisa? <span class="exemplo">Ajustes de exemplo: o ateliê confirma a lista</span></legend>
+            <div class="chips" id="ajustes">
+              <div class="chip"><input type="checkbox" id="a1" value="barra"><label for="a1">Barra</label></div>
+              <div class="chip"><input type="checkbox" id="a2" value="cintura"><label for="a2">Cintura</label></div>
+              <div class="chip"><input type="checkbox" id="a3" value="zíper"><label for="a3">Zíper</label></div>
+              <div class="chip"><input type="checkbox" id="a4" value="apertar"><label for="a4">Apertar</label></div>
+              <div class="chip"><input type="checkbox" id="a5" value="outro ajuste"><label for="a5">Outro</label></div>
+            </div>
+          </fieldset>
+          <fieldset class="passo" style="margin-bottom:0">
+            <legend><span>Passo 3</span> Algum detalhe?</legend>
+            <label class="campo" for="detalhe"><span class="sr" style="position:absolute;left:-9999px">Detalhe do ajuste</span>
+              <textarea id="detalhe" placeholder="Ex.: subir uns 3 dedos na barra, o zíper soltou embaixo..."></textarea>
+            </label>
+            <label class="foto" for="foto">
+              <input type="checkbox" id="foto" checked>
+              <span><b>Posso mandar foto da peça</b><small>Com a foto fica mais fácil o ateliê dizer se faz e quanto fica.</small></span>
+            </label>
+          </fieldset>
+        </form>
+        <div class="etiqueta surge" aria-live="polite">
+          <span class="rot">Sua mensagem</span>
+          <h3>Pronta para enviar</h3>
+          <div class="msg" id="msg"></div>
+          <a class="btn" id="orc-enviar" href="https://wa.me/5531999304279" target="_blank" rel="noopener">Pedir valor e prazo no WhatsApp</a>
+          <p class="obs">Nada é cobrado por perguntar. Valor e prazo dependem da peça e são combinados direto com o ateliê.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="deixar" class="agenda">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">ii.</span>
+        <h2>Combine quando deixar e quando buscar.</h2>
+        <p>Diga o dia em que pretende passar no ateliê. A mensagem pergunta se dá para receber a peça e quando ela fica pronta.</p>
+      </div>
+      <div class="ag-grade">
+        <form class="ag-form surge" id="f-ag" onsubmit="return false">
+          <label class="campo" for="ag-dia">Dia em que pretende deixar
+            <input type="date" id="ag-dia">
+          </label>
+          <label class="campo" for="ag-periodo">Período
+            <select id="ag-periodo"><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="">Tanto faz</option></select>
+          </label>
+          <label class="campo cheio" for="ag-peca">Quais peças vai levar?
+            <input type="text" id="ag-peca" placeholder="Ex.: duas calças para barra">
+          </label>
+          <p class="aviso" id="ag-aviso" role="status">Sábado o ateliê atende só até as 12h. Domingo está fechado.</p>
+          <a class="btn cheio" id="ag-enviar" href="https://wa.me/5531999304279" target="_blank" rel="noopener">Combinar pelo WhatsApp</a>
+        </form>
+        <ol class="passos surge">
+          <li><b>Pergunte antes</b><span>Use o pedido de valor acima, com foto, e já saiba se o ajuste é feito ali.</span></li>
+          <li><b>Escolha o dia de deixar</b><span>De segunda a sexta, das 8h às 18h. Sábado, das 8h às 12h.</span></li>
+          <li><b>Busque no dia combinado</b><span>O ateliê informa quando a peça fica pronta. Vale confirmar pelo WhatsApp antes de ir.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">iii.</span>
+        <h2>No Centro, perto de tudo.</h2>
+        <p>Dá para deixar a peça no caminho do trabalho ou de uma volta pelo Centro.</p>
+      </div>
+      <div class="onde surge">
+        <div>
+          <span class="rot">Endereço</span>
+          <h3>R. Benedito Valadares, 179</h3>
+          <p style="margin:0">Centro · Sete Lagoas · MG</p>
+          <svg class="mapa-art" width="360" height="110" viewBox="0 0 360 110" aria-hidden="true">
+            <path d="M0 70 H360" stroke="#CFC5B2" stroke-width="14"/>
+            <path d="M120 0 V110 M260 0 V110" stroke="#CFC5B2" stroke-width="10"/>
+            <path d="M10 40 C 80 40, 120 70, 190 70" fill="none" stroke="#1E3DB8" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="190" cy="70" r="9" fill="#1E3DB8"/><circle cx="190" cy="70" r="3.5" fill="#F8F4EC"/>
+            <text x="204" y="56" font-family="Karla, sans-serif" font-size="12" font-weight="700" fill="#1B1E27">179</text>
+          </svg>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=R.+Benedito+Valadares%2C+179+-+Centro%2C+Sete+Lagoas+-+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-lin" id="onde-zap" href="https://wa.me/5531999304279" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+          </div>
+        </div>
+        <div>
+          <span class="rot">Horário</span>
+          <ul class="horas" id="horas" style="margin-top:10px">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <p class="obs" id="onde-status" style="color:var(--suave)"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Ponto Firme ateliê</b>Ajustes e consertos de roupas · R. Benedito Valadares, 179 · Centro · Sete Lagoas · MG · WhatsApp (31) 99930-4279</div></footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531999304279" target="_blank" rel="noopener" aria-label="Falar com o Ponto Firme ateliê no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531999304279';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  document.getElementById('zap-fixo').href=wa('Olá, Ponto Firme! Queria tirar uma dúvida sobre um ajuste de roupa.');
+  document.getElementById('onde-zap').href=wa('Olá, Ponto Firme! Estou indo até o ateliê na Benedito Valadares. Vocês estão atendendo agora?');
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // fita métrica
+  var s=document.getElementById('fita-svg'),NS='http://www.w3.org/2000/svg',W=2000,px=12;
+  s.setAttribute('viewBox','0 0 '+W+' 56');
+  for(var i=0,x=4;x<W;i++,x+=px){
+    var h=i%10===0?22:(i%5===0?15:9);
+    [0,56].forEach(function(y0){var l=document.createElementNS(NS,'line');l.setAttribute('class','t');l.setAttribute('x1',x);l.setAttribute('x2',x);l.setAttribute('y1',y0);l.setAttribute('y2',y0===0?h:56-h);s.appendChild(l);});
+    if(i%10===0&&i>0){var t=document.createElementNS(NS,'text');t.setAttribute('x',x-5);t.setAttribute('y',32);t.textContent=i/10;s.appendChild(t);}
+  }
+
+  // aberto agora (Brasília)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var aberto=(d>=1&&d<=5&&h>=8&&h<18)||(d===6&&h>=8&&h<12);
+  var sub;
+  if(aberto) sub=d===6?'Hoje até as 12h':'Hoje até as 18h';
+  else if(d>=1&&d<=5&&h<8) sub='Abre hoje às 8h';
+  else if(d===6&&h<8) sub='Abre hoje às 8h, até as 12h';
+  else if(d>=1&&d<=4) sub='Abre amanhã às 8h';
+  else if(d===5) sub='Abre amanhã às 8h, até as 12h';
+  else sub='Abre segunda às 8h';
+  document.getElementById('ponto').classList.toggle('on',aberto);
+  document.getElementById('status-txt').textContent=aberto?'Aberto agora':'Fechado agora';
+  document.getElementById('status-sub').textContent=sub;
+  document.getElementById('onde-status').textContent=(aberto?'Aberto agora. ':'Fechado agora. ')+sub+'.';
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':(d===6?'6':'1-5'))+'"]'); if(li) li.classList.add('hoje');
+
+  // montador de orçamento
+  var msg=document.getElementById('msg'),env=document.getElementById('orc-enviar');
+  function lista(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];}
+  function monta(){
+    var peca=document.querySelector('input[name=peca]:checked').value;
+    var aj=[].map.call(document.querySelectorAll('#ajustes input:checked'),function(c){return c.value;});
+    var det=document.getElementById('detalhe').value.trim();
+    var foto=document.getElementById('foto').checked;
+    var t='Olá, Ponto Firme! Queria saber se vocês fazem um ajuste em '+peca+'.';
+    if(aj.length) t+='\nPrecisa de: '+lista(aj)+'.';
+    if(det) t+='\nDetalhe: '+det;
+    if(foto) t+='\nPosso mandar foto da peça por aqui.';
+    t+='\nPode me passar o valor e o prazo?';
+    msg.textContent=t; env.href=wa(t);
+  }
+  document.getElementById('f-orc').addEventListener('input',monta);
+  document.getElementById('f-orc').addEventListener('change',monta);
+  monta();
+
+  // deixar e buscar
+  var dia=document.getElementById('ag-dia'),per=document.getElementById('ag-periodo'),pc=document.getElementById('ag-peca'),av=document.getElementById('ag-aviso'),ag=document.getElementById('ag-enviar');
+  function iso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  dia.min=iso(n);
+  var DS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var padrao='Sábado o ateliê atende só até as 12h. Domingo está fechado.';
+  function agenda(){
+    var txt='Olá, Ponto Firme! Queria combinar de deixar ';
+    txt+=(pc.value.trim()?pc.value.trim():'uma peça para ajuste')+' no ateliê';
+    av.classList.remove('alerta'); av.textContent=padrao;
+    if(dia.value){
+      var p=dia.value.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]),wd=dt.getDay();
+      var rot=DS[wd]+', '+p[2]+'/'+p[1];
+      if(wd===0){av.classList.add('alerta');av.textContent='Domingo o ateliê está fechado. Escolha outro dia.';}
+      else if(wd===6){av.classList.add('alerta');av.textContent='Sábado o atendimento vai só até as 12h. Prefira chegar de manhã.';if(per.value==='à tarde')per.value='de manhã';}
+      else av.textContent='Esse dia o ateliê atende das 8h às 18h.';
+      txt+=(wd===0||wd===6?' no ':' na ')+rot+(per.value?' '+per.value:'');
+    }
+    txt+='.\nDá para receber nesse dia? E quando consigo buscar?';
+    ag.href=wa(txt);
+  }
+  [dia,per,pc].forEach(function(e){e.addEventListener('input',agenda);e.addEventListener('change',agenda);});
+  ag.addEventListener('click',function(ev){
+    if(dia.value){var p=dia.value.split('-');if(new Date(+p[0],+p[1]-1,+p[2]).getDay()===0){ev.preventDefault();dia.focus();}}
+  });
+  agenda();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>
