@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Autonorte · Centro automotivo, pneus e troca de óleo em Pedro Leopoldo</title>
+<meta name="description" content="Centro automotivo, pneus e troca de óleo na Av. Gil Antônio Pereira, 516, Felipe Cláudio de Sales, Pedro Leopoldo. Mande carro, ano e medida do pneu pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --borracha:#161615; --borracha-2:#222220; --borracha-3:#2E2E2B; --linha:#3A3A36;
+  --oleo:#F2B705; --oleo-2:#FFCB2E;
+  --norte:#1F5FD1; --norte-esc:#174BAA;
+  --papel:#F1EEE6; --papel-2:#E4DFD2;
+  --texto:#ECE9E1; --suave:#B3AEA3; --tinta:#161615; --tinta-suave:#4B4840;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--borracha);color:var(--texto);font:400 17px/1.6 "Sarabun",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--oleo);outline-offset:3px}
+.previa{background:var(--oleo);color:var(--tinta);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;margin:0}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(22,22,21,.96);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px/1 "Anton",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.marca small{display:block;font:600 11px/1.2 "Sarabun",sans-serif;letter-spacing:.14em;color:var(--suave);margin-top:3px}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-bottom:3px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--oleo);color:#fff}
+.btn-menu{display:none;border:2px solid var(--texto);background:none;padding:8px 16px;font:700 14px "Sarabun",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--texto);cursor:pointer}
+.btn-menu:active{transform:translateY(1px)}
+@media (max-width:800px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--borracha);border-bottom:3px solid var(--oleo);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:0}
+  nav a{padding:14px 6px;border-bottom:1px solid var(--linha)}
+}
+
+/* botões: azul-norte */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--norte);color:#fff;font:700 16px/1.2 "Sarabun",sans-serif;letter-spacing:.02em;text-decoration:none;padding:15px 22px;border:0;cursor:pointer;box-shadow:inset 0 -4px 0 rgba(0,0,0,.28);transition:background .2s,transform .12s}
+.btn:hover{background:var(--norte-esc)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--texto);box-shadow:inset 0 0 0 2px var(--texto)}
+.btn-linha:hover{background:var(--borracha-3)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{position:relative;padding:56px 0 0;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.rotulo{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oleo);margin-bottom:16px}
+.rotulo::before{content:"";width:28px;height:3px;background:var(--oleo)}
+.capa h1{font-size:clamp(46px,9vw,104px);line-height:.95;max-width:11ch}
+.capa h1 em{font-style:normal;color:var(--oleo)}
+.capa p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--suave);max-width:46ch;margin:22px 0 28px}
+.capa p.lead b{color:var(--texto);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.arte{position:relative;justify-self:center;width:min(440px,100%);aspect-ratio:1}
+.arte svg{position:absolute;inset:0;width:100%;height:100%}
+.pneu-giro{transform-origin:200px 200px;animation:roda 30s linear infinite}
+.agulha{transform-origin:200px 200px;animation:busca 7s ease-in-out infinite}
+@keyframes roda{to{transform:rotate(360deg)}}
+@keyframes busca{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(6deg)}}
+.pista{height:56px;margin-top:40px;background:var(--borracha-2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);position:relative;overflow:hidden}
+.pista::after{content:"";position:absolute;left:-80px;right:-80px;top:50%;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,var(--oleo) 0 48px,transparent 48px 88px);animation:faixa 3.2s linear infinite}
+@keyframes faixa{to{transform:translateX(88px)}}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr}
+  .arte{width:min(300px,80%);order:-1;margin-bottom:-8px}
+}
+
+/* painel de status logo abaixo da capa */
+.painel{display:grid;grid-template-columns:1.3fr 1fr 1fr;border:1px solid var(--linha);margin-top:-1px}
+.painel > div{padding:22px 24px;border-right:1px solid var(--linha)}
+.painel > div:last-child{border-right:0}
+.painel .k{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);font-weight:700;margin-bottom:6px}
+.painel .v{font:400 28px/1.1 "Anton",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.painel .v.amarelo{color:var(--oleo)}
+.painel small{display:block;color:var(--suave);font-size:14px;margin-top:6px}
+.luz{display:inline-block;width:12px;height:12px;border-radius:50%;background:#6b6860;margin-right:8px;vertical-align:2px}
+.luz.on{background:#3BD16F;box-shadow:0 0 0 5px rgba(59,209,111,.18)}
+@media (max-width:860px){.painel{grid-template-columns:1fr 1fr}.painel > div:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--linha)}}
+@media (max-width:480px){.painel{grid-template-columns:1fr}.painel > div{border-right:0;border-bottom:1px solid var(--linha)}.painel > div:last-child{border-bottom:0}}
+
+section{padding:80px 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+h2{font-size:clamp(36px,5.4vw,64px);line-height:.98}
+h2 em{font-style:normal;color:var(--oleo)}
+.exemplo{display:inline-block;font-size:14px;font-weight:600;border:2px dashed var(--oleo);color:var(--oleo);padding:8px 12px;max-width:40ch}
+
+/* ficha (formulário) em papel de ordem de serviço */
+.ficha{background:var(--papel);color:var(--tinta);display:grid;grid-template-columns:.85fr 1.15fr;position:relative}
+.ficha::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(135deg,var(--oleo) 0 14px,var(--tinta) 14px 28px)}
+.ficha .lado{padding:46px 34px 34px;border-right:2px dashed var(--papel-2)}
+.ficha .lado h2 em{color:var(--norte-esc)}
+.ficha .lado p{color:var(--tinta-suave);margin:16px 0 0}
+.ficha .passos{list-style:none;padding:0;margin:24px 0 0;counter-reset:p}
+.ficha .passos li{counter-increment:p;display:flex;gap:14px;align-items:baseline;padding:10px 0;border-top:1px solid var(--papel-2);font-weight:500}
+.ficha .passos li::before{content:counter(p,decimal-leading-zero);font:400 22px "Anton",sans-serif;color:var(--norte-esc)}
+.ficha form{padding:46px 34px 34px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:700;letter-spacing:.02em}
+.campo span.dica{font-weight:400;color:var(--tinta-suave);font-size:13px}
+.campo input,.campo select,.campo textarea{font:500 16px "Sarabun",sans-serif;padding:12px 14px;border:2px solid #CFC9B9;background:#fff;color:var(--tinta);border-radius:0;width:100%}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--norte);outline:none;box-shadow:0 0 0 3px rgba(31,95,209,.25)}
+.cheio{grid-column:1/-1}
+.servico-opc{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.servico-opc legend{font-size:14px;font-weight:700;margin-bottom:6px;padding:0}
+.servico-opc label{position:relative;cursor:pointer}
+.servico-opc input{position:absolute;opacity:0;width:1px;height:1px}
+.servico-opc span{display:block;padding:10px 16px;border:2px solid var(--tinta);font-weight:700;font-size:15px;transition:background .15s,color .15s}
+.servico-opc input:checked + span{background:var(--tinta);color:var(--oleo)}
+.servico-opc input:focus-visible + span{outline:3px solid var(--norte);outline-offset:2px}
+.previa-msg{grid-column:1/-1;background:#fff;border-left:4px solid var(--oleo);padding:12px 14px;font-size:14px;color:var(--tinta-suave);white-space:pre-line;margin:0}
+.previa-msg b{color:var(--tinta);display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+@media (max-width:860px){.ficha{grid-template-columns:1fr}.ficha .lado{border-right:0;border-bottom:2px dashed var(--papel-2);padding:40px 22px 26px}.ficha form{padding:26px 22px 28px}}
+@media (max-width:520px){.ficha form{grid-template-columns:1fr}}
+
+/* serviços de exemplo: lista em régua, não cards */
+.regua{border-top:2px solid var(--texto)}
+.item{display:grid;grid-template-columns:70px 1fr auto auto;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--linha);transition:background .2s}
+.item:hover{background:var(--borracha-2)}
+.item .num{font:400 30px "Anton",sans-serif;color:var(--linha);padding-left:6px;transition:color .2s}
+.item:hover .num{color:var(--oleo)}
+.item h3{font-size:26px;letter-spacing:.03em}
+.item p{margin:2px 0 0;color:var(--suave);font-size:15px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;white-space:nowrap}
+.tag.fato{background:var(--oleo);color:var(--tinta)}
+.tag.ex{border:1px dashed var(--suave);color:var(--suave)}
+.item .preco{font-weight:600;color:var(--suave);font-size:14px;margin-left:8px}
+.item a.perg{font-weight:700;text-decoration:none;color:#fff;border-bottom:2px solid var(--norte);padding:6px 2px;white-space:nowrap;transition:color .2s,border-color .2s}
+.item a.perg:hover{color:var(--oleo);border-color:var(--oleo)}
+@media (max-width:700px){
+  .item{grid-template-columns:44px 1fr;gap:6px 12px}
+  .item .num{font-size:22px;padding-left:0}
+  .item .meta,.item a.perg{grid-column:2}
+  .item a.perg{justify-self:start}
+}
+
+/* onde e quando */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--linha)}
+.onde > div{padding:34px 30px}
+.onde > div + div{border-left:1px solid var(--linha)}
+.onde h3{font-size:30px;margin-bottom:10px}
+.onde .end{font-size:19px;margin:0 0 4px;font-weight:600}
+.onde .bairro{color:var(--suave);margin:0 0 22px}
+.horas{list-style:none;margin:0 0 22px;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{color:var(--oleo);font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:500}
+.rosa-mini{width:120px;height:120px;float:right;margin:-6px -6px 6px 12px;opacity:.9}
+.insta{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--oleo);padding:4px 0}
+.insta:hover{color:var(--oleo)}
+@media (max-width:800px){.onde{grid-template-columns:1fr}.onde > div + div{border-left:0;border-top:1px solid var(--linha)}.onde > div{padding:28px 20px}.rosa-mini{width:84px;height:84px}}
+
+footer{border-top:3px solid var(--oleo);padding:34px 0 110px;color:var(--suave);font-size:14px}
+footer b{color:var(--texto);font:400 24px "Anton",sans-serif;letter-spacing:.04em;text-transform:uppercase;display:block;margin-bottom:6px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.45),inset 0 -4px 0 rgba(0,0,0,.28)}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pneu-giro,.agulha,.pista::after{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.item,nav a,.servico-opc span{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Autonorte (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Centro automotivo, pneus e troca de óleo na Av. Gil Antônio Pereira, 516, Felipe Cláudio de Sales, Pedro Leopoldo. Mande carro, ano e medida do…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/autonorte-i42r8s5p/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/autonorte-i42r8s5p/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Autonorte">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Autonorte - Centro Automotivo, Pneus e Troca de Óleo. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Autonorte, início">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" fill="none" stroke="#3A3A36" stroke-width="2"/>
+        <path d="M20 3 L24 20 L20 18 L16 20 Z" fill="#F2B705"/>
+        <path d="M20 37 L16 20 L20 22 L24 20 Z" fill="#ECE9E1"/>
+        <path d="M37 20 L20 23 L22 20 L20 17 Z" fill="#5c5a54"/>
+        <path d="M3 20 L20 17 L18 20 L20 23 Z" fill="#5c5a54"/>
+      </svg>
+      <span>Autonorte<small>Pneus · troca de óleo</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#ficha">Óleo ou pneu</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#onde">Onde e quando</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap">
+      <div>
+        <span class="rotulo">Centro automotivo · Pedro Leopoldo</span>
+        <h1>Pneu e óleo em dia, <em>rumo certo.</em></h1>
+        <p class="lead">Na <b>Av. Gil Antônio Pereira, 516</b>, no Felipe Cláudio de Sales. Mande o carro, o ano e a medida do pneu pelo WhatsApp e a Autonorte vê e responde por lá.</p>
+        <div class="acoes">
+          <a class="btn" href="#ficha">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.5 2.5 0 0 0 1.7-1.2 2 2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+            Montar pedido de óleo ou pneu
+          </a>
+          <a class="btn btn-linha" href="#onde">Ver endereço e horário</a>
+        </div>
+      </div>
+
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <g class="pneu-giro">
+            <circle cx="200" cy="200" r="182" fill="#0E0E0D"/>
+            <circle cx="200" cy="200" r="182" fill="none" stroke="#2E2E2B" stroke-width="3"/>
+            <!-- sulcos da banda de rodagem -->
+            <g stroke="#2E2E2B" stroke-width="7" stroke-linecap="round" fill="none" id="sulcos"></g>
+            <circle cx="200" cy="200" r="140" fill="#1C1C1A" stroke="#3A3A36" stroke-width="2"/>
+            <circle cx="200" cy="200" r="124" fill="none" stroke="#2E2E2B" stroke-width="1.5" stroke-dasharray="3 7"/>
+            <!-- roda -->
+            <circle cx="200" cy="200" r="98" fill="#262624" stroke="#4A4944" stroke-width="2"/>
+            <g fill="#161615" id="raios"></g>
+            <circle cx="200" cy="200" r="30" fill="#2E2E2B" stroke="#4A4944" stroke-width="2"/>
+          </g>
+          <!-- rosa dos ventos sobre o cubo -->
+          <g>
+            <circle cx="200" cy="200" r="64" fill="none" stroke="#F2B705" stroke-width="1.5" stroke-dasharray="2 6"/>
+            <g class="agulha">
+              <path d="M200 112 L214 200 L200 192 L186 200 Z" fill="#F2B705"/>
+              <path d="M200 288 L186 200 L200 208 L214 200 Z" fill="#ECE9E1"/>
+            </g>
+            <path d="M288 200 L200 210 L206 200 L200 190 Z" fill="#1F5FD1"/>
+            <path d="M112 200 L200 190 L194 200 L200 210 Z" fill="#1F5FD1"/>
+            <circle cx="200" cy="200" r="7" fill="#161615" stroke="#F2B705" stroke-width="3"/>
+            <text x="200" y="96" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="26" fill="#F2B705">N</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="pista" aria-hidden="true"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="painel surge" aria-live="polite">
+      <div>
+        <span class="k">Agora</span>
+        <span class="v"><span class="luz" id="luz"></span><span id="st-titulo">Horário</span></span>
+        <small id="st-sub">Seg a sex 08:00–17:30 · sáb 08:00–12:00</small>
+      </div>
+      <div>
+        <span class="k">Nota no Google</span>
+        <span class="v amarelo">4,4</span>
+        <small>Consulta de 03/12/2026</small>
+      </div>
+      <div>
+        <span class="k">Onde</span>
+        <span class="v">Felipe Cláudio de Sales</span>
+        <small>Pedro Leopoldo · MG</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. pedido de óleo ou pneu -->
+  <section id="ficha">
+    <div class="wrap">
+      <div class="ficha surge">
+        <div class="lado">
+          <span class="rotulo" style="color:var(--norte-esc)">Ficha rápida</span>
+          <h2>Óleo ou pneu? <em>Manda os dados.</em></h2>
+          <p>Preencha o que souber. O WhatsApp da Autonorte abre com a mensagem pronta; você confere e envia.</p>
+          <ol class="passos">
+            <li>Escolha troca de óleo, pneu ou os dois.</li>
+            <li>Informe carro, modelo e ano.</li>
+            <li>A medida do pneu fica escrita na lateral dele.</li>
+            <li>Diga o melhor dia para levar o carro.</li>
+          </ol>
+        </div>
+        <form id="f-ped" onsubmit="return false" novalidate>
+          <fieldset class="servico-opc cheio">
+            <legend>O que você precisa?</legend>
+            <label><input type="radio" name="srv" value="troca de óleo" checked><span>Troca de óleo</span></label>
+            <label><input type="radio" name="srv" value="pneu"><span>Pneu</span></label>
+            <label><input type="radio" name="srv" value="troca de óleo e pneu"><span>Os dois</span></label>
+            <label><input type="radio" name="srv" value="outro serviço"><span>Outra coisa</span></label>
+          </fieldset>
+          <label class="campo">Carro (marca)<input id="p-marca" type="text" placeholder="Ex.: a marca do carro" autocomplete="off"></label>
+          <label class="campo">Modelo<input id="p-modelo" type="text" placeholder="Ex.: o modelo e a versão" autocomplete="off"></label>
+          <label class="campo">Ano<input id="p-ano" type="text" inputmode="numeric" maxlength="9" placeholder="Ex.: 2018" autocomplete="off"></label>
+          <label class="campo" id="lbl-medida">Medida do pneu <span class="dica">Campo livre. Está na lateral do pneu.</span><input id="p-medida" type="text" placeholder="Ex.: 175/70 R14" autocomplete="off"></label>
+          <label class="campo">Melhor dia<select id="p-dia"></select></label>
+          <label class="campo">Seu nome<input id="p-nome" type="text" autocomplete="given-name" placeholder="Opcional"></label>
+          <label class="campo cheio">Observação<textarea id="p-obs" rows="2" placeholder="Ex.: quantos pneus, ou algo que você notou no carro"></textarea></label>
+          <p class="previa-msg" id="p-previa"><b>Mensagem que vai no WhatsApp</b><span id="p-texto"></span></p>
+          <a class="btn cheio" id="p-enviar" href="https://wa.me/5531982826570" target="_blank" rel="noopener">Abrir no WhatsApp com a mensagem pronta</a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. serviços de exemplo -->
+  <section id="servicos" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Na oficina</span><h2>O que entra <em>na ficha.</em></h2></div>
+        <span class="exemplo">Serviços de exemplo: aqui entram os de vocês. Sem preço, prazo ou garantia nesta prévia.</span>
+      </div>
+      <div class="regua">
+        <article class="item surge">
+          <span class="num">01</span>
+          <div><h3>Troca de óleo</h3><p>Está no nome da casa. Mande carro e ano para perguntar.</p></div>
+          <div class="meta"><span class="tag fato">No nome da casa</span><span class="preco">sob consulta</span></div>
+          <a class="perg" href="#" data-m="Queria perguntar sobre troca de óleo.">Perguntar →</a>
+        </article>
+        <article class="item surge">
+          <span class="num">02</span>
+          <div><h3>Pneus</h3><p>Também no nome. Tenha a medida do pneu em mãos.</p></div>
+          <div class="meta"><span class="tag fato">No nome da casa</span><span class="preco">sob consulta</span></div>
+          <a class="perg" href="#" data-m="Queria perguntar sobre pneus.">Perguntar →</a>
+        </article>
+        <article class="item surge">
+          <span class="num">03</span>
+          <div><h3>Serviço de exemplo A</h3><p>Espaço para um serviço da oficina, com o texto de vocês.</p></div>
+          <div class="meta"><span class="tag ex">Exemplo</span><span class="preco">sob consulta</span></div>
+          <a class="perg" href="#" data-m="Queria tirar uma dúvida sobre um serviço.">Perguntar →</a>
+        </article>
+        <article class="item surge">
+          <span class="num">04</span>
+          <div><h3>Serviço de exemplo B</h3><p>Outro espaço livre, para o que a Autonorte quiser destacar.</p></div>
+          <div class="meta"><span class="tag ex">Exemplo</span><span class="preco">sob consulta</span></div>
+          <a class="perg" href="#" data-m="Queria tirar uma dúvida sobre um serviço.">Perguntar →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. aberto agora + endereço + instagram -->
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge"><div><span class="rotulo">Onde e quando</span><h2>Siga para o <em>norte.</em></h2></div></div>
+      <div class="onde surge">
+        <div>
+          <svg class="rosa-mini" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="#3A3A36" stroke-width="2"/>
+            <path d="M50 8 L57 50 L50 46 L43 50 Z" fill="#F2B705"/>
+            <path d="M50 92 L43 50 L50 54 L57 50 Z" fill="#ECE9E1"/>
+            <path d="M92 50 L50 57 L54 50 L50 43 Z" fill="#1F5FD1"/>
+            <path d="M8 50 L50 43 L46 50 L50 57 Z" fill="#1F5FD1"/>
+          </svg>
+          <h3>Endereço</h3>
+          <p class="end">Av. Gil Antônio Pereira, 516</p>
+          <p class="bairro">Felipe Cláudio de Sales · Pedro Leopoldo · MG</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Autonorte%20Av.%20Gil%20Ant%C3%B4nio%20Pereira%20516%20Felipe%20Cl%C3%A1udio%20de%20Sales%20Pedro%20Leopoldo%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+          </div>
+          <p style="margin:26px 0 0"><a class="insta" href="https://instagram.com/autonorte.pl" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+            @autonorte.pl no Instagram</a></p>
+        </div>
+        <div>
+          <h3>Horário</h3>
+          <p style="margin:0 0 14px;color:var(--suave)"><span class="luz" id="luz2"></span><span id="st-linha">Confira o horário abaixo.</span></p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>08:00 – 17:30</span></li>
+            <li data-d="6"><span>Sábado</span><span>08:00 – 12:00</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <a class="btn btn-linha" id="zap-hora" href="https://wa.me/5531982826570" target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Autonorte</b>Centro Automotivo, Pneus e Troca de Óleo · Av. Gil Antônio Pereira, 516 · Felipe Cláudio de Sales · Pedro Leopoldo · MG · (31) 98282-6570 · <a href="https://instagram.com/autonorte.pl" target="_blank" rel="noopener">Instagram</a></div></footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531982826570?text=Ol%C3%A1%2C%20Autonorte!" target="_blank" rel="noopener" aria-label="Falar com a Autonorte no WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var ZAP='5531982826570';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  var NS='http://www.w3.org/2000/svg';
+
+  // arte: sulcos do pneu e raios da roda
+  var sul=document.getElementById('sulcos'),rai=document.getElementById('raios');
+  for(var i=0;i<36;i++){
+    var a=i*10*Math.PI/180,b=a+(i%2?0.07:-0.07);
+    var p=document.createElementNS(NS,'path');
+    var x1=200+176*Math.cos(a),y1=200+176*Math.sin(a),x2=200+150*Math.cos(b),y2=200+150*Math.sin(b);
+    p.setAttribute('d','M'+x1.toFixed(1)+' '+y1.toFixed(1)+' L'+x2.toFixed(1)+' '+y2.toFixed(1));
+    sul.appendChild(p);
+  }
+  for(var j=0;j<5;j++){
+    var g=j*72*Math.PI/180,c1=g-0.2,c2=g+0.2;
+    var q=document.createElementNS(NS,'path');
+    q.setAttribute('d','M'+(200+40*Math.cos(c1)).toFixed(1)+' '+(200+40*Math.sin(c1)).toFixed(1)+' L'+(200+86*Math.cos(c1-.08)).toFixed(1)+' '+(200+86*Math.sin(c1-.08)).toFixed(1)+' L'+(200+86*Math.cos(c2+.08)).toFixed(1)+' '+(200+86*Math.sin(c2+.08)).toFixed(1)+' L'+(200+40*Math.cos(c2)).toFixed(1)+' '+(200+40*Math.sin(c2)).toFixed(1)+' Z');
+    rai.appendChild(q);
+  }
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var ab=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',ab?'true':'false');bm.textContent=ab?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var HOR={1:[8,17.5],2:[8,17.5],3:[8,17.5],4:[8,17.5],5:[8,17.5],6:[8,12]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function fmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60);return (hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm;}
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60,t=HOR[d];
+  var aberto=!!t&&h>=t[0]&&h<t[1],titulo,sub;
+  if(aberto){
+    titulo='Aberto agora';
+    sub='Fecha hoje às '+fmt(t[1])+(d===6?' (sábado só de manhã)':'');
+  }else{
+    titulo='Fechado agora';
+    var nd=d,dias=0;
+    if(t&&h<t[0]){sub='Abre hoje às '+fmt(t[0]);}
+    else{do{nd=(nd+1)%7;dias++;}while(!HOR[nd]);sub='Abre '+(dias===1?'amanhã ('+DIAS[nd]+')':DIAS[nd])+' às '+fmt(HOR[nd][0]);}
+  }
+  document.getElementById('st-titulo').textContent=titulo;
+  document.getElementById('st-sub').textContent=sub;
+  document.getElementById('st-linha').textContent=titulo+' · '+sub.charAt(0).toLowerCase()+sub.slice(1)+'.';
+  ['luz','luz2'].forEach(function(id){document.getElementById(id).classList.toggle('on',aberto);});
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+  document.getElementById('zap-hora').href=wa('Olá, Autonorte! Queria confirmar o horário para levar meu carro.');
+
+  // melhor dia: próximos dias de funcionamento (sem domingo)
+  var sd=document.getElementById('p-dia');
+  function opt(v){var o=document.createElement('option');o.textContent=v;sd.appendChild(o);}
+  opt('Qualquer dia');
+  var base=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()),n=0,k=aberto||(t&&h<t[0])?0:1;
+  while(n<6&&k<14){
+    var dt=new Date(base);dt.setDate(base.getDate()+k);var wd=dt.getDay();
+    if(HOR[wd]){
+      var dd=('0'+dt.getDate()).slice(-2)+'/'+('0'+(dt.getMonth()+1)).slice(-2);
+      var nome=k===0?'Hoje':(k===1?'Amanhã':DIAS[wd].charAt(0).toUpperCase()+DIAS[wd].slice(1));
+      opt(nome+', '+dd+(wd===6?' (até 12:00)':''));n++;
+    }
+    k++;
+  }
+
+  // pedido de óleo ou pneu
+  var env=document.getElementById('p-enviar'),txt=document.getElementById('p-texto'),lblMed=document.getElementById('lbl-medida');
+  function v(id){return document.getElementById(id).value.trim();}
+  function srv(){var r=document.querySelector('input[name="srv"]:checked');return r?r.value:'troca de óleo';}
+  function monta(){
+    var s=srv(),nome=v('p-nome');
+    var carro=[v('p-marca'),v('p-modelo')].filter(Boolean).join(' ');
+    var m='Olá, Autonorte!'+(nome?' Aqui é '+nome+'.':'')+' Queria ver '+s+'.';
+    if(carro)m+='\nCarro: '+carro;
+    if(v('p-ano'))m+='\nAno: '+v('p-ano');
+    if(v('p-medida')&&s!=='troca de óleo')m+='\nMedida do pneu: '+v('p-medida');
+    m+='\nMelhor dia: '+v('p-dia');
+    if(v('p-obs'))m+='\nObs.: '+v('p-obs');
+    m+='\nPode me passar o valor e o horário?';
+    txt.textContent=m;env.href=wa(m);
+  }
+  document.getElementById('f-ped').addEventListener('input',monta);
+  document.getElementById('f-ped').addEventListener('change',monta);
+  monta();
+
+  // perguntar sobre serviço
+  document.querySelectorAll('a.perg').forEach(function(a){
+    a.href=wa('Olá, Autonorte! '+a.dataset.m);a.target='_blank';a.rel='noopener';
+  });
+
+  // revelar ao rolar
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  }else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

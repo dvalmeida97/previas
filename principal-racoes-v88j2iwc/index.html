@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Principal Rações e Acessórios · Pet shop na Praça Dr. Senra, Centro de Pedro Leopoldo</title>
+<meta name="description" content="Pet shop na Praça Dr. Senra, 44, Centro de Pedro Leopoldo. Rações, produtos para pet, acessórios e medicamentos. Peça a ração ou pergunte se tem pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@600;800;900&family=Inclusive+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --branco:#FFFFFF; --cal:#F3F5F8; --linha:#D5DCE6;
+  --praca:#1D4E89; --praca-2:#17406F; --praca-3:#2A609F; --praca-claro:#DCE6F3;
+  --tijolo:#B4432B; --tijolo-2:#963521;
+  --tinta:#0F1E33; --suave:#4A5869;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--branco);color:var(--tinta);font:400 17px/1.6 "Inclusive Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--tijolo);outline-offset:3px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Darker Grotesque",system-ui,sans-serif;margin:0;letter-spacing:-.01em}
+
+/* placa de rua: o elemento-assinatura */
+.placa{display:inline-flex;flex-direction:column;background:var(--praca);color:#fff;border:3px solid #fff;outline:3px solid var(--praca);padding:6px 16px 8px;border-radius:6px;line-height:1}
+.placa small{font:600 12px/1.2 "Inclusive Sans";letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.placa strong{font:900 30px/1 "Darker Grotesque";letter-spacing:.01em}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--branco);border-bottom:2px solid var(--praca)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.marca b{font:900 25px/1 "Darker Grotesque";letter-spacing:-.01em;white-space:nowrap}
+.marca span{display:block;font:600 11px/1 "Inclusive Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--praca);margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-radius:4px;transition:background .2s,color .2s}
+nav a:hover{background:var(--praca-claro)}
+nav a:active{background:var(--praca);color:#fff}
+.btn-menu{display:none;border:2px solid var(--praca);background:#fff;color:var(--praca);border-radius:4px;padding:8px 14px;font:700 15px "Inclusive Sans";cursor:pointer}
+.btn-menu:active{background:var(--praca);color:#fff}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:#fff;border-bottom:2px solid var(--praca);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:13px 12px;font-size:17px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tijolo);color:#fff;font:700 17px/1.2 "Inclusive Sans";text-decoration:none;padding:15px 22px;border-radius:4px;border:2px solid var(--tijolo);cursor:pointer;box-shadow:0 4px 0 var(--tijolo-2);transition:transform .12s ease,box-shadow .12s ease,background .2s;text-align:center}
+.btn:hover{background:var(--tijolo-2);border-color:var(--tijolo-2)}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--tijolo-2)}
+.btn-linha{background:#fff;color:var(--praca);border-color:var(--praca);box-shadow:0 4px 0 var(--praca)}
+.btn-linha:hover{background:var(--praca-claro);border-color:var(--praca)}
+.btn-linha:active{box-shadow:0 0 0 var(--praca)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{position:relative;background:var(--praca);color:#fff;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:end;padding:44px 0 0}
+.capa .texto{padding-bottom:56px}
+.capa .placa{outline-color:#fff;margin-bottom:22px}
+.capa h1{font-weight:900;font-size:clamp(46px,8.2vw,96px);line-height:.88;letter-spacing:-.015em;max-width:12ch}
+.capa h1 em{font-style:normal;color:#FFD9CF}
+.capa p{font-size:18px;color:#E3EBF6;max-width:42ch;margin:20px 0 26px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.capa .btn-linha{background:transparent;color:#fff;border-color:#fff;box-shadow:0 4px 0 #0c2a4e}
+.capa .btn-linha:hover{background:var(--praca-2)}
+.capa .btn{box-shadow:0 4px 0 #0c2a4e}
+.capa .btn:active,.capa .btn-linha:active{box-shadow:0 0 0 #0c2a4e}
+.sacos{display:block;width:100%;max-width:470px;margin-left:auto;height:auto}
+.saco{transform-box:fill-box;transform-origin:50% 100%}
+.anima .saco{animation:cai .7s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes cai{from{transform:translateY(-60px);opacity:0}to{transform:none;opacity:1}}
+/* calçada da praça: faixa de pedra portuguesa ondulada */
+.calcada{display:block;width:100%;height:38px;background:#fff}
+@media (max-width:820px){
+  .capa .wrap{grid-template-columns:1fr;padding-top:34px}
+  .capa .texto{padding-bottom:8px}
+  .sacos{max-width:340px;margin:0 auto}
+}
+
+/* faixa de fatos */
+.fatos{border-bottom:2px solid var(--linha)}
+.fatos .wrap{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:26px 0}
+.nota{display:flex;align-items:baseline;gap:12px}
+.nota b{font:900 64px/.8 "Darker Grotesque";color:var(--praca)}
+.nota span{font-size:14px;color:var(--suave);line-height:1.35}
+.vende{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;padding:0;list-style:none}
+.vende li{border:2px solid var(--praca);color:var(--praca);font-weight:600;padding:5px 12px;border-radius:4px;font-size:15px}
+.vende .fonte{border:0;color:var(--suave);font-weight:400;font-size:13px;padding:0 4px}
+@media (max-width:820px){.fatos .wrap{grid-template-columns:1fr;gap:16px}}
+
+section{padding:76px 0}
+.rotulo{display:inline-block;font:700 13px/1 "Inclusive Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--tijolo);margin-bottom:10px}
+h2{font-weight:900;font-size:clamp(40px,6vw,68px);line-height:.9}
+.lead{color:var(--suave);max-width:46ch;margin:14px 0 0}
+.exemplo{display:inline-block;font-size:14px;line-height:1.4;background:#FFF3EF;border:1.5px dashed var(--tijolo);color:#6E2716;padding:8px 12px;border-radius:4px}
+
+/* 1. pedir ração */
+.racao .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.racao .lado{position:sticky;top:96px}
+.etapas{list-style:none;margin:26px 0 0;padding:0;counter-reset:e}
+.etapas li{counter-increment:e;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--linha);font-size:16px}
+.etapas li::before{content:counter(e);font:900 30px/1 "Darker Grotesque";color:var(--praca)}
+form.ficha{background:var(--cal);border:2px solid var(--praca);border-radius:6px;padding:26px;display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font:800 24px/1 "Darker Grotesque";padding:0;margin-bottom:10px}
+.opcs{display:flex;flex-wrap:wrap;gap:8px}
+.opcs input{position:absolute;opacity:0;width:1px;height:1px}
+.opcs label{cursor:pointer;background:#fff;border:2px solid var(--linha);padding:9px 15px;border-radius:4px;font-weight:600;font-size:16px;transition:border-color .15s,background .15s,color .15s}
+.opcs label:hover{border-color:var(--praca)}
+.opcs input:checked+label{background:var(--praca);border-color:var(--praca);color:#fff}
+.opcs input:focus-visible+label{outline:3px solid var(--tijolo);outline-offset:2px}
+.campo{display:grid;gap:6px;font-weight:600;font-size:15px}
+.campo input{font:inherit;font-weight:400;padding:13px 14px;border:2px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta);width:100%}
+.campo input:focus{border-color:var(--praca);outline:none;box-shadow:0 0 0 3px var(--praca-claro)}
+.campo small{font-weight:400;color:var(--suave)}
+.previa-msg{background:#fff;border-left:4px solid var(--praca);padding:12px 14px;font-size:15px;white-space:pre-line;color:var(--suave);border-radius:0 4px 4px 0}
+.previa-msg b{display:block;color:var(--tinta);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+@media (max-width:820px){.racao .wrap{grid-template-columns:1fr;gap:26px}.racao .lado{position:static}form.ficha{padding:20px}}
+
+/* 2. tem isso? prateleira */
+.tem{background:var(--cal);border-block:2px solid var(--linha)}
+.tem .cab{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.prateleiras{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.prat{background:#fff;border:2px solid var(--linha);border-radius:6px;padding:20px 20px 16px;border-bottom:8px solid var(--praca)}
+.prat:nth-child(1){grid-column:span 5}
+.prat:nth-child(2){grid-column:span 7}
+.prat:nth-child(3){grid-column:span 7}
+.prat:nth-child(4){grid-column:span 5;border-bottom-color:var(--tijolo)}
+.prat h3{font-weight:800;font-size:28px;line-height:1;margin-bottom:12px}
+.itens{display:flex;flex-wrap:wrap;gap:8px}
+.item{display:inline-flex;align-items:center;gap:8px;font:600 15px/1.2 "Inclusive Sans";background:#fff;color:var(--tinta);border:2px solid var(--linha);border-radius:4px;padding:9px 12px;cursor:pointer;transition:border-color .15s,background .15s,color .15s,transform .1s}
+.item:hover{border-color:var(--praca)}
+.item:active{transform:scale(.97)}
+.item i{font-style:normal;font-size:12px;color:var(--suave);font-weight:400}
+.item[aria-pressed="true"]{background:var(--praca);border-color:var(--praca);color:#fff}
+.item[aria-pressed="true"] i{color:#DCE6F3}
+.prat p.obs{font-size:14px;color:var(--suave);margin:12px 0 0}
+.cesta{margin-top:18px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;background:var(--praca);color:#fff;border-radius:6px;padding:18px 20px}
+.cesta .lista{font-size:16px;color:#E3EBF6}
+.cesta .lista b{color:#fff;font:800 24px/1 "Darker Grotesque";display:block;margin-bottom:4px}
+.cesta .outro{display:flex;gap:8px;margin-top:10px}
+.cesta .outro input{flex:1;min-width:0;font:inherit;font-size:15px;padding:10px 12px;border:2px solid var(--praca-3);background:var(--praca-2);color:#fff;border-radius:4px}
+.cesta .outro input::placeholder{color:#B9CBE3}
+.cesta .outro input:focus{outline:none;border-color:#fff}
+.cesta .btn{box-shadow:0 4px 0 #0c2a4e}
+@media (max-width:820px){.prat:nth-child(n){grid-column:span 12}.cesta{grid-template-columns:1fr}}
+
+/* 3. onde fica */
+.onde .wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.endereco{border:2px solid var(--praca);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.endereco .mapa{background:var(--praca);padding:26px;position:relative}
+.endereco .mapa svg{display:block;width:100%;height:auto}
+.endereco .corpo{padding:24px 26px 26px;display:grid;gap:14px}
+.endereco address{font-style:normal;font-size:18px;line-height:1.45}
+.endereco address b{font:900 34px/1 "Darker Grotesque";display:block;margin-bottom:6px}
+.horario{display:grid;gap:14px;align-content:start}
+.cartao{border:2px solid var(--linha);border-radius:6px;padding:24px 26px}
+.cartao h3{font-weight:900;font-size:36px;line-height:.95;margin-bottom:8px}
+.cartao p{margin:0 0 16px;color:var(--suave)}
+.cartao.alerta{border-color:var(--tijolo);background:#FFF6F3}
+.cartao.alerta p{color:#5B2414;margin:0}
+.cartao.alerta strong{color:var(--tinta)}
+.cartao.insta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.cartao.insta p{margin:0}
+.cartao.insta a.arroba{font:800 26px/1 "Darker Grotesque";color:var(--praca);text-decoration-thickness:2px;text-underline-offset:4px}
+@media (max-width:820px){.onde .wrap{grid-template-columns:1fr}}
+
+/* avaliação */
+.voz{background:var(--praca);color:#fff}
+.voz .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.voz .grande{font:900 clamp(96px,16vw,170px)/.75 "Darker Grotesque";color:#fff}
+.voz .grande small{display:block;font:400 15px/1.4 "Inclusive Sans";color:#DCE6F3;margin-top:16px}
+.voz blockquote{margin:0;font:800 clamp(28px,4vw,44px)/1.02 "Darker Grotesque";letter-spacing:-.005em}
+.voz blockquote::before{content:"“";display:block;font-size:90px;line-height:.6;color:#FFB7A6;height:40px}
+.voz figcaption{margin-top:16px;color:#DCE6F3;font-size:15px}
+@media (max-width:820px){.voz .wrap{grid-template-columns:1fr;gap:24px}}
+
+footer{padding:34px 0 110px;font-size:15px;color:var(--suave)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:end}
+footer b{display:block;font:900 26px/1 "Darker Grotesque";color:var(--tinta);margin-bottom:6px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;padding:14px 18px;border-radius:999px;box-shadow:0 4px 0 var(--tijolo-2),0 8px 22px rgba(15,30,51,.25)}
+@media (min-width:821px){.zap{display:none}footer{padding-bottom:40px}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .anima .saco{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.item,.opcs label,nav a{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Principal Rações e Acessórios (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Pet shop na Praça Dr. Senra, 44, Centro de Pedro Leopoldo. Rações, produtos para pet, acessórios e medicamentos. Peça a ração ou pergunte se tem…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/principal-racoes-v88j2iwc/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/principal-racoes-v88j2iwc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Principal Rações e Acessórios">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Principal Rações e Acessórios. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Principal Rações e Acessórios, início">
+      <svg width="36" height="40" viewBox="0 0 36 40" aria-hidden="true"><path d="M5 9 Q5 3 11 3 H25 Q31 3 31 9 V36 Q31 38 29 38 H7 Q5 38 5 36 Z" fill="#1D4E89"/><path d="M8 7 Q18 11 28 7" stroke="#fff" stroke-width="2" fill="none"/><rect x="5" y="17" width="26" height="11" fill="#B4432B"/><text x="18" y="26" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="11" fill="#fff">P</text></svg>
+      <div><b>Principal Rações</b><span>e Acessórios</span></div>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#racao">Pedir ração</a></li>
+      <li><a href="#tem">Tem isso?</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+      <li><a href="#avaliacao">Avaliação</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" style="padding:0" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div class="texto">
+        <span class="placa"><small>Centro · Pedro Leopoldo</small><strong>Praça Dr. Senra, 44</strong></span>
+        <h1 id="t-capa">A ração do seu pet <em>na praça do Centro.</em></h1>
+        <p>Pet shop com rações, produtos para pet, acessórios e medicamentos. Monte o pedido aqui e ele chega pronto no WhatsApp da loja.</p>
+        <div class="acoes">
+          <a class="btn" href="#racao">Pedir ração</a>
+          <a class="btn btn-linha" href="#tem">Perguntar se tem</a>
+        </div>
+      </div>
+      <svg class="sacos" id="sacos" viewBox="0 0 470 330" role="img" aria-label="Ilustração de sacos de ração empilhados">
+        <defs>
+          <g id="pata"><circle cx="0" cy="4" r="5"/><circle cx="-6" cy="-4" r="2.4"/><circle cx="-2" cy="-8" r="2.4"/><circle cx="3" cy="-8" r="2.4"/><circle cx="7" cy="-4" r="2.4"/></g>
+        </defs>
+        <!-- base: 3 sacos -->
+        <g class="saco" style="animation-delay:.05s">
+          <path d="M20 330 V200 Q20 182 36 180 L150 180 Q166 182 166 200 V330 Z" fill="#FFFFFF"/>
+          <path d="M30 186 Q93 198 156 186" stroke="#1D4E89" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+          <rect x="20" y="232" width="146" height="46" fill="#B4432B"/>
+          <text x="93" y="263" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="26" fill="#fff">15 kg</text>
+          <use href="#pata" x="93" y="306" fill="#1D4E89"/>
+        </g>
+        <g class="saco" style="animation-delay:.15s">
+          <path d="M170 330 V196 Q170 178 186 176 L300 176 Q316 178 316 196 V330 Z" fill="#DCE6F3"/>
+          <path d="M180 182 Q243 194 306 182" stroke="#1D4E89" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+          <circle cx="243" cy="250" r="38" fill="#1D4E89"/>
+          <use href="#pata" x="243" y="252" fill="#fff"/>
+          <rect x="170" y="300" width="146" height="14" fill="#B4432B"/>
+        </g>
+        <g class="saco" style="animation-delay:.25s">
+          <path d="M320 330 V204 Q320 186 336 184 L436 184 Q452 186 452 204 V330 Z" fill="#B4432B"/>
+          <path d="M330 190 Q386 201 442 190" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+          <rect x="320" y="238" width="132" height="40" fill="#fff"/>
+          <text x="386" y="266" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="24" fill="#1D4E89">ração</text>
+        </g>
+        <!-- meio: 2 sacos -->
+        <g class="saco" style="animation-delay:.4s">
+          <path d="M92 178 V72 Q92 56 108 54 L222 54 Q238 56 238 72 V178 Z" fill="#B4432B"/>
+          <path d="M102 60 Q165 72 228 60" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+          <rect x="92" y="98" width="146" height="44" fill="#fff"/>
+          <text x="165" y="128" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="24" fill="#B4432B">filhote?</text>
+          <use href="#pata" x="165" y="162" fill="#fff"/>
+        </g>
+        <g class="saco" style="animation-delay:.5s">
+          <path d="M244 176 V86 Q244 70 260 68 L362 68 Q378 70 378 86 V176 Z" fill="#FFFFFF"/>
+          <path d="M254 74 Q311 85 368 74" stroke="#1D4E89" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+          <rect x="244" y="110" width="134" height="40" fill="#1D4E89"/>
+          <text x="311" y="138" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="22" fill="#fff">gato</text>
+        </g>
+        <!-- topo: pacote pequeno -->
+        <g class="saco" style="animation-delay:.65s">
+          <path d="M196 66 V8 Q196 0 204 0 L264 0 Q272 0 272 8 V66 Z" fill="#DCE6F3"/>
+          <rect x="196" y="22" width="76" height="22" fill="#B4432B"/>
+          <text x="234" y="39" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="16" fill="#fff">1 kg</text>
+        </g>
+      </svg>
+    </div>
+    <svg class="calcada" viewBox="0 0 1200 38" preserveAspectRatio="none" aria-hidden="true">
+      <rect width="1200" height="38" fill="#fff"/>
+      <path d="M0 10 Q50 -6 100 10 T200 10 T300 10 T400 10 T500 10 T600 10 T700 10 T800 10 T900 10 T1000 10 T1100 10 T1200 10 V0 H0Z" fill="#1D4E89"/>
+      <path d="M0 26 Q50 10 100 26 T200 26 T300 26 T400 26 T500 26 T600 26 T700 26 T800 26 T900 26 T1000 26 T1100 26 T1200 26" stroke="#0F1E33" stroke-width="5" fill="none"/>
+    </svg>
+  </section>
+
+  <div class="fatos">
+    <div class="wrap">
+      <div class="nota" aria-label="Nota 4,7 no Google, 62 avaliações, consulta de 03/12/2026">
+        <b>4,7</b><span>62 avaliações no Google<br>(consulta de 03/12/2026)</span>
+      </div>
+      <ul class="vende" aria-label="O que a loja vende, segundo uma avaliação no Google">
+        <li>Rações</li><li>Produtos para pet</li><li>Acessórios</li><li>Medicamentos</li>
+        <li class="fonte">segundo uma avaliação no Google</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1. pedir ração -->
+  <section class="racao" id="racao" aria-labelledby="t-racao">
+    <div class="wrap">
+      <div class="lado surge">
+        <span class="rotulo">Pedido de ração</span>
+        <h2 id="t-racao">Saco no fim? Monta o pedido em quatro toques.</h2>
+        <p class="lead">Você escolhe, o WhatsApp da loja abre com a mensagem escrita. A equipe vê e responde por lá.</p>
+        <ol class="etapas">
+          <li>Para quem é e qual o porte.</li>
+          <li>A marca que ele já come, se você lembrar.</li>
+          <li>O tamanho do saco.</li>
+          <li>Se você vai buscar ou quer perguntar se entregam.</li>
+        </ol>
+      </div>
+      <form class="ficha surge" id="f-racao" onsubmit="return false" aria-label="Montar pedido de ração">
+        <fieldset>
+          <legend>Para quem?</legend>
+          <div class="opcs">
+            <input type="radio" name="pet" id="p1" value="cachorro" checked><label for="p1">Cachorro</label>
+            <input type="radio" name="pet" id="p2" value="gato"><label for="p2">Gato</label>
+            <input type="radio" name="pet" id="p3" value="outro bicho"><label for="p3">Outro</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Porte ou fase</legend>
+          <div class="opcs">
+            <input type="radio" name="porte" id="o1" value="filhote"><label for="o1">Filhote</label>
+            <input type="radio" name="porte" id="o2" value="pequeno" checked><label for="o2">Pequeno</label>
+            <input type="radio" name="porte" id="o3" value="médio"><label for="o3">Médio</label>
+            <input type="radio" name="porte" id="o4" value="grande"><label for="o4">Grande</label>
+          </div>
+        </fieldset>
+        <label class="campo">Marca ou nome da ração
+          <input type="text" id="r-marca" maxlength="80" placeholder="Exemplo: a mesma do último saco">
+          <small>Não lembra? Deixe em branco e pergunte na mensagem.</small>
+        </label>
+        <fieldset>
+          <legend>Tamanho do saco</legend>
+          <div class="opcs">
+            <input type="radio" name="kg" id="k0" value="" checked><label for="k0">Não sei</label>
+            <input type="radio" name="kg" id="k1" value="1 kg"><label for="k1">1 kg</label>
+            <input type="radio" name="kg" id="k2" value="3 kg"><label for="k2">3 kg</label>
+            <input type="radio" name="kg" id="k3" value="10 kg"><label for="k3">10 kg</label>
+            <input type="radio" name="kg" id="k4" value="15 kg ou mais"><label for="k4">15 kg ou mais</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Como fica melhor?</legend>
+          <div class="opcs">
+            <input type="radio" name="modo" id="m1" value="buscar" checked><label for="m1">Vou buscar na loja</label>
+            <input type="radio" name="modo" id="m2" value="entrega"><label for="m2">Perguntar se entregam</label>
+          </div>
+        </fieldset>
+        <label class="campo" id="campo-bairro" hidden>Seu bairro em Pedro Leopoldo
+          <input type="text" id="r-bairro" maxlength="60" autocomplete="address-level3" placeholder="Para a loja dizer se entrega aí">
+        </label>
+        <div class="previa-msg" aria-live="polite"><b>Mensagem que vai</b><span id="r-texto"></span></div>
+        <a class="btn" id="r-enviar" href="https://wa.me/5531971304770" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.6-.3Z"/></svg>
+          Mandar pedido no WhatsApp
+        </a>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. tem isso? -->
+  <section class="tem" id="tem" aria-labelledby="t-tem">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">Tem isso?</span>
+          <h2 id="t-tem">Marque o que procura. A loja diz se tem.</h2>
+          <p class="lead">Toque nos itens, junte numa pergunta só e mande. Sem ir até a praça à toa.</p>
+        </div>
+        <span class="exemplo">Itens de exemplo, preços sob consulta: aqui entram os produtos de vocês.</span>
+      </div>
+      <div class="prateleiras">
+        <div class="prat surge">
+          <h3>Passeio</h3>
+          <div class="itens">
+            <button type="button" class="item" aria-pressed="false" data-i="coleira">Coleira <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="guia">Guia <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="peitoral">Peitoral <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="caixa de transporte">Caixa de transporte <i>sob consulta</i></button>
+          </div>
+        </div>
+        <div class="prat surge">
+          <h3>Casa e comida</h3>
+          <div class="itens">
+            <button type="button" class="item" aria-pressed="false" data-i="comedouro">Comedouro <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="bebedouro">Bebedouro <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="caminha">Caminha <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="petisco">Petisco <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="brinquedo">Brinquedo <i>sob consulta</i></button>
+          </div>
+        </div>
+        <div class="prat surge">
+          <h3>Higiene</h3>
+          <div class="itens">
+            <button type="button" class="item" aria-pressed="false" data-i="areia para gato">Areia para gato <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="tapete higiênico">Tapete higiênico <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="shampoo para pet">Shampoo para pet <i>sob consulta</i></button>
+            <button type="button" class="item" aria-pressed="false" data-i="escova">Escova <i>sob consulta</i></button>
+          </div>
+        </div>
+        <div class="prat surge">
+          <h3>Medicamento</h3>
+          <div class="itens">
+            <button type="button" class="item" aria-pressed="false" data-i="um medicamento (digo o nome abaixo)">Tenho o nome do produto <i>sob consulta</i></button>
+          </div>
+          <p class="obs">Escreva no campo abaixo o nome exato do que você procura. Aqui a loja só diz se tem e o valor.</p>
+        </div>
+      </div>
+      <div class="cesta surge">
+        <div>
+          <div class="lista" aria-live="polite"><b id="c-qtd">Nenhum item marcado</b><span id="c-itens">Toque nos itens acima ou escreva aqui.</span></div>
+          <div class="outro">
+            <label for="c-outro" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Outro item ou nome do produto</label>
+            <input type="text" id="c-outro" maxlength="100" placeholder="Outro item ou nome do produto">
+          </div>
+        </div>
+        <a class="btn" id="c-enviar" href="https://wa.me/5531971304770" target="_blank" rel="noopener">Perguntar se tem</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. onde fica -->
+  <section class="onde" id="onde" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="endereco surge">
+        <div class="mapa">
+          <svg viewBox="0 0 400 190" role="img" aria-label="Desenho de uma praça com a loja em destaque">
+            <rect x="0" y="0" width="400" height="190" fill="#1D4E89"/>
+            <rect x="110" y="40" width="180" height="110" rx="6" fill="#2A609F"/>
+            <path d="M110 70 Q155 55 200 70 T290 70 M110 95 Q155 80 200 95 T290 95 M110 120 Q155 105 200 120 T290 120" stroke="#DCE6F3" stroke-width="3" fill="none" opacity=".55"/>
+            <circle cx="150" cy="140" r="14" fill="#17406F"/><circle cx="255" cy="55" r="12" fill="#17406F"/>
+            <rect x="0" y="18" width="400" height="10" fill="#DCE6F3" opacity=".35"/>
+            <rect x="0" y="162" width="400" height="10" fill="#DCE6F3" opacity=".35"/>
+            <rect x="80" y="0" width="10" height="190" fill="#DCE6F3" opacity=".35"/>
+            <rect x="310" y="0" width="10" height="190" fill="#DCE6F3" opacity=".35"/>
+            <g transform="translate(340 92)">
+              <path d="M0 -38 C-16 -38 -24 -26 -24 -16 C-24 0 0 22 0 22 C0 22 24 0 24 -16 C24 -26 16 -38 0 -38Z" fill="#B4432B" stroke="#fff" stroke-width="3"/>
+              <circle cx="0" cy="-16" r="8" fill="#fff"/>
+            </g>
+            <text x="200" y="100" text-anchor="middle" font-family="Darker Grotesque,sans-serif" font-weight="900" font-size="22" fill="#fff">praça</text>
+          </svg>
+        </div>
+        <div class="corpo">
+          <span class="rotulo" style="margin:0">Onde fica</span>
+          <address><b id="t-onde">Praça Dr. Senra, 44</b>Centro · Pedro Leopoldo · MG<br>CEP 33250-001</address>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Principal%20Ra%C3%A7%C3%B5es%20e%20Acess%C3%B3rios%2C%20Pra%C3%A7a%20Dr.%20Senra%2C%2044%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033250-001" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+      </div>
+      <div class="horario">
+        <div class="cartao surge">
+          <span class="rotulo">Horário</span>
+          <h3>Horário: pergunte pelo WhatsApp</h3>
+          <p>O cadastro da loja no Google não mostra o horário. Um toque e a pergunta já vai escrita.</p>
+          <a class="btn btn-linha" id="h-enviar" href="https://wa.me/5531971304770" target="_blank" rel="noopener">Perguntar o horário</a>
+        </div>
+        <div class="cartao alerta surge" role="note">
+          <p><strong>Antes de sair de casa, confirme o horário com a equipe.</strong> Vale para feriado e fim de semana também.</p>
+        </div>
+        <div class="cartao insta surge">
+          <p>Novidades e fotos da loja</p>
+          <a class="arroba" href="http://instagram.com/principal.racoes/" target="_blank" rel="noopener">@principal.racoes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- avaliação -->
+  <section class="voz" id="avaliacao" aria-labelledby="t-voz">
+    <div class="wrap">
+      <div class="grande surge" id="t-voz" aria-label="Nota 4,7 no Google">4,7<small>62 avaliações no Google<br>(consulta de 03/12/2026)</small></div>
+      <figure class="surge" style="margin:0">
+        <blockquote>Atendimento excelente! Tem uma variedade boa de rações, produtos pra pet, acessórios, medicamentos.</blockquote>
+        <figcaption>Avaliação no Google</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Principal Rações e Acessórios</b>Praça Dr. Senra, 44 · Centro · Pedro Leopoldo · MG · 33250-001<br>WhatsApp (31) 97130-4770 · <a href="http://instagram.com/principal.racoes/" target="_blank" rel="noopener">Instagram</a></div>
+    <a class="btn btn-linha" id="f-enviar" href="https://wa.me/5531971304770" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</footer>
+<a class="btn zap" id="zap" href="https://wa.me/5531971304770" target="_blank" rel="noopener" aria-label="Falar com a Principal Rações e Acessórios no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531971304770', NOME='Principal Rações e Acessórios';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  var oi='Olá, '+NOME+'!';
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a?'true':'false');bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // links simples
+  document.getElementById('zap').href=wa(oi+' Vim pelo site e queria tirar uma dúvida.');
+  document.getElementById('f-enviar').href=wa(oi+' Vim pelo site e queria tirar uma dúvida.');
+  document.getElementById('h-enviar').href=wa(oi+' Qual é o horário de vocês hoje? Queria passar aí na loja.');
+
+  // 1. pedido de ração
+  var f=document.getElementById('f-racao'), saida=document.getElementById('r-texto'), env=document.getElementById('r-enviar'), cb=document.getElementById('campo-bairro');
+  function marcado(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function val(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var pet=marcado('pet'), porte=marcado('porte'), kg=marcado('kg'), modo=marcado('modo'), marca=val('r-marca'), bairro=val('r-bairro');
+    cb.hidden=(modo!=='entrega');
+    var t=oi+' Queria pedir ração.\nPara: '+pet+' ('+porte+')'
+      +'\nRação: '+(marca||'não lembro a marca, podem me ajudar?')
+      +(kg?'\nTamanho do saco: '+kg:'')
+      +(modo==='entrega'?'\nVocês entregam'+(bairro?' no bairro '+bairro:'')+'?':'\nVou buscar na loja.')
+      +'\nTem disponível e qual o valor?';
+    saida.textContent=t; env.href=wa(t);
+  }
+  f.addEventListener('input',monta); f.addEventListener('change',monta); monta();
+
+  // 2. tem isso?
+  var itens=document.querySelectorAll('.item'), qtd=document.getElementById('c-qtd'), lst=document.getElementById('c-itens'), outro=document.getElementById('c-outro'), cenv=document.getElementById('c-enviar');
+  function cesta(){
+    var sel=[]; itens.forEach(function(b){if(b.getAttribute('aria-pressed')==='true')sel.push(b.dataset.i);});
+    var o=outro.value.trim(); var tudo=sel.slice(); if(o) tudo.push(o);
+    qtd.textContent=tudo.length?(tudo.length===1?'1 item na pergunta':tudo.length+' itens na pergunta'):'Nenhum item marcado';
+    lst.textContent=tudo.length?tudo.join(', '):'Toque nos itens acima ou escreva aqui.';
+    var t=tudo.length?oi+' Vocês têm:\n- '+tudo.join('\n- ')+'\nSe tiver, qual o valor?':oi+' Queria saber se vocês têm um produto.';
+    cenv.href=wa(t);
+  }
+  itens.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');cesta();});});
+  outro.addEventListener('input',cesta); cesta();
+
+  // animações
+  var calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calmo) document.getElementById('sacos').classList.add('anima');
+  if('IntersectionObserver' in window && !calmo){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

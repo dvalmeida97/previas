@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lele Pet Matozinhos · Pet shop na Av. Bento Gonçalves, Centro de Matozinhos</title>
+<meta name="description" content="Pet shop na Av. Bento Gonçalves, 410, Centro de Matozinhos/MG. Monte o pedido do seu pet, pergunte sobre banho e tosa e veja se está aberto agora, tudo pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lilas:#ECE4FB; --lilas-2:#DED1F6; --lilas-3:#F6F2FD;
+  --limao:#E2F3A4; --limao-2:#D2EA7E;
+  --uva:#2E1240; --uva-2:#4A2A60; --suave:#5B4470;
+  --cenoura:#F2701D; --cenoura-2:#FF8A3D;
+  --raio:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--lilas);color:var(--uva);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--uva);outline-offset:3px;border-radius:10px}
+.previa{background:var(--uva);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Cherry Bomb One",system-ui,sans-serif;font-weight:400;margin:0;letter-spacing:-.01em}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--lilas);border-bottom:2px solid var(--uva)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px "Cherry Bomb One",sans-serif;line-height:1}
+.marca small{display:block;font:700 11px "Be Vietnam Pro";letter-spacing:.14em;text-transform:uppercase;color:var(--suave);margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:var(--limao)}
+.btn-menu{display:none;border:2px solid var(--uva);background:var(--limao);border-radius:999px;padding:7px 16px;font:700 14px "Be Vietnam Pro";color:var(--uva);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--lilas);border-bottom:2px solid var(--uva);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cenoura);color:var(--uva);font:800 16px "Be Vietnam Pro";text-decoration:none;padding:15px 24px;border-radius:999px;border:2px solid var(--uva);cursor:pointer;box-shadow:0 5px 0 var(--uva);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--cenoura-2)}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--uva)}
+.btn-sec{background:var(--lilas-3)}
+.btn-sec:hover{background:#fff}
+
+.selo{display:inline-block;background:var(--limao);border:2px solid var(--uva);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.exemplo{display:inline-block;font-size:13px;background:var(--lilas-3);border:2px dashed var(--uva-2);padding:6px 12px;border-radius:12px;color:var(--uva-2);font-weight:500}
+
+/* capa */
+.capa{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:48px 0 34px}
+.capa h1{font-size:clamp(42px,7.4vw,84px);line-height:.98;margin:16px 0 18px}
+.capa h1 em{font-style:normal;background:var(--limao);padding:0 .18em;border-radius:.3em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.capa p{font-size:18px;max-width:42ch;margin:0 0 26px;color:var(--uva-2)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.arte{position:relative;aspect-ratio:1/1;max-width:470px;width:100%;justify-self:center}
+.arte svg{width:100%;height:auto;display:block}
+.adesivo{position:absolute;background:#fff;border:2px solid var(--uva);border-radius:18px;padding:10px 14px;font-size:14px;line-height:1.3;box-shadow:4px 4px 0 var(--uva)}
+.adesivo b{display:block;font:400 26px/1 "Cherry Bomb One"}
+.ad-status{left:-4px;bottom:6%;transform:rotate(-4deg)}
+.ad-nota{right:-4px;top:4%;transform:rotate(5deg);background:var(--limao)}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--suave);margin-right:6px;vertical-align:middle}
+.ponto.on{background:#1F7A3A;box-shadow:0 0 0 4px rgba(31,122,58,.22)}
+.rabo{transform-origin:330px 330px;animation:abana 1.6s ease-in-out infinite}
+.orelha{transform-origin:150px 150px;animation:mexe 3.2s ease-in-out infinite}
+@keyframes abana{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+@keyframes mexe{0%,86%,100%{transform:rotate(0)}92%{transform:rotate(-9deg)}}
+@media (max-width:820px){.capa{grid-template-columns:1fr;padding-top:30px}.arte{max-width:360px}}
+
+/* faixa de patinhas */
+.faixa{background:var(--uva);color:var(--limao);overflow:hidden;border-block:2px solid var(--uva)}
+.faixa p{margin:0;padding:12px 16px;font:400 clamp(16px,4vw,20px)/1.3 "Cherry Bomb One";text-align:center}
+
+section{padding:72px 0}
+h2{font-size:clamp(32px,5vw,54px);line-height:1}
+.intro{max-width:46ch;color:var(--uva-2);margin:14px 0 0}
+
+/* pedido */
+.pedido{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start;margin-top:30px}
+.ficha{background:#fff;border:2px solid var(--uva);border-radius:var(--raio);padding:26px;display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:800;font-size:15px;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;border:2px solid var(--uva);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px;cursor:pointer;background:var(--lilas-3);transition:background .15s,transform .12s}
+.chip span:hover{background:var(--lilas-2)}
+.chip input:checked+span{background:var(--uva);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--cenoura);outline-offset:2px}
+.chip span:active{transform:scale(.96)}
+.campo{display:grid;gap:6px;font-weight:800;font-size:15px}
+.campo input,.campo textarea{font:400 16px "Be Vietnam Pro";padding:12px 14px;border:2px solid var(--uva);border-radius:14px;background:var(--lilas-3);color:var(--uva);width:100%}
+.campo textarea{resize:vertical;min-height:70px}
+.campo input:focus,.campo textarea:focus{outline:3px solid var(--cenoura);outline-offset:1px}
+.dica{font-weight:400;font-size:13px;color:var(--suave)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:620px){.duas{grid-template-columns:1fr}}
+.bilhete{position:sticky;top:90px;background:var(--limao);border:2px solid var(--uva);border-radius:var(--raio);padding:24px;box-shadow:6px 6px 0 var(--uva)}
+.bilhete h3{font-size:26px;margin-bottom:10px}
+.bilhete pre{white-space:pre-wrap;word-break:break-word;font:500 15px/1.55 "Be Vietnam Pro";background:#fff;border:2px dashed var(--uva-2);border-radius:16px;padding:14px;margin:0 0 18px;min-height:120px}
+.bilhete .btn{width:100%}
+.bilhete small{display:block;margin-top:12px;font-size:13px;color:var(--uva-2)}
+@media (max-width:860px){.pedido{grid-template-columns:1fr}.bilhete{position:static}}
+
+/* banho e tosa: pergunta */
+.banho{background:var(--uva);color:#fff;border-radius:34px;padding:42px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;position:relative;overflow:hidden}
+.banho h2{color:#fff}
+.banho h2 span{color:var(--limao)}
+.banho .intro{color:#E3D8F2}
+.bolhas{position:absolute;right:-40px;top:-40px;width:200px;opacity:.9;pointer-events:none}
+.bolhas circle{fill:none;stroke:var(--limao);stroke-width:3}
+.sobe{animation:sobe 5s ease-in-out infinite}
+@keyframes sobe{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.perg{background:var(--lilas-3);color:var(--uva);border-radius:24px;padding:24px;display:grid;gap:18px;position:relative}
+.perg .btn{justify-self:start}
+@media (max-width:860px){.banho{grid-template-columns:1fr;padding:28px 22px}.bolhas{width:140px}}
+
+/* avaliação */
+.voz{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.nota{background:var(--limao);border:2px solid var(--uva);border-radius:50%;width:210px;height:210px;display:grid;place-content:center;text-align:center;padding:18px;transform:rotate(-6deg);box-shadow:5px 5px 0 var(--uva)}
+.nota b{font:400 64px/1 "Cherry Bomb One"}
+.nota span{font-size:12px;font-weight:700;line-height:1.3}
+blockquote{margin:0;font:400 clamp(24px,3.4vw,38px)/1.2 "Cherry Bomb One";position:relative}
+blockquote p{margin:0 0 12px}
+blockquote footer{font:700 14px "Be Vietnam Pro";color:var(--suave);padding:0}
+@media (max-width:680px){.voz{grid-template-columns:1fr;justify-items:start}.nota{width:190px;height:190px}.nota b{font-size:52px}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.placa{border:2px solid var(--uva);border-radius:var(--raio);padding:28px;background:#fff}
+.placa.agora{background:var(--lilas-3)}
+.estado{font:400 clamp(34px,5vw,48px)/1 "Cherry Bomb One";margin:10px 0 8px}
+.estado.on{color:#1F6B34}
+.prox{margin:0 0 18px;color:var(--uva-2);font-weight:500}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:2px dotted var(--lilas-2);border-radius:10px}
+.horas li.hoje{background:var(--limao);font-weight:800;border-bottom-color:transparent}
+.end{font:400 28px/1.1 "Cherry Bomb One";margin:0 0 6px}
+.placa p{margin:0 0 20px}
+.placa .acoes{gap:12px}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+footer.rodape{border-top:2px solid var(--uva);padding:34px 0 110px;font-size:14px;color:var(--uva-2)}
+footer.rodape b{display:block;font:400 24px "Cherry Bomb One";color:var(--uva)}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rabo,.orelha,.sobe{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip span,nav a{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Lele Pet Matozinhos (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Pet shop na Av. Bento Gonçalves, 410, Centro de Matozinhos/MG. Monte o pedido do seu pet, pergunte sobre banho e tosa e veja se está aberto agora,…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/lele-pet-s7bpitaz/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/lele-pet-s7bpitaz/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Lele Pet Matozinhos">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Lele Pet Matozinhos. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Lele Pet Matozinhos, início">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#E2F3A4" stroke="#2E1240" stroke-width="2.5"/><ellipse cx="20" cy="24" rx="6.5" ry="5.5" fill="#2E1240"/><circle cx="12.5" cy="16" r="3" fill="#2E1240"/><circle cx="17.5" cy="11.5" r="3" fill="#2E1240"/><circle cx="22.5" cy="11.5" r="3" fill="#2E1240"/><circle cx="27.5" cy="16" r="3" fill="#2E1240"/></svg>
+      <span>Lele Pet<small>Matozinhos</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#pedido">Montar pedido</a></li>
+      <li><a href="#banho">Banho e tosa?</a></li>
+      <li><a href="#onde">Aberto agora?</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap capa">
+    <div>
+      <span class="selo">Pet shop · Centro de Matozinhos</span>
+      <h1>A lista do seu pet, <em>anotada</em> e enviada pra Lele.</h1>
+      <p>A Lele Pet fica na Av. Bento Gonçalves, 410. Monte a lista do seu pet, tire dúvidas e veja o horário sem precisar ligar.</p>
+      <div class="acoes">
+        <a class="btn" href="#pedido">Montar pedido</a>
+        <a class="btn btn-sec" href="#onde">Ver se está aberto</a>
+      </div>
+    </div>
+    <div class="arte" aria-hidden="true">
+      <svg viewBox="0 0 440 440">
+        <path d="M220 28c96 0 186 58 192 172 6 120-80 214-196 212C102 410 26 330 30 214 34 104 124 28 220 28z" fill="#DED1F6" stroke="#2E1240" stroke-width="3"/>
+        <!-- cachorro -->
+        <g class="rabo"><path d="M330 330c30-10 48-40 46-72" fill="none" stroke="#2E1240" stroke-width="14" stroke-linecap="round"/></g>
+        <path d="M120 360c0-60 40-100 110-100s110 40 110 100z" fill="#F6F2FD" stroke="#2E1240" stroke-width="3"/>
+        <g class="orelha"><path d="M150 150c-40-6-62 40-50 96 22 4 40-20 46-46z" fill="#2E1240"/></g>
+        <path d="M290 150c40-6 62 40 50 96-22 4-40-20-46-46z" fill="#2E1240"/>
+        <ellipse cx="220" cy="200" rx="86" ry="80" fill="#F6F2FD" stroke="#2E1240" stroke-width="3"/>
+        <ellipse cx="250" cy="176" rx="30" ry="24" fill="#E2F3A4"/>
+        <circle cx="190" cy="186" r="8" fill="#2E1240"/><circle cx="250" cy="186" r="8" fill="#2E1240"/>
+        <circle cx="193" cy="183" r="2.5" fill="#fff"/><circle cx="253" cy="183" r="2.5" fill="#fff"/>
+        <ellipse cx="220" cy="220" rx="14" ry="10" fill="#2E1240"/>
+        <path d="M206 238c6 10 22 10 28 0" fill="none" stroke="#2E1240" stroke-width="3" stroke-linecap="round"/>
+        <path d="M214 244c0 14 12 14 12 0" fill="#F2701D" stroke="#2E1240" stroke-width="2.5"/>
+        <!-- coleira e plaquinha -->
+        <path d="M150 268c40 16 100 16 140 0" fill="none" stroke="#F2701D" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="220" cy="300" r="22" fill="#E2F3A4" stroke="#2E1240" stroke-width="3"/>
+        <text x="220" y="306" text-anchor="middle" font-family="Cherry Bomb One, sans-serif" font-size="16" fill="#2E1240">Lele</text>
+        <!-- gato espiando -->
+        <path d="M58 300l10-34 18 22z M108 288l14-30 6 32z" fill="#2E1240"/>
+        <path d="M54 330c0-30 24-48 52-48s50 18 50 48z" fill="#E2F3A4" stroke="#2E1240" stroke-width="3"/>
+        <circle cx="90" cy="312" r="4.5" fill="#2E1240"/><circle cx="118" cy="312" r="4.5" fill="#2E1240"/>
+        <!-- osso -->
+        <g transform="rotate(-18 360 100)"><rect x="330" y="92" width="60" height="16" rx="8" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="330" cy="92" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="330" cy="108" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="390" cy="92" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="390" cy="108" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><rect x="332" y="94" width="56" height="12" fill="#fff"/></g>
+      </svg>
+      <div class="adesivo ad-nota"><b>4,9</b>42 avaliações no Google</div>
+      <div class="adesivo ad-status"><span class="ponto" id="ponto-capa"></span><span id="status-capa">Horário</span><br><small id="prox-capa">Seg a sex, 8h30 às 17h30</small></div>
+    </div>
+  </div>
+
+  <div class="faixa" aria-hidden="true"><p>Av. Bento Gonçalves, 410 · Centro · Matozinhos</p></div>
+
+  <section id="pedido">
+    <div class="wrap">
+      <div class="surge">
+        <span class="selo">1 · Pedido</span>
+        <h2 style="margin-top:14px">Monte a lista do seu pet.</h2>
+        <p class="intro">Escolha o bicho, o porte e o que procura. A mensagem vai se montando do lado e abre no WhatsApp da loja, pronta para enviar.</p>
+      </div>
+      <div class="pedido">
+        <form class="ficha surge" id="f-pedido" onsubmit="return false">
+          <fieldset>
+            <legend>Para quem é?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="pet" value="cachorro" checked><span>Cachorro</span></label>
+              <label class="chip"><input type="radio" name="pet" value="gato"><span>Gato</span></label>
+              <label class="chip"><input type="radio" name="pet" value="pássaro"><span>Pássaro</span></label>
+              <label class="chip"><input type="radio" name="pet" value="outro bicho"><span>Outro</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Porte</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="porte" value="filhote"><span>Filhote</span></label>
+              <label class="chip"><input type="radio" name="porte" value="pequeno" checked><span>Pequeno</span></label>
+              <label class="chip"><input type="radio" name="porte" value="médio"><span>Médio</span></label>
+              <label class="chip"><input type="radio" name="porte" value="grande"><span>Grande</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>O que você procura?</legend>
+            <p class="exemplo" style="margin:0 0 10px">Itens de exemplo: aqui entram os que a Lele Pet vende.</p>
+            <div class="chips" id="itens">
+              <label class="chip"><input type="checkbox" name="item" value="ração"><span>Ração</span></label>
+              <label class="chip"><input type="checkbox" name="item" value="petisco"><span>Petisco</span></label>
+              <label class="chip"><input type="checkbox" name="item" value="areia higiênica"><span>Areia</span></label>
+              <label class="chip"><input type="checkbox" name="item" value="tapete higiênico"><span>Tapete higiênico</span></label>
+              <label class="chip"><input type="checkbox" name="item" value="brinquedo"><span>Brinquedo</span></label>
+            </div>
+          </fieldset>
+          <label class="campo">Marca, sabor ou tamanho <span class="dica">Opcional. Ex.: a mesma ração da última vez, saco de 3 kg</span>
+            <input id="p-detalhe" type="text" autocomplete="off">
+          </label>
+          <div class="duas">
+            <fieldset>
+              <legend>Como prefere?</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="modo" value="buscar" checked><span>Vou buscar</span></label>
+                <label class="chip"><input type="radio" name="modo" value="entrega"><span>Perguntar se entregam</span></label>
+              </div>
+            </fieldset>
+            <label class="campo" id="campo-bairro">Seu bairro <span class="dica">Só se for perguntar da entrega</span>
+              <input id="p-bairro" type="text" autocomplete="address-level3">
+            </label>
+          </div>
+        </form>
+        <aside class="bilhete surge" aria-live="polite">
+          <h3>Sua mensagem</h3>
+          <pre id="p-previa"></pre>
+          <a class="btn" id="p-enviar" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+          <small>Você revisa o texto no WhatsApp antes de enviar. A loja vê e responde por lá.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="banho" style="padding-top:0">
+    <div class="wrap banho surge">
+      <svg class="bolhas" viewBox="0 0 200 200" aria-hidden="true"><g class="sobe"><circle cx="70" cy="120" r="34"/><circle cx="140" cy="70" r="22"/><circle cx="150" cy="140" r="12"/><circle cx="90" cy="50" r="9"/></g></svg>
+      <div>
+        <span class="selo">2 · Pergunta</span>
+        <h2 style="margin-top:14px">Banho e tosa? <span>Pergunte por aqui.</span></h2>
+        <p class="intro">Conte como é o seu pet e o que quer saber. A pergunta vai pronta para a Lele Pet, que vê e responde no WhatsApp.</p>
+      </div>
+      <form class="perg" id="f-banho" onsubmit="return false">
+        <fieldset>
+          <legend>Seu pet</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="b-pet" value="cachorro" checked><span>Cachorro</span></label>
+            <label class="chip"><input type="radio" name="b-pet" value="gato"><span>Gato</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Porte e pelo</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="b-porte" value="pequeno" checked><span>Pequeno</span></label>
+            <label class="chip"><input type="radio" name="b-porte" value="médio"><span>Médio</span></label>
+            <label class="chip"><input type="radio" name="b-porte" value="grande"><span>Grande</span></label>
+            <label class="chip"><input type="radio" name="b-pelo" value="pelo curto" checked><span>Pelo curto</span></label>
+            <label class="chip"><input type="radio" name="b-pelo" value="pelo longo"><span>Pelo longo</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>O que quer saber?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="b-q" value="Vocês fazem banho e tosa?" checked><span>Se fazem banho e tosa</span></label>
+            <label class="chip"><input type="radio" name="b-q" value="Vocês fazem banho? E qual seria o valor?"><span>Valor do banho</span></label>
+            <label class="chip"><input type="radio" name="b-q" value="Vocês fazem banho e tosa? Se sim, qual dia teria horário?"><span>Dia com horário</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">Nome do pet <span class="dica">Opcional</span>
+          <input id="b-nome" type="text" autocomplete="off">
+        </label>
+        <a class="btn" id="b-enviar" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section style="padding-top:0" aria-labelledby="t-voz">
+    <div class="wrap voz surge">
+      <div class="nota" role="img" aria-label="Nota 4,9 no Google, 42 avaliações, consulta de 03/12/2026"><b>4,9</b><span>42 avaliações<br>no Google<br>(consulta de 03/12/2026)</span></div>
+      <div>
+        <h2 id="t-voz" class="selo" style="font:800 13px 'Be Vietnam Pro';margin-bottom:16px">Quem já passou por lá</h2>
+        <blockquote>
+          <p>“A atenção e profissionalismo da equipe é incrível! Parabéns a todos! Volto e recomendo.”</p>
+          <footer>Avaliação no Google</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="surge">
+        <span class="selo">3 · Horário e endereço</span>
+        <h2 style="margin-top:14px">Dá tempo de passar lá?</h2>
+      </div>
+      <div class="onde">
+        <div class="placa agora surge">
+          <span><span class="ponto" id="ponto"></span><span id="rot">Agora em Matozinhos</span></span>
+          <p class="estado" id="estado">Horário</p>
+          <p class="prox" id="prox">Sábado a loja abre só de manhã, até o meio-dia.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h30 às 17h30</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="placa surge">
+          <span class="selo" style="background:var(--lilas)">Endereço</span>
+          <p class="end" style="margin-top:16px">Av. Bento Gonçalves, 410</p>
+          <p>Centro · Matozinhos · MG · 35720-000</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lele%20Pet%20Matozinhos%2C%20Av.%20Bento%20Gon%C3%A7alves%2C%20410%2C%20Centro%2C%20Matozinhos%20-%20MG%2C%2035720-000" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-sec" id="o-zap" href="#" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap"><b>Lele Pet Matozinhos</b>Pet shop · Av. Bento Gonçalves, 410 · Centro · Matozinhos/MG · <a href="https://wa.me/5531998733120?text=Ol%C3%A1%2C%20Lele%20Pet%20Matozinhos!" target="_blank" rel="noopener">WhatsApp (31) 99873-3120</a></div></footer>
+<a class="btn zap" href="https://wa.me/5531998733120?text=Ol%C3%A1%2C%20Lele%20Pet%20Matozinhos!" target="_blank" rel="noopener" aria-label="Falar com a Lele Pet Matozinhos no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531998733120', NOME='Lele Pet Matozinhos';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+  function radio(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';bm.focus();}});
+
+  // 1. pedido
+  var fp=$('f-pedido');
+  function montaPedido(){
+    var pet=radio('pet'),porte=radio('porte'),modo=radio('modo');
+    var itens=[].map.call(document.querySelectorAll('#itens input:checked'),function(i){return i.value;});
+    var det=$('p-detalhe').value.trim(),bairro=$('p-bairro').value.trim();
+    var t='Olá, '+NOME+'! Queria ver um pedido para o meu '+pet+' (porte '+porte+').';
+    t+='\nProcuro: '+(itens.length?itens.join(', '):'ainda vou ver com vocês');
+    if(det) t+='\nDetalhe: '+det;
+    if(modo==='entrega') t+='\nVocês entregam'+(bairro?' no bairro '+bairro:'')+'?';
+    else t+='\nVou buscar na loja.';
+    t+='\nPode me passar o valor e se tem disponível?';
+    $('p-previa').textContent=t; $('p-enviar').href=wa(t);
+  }
+  fp.addEventListener('input',montaPedido); fp.addEventListener('change',montaPedido); montaPedido();
+
+  // 2. banho e tosa (só pergunta)
+  var fb=$('f-banho');
+  function montaBanho(){
+    var nome=$('b-nome').value.trim();
+    var t='Olá, '+NOME+'! '+radio('b-q')+'\nMeu '+radio('b-pet')+(nome?', o '+nome+',':'')+' é de porte '+radio('b-porte')+', '+radio('b-pelo')+'.';
+    $('b-enviar').href=wa(t);
+  }
+  fb.addEventListener('input',montaBanho); fb.addEventListener('change',montaBanho); montaBanho();
+
+  // 3. aberto agora (America/Sao_Paulo)
+  var H={0:null,1:[510,1050],2:[510,1050],3:[510,1050],4:[510,1050],5:[510,1050],6:[480,720]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function hm(m){var h=Math.floor(m/60),mi=m%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'');}
+  function status(){
+    var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+    var d=n.getDay(),m=n.getHours()*60+n.getMinutes(),f=H[d];
+    var aberto=!!(f&&m>=f[0]&&m<f[1]),prox;
+    if(aberto){
+      var r=f[1]-m; prox='Fecha às '+hm(f[1])+(r<=60?' (falta '+r+' min)':'')+'.';
+      if(d===6) prox+=' Sábado é só até o meio-dia.';
+    } else {
+      if(f&&m<f[0]) prox='Abre hoje às '+hm(f[0])+'.';
+      else { var k=1; while(!H[(d+k)%7]) k++; var dd=(d+k)%7; prox='Abre '+(k===1?'amanhã ('+DIAS[dd]+')':DIAS[dd])+' às '+hm(H[dd][0])+'.'; }
+    }
+    $('estado').textContent=aberto?'Aberto agora':'Fechado agora';
+    $('estado').classList.toggle('on',aberto);
+    $('ponto').classList.toggle('on',aberto); $('ponto-capa').classList.toggle('on',aberto);
+    $('prox').textContent=prox;
+    $('status-capa').textContent=aberto?'Aberto agora':'Fechado agora';
+    $('prox-capa').textContent=prox;
+    var sel=d===0?'0':(d===6?'6':'1-5');
+    document.querySelectorAll('#horas li').forEach(function(li){li.classList.toggle('hoje',li.dataset.d===sel);});
+    $('o-zap').href=wa('Olá, '+NOME+'! Estou indo aí na loja da Av. Bento Gonçalves. '+(aberto?'Vocês estão abertos agora, certo?':'Quando vocês abrem?'));
+  }
+  status(); setInterval(status,60000);
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

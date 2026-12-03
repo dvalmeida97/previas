@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Estúdio Glam · Salão de beleza no Centro de Matozinhos</title>
+<meta name="description" content="Salão de beleza na R. Cândido de Fonseca Sobrinho, 202, Centro, Matozinhos. Escolha serviço, dia e período e marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --onix:#0E0D0C; --onix-2:#191715; --onix-3:#24211D; --linha:#3B352D;
+  --champanhe:#E9D7B0; --champanhe-2:#C9B48A; --texto:#F1E9DA; --suave:#B9AD98;
+  --magenta:#B8105F; --magenta-2:#D01C70;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--onix);color:var(--texto);font:400 16px/1.65 "Urbanist",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:2px solid var(--champanhe);outline-offset:3px}
+.previa{background:var(--champanhe);color:var(--onix);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+.serif{font-family:"Italiana",Georgia,serif;font-weight:400}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(14,13,12,.96);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 26px "Italiana",serif;letter-spacing:.06em;color:var(--champanhe)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.04em;padding:8px 14px;color:var(--texto);border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{color:var(--champanhe);border-color:var(--champanhe)}
+.btn-menu{display:none;border:1px solid var(--champanhe);background:none;color:var(--champanhe);padding:8px 16px;font:600 14px "Urbanist";letter-spacing:.08em;text-transform:uppercase;cursor:pointer;border-radius:2px}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--onix);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 18px 18px}
+  nav a{padding:14px 4px;border-bottom:1px solid var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--magenta);color:#fff;font:700 15px "Urbanist";letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:1px solid var(--magenta);border-radius:2px;cursor:pointer;transition:background .2s,transform .12s,box-shadow .2s}
+.btn:hover{background:var(--magenta-2);box-shadow:0 0 0 4px rgba(184,16,95,.25)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--champanhe);border-color:var(--champanhe)}
+.btn-linha:hover{background:var(--champanhe);color:var(--onix);box-shadow:none}
+.rotulo{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--champanhe-2);margin-bottom:14px}
+.exemplo{display:inline-block;font-size:13px;color:var(--champanhe);border:1px dashed var(--champanhe-2);padding:6px 12px}
+
+/* brilho */
+.brilho path{fill:var(--champanhe)}
+.pisca{animation:pisca 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pisca.d2{animation-delay:1.2s}.pisca.d3{animation-delay:2.4s}
+@keyframes pisca{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:0;border-bottom:1px solid var(--linha)}
+.hero-txt{padding:72px 48px 64px 0;border-right:1px solid var(--linha)}
+.hero h1{font:400 clamp(52px,8.4vw,112px)/.95 "Italiana",serif;letter-spacing:-.01em;margin:0 0 26px;color:var(--champanhe)}
+.hero h1 em{font-style:normal;color:var(--texto);display:block}
+.hero p{max-width:46ch;margin:0 0 32px;font-size:18px;color:var(--suave)}
+.hero p b{color:var(--texto);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.hero-lado{display:flex;flex-direction:column}
+.espelho{flex:1;display:grid;place-items:center;padding:36px 24px;min-height:300px;position:relative}
+.espelho svg{width:min(260px,70%);height:auto}
+.status{padding:22px 0 22px 32px;border-top:1px solid var(--linha)}
+.status b{display:block;font:400 30px/1.1 "Italiana",serif;color:var(--texto);margin:2px 0 4px}
+.status small{color:var(--suave);font-size:14px}
+.ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--suave);margin-right:8px;vertical-align:middle}
+.ponto.on{background:#3DD68C;box-shadow:0 0 0 4px rgba(61,214,140,.18)}
+.nota{padding:22px 0 26px 32px;border-top:1px solid var(--linha);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.nota b{font:400 64px/1 "Italiana",serif;color:var(--champanhe)}
+.nota small{color:var(--suave);font-size:14px;line-height:1.4}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero-txt{padding:48px 0 40px;border-right:0}
+  .espelho{display:none}
+  .status,.nota{padding-left:0}
+}
+
+/* citação */
+.citacao{padding:84px 0;text-align:center;border-bottom:1px solid var(--linha);position:relative}
+.citacao blockquote{margin:0 auto;max-width:20ch;font:400 clamp(34px,5.6vw,64px)/1.1 "Italiana",serif;color:var(--texto)}
+.citacao figcaption{margin-top:20px;color:var(--champanhe-2);font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+.citacao .brilho{position:absolute;width:28px;height:28px}
+
+section{padding:88px 0}
+h2{font:400 clamp(40px,6vw,72px)/1 "Italiana",serif;margin:0 0 18px;color:var(--champanhe)}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.cab p{margin:0;max-width:44ch;color:var(--suave)}
+
+/* serviços: lista editorial */
+.menu-serv{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.menu-serv li{display:grid;grid-template-columns:64px 1fr auto auto;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid var(--linha);transition:background .25s,padding .25s}
+.menu-serv li:hover{background:var(--onix-2);padding-inline:14px}
+.menu-serv .n{font:400 28px "Italiana",serif;color:var(--champanhe-2)}
+.menu-serv h3{margin:0;font:600 21px/1.2 "Urbanist";letter-spacing:.01em}
+.menu-serv h3 span{display:block;font-weight:400;font-size:15px;color:var(--suave);margin-top:4px}
+.menu-serv .preco{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--champanhe)}
+.menu-serv button{background:none;border:1px solid var(--linha);color:var(--texto);font:600 14px "Urbanist";padding:10px 16px;cursor:pointer;border-radius:2px;transition:border-color .2s,color .2s}
+.menu-serv button:hover,.menu-serv button:focus-visible{border-color:var(--magenta-2);color:#fff}
+@media (max-width:640px){
+  .menu-serv li{grid-template-columns:40px 1fr;row-gap:10px}
+  .menu-serv .preco{grid-column:2}
+  .menu-serv button{grid-column:2;justify-self:start}
+}
+
+/* agenda */
+.agenda{background:var(--onix-2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.agenda-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.agenda-info p{color:var(--suave);margin:0 0 18px}
+.passos{list-style:none;margin:28px 0 0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;padding:12px 0 12px 44px;position:relative;border-top:1px solid var(--linha);color:var(--texto)}
+.passos li::before{content:counter(p);position:absolute;left:0;top:8px;font:400 26px "Italiana",serif;color:var(--champanhe)}
+form{display:grid;gap:26px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.lbl{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--champanhe-2);margin-bottom:12px;padding:0;display:block}
+select,input[type=text],input[type=date]{width:100%;font:500 16px "Urbanist";padding:14px 16px;background:var(--onix);color:var(--texto);border:1px solid var(--linha);border-radius:2px;color-scheme:dark}
+select:focus,input:focus{border-color:var(--champanhe);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:block;min-width:76px;text-align:center;padding:10px 12px;border:1px solid var(--linha);cursor:pointer;line-height:1.25;font-size:14px;transition:border-color .2s,background .2s;border-radius:2px}
+.chip span b{display:block;font:400 22px "Italiana",serif;color:var(--champanhe)}
+.chip input:checked+span{border-color:var(--champanhe);background:var(--onix-3)}
+.chip input:focus-visible+span{outline:2px solid var(--champanhe);outline-offset:2px}
+.chip span:hover{border-color:var(--champanhe-2)}
+.outra{margin-top:14px;display:grid;gap:6px;max-width:280px}
+.outra label{font-size:14px;color:var(--suave)}
+.erro{color:#FF9CC4;font-size:14px;min-height:1.4em;margin:6px 0 0}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:860px){.agenda-grid{grid-template-columns:1fr;gap:36px}}
+@media (max-width:520px){.dupla{grid-template-columns:1fr}}
+.resumo{border-left:2px solid var(--magenta);padding:4px 0 4px 16px;color:var(--suave);font-size:15px;white-space:pre-line;margin:0}
+
+/* onde */
+.onde-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha)}
+.onde-grid>div{padding:36px}
+.onde-grid>div+div{border-left:1px solid var(--linha)}
+.onde h3{font:400 34px/1.1 "Italiana",serif;color:var(--champanhe);margin:0 0 10px}
+.onde p{margin:0 0 24px;color:var(--suave)}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--linha)}
+.horas li.hoje{color:var(--champanhe);font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:500;color:var(--champanhe-2)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.onde-grid{grid-template-columns:1fr}.onde-grid>div{padding:26px}.onde-grid>div+div{border-left:0;border-top:1px solid var(--linha)}}
+
+footer{padding:40px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
+footer b{display:block;font:400 28px "Italiana",serif;color:var(--champanhe);letter-spacing:.06em}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .pisca{animation:none;opacity:.8}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.menu-serv li,.chip span,nav a{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Estúdio Glam (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Salão de beleza na R. Cândido de Fonseca Sobrinho, 202, Centro, Matozinhos. Escolha serviço, dia e período e marque seu horário pelo WhatsApp.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/estudio-glam-79b2wd8h/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/estudio-glam-79b2wd8h/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Estúdio Glam">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para o Estúdio Glam. Não é o site oficial.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><path id="estrela" d="M0,-10 C1.2,-1.2 1.2,-1.2 10,0 C1.2,1.2 1.2,1.2 0,10 C-1.2,1.2 -1.2,1.2 -10,0 C-1.2,-1.2 -1.2,-1.2 0,-10Z"/></defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><use href="#estrela" fill="#E9D7B0"/></svg>
+      Estúdio Glam
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#agenda">Marcar horário</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap hero">
+    <div class="hero-txt">
+      <span class="rotulo">Salão de beleza · Centro de Matozinhos</span>
+      <h1>Brilho com <em>hora marcada.</em></h1>
+      <p>Na <b>R. Cândido de Fonseca Sobrinho, 202</b>. Escolha o serviço, o dia e o período aqui: o WhatsApp do estúdio abre com o pedido já escrito.</p>
+      <div class="acoes">
+        <a class="btn" href="#agenda">Marcar meu horário</a>
+        <a class="btn btn-linha" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-lado">
+      <div class="espelho" aria-hidden="true">
+        <svg viewBox="0 0 240 300">
+          <ellipse cx="120" cy="140" rx="82" ry="112" fill="none" stroke="#E9D7B0" stroke-width="1.5"/>
+          <ellipse cx="120" cy="140" rx="70" ry="99" fill="#191715" stroke="#3B352D"/>
+          <g fill="#E9D7B0" opacity=".85">
+            <circle cx="120" cy="18" r="4"/><circle cx="64" cy="35" r="4"/><circle cx="176" cy="35" r="4"/>
+            <circle cx="40" cy="90" r="4"/><circle cx="200" cy="90" r="4"/><circle cx="33" cy="150" r="4"/><circle cx="207" cy="150" r="4"/>
+            <circle cx="44" cy="208" r="4"/><circle cx="196" cy="208" r="4"/>
+          </g>
+          <path d="M120 252 L120 284 M86 288 L154 288" stroke="#E9D7B0" stroke-width="1.5"/>
+          <path d="M78 92 Q92 70 116 64" fill="none" stroke="#E9D7B0" stroke-width="1" opacity=".45"/>
+          <g class="brilho" transform="translate(150 118) scale(1.6)"><use href="#estrela" class="pisca" fill="#E9D7B0"/></g>
+          <g class="brilho" transform="translate(96 176) scale(.9)"><use href="#estrela" class="pisca d2" fill="#E9D7B0"/></g>
+          <g class="brilho" transform="translate(218 40) scale(.8)"><use href="#estrela" class="pisca d3" fill="#E9D7B0"/></g>
+        </svg>
+      </div>
+      <div class="status">
+        <span id="status-txt" class="rotulo" style="margin:0"><span class="ponto" id="ponto"></span><span id="status-lbl">Horário</span></span>
+        <b id="status-b">Terça a sábado</b>
+        <small id="status-s">8h30 às 18h30</small>
+      </div>
+      <div class="nota">
+        <b>4,9</b>
+        <small>58 avaliações no Google<br>(consulta de 03/12/2026)</small>
+      </div>
+    </div>
+  </div>
+
+  <figure class="citacao surge">
+    <svg class="brilho" style="left:12%;top:28%" viewBox="-11 -11 22 22" aria-hidden="true"><use href="#estrela" class="pisca"/></svg>
+    <svg class="brilho" style="right:14%;bottom:26%" viewBox="-11 -11 22 22" aria-hidden="true"><use href="#estrela" class="pisca d2"/></svg>
+    <blockquote>“Profissionais educados e muito competentes.”</blockquote>
+    <figcaption>Avaliação no Google</figcaption>
+  </figure>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">O cardápio do estúdio</span><h2>Serviços</h2></div>
+        <div>
+          <p style="margin-bottom:12px">Toque em “Marcar este” e o serviço já entra no pedido de horário.</p>
+          <span class="exemplo">Serviços e preços de exemplo: aqui entram os do Estúdio Glam.</span>
+        </div>
+      </div>
+      <ul class="menu-serv surge" id="lista-serv">
+        <li><span class="n">01</span><h3>Corte de cabelo<span>Exemplo de descrição do serviço</span></h3><span class="preco">Sob consulta</span><button type="button" data-s="Corte de cabelo">Marcar este</button></li>
+        <li><span class="n">02</span><h3>Escova<span>Exemplo de descrição do serviço</span></h3><span class="preco">Sob consulta</span><button type="button" data-s="Escova">Marcar este</button></li>
+        <li><span class="n">03</span><h3>Coloração<span>Exemplo de descrição do serviço</span></h3><span class="preco">Sob consulta</span><button type="button" data-s="Coloração">Marcar este</button></li>
+        <li><span class="n">04</span><h3>Manicure e pedicure<span>Exemplo de descrição do serviço</span></h3><span class="preco">Sob consulta</span><button type="button" data-s="Manicure e pedicure">Marcar este</button></li>
+        <li><span class="n">05</span><h3>Maquiagem<span>Exemplo de descrição do serviço</span></h3><span class="preco">Sob consulta</span><button type="button" data-s="Maquiagem">Marcar este</button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="agenda" class="agenda">
+    <div class="wrap agenda-grid">
+      <div class="agenda-info surge">
+        <span class="rotulo">Agenda pelo WhatsApp</span>
+        <h2>Marque seu horário</h2>
+        <p>O calendário só mostra os dias em que o estúdio abre: terça a sábado. Domingo e segunda ficam de fora.</p>
+        <ol class="passos">
+          <li>Escolha o serviço</li>
+          <li>Escolha o dia e o período</li>
+          <li>Envie: o estúdio vê a mensagem e responde com o horário livre</li>
+        </ol>
+      </div>
+      <form id="f-agenda" class="surge" onsubmit="return false" novalidate>
+        <div>
+          <label class="lbl" for="a-serv">Serviço</label>
+          <select id="a-serv">
+            <option>Corte de cabelo</option><option>Escova</option><option>Coloração</option>
+            <option>Manicure e pedicure</option><option>Maquiagem</option><option>Ainda não sei, quero orientação</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>Dia</legend>
+          <div class="chips" id="dias"></div>
+          <div class="outra">
+            <label for="a-data">Ou escolha outra data</label>
+            <input type="date" id="a-data">
+            <p class="erro" id="a-erro" role="alert"></p>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Período</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="per" value="manhã" checked><span><b>Manhã</b>8h30 às 12h</span></label>
+            <label class="chip"><input type="radio" name="per" value="tarde"><span><b>Tarde</b>12h às 18h30</span></label>
+            <label class="chip"><input type="radio" name="per" value="qualquer horário"><span><b>Tanto faz</b>o que tiver</span></label>
+          </div>
+        </fieldset>
+        <div class="dupla">
+          <div><label class="lbl" for="a-nome">Seu nome</label><input type="text" id="a-nome" autocomplete="given-name" placeholder="Como podemos te chamar"></div>
+          <div><label class="lbl" for="a-obs">Observação</label><input type="text" id="a-obs" placeholder="Opcional"></div>
+        </div>
+        <p class="resumo" id="resumo" aria-live="polite"></p>
+        <a class="btn" id="a-enviar" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="onde" class="onde">
+    <div class="wrap">
+      <div class="cab surge"><div><span class="rotulo">Visite</span><h2>No Centro</h2></div></div>
+      <div class="onde-grid surge">
+        <div>
+          <h3>R. Cândido de Fonseca Sobrinho, 202</h3>
+          <p>Centro · Matozinhos · MG · 35720-000</p>
+          <div class="links">
+            <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&query=Est%C3%BAdio%20Glam%20R.%20C%C3%A2ndido%20de%20Fonseca%20Sobrinho%2C%20202%2C%20Centro%2C%20Matozinhos%20-%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://www.instagram.com/estudioglam_oficial" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div>
+          <h3>Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="1"><span>Segunda</span><span>Fechado</span></li>
+            <li data-d="2"><span>Terça</span><span>8h30 às 18h30</span></li>
+            <li data-d="3"><span>Quarta</span><span>8h30 às 18h30</span></li>
+            <li data-d="4"><span>Quinta</span><span>8h30 às 18h30</span></li>
+            <li data-d="5"><span>Sexta</span><span>8h30 às 18h30</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h30 às 18h30</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Estúdio Glam</b>R. Cândido de Fonseca Sobrinho, 202 · Centro · Matozinhos - MG · <a href="https://wa.me/5531973635865?text=Ol%C3%A1%2C%20Est%C3%BAdio%20Glam!" target="_blank" rel="noopener">WhatsApp (31) 97363-5865</a> · <a href="https://www.instagram.com/estudioglam_oficial" target="_blank" rel="noopener">@estudioglam_oficial</a></div></footer>
+<a class="btn zap" href="https://wa.me/5531973635865?text=Ol%C3%A1%2C%20Est%C3%BAdio%20Glam!%20Queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar com o Estúdio Glam no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531973635865';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var CURTO=['dom','seg','ter','qua','qui','sex','sáb'];
+  function abreDia(d){return d>=2&&d<=6;}
+  function dd(n){return (n<10?'0':'')+n;}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60;
+  var aberto=abreDia(d)&&h>=8.5&&h<18.5;
+  document.getElementById('ponto').classList.toggle('on',aberto);
+  document.getElementById('status-lbl').textContent=aberto?'Aberto agora':'Fechado agora';
+  var sb=document.getElementById('status-b'),ss=document.getElementById('status-s');
+  if(aberto){sb.textContent='Até as 18h30';ss.textContent='Hoje, '+NOMES[d]+' · terça a sábado, 8h30 às 18h30';}
+  else{
+    var prox;
+    if(abreDia(d)&&h<8.5) prox='hoje';
+    else{var k=d;do{k=(k+1)%7;}while(!abreDia(k));prox=(k===(d+1)%7)?'amanhã':NOMES[k];}
+    sb.textContent='Abre '+prox+', 8h30';ss.textContent='Terça a sábado, 8h30 às 18h30';
+  }
+  var li=document.querySelector('#horas li[data-d="'+d+'"]'); if(li) li.classList.add('hoje');
+
+  // dias abertos (próximos 10, só terça a sábado)
+  var caixa=document.getElementById('dias'),base=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
+  var inicio=(abreDia(d)&&h<17)?0:1,cont=0,i=inicio;
+  while(cont<10){
+    var x=new Date(base);x.setDate(base.getDate()+i);i++;
+    if(!abreDia(x.getDay())) continue;
+    var rot=NOMES[x.getDay()]+', '+dd(x.getDate())+'/'+dd(x.getMonth()+1);
+    var lab=document.createElement('label');lab.className='chip';
+    lab.innerHTML='<input type="radio" name="dia"'+(cont===0?' checked':'')+'><span><b>'+dd(x.getDate())+'/'+dd(x.getMonth()+1)+'</b>'+CURTO[x.getDay()]+'</span>';
+    lab.querySelector('input').value=rot;
+    caixa.appendChild(lab);cont++;
+  }
+
+  // data livre: bloqueia domingo e segunda
+  var dt=document.getElementById('a-data'),erro=document.getElementById('a-erro'),dataLivre='';
+  dt.min=base.getFullYear()+'-'+dd(base.getMonth()+1)+'-'+dd(base.getDate());
+  dt.addEventListener('change',function(){
+    dataLivre='';
+    if(!dt.value){monta();return;}
+    erro.textContent='';
+    var p=dt.value.split('-'),y=new Date(+p[0],+p[1]-1,+p[2]);
+    if(y<base){erro.textContent='Essa data já passou. Escolha outra.';dt.value='';}
+    else if(!abreDia(y.getDay())){erro.textContent='O estúdio fecha '+(y.getDay()===0?'aos domingos':'às segundas')+'. Escolha de terça a sábado.';dt.value='';}
+    else{
+      dataLivre=NOMES[y.getDay()]+', '+dd(y.getDate())+'/'+dd(y.getMonth()+1);
+      caixa.querySelectorAll('input').forEach(function(r){r.checked=false;});
+    }
+    monta();
+  });
+  caixa.addEventListener('change',function(){dataLivre='';dt.value='';erro.textContent='';monta();});
+
+  // monta mensagem
+  var env=document.getElementById('a-enviar'),res=document.getElementById('resumo');
+  function val(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var r=caixa.querySelector('input:checked'),dia=dataLivre||(r?r.value:'');
+    var per=document.querySelector('input[name=per]:checked').value;
+    var nome=val('a-nome'),obs=val('a-obs');
+    var linhas='Serviço: '+val('a-serv')+'\nDia: '+(dia||'a combinar')+'\nPeríodo: '+per+(nome?'\nNome: '+nome:'')+(obs?'\nObservação: '+obs:'');
+    res.textContent=linhas;
+    env.href=wa('Olá, Estúdio Glam! Queria marcar um horário.\n'+linhas+'\nTem horário livre?');
+  }
+  ['a-serv','a-nome','a-obs'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  document.querySelectorAll('input[name=per]').forEach(function(e){e.addEventListener('change',monta);});
+  monta();
+
+  // "Marcar este" leva o serviço ao formulário
+  var sel=document.getElementById('a-serv');
+  document.querySelectorAll('#lista-serv button').forEach(function(b){
+    b.addEventListener('click',function(){sel.value=b.dataset.s;monta();document.getElementById('agenda').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});sel.focus({preventScroll:true});});
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

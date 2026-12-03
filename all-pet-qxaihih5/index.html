@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>All Pet · Clínica veterinária no São Pedro, Sete Lagoas</title>
+<meta name="description" content="Clínica veterinária na Av. José Sérvulo Soalheiro, 253, São Pedro, Sete Lagoas. Peça horário de consulta ou vacina pelo WhatsApp e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;700;800&family=Geologica:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --soro:#E6F1F5; --soro-2:#D3E6EE; --papel:#FAFDFE; --linha:#BFD6E0;
+  --folha:#2D6A3E; --folha-2:#245632; --folha-clara:#DCEBD9;
+  --coral:#FFA58C; --coral-2:#FF9174;
+  --tinta:#12303A; --suave:#46606B;
+  --tit:"Funnel Display",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--soro);color:var(--tinta);font:400 16px/1.6 "Geologica",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:6px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--soro);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px var(--tit);letter-spacing:-.02em}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-radius:8px;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:var(--soro-2)}
+.btn-menu{display:none;border:1.5px solid var(--tinta);background:var(--papel);border-radius:8px;padding:7px 14px;font:600 14px "Geologica";color:var(--tinta);cursor:pointer}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--papel);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coral);color:var(--tinta);font:600 16px "Geologica";text-decoration:none;padding:14px 22px;border-radius:10px;border:0;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--coral-2)}
+.btn:active{transform:translateY(2px) scale(.99)}
+.btn-linha{background:transparent;border:1.5px solid currentColor}
+.btn-linha:hover{background:rgba(18,48,58,.07)}
+
+/* rótulo de prontuário */
+.rot{display:inline-flex;align-items:center;gap:8px;font:600 12px "Geologica";letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+.rot b{font:800 13px var(--tit);letter-spacing:0;color:var(--folha);background:var(--folha-clara);border-radius:6px;padding:2px 8px}
+.exemplo{display:inline-block;font-size:13px;background:#FFF1EC;border:1px dashed #C9654A;padding:5px 10px;border-radius:8px;color:#6E2E1D}
+
+/* capa */
+.capa{padding:40px 0 28px}
+.capa .topo{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.capa h1{font:800 clamp(40px,7vw,76px)/.98 var(--tit);letter-spacing:-.035em;margin:14px 0 16px}
+.capa h1 em{font-style:normal;color:var(--folha)}
+.capa .lead{font-size:18px;max-width:44ch;margin:0 0 22px;color:var(--suave)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--linha);border-radius:999px;padding:5px 12px 5px 6px;font-size:13px}
+.etiqueta i{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--folha);position:relative}
+.etiqueta i::after{content:"";position:absolute;left:7px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.quadro{background:var(--papel);border:1px solid var(--linha);border-radius:18px;position:relative;overflow:hidden;
+  background-image:repeating-linear-gradient(to bottom,transparent 0 31px,#E3EEF3 31px 32px)}
+.quadro svg{display:block;width:100%;height:auto}
+.quadro .ficha{position:absolute;left:16px;top:14px;font:600 11px "Geologica";letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.anda{animation:respira 4.5s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+.anda.b{animation-delay:-1.5s}.anda.c{animation-delay:-3s;animation-duration:3.2s}
+@keyframes respira{50%{transform:translateY(-3px)}}
+@media (max-width:860px){.capa .topo{grid-template-columns:1fr}}
+
+/* faixa de dados */
+.dados{display:grid;grid-template-columns:auto auto 1fr;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);margin-top:8px}
+.dados>div{padding:18px 22px;border-right:1px solid var(--linha)}
+.dados>div:last-child{border-right:0}
+.dados .n{font:800 46px/1 var(--tit);letter-spacing:-.03em}
+.dados small{display:block;color:var(--suave);font-size:13px;margin-top:4px}
+.dados blockquote{margin:0;font:500 20px/1.3 var(--tit);letter-spacing:-.01em}
+.dados cite{display:block;font:400 13px "Geologica";color:var(--suave);font-style:normal;margin-top:6px}
+.st{display:flex;align-items:center;gap:8px;font-weight:600}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9AAAB1;flex:none}
+.ponto.on{background:var(--folha);box-shadow:0 0 0 4px rgba(45,106,62,.2)}
+@media (max-width:760px){.dados{grid-template-columns:1fr 1fr}.dados>div:last-child{grid-column:1/-1;border-top:1px solid var(--linha)}.dados>div:nth-child(2){border-right:0}}
+@media (max-width:420px){.dados>div{padding:16px 12px}.dados .n{font-size:38px}}
+
+section{padding:68px 0}
+h2{font:800 clamp(32px,5vw,52px)/1 var(--tit);letter-spacing:-.03em;margin:10px 0 14px}
+.sub{color:var(--suave);max-width:52ch;margin:0}
+
+/* 01 marcar */
+.marcar .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+@media (max-width:860px){.marcar .wrap{grid-template-columns:1fr;gap:20px}}
+.servicos{list-style:none;margin:22px 0 12px;padding:0;border-top:1px solid var(--linha)}
+.servicos li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--linha);font-weight:500}
+.servicos li span{color:var(--suave);font-weight:400;font-size:14px}
+form.pedido{background:var(--papel);border:1px solid var(--linha);border-radius:18px;padding:26px;display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.lb{font:600 14px "Geologica";margin-bottom:8px;padding:0;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1.5px solid var(--linha);border-radius:10px;background:#fff;font-size:15px;transition:border-color .15s,background .15s}
+.chips input:hover+span{border-color:var(--suave)}
+.chips input:checked+span{background:var(--folha);border-color:var(--folha);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:2px}
+.chips input:disabled+span{opacity:.45;text-decoration:line-through}
+.chips svg{width:18px;height:18px;fill:currentColor}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:560px){.duas{grid-template-columns:1fr}form.pedido{padding:20px}}
+input[type=text],select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--linha);border-radius:10px;background:#fff;color:var(--tinta)}
+input[type=text]:focus,select:focus{border-color:var(--folha);outline:2px solid var(--folha);outline-offset:0}
+.nota-sab{font-size:13px;color:var(--suave);margin:6px 0 0;min-height:1.2em}
+.previa-msg{background:var(--soro);border-left:3px solid var(--folha);border-radius:0 10px 10px 0;padding:12px 14px;font-size:14px;white-space:pre-line;color:var(--tinta)}
+.previa-msg b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--suave);margin-bottom:4px}
+[hidden]{display:none!important}
+
+/* 02 urgência */
+.urg{background:var(--folha);color:#fff;border-radius:22px;padding:40px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.urg .rot{color:#CFE3D3}.urg .rot b{background:#fff;color:var(--folha)}
+.urg h2{color:#fff}
+.urg p{color:#E3F0E5;max-width:56ch;margin:0 0 20px}
+.urg .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.urg .btn-linha{color:#fff}.urg .btn-linha:hover{background:rgba(255,255,255,.1)}
+.urg :focus-visible{outline-color:#fff}
+.sinal{width:120px;height:120px}
+.urg .agora{font-size:14px;background:var(--folha-2);border-radius:8px;padding:8px 12px;display:inline-block;margin-bottom:16px;color:#fff}
+@media (max-width:700px){.urg{grid-template-columns:1fr;padding:28px 22px}.sinal{width:72px;height:72px}}
+
+/* 03 onde e quando */
+.onde .grade{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid var(--linha);border-radius:18px;overflow:hidden;background:var(--papel)}
+.onde .grade>div{padding:30px}
+.onde .grade>div+div{border-left:1px solid var(--linha)}
+@media (max-width:760px){.onde .grade{grid-template-columns:1fr}.onde .grade>div+div{border-left:0;border-top:1px solid var(--linha)}.onde .grade>div{padding:24px 20px}}
+.relogio{font:800 clamp(30px,4.4vw,44px)/1.05 var(--tit);letter-spacing:-.03em;margin:8px 0 6px}
+.relogio-sub{color:var(--suave);margin:0 0 22px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px dashed var(--linha);border-radius:8px}
+.horas li.hoje{background:var(--folha-clara);font-weight:600;border-bottom-color:transparent}
+.end{font:700 24px/1.2 var(--tit);margin:10px 0 6px}
+.onde address{font-style:normal;color:var(--suave);margin-bottom:20px}
+
+footer{padding:36px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
+footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(18,48,58,.22)}
+@media (min-width:781px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .anda{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chips span,nav a{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — All Pet (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Clínica veterinária na Av. José Sérvulo Soalheiro, 253, São Pedro, Sete Lagoas. Peça horário de consulta ou vacina pelo WhatsApp e veja se está…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/all-pet-qxaihih5/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/all-pet-qxaihih5/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de All Pet">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a All Pet. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2D6A3E"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#FFA58C"/></svg>
+      All Pet
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#marcar">Marcar horário</a></li>
+      <li><a href="#urgencia">Urgência</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap topo">
+      <div>
+        <span class="etiqueta"><i aria-hidden="true"></i>No Google: se identifica como empresa de empreendedoras</span>
+        <h1>Clínica veterinária <em>no São Pedro.</em></h1>
+        <p class="lead">Nas avaliações do Google aparecem cães, gatos e até um periquito. Diga quem vem, o motivo e o melhor dia: a mensagem sai pronta para o WhatsApp da All Pet.</p>
+        <div class="acoes">
+          <a class="btn" href="#marcar">Marcar consulta ou vacina</a>
+          <a class="btn btn-linha" href="#onde">Está aberto agora?</a>
+        </div>
+      </div>
+      <div class="quadro surge">
+        <span class="ficha" aria-hidden="true">Ficha · cão · gato · ave</span>
+        <svg viewBox="0 0 480 320" role="img" aria-label="Ilustração: silhuetas de um cão, um gato e um periquito num galho">
+          <line x1="20" y1="282" x2="330" y2="282" stroke="#BFD6E0" stroke-width="2"/>
+          <!-- cão -->
+          <g class="anda" fill="#2D6A3E">
+            <path d="M58 282c-6-46 18-86 62-108l30-12c16 32 12 80 2 120z"/>
+            <circle cx="86" cy="250" r="34"/>
+            <circle cx="152" cy="140" r="29"/>
+            <rect x="160" y="136" width="40" height="22" rx="11"/>
+            <rect x="134" y="200" width="17" height="82" rx="8"/>
+            <path d="M58 268c-30 0-42-26-32-50" fill="none" stroke="#2D6A3E" stroke-width="11" stroke-linecap="round"/>
+            <path d="M134 120c-14 6-18 36-8 54 12-6 18-28 16-50z" fill="#245632"/>
+            <circle cx="163" cy="134" r="3.4" fill="#FAFDFE"/>
+            <circle cx="197" cy="144" r="5" fill="#12303A"/>
+          </g>
+          <!-- gato -->
+          <g class="anda b" fill="#12303A">
+            <path d="M238 282c-8-44 6-82 34-92 28 10 40 50 32 92z"/>
+            <circle cx="272" cy="170" r="25"/>
+            <path d="M251 160l2-30 15 18zM293 160l-2-30-15 18z"/>
+            <path d="M302 276c38-2 42-36 26-52" fill="none" stroke="#12303A" stroke-width="9" stroke-linecap="round"/>
+            <ellipse cx="263" cy="168" rx="3" ry="4.5" fill="#FFA58C"/>
+            <ellipse cx="281" cy="168" rx="3" ry="4.5" fill="#FFA58C"/>
+          </g>
+          <!-- galho e periquito -->
+          <path d="M340 214c40-4 80-6 126-16" fill="none" stroke="#245632" stroke-width="6" stroke-linecap="round"/>
+          <path d="M444 202c10-20 26-24 30-22-2 14-14 24-30 22z" fill="#2D6A3E"/>
+          <path d="M360 214c-6-16 2-28 12-30 2 12-4 24-12 30z" fill="#2D6A3E"/>
+          <g class="anda c" fill="#E9785B">
+            <ellipse cx="404" cy="180" rx="19" ry="28" transform="rotate(-14 404 180)"/>
+            <circle cx="412" cy="148" r="15"/>
+            <path d="M424 146c8 0 11 6 7 12-3-4-6-5-9-5z" fill="#12303A"/>
+            <path d="M394 202l-26 66 8 2 30-62z"/>
+            <circle cx="416" cy="145" r="2.6" fill="#12303A"/>
+            <path d="M398 186c-2-14 6-26 14-28" fill="none" stroke="#FAFDFE" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+          </g>
+          <rect x="398" y="208" width="4" height="8" rx="2" fill="#12303A"/>
+          <rect x="408" y="207" width="4" height="8" rx="2" fill="#12303A"/>
+        </svg>
+      </div>
+    </div>
+    <div class="wrap dados surge">
+      <div>
+        <div class="st"><span class="ponto" id="ponto"></span><span id="st-txt">Horário</span></div>
+        <small id="st-sub">Seg a sex, 8h às 16h30</small>
+      </div>
+      <div>
+        <span class="n">4,8</span>
+        <small>50 avaliações no Google<br>(consulta de 03/12/2026)</small>
+      </div>
+      <div>
+        <blockquote>“Extremamente atenciosos, carinhosos. Explicam muito bem!”</blockquote>
+        <cite>Avaliação no Google</cite>
+      </div>
+    </div>
+  </div>
+
+  <section id="marcar" class="marcar">
+    <div class="wrap">
+      <div class="surge">
+        <span class="rot"><b>01</b>Agenda</span>
+        <h2>Consulta ou vacina, sem ficar no telefone.</h2>
+        <p class="sub">Escolha o motivo, o bicho, o dia e o período. O WhatsApp abre com a mensagem escrita; a clínica vê e responde com o horário que tiver.</p>
+        <ul class="servicos" aria-label="Serviços de exemplo">
+          <li>Consulta <span>exemplo</span></li>
+          <li>Vacina <span>exemplo</span></li>
+          <li>Retorno <span>exemplo</span></li>
+          <li>Tirar uma dúvida <span>exemplo</span></li>
+        </ul>
+        <span class="exemplo">Serviços de exemplo: a All Pet confirma o que atende antes de publicar.</span>
+      </div>
+
+      <form class="pedido surge" id="f" onsubmit="return false">
+        <fieldset>
+          <legend>Motivo <span style="font-weight:400;color:var(--suave)">(exemplos)</span></legend>
+          <div class="chips">
+            <label><input type="radio" name="motivo" value="uma consulta" checked><span>Consulta</span></label>
+            <label><input type="radio" name="motivo" value="uma vacina"><span>Vacina</span></label>
+            <label><input type="radio" name="motivo" value="um retorno"><span>Retorno</span></label>
+            <label><input type="radio" name="motivo" value="outro motivo"><span>Outro motivo</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Quem vem?</legend>
+          <div class="chips">
+            <label><input type="radio" name="bicho" value="cão" checked><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 18c-1-5 2-9 6-10l3-1c2 3 1 8 0 11zM13 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm2 3h3a1.5 1.5 0 0 1 0 3h-3z"/></svg>Cão</span></label>
+            <label><input type="radio" name="bicho" value="gato"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 18c-1-5 1-9 5-10 4 1 6 5 5 10zM10 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM7 5l0-4 3 3zm6 0 0-4-3 3z"/></svg>Gato</span></label>
+            <label><input type="radio" name="bicho" value="ave"><span><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="11" rx="4" ry="5"/><circle cx="11" cy="5" r="3"/><path d="M8 15l-3 5 2 0 3-5z"/></svg>Ave</span></label>
+            <label><input type="radio" name="bicho" value="outro"><span>Outro bicho</span></label>
+          </div>
+        </fieldset>
+        <div class="duas">
+          <label id="l-qual" hidden><span class="lb">Qual bicho?</span><input type="text" id="qual" placeholder="Ex.: coelho, hamster"></label>
+          <label><span class="lb">Nome do pet <span style="font-weight:400;color:var(--suave)">(opcional)</span></span><input type="text" id="nome" placeholder="Ex.: Bolinha"></label>
+        </div>
+        <div class="duas">
+          <label><span class="lb">Dia</span><select id="dia"></select></label>
+          <fieldset>
+            <legend>Período</legend>
+            <div class="chips">
+              <label><input type="radio" name="per" value="manhã" checked><span>Manhã</span></label>
+              <label><input type="radio" name="per" value="tarde" id="p-tarde"><span>Tarde</span></label>
+              <label><input type="radio" name="per" value="tanto faz"><span>Tanto faz</span></label>
+            </div>
+            <p class="nota-sab" id="nota-sab" aria-live="polite"></p>
+          </fieldset>
+        </div>
+        <div class="previa-msg" aria-live="polite"><b>Mensagem que vai</b><span id="msg"></span></div>
+        <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="urgencia" style="padding-top:0">
+    <div class="wrap urg surge">
+      <svg class="sinal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#245632"/><path d="M48 24h24v24h24v24H72v24H48V72H24V48h24z" fill="#FFA58C"/></svg>
+      <div>
+        <span class="rot"><b>02</b>Urgência</span>
+        <h2>É urgente? Ligue antes de sair.</h2>
+        <span class="agora" id="urg-agora">Confira o horário antes de ir.</span>
+        <p>Esta página não informa atendimento fora do horário. Antes de levar o bicho, ligue ou chame no WhatsApp para confirmar se há veterinário disponível na hora.</p>
+        <div class="acoes">
+          <a class="btn" href="tel:+5531985009259">Ligar (31) 98500-9259</a>
+          <a class="btn btn-linha" id="urg-zap" href="#" target="_blank" rel="noopener">Avisar pelo WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" class="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="surge" style="margin-bottom:22px">
+        <span class="rot"><b>03</b>Quando e onde</span>
+        <h2>Aberto agora?</h2>
+      </div>
+      <div class="grade surge">
+        <div>
+          <div class="st"><span class="ponto" id="ponto2"></span><span id="st-txt2">Horário</span></div>
+          <p class="relogio" id="relogio">Seg a sex, 8h às 16h30</p>
+          <p class="relogio-sub" id="relogio-sub">Horário de Brasília.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 16h30</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div>
+          <span class="rot">Endereço</span>
+          <p class="end">Av. José Sérvulo Soalheiro, 253</p>
+          <address>São Pedro · Sete Lagoas · MG<br>CEP 35700-019</address>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=All+Pet+Av.+Jos%C3%A9+S%C3%A9rvulo+Soalheiro+253+S%C3%A3o+Pedro+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="zap-cam" href="#" target="_blank" rel="noopener">Avisar que estou a caminho</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>All Pet</b>Clínica veterinária · Av. José Sérvulo Soalheiro, 253 · São Pedro · Sete Lagoas · MG · WhatsApp (31) 98500-9259</div></footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531985009259?text=Ol%C3%A1%2C%20All%20Pet!" target="_blank" rel="noopener" aria-label="Falar com a All Pet no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531985009259';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (America/Sao_Paulo): seg-sex 8-16:30, sáb 8-12
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var HOR={0:null,1:[8,16.5],2:[8,16.5],3:[8,16.5],4:[8,16.5],5:[8,16.5],6:[8,12]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var CURTO=['dom','seg','ter','qua','qui','sex','sáb'];
+  function hfmt(h){var m=Math.round((h%1)*60);return Math.floor(h)+'h'+(m?String(m).padStart(2,'0'):'');}
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60,hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  var titulo,sub;
+  if(aberto){
+    var falta=Math.round((hj[1]-h)*60);
+    titulo='Aberto agora';
+    sub='Fecha às '+hfmt(hj[1])+(falta<=90?' (faltam '+(falta>=60?Math.floor(falta/60)+'h'+String(falta%60).padStart(2,'0'):falta+' min')+')':'')+'.';
+  }else{
+    titulo='Fechado agora';
+    var prox='';
+    if(hj&&h<hj[0]) prox='hoje às '+hfmt(hj[0]);
+    else{for(var i=1;i<=7;i++){var dd=(d+i)%7;if(HOR[dd]){prox=(i===1?'amanhã ('+NOMES[dd]+')':NOMES[dd])+' às '+hfmt(HOR[dd][0]);break;}}}
+    sub='Abre '+prox+'.';
+  }
+  ['','2'].forEach(function(s){document.getElementById('ponto'+s).classList.toggle('on',aberto);document.getElementById('st-txt'+s).textContent=titulo;});
+  document.getElementById('st-sub').textContent=sub;
+  document.getElementById('relogio').textContent=sub.replace(/\.$/,'');
+  document.getElementById('relogio-sub').textContent=(aberto?'Pelo horário do Google. ':'')+'Horário de Brasília, '+CURTO[d]+' '+String(agora.getHours()).padStart(2,'0')+':'+String(agora.getMinutes()).padStart(2,'0')+'.';
+  var sel=d===0?'0':(d===6?'6':'1-5');var li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+  document.getElementById('urg-agora').textContent=aberto?'Agora: dentro do horário, '+sub.toLowerCase():'Agora: fora do horário. '+sub;
+
+  // dias para marcar (próximos dias abertos)
+  var diaSel=document.getElementById('dia'),dias=[];
+  for(var k=0;k<10&&dias.length<6;k++){
+    var dt=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()+k),wd=dt.getDay(),hh=HOR[wd];
+    if(!hh) continue;
+    if(k===0&&h>=hh[1]-0.5) continue;
+    var dm=String(dt.getDate()).padStart(2,'0')+'/'+String(dt.getMonth()+1).padStart(2,'0');
+    var rot=(k===0?'Hoje':k===1?'Amanhã':CURTO[wd].charAt(0).toUpperCase()+CURTO[wd].slice(1))+' ('+(k<2?CURTO[wd]+', ':'')+dm+')';
+    dias.push({v:(k===0?'hoje':k===1?'amanhã':NOMES[wd])+', '+dm,t:rot,sab:wd===6,hoje:k===0});
+  }
+  dias.push({v:'o primeiro dia com horário',t:'O primeiro dia com horário',sab:false,hoje:false});
+  dias.forEach(function(o,i){var op=document.createElement('option');op.value=i;op.textContent=o.t;diaSel.appendChild(op);});
+
+  var f=document.getElementById('f'),env=document.getElementById('enviar'),msg=document.getElementById('msg');
+  function r(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function per(){
+    var o=dias[diaSel.value],tarde=document.getElementById('p-tarde'),manha=f.querySelector('input[name="per"][value="manhã"]'),nota='';
+    tarde.disabled=!!o.sab; manha.disabled=!!(o.hoje&&h>=12);
+    if(o.sab){nota='Sábado é só até 12h.'; if(tarde.checked) manha.checked=true;}
+    if(manha.disabled){nota='Hoje a manhã já passou.'; if(manha.checked) tarde.checked=true;}
+    document.getElementById('nota-sab').textContent=nota;
+  }
+  function monta(){
+    per();
+    var b=r('bicho'),q=document.getElementById('qual').value.trim(),nome=document.getElementById('nome').value.trim();
+    document.getElementById('l-qual').hidden=(b!=='outro');
+    var fem=(b==='ave'),quem=b==='outro'?'bicho'+(q?' ('+q+')':''):b;
+    var pos=fem?'minha ':'meu ';
+    var m=r('motivo'),o=dias[diaSel.value],p=r('per');
+    var t='Olá, All Pet! Queria marcar '+(m==='outro motivo'?'um atendimento (explico o motivo aqui)':m)
+      +' para '+(nome?nome+', '+pos+quem:(fem?'a ':'o ')+pos+quem)+'.'
+      +'\nDia: '+o.v+'\nPeríodo: '+p+'\nVocês têm horário?';
+    msg.textContent=t; env.href=wa(t);
+  }
+  f.addEventListener('input',monta); f.addEventListener('change',monta); monta();
+
+  document.getElementById('urg-zap').href=wa('Olá, All Pet! É uma urgência com o meu bicho. Tem veterinário disponível agora para eu levar?');
+  document.getElementById('zap-cam').href=wa('Olá, All Pet! Estou a caminho da clínica com o meu bicho. Posso ir agora?');
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>

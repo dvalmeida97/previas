@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Revisauto · Centro Automotivo no Centro de Pedro Leopoldo</title>
+<meta name="description" content="Oficina mecânica na Rua Comendador Antônio Alves, 1415, Centro de Pedro Leopoldo. Monte o pedido de revisão ou orçamento e envie pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#FAF8F3; --papel-2:#F0ECE2; --linha:#D9D2C3;
+  --petroleo:#134B5F; --petroleo-2:#0E3A4A; --petroleo-claro:#D5E4E8;
+  --sinal:#C62A21; --sinal-esc:#A11F18;
+  --tinta:#15262D; --suave:#4D5B60;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.55 "Archivo Narrow",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sinal);outline-offset:3px}
+.previa{background:var(--tinta);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+.bebas{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:2px solid var(--tinta)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.marca b{font:400 30px/1 "Bebas Neue",sans-serif;letter-spacing:.04em}
+.marca small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;padding:8px 12px;border-bottom:3px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--sinal);color:var(--sinal-esc)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:var(--papel);padding:7px 14px;font:600 15px "Archivo Narrow";color:var(--tinta);cursor:pointer}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--papel);border-bottom:2px solid var(--tinta);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px}
+  nav a{padding:12px 6px;border-bottom:1px dashed var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sinal);color:#fff;font:400 22px/1 "Bebas Neue",sans-serif;letter-spacing:.06em;text-decoration:none;padding:15px 22px 13px;border:2px solid var(--sinal);cursor:pointer;transition:background .2s,transform .12s,box-shadow .12s;box-shadow:4px 4px 0 var(--tinta)}
+.btn:hover{background:var(--sinal-esc);border-color:var(--sinal-esc)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+.btn-linha{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.btn-linha:hover{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.btn-papel{background:var(--papel);color:var(--tinta);border-color:var(--papel);box-shadow:4px 4px 0 var(--sinal)}
+.btn-papel:hover{background:#fff;border-color:#fff}
+
+/* capa */
+.capa{padding:48px 0 56px;border-bottom:2px solid var(--tinta)}
+.capa .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center}
+.selo{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--petroleo);color:var(--petroleo);padding:4px 10px;margin-bottom:18px}
+h1{font:400 clamp(56px,10vw,118px)/.88 "Bebas Neue",sans-serif;letter-spacing:.01em;margin:0 0 22px}
+h1 .ln{display:block}
+h1 .ln:nth-child(2){color:var(--petroleo)}
+h1 .ln:nth-child(3){color:var(--sinal)}
+.capa .wrap>*{min-width:0}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr;gap:56px}}
+.capa p.lead{font-size:19px;max-width:44ch;margin:0 0 26px;color:var(--suave)}
+.capa p.lead strong{color:var(--tinta)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+
+/* etiqueta pendurada */
+.pendura{display:flex;justify-content:center;padding-top:10px}
+.etiqueta{position:relative;width:min(330px,100%);background:#fff;border:2px solid var(--tinta);padding:52px 24px 22px;transform-origin:50% 0;animation:balanca 5s ease-in-out infinite}
+.etiqueta::before{content:"";position:absolute;top:14px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;border:2px solid var(--tinta);background:var(--papel)}
+.cordao{position:absolute;top:-40px;left:50%;width:2px;height:56px;margin-left:-1px;background:var(--petroleo);z-index:2}
+.pendura .alca{position:relative;width:min(330px,100%);display:flex;justify-content:center}
+@keyframes balanca{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.etiqueta .topo-et{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--tinta);padding-bottom:6px;margin-bottom:10px}
+.etiqueta .topo-et span{font:400 26px/1 "Bebas Neue";letter-spacing:.05em}
+.etiqueta .topo-et em{font-style:normal;font-size:13px;font-weight:700;color:var(--sinal);letter-spacing:.06em}
+.campo{display:grid;grid-template-columns:86px 1fr;gap:8px;padding:7px 0;border-bottom:1px dashed var(--linha);font-size:15px}
+.campo dt{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);padding-top:2px}
+.campo dd{margin:0;font-weight:500}
+.nota-et{display:flex;align-items:center;gap:12px;margin-top:12px}
+.nota-et b{font:400 52px/.9 "Bebas Neue";color:var(--petroleo)}
+.nota-et small{font-size:13px;color:var(--suave);line-height:1.3}
+
+/* seções em formato de OS */
+section{padding:72px 0}
+.item-os{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px}
+.caixa{flex:none;width:40px;height:40px;border:3px solid var(--tinta);background:#fff;margin-top:6px}
+.caixa svg{display:block;width:100%;height:100%}
+.caixa path{fill:none;stroke:var(--sinal);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .5s .2s ease}
+.item-os.ok .caixa path{stroke-dashoffset:0}
+.num{display:block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo)}
+h2{font:400 clamp(42px,6.4vw,72px)/.92 "Bebas Neue",sans-serif;letter-spacing:.01em;margin:2px 0 0}
+.intro{max-width:56ch;color:var(--suave);margin:10px 0 0}
+.exemplo{display:inline-block;font-size:14px;font-weight:600;background:#FFF3D6;border:1.5px dashed #9A6A00;color:#5A3E00;padding:6px 10px}
+
+/* 01 pedido */
+#pedido{background:var(--petroleo);color:#fff}
+#pedido .num{color:var(--petroleo-claro)}
+#pedido .intro{color:var(--petroleo-claro)}
+#pedido .caixa{border-color:#fff;background:var(--petroleo-2)}
+.pedido-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+.ficha{background:var(--papel);color:var(--tinta);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:8px solid var(--sinal)}
+.ficha label,.ficha fieldset{display:grid;gap:6px;font-weight:600;font-size:15px}
+.ficha fieldset{border:0;padding:0;margin:0}
+.ficha legend{font-weight:600;font-size:15px;padding:0;margin-bottom:6px}
+.ficha input,.ficha select,.ficha textarea{font:inherit;font-weight:400;padding:11px 12px;border:2px solid var(--linha);border-bottom-color:var(--tinta);background:#fff;color:var(--tinta);border-radius:0;width:100%}
+.ficha textarea{resize:vertical;min-height:70px}
+.ficha input:focus,.ficha select:focus,.ficha textarea:focus{outline:none;border-color:var(--petroleo);box-shadow:0 0 0 3px var(--petroleo-claro)}
+.cheio{grid-column:1/-1}
+.dica{font-weight:400;font-size:13px;color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:500 15px "Archivo Narrow";background:#fff;color:var(--tinta);border:2px solid var(--tinta);padding:7px 12px;cursor:pointer;transition:background .15s,color .15s}
+.chips button::before{content:"";display:inline-block;width:11px;height:11px;border:2px solid currentColor;margin-right:8px;vertical-align:-1px}
+.chips button[aria-pressed="true"]{background:var(--tinta);color:#fff}
+.chips button[aria-pressed="true"]::before{background:var(--sinal);border-color:var(--sinal)}
+.chips button:hover{background:var(--papel-2)}
+.chips button[aria-pressed="true"]:hover{background:var(--petroleo-2)}
+.seg{display:flex;gap:0}
+.seg label{flex:1;display:block;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:block;text-align:center;border:2px solid var(--tinta);padding:10px 6px;font-weight:600;background:#fff}
+.seg label+label span{border-left:0}
+.seg input:checked+span{background:var(--tinta);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--sinal);outline-offset:2px}
+.seg input:disabled+span{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.via{background:var(--petroleo-2);border:2px dashed var(--petroleo-claro);padding:22px;position:sticky;top:84px}
+.via h3{font:400 28px/1 "Bebas Neue";letter-spacing:.04em;margin:0 0 4px}
+.via p{margin:0 0 14px;color:var(--petroleo-claro);font-size:15px}
+.via pre{white-space:pre-wrap;word-break:break-word;background:var(--papel);color:var(--tinta);font:500 15px/1.5 "Archivo Narrow";padding:16px;margin:0 0 18px;border-left:6px solid var(--sinal);min-height:150px}
+.via .btn{width:100%}
+@media (max-width:860px){.pedido-grid{grid-template-columns:1fr}.via{position:static}}
+@media (max-width:520px){.ficha{grid-template-columns:1fr;padding:20px}}
+
+/* 02 serviços */
+.os{border:2px solid var(--tinta);background:#fff}
+.os-cab,.os-linha{display:grid;grid-template-columns:1.6fr .7fr .7fr .7fr auto;gap:12px;align-items:center;padding:14px 18px}
+.os-cab{background:var(--tinta);color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.os-linha{border-top:1px dashed var(--linha);transition:background .2s}
+.os-linha:hover{background:var(--papel)}
+.os-linha h3{margin:0;font:400 26px/1 "Bebas Neue";letter-spacing:.03em}
+.os-linha h3 small{display:block;font:400 14px/1.3 "Archivo Narrow";color:var(--suave);letter-spacing:0;margin-top:4px}
+.os-linha .val{font-size:15px;color:var(--suave)}
+.os-linha .val i{display:none;font-style:normal;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta);margin-right:6px}
+.perg{font:600 15px "Archivo Narrow";color:var(--sinal-esc);background:none;border:2px solid var(--sinal);padding:8px 12px;cursor:pointer;white-space:nowrap;text-decoration:none;transition:background .2s,color .2s}
+.perg:hover{background:var(--sinal);color:#fff}
+.os-pe{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+@media (max-width:760px){
+  .os-cab{display:none}
+  .os-linha{grid-template-columns:1fr 1fr 1fr;gap:6px 12px;padding:16px}
+  .os-linha h3{grid-column:1/-1;margin-bottom:6px}
+  .os-linha .val i{display:block}
+  .os-linha .perg{grid-column:1/-1;justify-self:start;margin-top:8px}
+}
+
+/* 03 quando e onde */
+#onde{background:var(--papel-2);border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta)}
+.onde-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px}
+.painel{background:#fff;border:2px solid var(--tinta);padding:26px;position:relative}
+.carimbo{display:inline-block;font:400 clamp(40px,7vw,58px)/1 "Bebas Neue";letter-spacing:.05em;padding:8px 18px 4px;border:4px solid currentColor;transform:rotate(-4deg);margin:6px 0 14px;color:var(--suave)}
+.carimbo.aberto{color:#1C6B3A}
+.carimbo.fechado{color:var(--sinal-esc)}
+.status-sub{font-size:19px;font-weight:600;margin:0 0 18px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{font-weight:700;color:var(--petroleo)}
+.horas li.hoje span:first-child::after{content:" · hoje";color:var(--sinal-esc)}
+.endereco{font:400 clamp(34px,4.6vw,46px)/.95 "Bebas Neue";letter-spacing:.02em;margin:4px 0 8px}
+.mapa{margin:18px 0 22px;border:2px solid var(--tinta);background:var(--petroleo);aspect-ratio:16/8;overflow:hidden}
+.mapa svg{display:block;width:100%;height:100%}
+.onde-acoes{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){.onde-grid{grid-template-columns:1fr}}
+
+/* avaliação */
+.aval{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.aval .nota{font:400 clamp(110px,18vw,180px)/.8 "Bebas Neue";color:var(--petroleo);margin:0}
+.aval .nota small{display:block;font:600 15px/1.35 "Archivo Narrow";color:var(--suave);margin-top:12px;letter-spacing:0}
+.aval blockquote{margin:0;border-left:6px solid var(--sinal);padding:4px 0 4px 22px}
+.aval blockquote p{font:400 clamp(30px,4.2vw,44px)/1.05 "Bebas Neue";letter-spacing:.02em;margin:0 0 12px}
+.aval cite{font-style:normal;font-weight:600;color:var(--suave)}
+@media (max-width:640px){.aval{grid-template-columns:1fr;gap:20px}}
+
+footer{background:var(--tinta);color:#E3E8EA;padding:40px 0 110px;font-size:15px}
+footer b{display:block;font:400 32px/1 "Bebas Neue";letter-spacing:.04em;color:#fff;margin-bottom:8px}
+footer a{color:#fff}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none;padding:13px 18px 11px}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .etiqueta{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .caixa path{transition:none}
+  .btn,.perg,.chips button,nav a,.os-linha{transition:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Revisauto (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Oficina mecânica na Rua Comendador Antônio Alves, 1415, Centro de Pedro Leopoldo. Monte o pedido de revisão ou orçamento e envie pelo WhatsApp.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/revisauto-a1y82kyi/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/revisauto-a1y82kyi/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Revisauto">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Revisauto - Centro Automotivo Pedro Leopoldo. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Revisauto, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="2" y="2" width="32" height="32" fill="#134B5F"/><path d="M9 18.5l6 6L27 11" fill="none" stroke="#FAF8F3" stroke-width="4" stroke-linecap="square"/><rect x="27" y="27" width="7" height="7" fill="#C62A21"/></svg>
+      <span><b>Revisauto</b><small>Centro Automotivo</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#pedido">Pedir orçamento</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+      <li><a href="#avaliacao">Avaliação</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap">
+      <div>
+        <span class="selo">Oficina mecânica · Centro · Pedro Leopoldo</span>
+        <h1><span class="ln">Diga o sintoma.</span><span class="ln">Escolha o dia.</span><span class="ln">Traga o carro.</span></h1>
+        <p class="lead">A Revisauto fica na <strong>Rua Comendador Antônio Alves, 1415</strong>, no Centro de Pedro Leopoldo. Monte aqui o pedido de revisão ou de orçamento: ele chega escrito no WhatsApp da oficina.</p>
+        <div class="acoes">
+          <a class="btn" href="#pedido">Montar meu pedido</a>
+          <a class="btn btn-linha" href="#onde">Horário e endereço</a>
+        </div>
+      </div>
+      <div class="pendura">
+        <div class="alca">
+          <div class="etiqueta" role="group" aria-label="Ficha da oficina">
+            <span class="cordao" aria-hidden="true"></span>
+            <div class="topo-et"><span>Ficha da oficina</span><em>REVISAUTO</em></div>
+            <dl style="margin:0">
+              <div class="campo"><dt>Ramo</dt><dd>Oficina mecânica</dd></div>
+              <div class="campo"><dt>Endereço</dt><dd>R. Comendador Antônio Alves, 1415 · Centro</dd></div>
+              <div class="campo"><dt>Seg a sex</dt><dd>8h às 18h</dd></div>
+              <div class="campo"><dt>Sábado</dt><dd>8h ao meio-dia</dd></div>
+              <div class="campo"><dt>Domingo</dt><dd>Fechado</dd></div>
+            </dl>
+            <div class="nota-et"><b>4,8</b><small>49 avaliações no Google<br>(consulta de 03/12/2026)</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 pedido -->
+  <section id="pedido">
+    <div class="wrap">
+      <div class="item-os surge">
+        <span class="caixa" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 21l7 7L31 12"/></svg></span>
+        <div>
+          <span class="num">Item 01 · Pedido</span>
+          <h2>Orçamento ou revisão: monte o pedido aqui.</h2>
+          <p class="intro">Preencha o que souber. Ao lado aparece a mensagem como ela vai chegar; o botão abre o WhatsApp da Revisauto com tudo escrito, e a oficina vê e responde por lá.</p>
+        </div>
+      </div>
+      <div class="pedido-grid">
+        <form class="ficha surge" id="f-pedido" onsubmit="return false" aria-label="Pedido de orçamento ou revisão">
+          <fieldset class="cheio">
+            <legend>O que você quer?</legend>
+            <div class="seg" role="radiogroup">
+              <label><input type="radio" name="tipo" value="orcamento" checked><span>Orçamento</span></label>
+              <label><input type="radio" name="tipo" value="revisao"><span>Revisão</span></label>
+              <label><input type="radio" name="tipo" value="duvida"><span>Só uma dúvida</span></label>
+            </div>
+          </fieldset>
+          <label>Carro (marca e modelo)<input id="p-carro" type="text" placeholder="Ex.: Fiat Uno 1.0" autocomplete="off"></label>
+          <label>Ano<input id="p-ano" type="text" inputmode="numeric" maxlength="9" placeholder="Ex.: 2015"></label>
+          <fieldset class="cheio">
+            <legend>O que está acontecendo? <span class="dica">(sintomas de exemplo: toque para marcar)</span></legend>
+            <div class="chips" id="chips">
+              <button type="button" aria-pressed="false">Barulho ao frear</button>
+              <button type="button" aria-pressed="false">Luz acesa no painel</button>
+              <button type="button" aria-pressed="false">Puxando para um lado</button>
+              <button type="button" aria-pressed="false">Barulho na suspensão</button>
+              <button type="button" aria-pressed="false">Esquentando</button>
+              <button type="button" aria-pressed="false">Falhando ou trepidando</button>
+            </div>
+          </fieldset>
+          <label class="cheio">Conte com suas palavras <span class="dica">(opcional)</span><textarea id="p-obs" placeholder="Ex.: começou ontem, só quando o motor está frio"></textarea></label>
+          <label>Melhor dia para levar
+            <select id="p-dia">
+              <option>Tanto faz</option><option>Segunda-feira</option><option>Terça-feira</option><option>Quarta-feira</option><option>Quinta-feira</option><option>Sexta-feira</option><option>Sábado</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>Período</legend>
+            <div class="seg">
+              <label><input type="radio" name="periodo" value="manhã" checked><span>Manhã</span></label>
+              <label><input type="radio" name="periodo" value="tarde" id="p-tarde"><span>Tarde</span></label>
+            </div>
+            <span class="dica" id="p-aviso-sab" hidden>No sábado a oficina abre só de manhã, até as 12h.</span>
+          </fieldset>
+        </form>
+        <aside class="via surge" aria-live="polite">
+          <h3>Como a mensagem vai chegar</h3>
+          <p>Você ainda pode editar no WhatsApp antes de enviar.</p>
+          <pre id="p-previa"></pre>
+          <a class="btn" id="p-enviar" href="https://wa.me/5531989820536" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 serviços -->
+  <section id="servicos">
+    <div class="wrap">
+      <div class="item-os surge">
+        <span class="caixa" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 21l7 7L31 12"/></svg></span>
+        <div>
+          <span class="num">Item 02 · Serviços</span>
+          <h2>A ordem de serviço, linha por linha.</h2>
+          <p class="intro">Cada linha tem um botão que pergunta direto à oficina sobre aquele serviço.</p>
+        </div>
+      </div>
+      <p class="exemplo surge" style="margin:0 0 16px">Serviços de exemplo: aqui entram os da Revisauto. Preço, prazo e garantia ficam "sob consulta" até a oficina informar.</p>
+      <div class="os surge" id="os">
+        <div class="os-cab" aria-hidden="true"><span>Serviço (exemplo)</span><span>Preço</span><span>Prazo</span><span>Garantia</span><span></span></div>
+        <div class="os-linha"><h3>Revisão<small>Itens conferidos conforme o carro e a quilometragem</small></h3><span class="val"><i>Preço</i>Sob consulta</span><span class="val"><i>Prazo</i>Sob consulta</span><span class="val"><i>Garantia</i>Sob consulta</span><button type="button" class="perg" data-s="uma revisão">Perguntar</button></div>
+        <div class="os-linha"><h3>Freios<small>Barulho, pedal baixo ou trepidação ao frear</small></h3><span class="val"><i>Preço</i>Sob consulta</span><span class="val"><i>Prazo</i>Sob consulta</span><span class="val"><i>Garantia</i>Sob consulta</span><button type="button" class="perg" data-s="os freios">Perguntar</button></div>
+        <div class="os-linha"><h3>Suspensão<small>Batidas em buraco, carro puxando, desgaste irregular</small></h3><span class="val"><i>Preço</i>Sob consulta</span><span class="val"><i>Prazo</i>Sob consulta</span><span class="val"><i>Garantia</i>Sob consulta</span><button type="button" class="perg" data-s="a suspensão">Perguntar</button></div>
+        <div class="os-linha"><h3>Arrefecimento<small>Temperatura subindo, perda de água</small></h3><span class="val"><i>Preço</i>Sob consulta</span><span class="val"><i>Prazo</i>Sob consulta</span><span class="val"><i>Garantia</i>Sob consulta</span><button type="button" class="perg" data-s="o sistema de arrefecimento">Perguntar</button></div>
+        <div class="os-linha"><h3>Luz no painel<small>Verificação do que acendeu</small></h3><span class="val"><i>Preço</i>Sob consulta</span><span class="val"><i>Prazo</i>Sob consulta</span><span class="val"><i>Garantia</i>Sob consulta</span><button type="button" class="perg" data-s="uma luz que acendeu no painel">Perguntar</button></div>
+      </div>
+      <div class="os-pe surge">
+        <span class="dica" style="font-size:15px">Não achou o seu caso? Descreva no pedido do item 01.</span>
+        <a class="btn btn-linha" href="#pedido">Voltar ao pedido</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 quando e onde -->
+  <section id="onde">
+    <div class="wrap">
+      <div class="item-os surge">
+        <span class="caixa" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 21l7 7L31 12"/></svg></span>
+        <div>
+          <span class="num">Item 03 · Quando e onde</span>
+          <h2>Dá para ir agora?</h2>
+        </div>
+      </div>
+      <div class="onde-grid">
+        <div class="painel surge">
+          <span class="num">Pelo horário de Brasília</span>
+          <div class="carimbo" id="carimbo">Horário</div>
+          <p class="status-sub" id="status-sub">Seg a sex, 8h às 18h · Sábado, 8h às 12h</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="painel surge">
+          <span class="num">Endereço</span>
+          <p class="endereco">Rua Comendador Antônio Alves, 1415</p>
+          <p style="margin:0">Centro · Pedro Leopoldo · MG</p>
+          <div class="mapa" aria-hidden="true">
+            <svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice">
+              <rect width="320" height="160" fill="#134B5F"/>
+              <path d="M-10 112 C 60 100, 110 70, 170 74 S 280 40, 340 30" stroke="#FAF8F3" stroke-width="14" fill="none" opacity=".9"/>
+              <path d="M-10 112 C 60 100, 110 70, 170 74 S 280 40, 340 30" stroke="#134B5F" stroke-width="2" stroke-dasharray="10 9" fill="none"/>
+              <path d="M120 -10 L 150 170" stroke="#FAF8F3" stroke-width="8" opacity=".35"/>
+              <path d="M235 -10 L 220 170" stroke="#FAF8F3" stroke-width="6" opacity=".25"/>
+              <g transform="translate(176 66)"><path d="M0 0 C -12 -14, -12 -30, 0 -34 C 12 -30, 12 -14, 0 0Z" fill="#C62A21" stroke="#FAF8F3" stroke-width="2"/><circle cx="0" cy="-22" r="4.5" fill="#FAF8F3"/></g>
+            </svg>
+          </div>
+          <div class="onde-acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Revisauto+Centro+Automotivo+R.+Comendador+Ant%C3%B4nio+Alves+1415+Centro+Pedro+Leopoldo+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="z-chegando" href="https://wa.me/5531989820536" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- avaliação -->
+  <section id="avaliacao">
+    <div class="wrap aval surge">
+      <p class="nota">4,8<small>49 avaliações no Google<br>(consulta de 03/12/2026)</small></p>
+      <blockquote>
+        <p>“Ótimo atendimento, clareza nos serviços prestados, preço justo.”</p>
+        <cite>Avaliação no Google</cite>
+      </blockquote>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Revisauto - Centro Automotivo Pedro Leopoldo</b>
+    R. Comendador Antônio Alves, 1415 · Centro · Pedro Leopoldo - MG<br>
+    Seg a sex, 8h às 18h · Sábado, 8h às 12h · Domingo fechado<br>
+    <a id="z-rodape" href="https://wa.me/5531989820536" target="_blank" rel="noopener">WhatsApp (31) 98982-0536</a>
+  </div>
+</footer>
+<a class="btn zap" id="z-fixo" href="https://wa.me/5531989820536" target="_blank" rel="noopener" aria-label="Falar com a Revisauto no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531989820536', NOME='Revisauto';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a?'true':'false');bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // links simples
+  $('z-fixo').href=wa('Olá, '+NOME+'! Vi a página de vocês e queria tirar uma dúvida sobre o meu carro.');
+  $('z-rodape').href=$('z-fixo').href;
+  $('z-chegando').href=wa('Olá, '+NOME+'! Estou indo aí na oficina. Posso levar o carro agora?');
+
+  // pedido
+  var chips=document.querySelectorAll('#chips button');
+  chips.forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');monta();});});
+  function radio(n){var r=document.querySelector('input[name="'+n+'"]:checked');return r?r.value:'';}
+  function monta(){
+    var tipo=radio('tipo'), carro=$('p-carro').value.trim(), ano=$('p-ano').value.trim(), obs=$('p-obs').value.trim(), dia=$('p-dia').value;
+    var sab=dia==='Sábado', tarde=$('p-tarde');
+    tarde.disabled=sab; $('p-aviso-sab').hidden=!sab;
+    if(sab&&tarde.checked){document.querySelector('input[name="periodo"][value="manhã"]').checked=true;}
+    var per=radio('periodo');
+    var abre={orcamento:'Queria pedir um orçamento.',revisao:'Queria marcar uma revisão.',duvida:'Queria tirar uma dúvida sobre o meu carro.'}[tipo];
+    var sint=[];chips.forEach(function(c){if(c.getAttribute('aria-pressed')==='true')sint.push(c.textContent.toLowerCase());});
+    var t='Olá, '+NOME+'! '+abre;
+    t+='\nCarro: '+(carro||'(vou informar)')+(ano?' · ano '+ano:'');
+    if(sint.length) t+='\nO que está acontecendo: '+sint.join(', ');
+    if(obs) t+='\nDetalhes: '+obs;
+    t+='\nMelhor dia para levar: '+(dia==='Tanto faz'?'qualquer dia, de '+per:dia.toLowerCase()+' de '+per);
+    t+='\nComo fica para vocês?';
+    $('p-previa').textContent=t;
+    $('p-enviar').href=wa(t);
+  }
+  document.querySelectorAll('#f-pedido input,#f-pedido select,#f-pedido textarea').forEach(function(e){e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  monta();
+
+  // perguntar por serviço
+  document.querySelectorAll('.perg').forEach(function(b){
+    b.addEventListener('click',function(){window.open(wa('Olá, '+NOME+'! Queria saber sobre '+b.dataset.s+' no meu carro: preço, prazo e garantia. Meu carro é: '),'_blank','noopener');});
+  });
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(), h=n.getHours()+n.getMinutes()/60;
+  function fechaAs(dd){return dd>=1&&dd<=5?18:(dd===6?12:0);}
+  var aberto=(d>=1&&d<=6)&&h>=8&&h<fechaAs(d);
+  var c=$('carimbo'), s=$('status-sub'), dias=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  if(aberto){
+    c.textContent='Aberto agora'; c.className='carimbo aberto';
+    s.textContent=d===6?'Hoje é sábado: fecha ao meio-dia.':'Fecha hoje às 18h.';
+  } else {
+    c.textContent='Fechado agora'; c.className='carimbo fechado';
+    var prox;
+    if(d>=1&&d<=6&&h<8) prox='Abre hoje às 8h.';
+    else { var nd=(d+1)%7; if(nd===0) nd=1; prox='Abre '+(nd===(d+1)%7?'amanhã ('+dias[nd]+')':dias[nd])+' às 8h.'; }
+    s.textContent=prox+' Dá para deixar o pedido no WhatsApp.';
+  }
+  var sel=d===0?'0':(d===6?'6':'1-5'), li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // revelação ao rolar
+  var alvos=document.querySelectorAll('.surge');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    alvos.forEach(function(el){io.observe(el);});
+  } else alvos.forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

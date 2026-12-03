@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Olinda.loja · Moda feminina no Centro de Paraopeba</title>
+<meta name="description" content="Loja de moda feminina na Av. Dom Cirílo, 563, Centro de Paraopeba. Pergunte pelo seu tamanho, peça para separar e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cal:#F6F1E7; --cal-2:#ECE4D4; --tinta:#1C2230; --suave:#4C5466;
+  --anil:#1F5C99; --anil-esc:#174A7D; --ocre:#D9A33A; --ocre-claro:#F3DFAE;
+  --bug:#B8175A; --bug-esc:#951247; --linha:#D9CFBC;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cal);color:var(--tinta);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--anil);outline-offset:3px;border-radius:6px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Gloock",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--cal);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px "Gloock",serif}
+.marca i{font-style:normal;color:var(--bug)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-radius:4px;transition:background .2s,color .2s}
+nav a:hover{background:var(--cal-2)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:none;padding:7px 14px;font:700 14px "Plus Jakarta Sans",sans-serif;color:var(--tinta);cursor:pointer;border-radius:4px}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:800px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--cal);border-bottom:2px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões: as três cores do casario */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;padding:14px 22px;border:0;border-radius:4px 4px 18px 18px;cursor:pointer;transition:transform .15s ease,background .2s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.btn-bug{background:var(--bug);color:#fff;box-shadow:0 3px 0 var(--bug-esc)}
+.btn-bug:hover{background:#A6144F}
+.btn-anil{background:var(--anil);color:#fff;box-shadow:0 3px 0 var(--anil-esc)}
+.btn-anil:hover{background:#1A548E}
+.btn-ocre{background:var(--ocre);color:var(--tinta);box-shadow:0 3px 0 #A87A22}
+.btn-ocre:hover{background:#E2AE48}
+
+/* capa */
+.capa{padding:48px 0 0;position:relative}
+.capa-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:end}
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--anil)}
+.selo::before{content:"";width:28px;height:2px;background:var(--anil)}
+.capa h1{font-size:clamp(42px,7.2vw,86px);line-height:.98;margin:16px 0 18px;max-width:12ch}
+.capa h1 em{font-style:normal;color:var(--bug)}
+.capa p.lead{font-size:18px;color:var(--suave);max-width:44ch;margin:0 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.painel{display:grid;gap:12px}
+.cartao{background:#fff;border:1px solid var(--linha);padding:20px 22px;border-radius:4px}
+.cartao small{display:block;font-size:13px;color:var(--suave)}
+.st{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.ponto{width:12px;height:12px;border-radius:50%;background:#8A8F99;flex:none}
+.ponto.on{background:#1C7A43;box-shadow:0 0 0 5px rgba(28,122,67,.18)}
+.nota{display:flex;align-items:baseline;gap:12px}
+.nota b{font:400 52px/1 "Gloock",serif}
+.estrelas{color:var(--ocre);letter-spacing:2px;font-size:18px}
+.etiqueta{background:var(--ocre-claro);border-left:4px solid var(--ocre);padding:14px 18px;font-size:15px}
+
+.casario{display:block;width:100%;height:auto;margin-top:40px}
+.casario .jan{fill:#fff;opacity:.9}
+.bandeirola{transform-origin:top center;animation:balanca 4s ease-in-out infinite}
+.bandeirola:nth-child(2n){animation-delay:-1.3s}
+.bandeirola:nth-child(3n){animation-delay:-2.4s}
+@keyframes balanca{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+
+@media (max-width:860px){.capa-grid{grid-template-columns:1fr}.capa{padding-top:32px}}
+
+section{padding:72px 0}
+.cab{max-width:640px;margin-bottom:28px}
+.cab .num{font:400 15px "Gloock",serif;color:var(--bug);display:block;margin-bottom:6px}
+h2{font-size:clamp(32px,4.8vw,54px);line-height:1.02}
+.cab p{color:var(--suave);margin:12px 0 0;font-size:17px}
+.exemplo{display:inline-block;font-size:13px;background:#fff;border:1.5px dashed var(--anil);color:var(--anil-esc);padding:6px 12px;border-radius:4px;margin-bottom:18px}
+
+/* tamanho */
+#tamanho{background:var(--anil);color:#fff}
+#tamanho .cab p{color:#DCE7F3}
+#tamanho .cab .num{color:var(--ocre)}
+#tamanho .exemplo{background:transparent;color:#fff;border-color:#9DBCDD}
+.vitrine{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+.peca{background:var(--cal);color:var(--tinta);border:0;border-radius:90px 90px 4px 4px;padding:26px 16px 16px;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:transform .2s,box-shadow .2s;position:relative}
+.peca:nth-child(2){border-radius:4px 4px 90px 90px;padding:16px 16px 30px}
+.peca:nth-child(4){border-radius:4px 4px 90px 90px;padding:16px 16px 30px}
+.peca svg{width:100%;height:130px}
+.peca b{font:400 21px "Gloock",serif}
+.peca span{font-size:14px;color:var(--suave)}
+.peca:hover{transform:translateY(-4px)}
+.peca[aria-pressed="true"]{box-shadow:0 0 0 4px var(--ocre)}
+.peca[aria-pressed="true"]::after{content:"Escolhida";position:absolute;top:10px;right:12px;background:var(--ocre);color:var(--tinta);font-size:12px;font-weight:800;padding:2px 8px;border-radius:4px}
+@media (max-width:860px){.vitrine{grid-template-columns:repeat(2,1fr)}}
+.medidor{display:grid;grid-template-columns:1fr 1fr;gap:22px;background:var(--anil-esc);padding:26px;border-radius:4px}
+.medidor fieldset{border:0;margin:0;padding:0}
+.medidor legend{font-weight:700;margin-bottom:10px}
+.tams{display:flex;flex-wrap:wrap;gap:8px}
+.tams label{position:relative}
+.tams input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tams span{display:inline-block;min-width:52px;text-align:center;padding:10px 12px;border:2px solid #9DBCDD;border-radius:4px;font-weight:700;transition:background .15s,color .15s}
+.tams input:checked+span{background:var(--ocre);border-color:var(--ocre);color:var(--tinta)}
+.tams input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:500}
+.campo input,.campo select,.campo textarea{font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--linha);border-radius:4px;background:#fff;color:var(--tinta);width:100%}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--bug);outline:none}
+.medidor .resumo{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid #3D74AE;padding-top:18px}
+.medidor .resumo p{margin:0;color:#DCE7F3;font-size:15px;max-width:52ch}
+@media (max-width:700px){.medidor{grid-template-columns:1fr;padding:20px}}
+
+/* separar */
+.separar{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+.passos{list-style:none;margin:22px 0 0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--linha)}
+.passos li::before{content:counter(p);font:400 28px/1 "Gloock",serif;color:var(--bug)}
+form.sep{background:#fff;border:1px solid var(--linha);border-top:8px solid var(--bug);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;border-radius:4px}
+form.sep .cheio{grid-column:1/-1}
+form.sep textarea{min-height:92px;resize:vertical}
+.aviso{font-size:14px;color:var(--suave);margin:0}
+@media (max-width:860px){.separar{grid-template-columns:1fr}}
+@media (max-width:520px){form.sep{grid-template-columns:1fr;padding:20px}}
+
+/* avaliação */
+.voz{background:var(--ocre);padding:56px 0}
+.voz .wrap{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.voz .grande{font:400 clamp(72px,12vw,128px)/.9 "Gloock",serif}
+.voz blockquote{margin:0;font:400 clamp(24px,3.4vw,36px)/1.2 "Gloock",serif}
+.voz figcaption{margin-top:12px;font-size:14px;font-weight:700}
+@media (max-width:700px){.voz .wrap{grid-template-columns:1fr;gap:16px}}
+
+/* visite */
+.visite{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.porta{background:#fff;border:1px solid var(--linha);border-radius:120px 120px 4px 4px;padding:56px 32px 32px}
+.porta h3{font-size:30px;line-height:1.1;margin-bottom:10px}
+.porta p{margin:0 0 20px;color:var(--suave)}
+.porta .acoes{gap:10px}
+.horas{background:var(--tinta);color:#fff;padding:30px;border-radius:4px}
+.horas h3{font-size:28px;margin-bottom:6px}
+.agora{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:14px;color:#F3DFAE}
+.horas ul{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #3A4254}
+.horas li.hoje{color:var(--ocre);font-weight:800}
+.horas li.hoje span:first-child::after{content:" · hoje"}
+@media (max-width:860px){.visite{grid-template-columns:1fr}.porta{border-radius:80px 80px 4px 4px;padding:44px 22px 24px}}
+
+footer{border-top:1px solid var(--linha);padding:32px 0 110px;color:var(--suave);font-size:14px}
+footer b{font:400 22px "Gloock",serif;color:var(--tinta);display:block;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:800px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bandeirola{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.peca,nav a,.tams span{transition:none}
+  .btn:hover,.peca:hover{transform:none}
+}
+</style>
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Olinda.loja (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Loja de moda feminina na Av. Dom Cirílo, 563, Centro de Paraopeba. Pergunte pelo seu tamanho, peça para separar e veja se está aberto agora.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/olinda-loja-xk1i596d/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/olinda-loja-xk1i596d/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Olinda.loja">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Olinda.loja. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 28V12L9 6l6 6v16z" fill="#1F5C99"/><path d="M15 28V10l6-6 6 6v18z" fill="#B8175A"/><path d="M8 28v-6a1.5 1.5 0 0 1 3 0v6zM20 28v-7a1.5 1.5 0 0 1 3 0v7z" fill="#D9A33A"/></svg>
+      <span>Olinda<i>.</i>loja</span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tamanho">Tem no meu tamanho?</a></li>
+      <li><a href="#separar">Separar para buscar</a></li>
+      <li><a href="#visite">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" style="padding-bottom:0">
+    <div class="wrap capa-grid">
+      <div>
+        <span class="selo">Centro · Paraopeba</span>
+        <h1>Moda feminina na <em>Dom Cirílo</em>.</h1>
+        <p class="lead">A Olinda.loja fica na Av. Dom Cirílo, 563, no Centro de Paraopeba. Pergunte pelo seu tamanho ou peça para separar uma peça, direto no WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn btn-bug" href="#tamanho">Tem no meu tamanho?</a>
+          <a class="btn btn-anil" href="#separar">Separar para buscar</a>
+        </div>
+      </div>
+      <div class="painel">
+        <div class="cartao surge">
+          <div class="st"><span class="ponto" id="ponto"></span><span id="st-txt">Horário da loja</span></div>
+          <small id="st-sub">Seg a sex, 8h às 18h · sáb, 8h às 13h</small>
+        </div>
+        <div class="cartao surge">
+          <div class="nota"><b>5,0</b><span class="estrelas" aria-hidden="true">★★★★★</span></div>
+          <small>12 avaliações no Google (consulta de 03/12/2026)</small>
+        </div>
+        <p class="etiqueta surge">No Google, a Olinda.loja se identifica como uma empresa de empreendedoras.</p>
+      </div>
+    </div>
+    <svg class="casario" viewBox="0 0 1200 190" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Desenho de fachadas coloridas de casario">
+      <g>
+        <path class="bandeirola" d="M60 18h18l-9 16z" fill="#B8175A"/><path class="bandeirola" d="M180 22h18l-9 16z" fill="#D9A33A"/><path class="bandeirola" d="M300 26h18l-9 16z" fill="#1F5C99"/><path class="bandeirola" d="M420 26h18l-9 16z" fill="#B8175A"/><path class="bandeirola" d="M540 24h18l-9 16z" fill="#D9A33A"/><path class="bandeirola" d="M660 22h18l-9 16z" fill="#1F5C99"/><path class="bandeirola" d="M780 22h18l-9 16z" fill="#B8175A"/><path class="bandeirola" d="M900 24h18l-9 16z" fill="#D9A33A"/><path class="bandeirola" d="M1020 22h18l-9 16z" fill="#1F5C99"/><path class="bandeirola" d="M1140 18h18l-9 16z" fill="#B8175A"/>
+      </g>
+      <path d="M0 16 Q300 34 600 24 T1200 16" fill="none" stroke="#1C2230" stroke-width="1.5"/>
+      <rect x="0" y="70" width="180" height="120" fill="#1F5C99"/><path d="M0 70h180l-10-14H10z" fill="#174A7D"/>
+      <rect class="jan" x="22" y="92" width="34" height="44" rx="17"/><rect class="jan" x="124" y="92" width="34" height="44" rx="17"/><path d="M72 190v-62a18 18 0 0 1 36 0v62z" fill="#F6F1E7"/>
+      <rect x="180" y="50" width="200" height="140" fill="#D9A33A"/><path d="M180 50h200l-12-16H192z" fill="#A87A22"/>
+      <rect class="jan" x="204" y="74" width="40" height="52"/><rect class="jan" x="316" y="74" width="40" height="52"/><path d="M256 190v-70a24 24 0 0 1 48 0v70z" fill="#1C2230"/>
+      <rect x="380" y="80" width="170" height="110" fill="#B8175A"/><path d="M380 80h170l-10-14H390z" fill="#951247"/>
+      <rect class="jan" x="404" y="100" width="30" height="40" rx="15"/><rect class="jan" x="496" y="100" width="30" height="40" rx="15"/><path d="M446 190v-58a19 19 0 0 1 38 0v58z" fill="#F3DFAE"/>
+      <rect x="550" y="60" width="210" height="130" fill="#F3DFAE"/><path d="M550 60h210l-12-16H562z" fill="#D9A33A"/>
+      <rect x="574" y="84" width="44" height="54" fill="#1F5C99"/><rect x="692" y="84" width="44" height="54" fill="#1F5C99"/><path d="M632 190v-72a23 23 0 0 1 46 0v72z" fill="#B8175A"/>
+      <rect x="760" y="76" width="180" height="114" fill="#1F5C99"/><path d="M760 76h180l-10-14H770z" fill="#174A7D"/>
+      <rect class="jan" x="782" y="96" width="34" height="44" rx="17"/><rect class="jan" x="884" y="96" width="34" height="44" rx="17"/><path d="M832 190v-60a18 18 0 0 1 36 0v60z" fill="#D9A33A"/>
+      <rect x="940" y="56" width="140" height="134" fill="#B8175A"/><path d="M940 56h140l-10-14H950z" fill="#951247"/>
+      <rect class="jan" x="960" y="78" width="36" height="48"/><rect class="jan" x="1024" y="78" width="36" height="48"/><path d="M990 190v-50a20 20 0 0 1 40 0v50z" fill="#F6F1E7"/>
+      <rect x="1080" y="84" width="120" height="106" fill="#D9A33A"/><path d="M1080 84h120l-8-12h-104z" fill="#A87A22"/>
+      <rect class="jan" x="1100" y="104" width="30" height="40" rx="15"/><path d="M1146 190v-54a16 16 0 0 1 32 0v54z" fill="#1C2230"/>
+    </svg>
+  </section>
+
+  <section id="tamanho">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">I.</span>
+        <h2>Tem no meu tamanho?</h2>
+        <p>Escolha uma peça, marque o tamanho e mande. A mensagem chega no WhatsApp da loja já com a pergunta escrita, e a loja vê e responde.</p>
+      </div>
+      <span class="exemplo">Peças de exemplo: aqui entram as fotos e os preços da Olinda.loja.</span>
+      <div class="vitrine" id="vitrine">
+        <button type="button" class="peca surge" data-p="vestido" aria-pressed="false">
+          <svg viewBox="0 0 120 130" aria-hidden="true"><path d="M46 8h28l4 18-8 14 30 82H20l30-82-8-14z" fill="#B8175A"/><path d="M50 40h20" stroke="#F3DFAE" stroke-width="4"/></svg>
+          <b>Vestido</b><span>Exemplo · R$ 00,00</span>
+        </button>
+        <button type="button" class="peca surge" data-p="blusa" aria-pressed="false">
+          <svg viewBox="0 0 120 130" aria-hidden="true"><path d="M40 14l20 10 20-10 30 18-10 22-14-6v66H34V48l-14 6-10-22z" fill="#D9A33A"/><circle cx="60" cy="60" r="5" fill="#1C2230"/><circle cx="60" cy="80" r="5" fill="#1C2230"/></svg>
+          <b>Blusa</b><span>Exemplo · R$ 00,00</span>
+        </button>
+        <button type="button" class="peca surge" data-p="calça" aria-pressed="false">
+          <svg viewBox="0 0 120 130" aria-hidden="true"><path d="M34 8h52l8 114H68L60 44l-8 78H26z" fill="#1F5C99"/><path d="M34 20h52" stroke="#F6F1E7" stroke-width="3"/></svg>
+          <b>Calça</b><span>Exemplo · sob consulta</span>
+        </button>
+        <button type="button" class="peca surge" data-p="conjunto" aria-pressed="false">
+          <svg viewBox="0 0 120 130" aria-hidden="true"><path d="M38 6h44l10 14-10 8v24H38V28l-10-8z" fill="#B8175A"/><path d="M36 60h48l14 62H22z" fill="#D9A33A"/></svg>
+          <b>Conjunto</b><span>Exemplo · sob consulta</span>
+        </button>
+      </div>
+
+      <form class="medidor surge" id="f-tam" onsubmit="return false">
+        <fieldset>
+          <legend>Qual tamanho?</legend>
+          <div class="tams">
+            <label><input type="radio" name="tam" value="PP"><span>PP</span></label>
+            <label><input type="radio" name="tam" value="P"><span>P</span></label>
+            <label><input type="radio" name="tam" value="M" checked><span>M</span></label>
+            <label><input type="radio" name="tam" value="G"><span>G</span></label>
+            <label><input type="radio" name="tam" value="GG"><span>GG</span></label>
+            <label><input type="radio" name="tam" value="não sei, quero ajuda"><span>Não sei</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">Viu uma peça no Instagram? Descreva (opcional)
+          <input id="t-desc" type="text" placeholder="Ex.: a peça do último post">
+        </label>
+        <div class="resumo">
+          <p id="t-previa">Olá, Olinda.loja! Tem no tamanho M?</p>
+          <a class="btn btn-ocre" id="t-enviar" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="separar">
+    <div class="wrap separar">
+      <div class="surge">
+        <div class="cab" style="margin-bottom:0">
+          <span class="num">II.</span>
+          <h2>Gostou? Peça para separar e passe para buscar.</h2>
+          <p>Para quem quer garantir a peça antes de ir até o Centro.</p>
+        </div>
+        <ol class="passos">
+          <li><span>Diga qual é a peça e o tamanho (vale descrever ou citar o post do Instagram).</span></li>
+          <li><span>Escolha quando pretende passar na loja.</span></li>
+          <li><span>O WhatsApp abre com o pedido escrito. A loja vê e responde se dá para separar.</span></li>
+        </ol>
+      </div>
+      <form class="sep surge" id="f-sep" onsubmit="return false">
+        <label class="campo cheio">Qual peça?
+          <textarea id="s-peca" placeholder="Ex.: a peça que vi no Instagram, na cor..."></textarea>
+        </label>
+        <label class="campo">Tamanho
+          <select id="s-tam"><option>PP</option><option>P</option><option selected>M</option><option>G</option><option>GG</option><option>Não sei</option></select>
+        </label>
+        <label class="campo">Quando vai buscar?
+          <select id="s-dia"><option>Hoje</option><option>Amanhã</option><option>No sábado de manhã</option><option>Ainda vou combinar</option></select>
+        </label>
+        <label class="campo cheio">Seu nome
+          <input id="s-nome" type="text" autocomplete="given-name" placeholder="Para a loja saber de quem é o pedido">
+        </label>
+        <a class="btn btn-bug cheio" id="s-enviar" href="#" target="_blank" rel="noopener">Pedir para separar no WhatsApp</a>
+        <p class="aviso cheio">Nada é reservado até a loja responder pelo WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="voz">
+    <figure class="wrap surge" style="margin-block:0">
+      <div class="grande" aria-label="Nota 5,0">5,0</div>
+      <div>
+        <blockquote>“Excelente atendimento! Loja moderna e com roupas maravilhosas.”</blockquote>
+        <figcaption>Avaliação no Google · nota 5,0 em 12 avaliações (consulta de 03/12/2026)</figcaption>
+      </div>
+    </figure>
+  </div>
+
+  <section id="visite">
+    <div class="wrap">
+      <div class="cab surge"><span class="num">III.</span><h2>Está aberto agora?</h2></div>
+      <div class="visite">
+        <div class="porta surge">
+          <h3>Av. Dom Cirílo, 563</h3>
+          <p>Centro · Paraopeba · MG · 35774-000</p>
+          <div class="acoes">
+            <a class="btn btn-anil" href="https://www.google.com/maps/search/?api=1&query=Olinda.loja+Av.+Dom+Cir%C3%ADlo+563+Centro+Paraopeba+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-ocre" href="https://instagram.com/olinda.lojaa" target="_blank" rel="noopener">Ver o Instagram</a>
+          </div>
+        </div>
+        <div class="horas surge">
+          <h3>Horário</h3>
+          <p class="agora"><span class="ponto" id="ponto2"></span><span id="agora-txt">Confira o horário</span></p>
+          <ul id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 13h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Olinda.loja</b>Moda feminina · Av. Dom Cirílo, 563, Centro, Paraopeba - MG · <a href="https://wa.me/5531996293705?text=Ol%C3%A1%2C%20Olinda.loja!" target="_blank" rel="noopener">WhatsApp (31) 99629-3705</a> · <a href="https://instagram.com/olinda.lojaa" target="_blank" rel="noopener">@olinda.lojaa</a></div></footer>
+<a class="btn btn-bug zap" href="https://wa.me/5531996293705?text=Ol%C3%A1%2C%20Olinda.loja!" target="_blank" rel="noopener" aria-label="Falar com a Olinda.loja no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531996293705';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (horário de Brasília)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var aberto=(d>=1&&d<=5&&h>=8&&h<18)||(d===6&&h>=8&&h<13);
+  var fecha_h=d===6?'13h':'18h', txt, sub;
+  if(aberto){txt='Aberto agora';sub='Fecha às '+fecha_h+' hoje';}
+  else{
+    txt='Fechado agora';
+    if((d>=1&&d<=6)&&h<8) sub='Abre hoje às 8h';
+    else if(d>=0&&d<=4) sub='Abre amanhã às 8h';
+    else if(d===5) sub='Abre amanhã (sábado) às 8h, até 13h';
+    else sub='Abre segunda às 8h';
+  }
+  ['ponto','ponto2'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  document.getElementById('st-txt').textContent=txt;
+  document.getElementById('st-sub').textContent=sub+' · sáb até 13h';
+  document.getElementById('agora-txt').textContent=txt+' · '+sub.charAt(0).toLowerCase()+sub.slice(1);
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // tem no meu tamanho?
+  var peca='', pecas=document.querySelectorAll('#vitrine .peca');
+  var tEnv=document.getElementById('t-enviar'), tPrev=document.getElementById('t-previa'), tDesc=document.getElementById('t-desc');
+  function montaTam(){
+    var tam=document.querySelector('input[name="tam"]:checked').value, desc=tDesc.value.trim();
+    var alvo=desc?'esta peça: '+desc:(peca||'uma peça');
+    var t='Olá, Olinda.loja! Queria saber se tem '+alvo+' no tamanho '+tam+'.';
+    if(tam.indexOf('não sei')===0) t='Olá, Olinda.loja! Queria saber o tamanho certo para '+alvo+'. Podem me ajudar?';
+    tPrev.textContent=t; tEnv.href=wa(t);
+  }
+  pecas.forEach(function(b){b.addEventListener('click',function(){
+    var on=b.getAttribute('aria-pressed')!=='true';
+    pecas.forEach(function(x){x.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed',String(on)); peca=on?b.dataset.p:''; montaTam();
+  });});
+  document.querySelectorAll('input[name="tam"]').forEach(function(r){r.addEventListener('change',montaTam);});
+  tDesc.addEventListener('input',montaTam);
+  montaTam();
+
+  // separar para buscar
+  var sEnv=document.getElementById('s-enviar');
+  function v(i){return document.getElementById(i).value.trim();}
+  function montaSep(){
+    var nome=v('s-nome'), p=v('s-peca'), dia=v('s-dia');
+    var t='Olá, Olinda.loja!'+(nome?' Aqui é '+nome+'.':'')+' Queria pedir para separar uma peça.'
+      +'\nPeça: '+(p||'(vou descrever aqui)')+'\nTamanho: '+v('s-tam')
+      +'\nBuscar: '+(dia==='Ainda vou combinar'?'ainda vou combinar o dia':dia.toLowerCase())
+      +'\nDá para separar?';
+    sEnv.href=wa(t);
+  }
+  ['s-peca','s-tam','s-dia','s-nome'].forEach(function(i){var e=document.getElementById(i);e.addEventListener('input',montaSep);e.addEventListener('change',montaSep);});
+  montaSep();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>
