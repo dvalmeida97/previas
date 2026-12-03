@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Universo Pet · Clínica veterinária e pet shop no Boa Vista, Sete Lagoas</title>
+<meta name="description" content="Clínica veterinária e pet shop na Rua São Paulo, Boa Vista, Sete Lagoas. Marque atendimento ou peça ração pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --leite:#FFF8EC; --marinho:#12355B; --marinho-2:#1D4A7A; --sol:#FFC83D; --sol-escuro:#E9AC12;
+  --texto:#12263D; --suave:#55667a; --borda:#EADFCB; --raio:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--leite);color:var(--texto);font:400 16px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marinho);outline-offset:3px;border-radius:8px}
+.previa{background:var(--marinho);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,236,.94);backdrop-filter:blur(6px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:999px;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:#f2e6cf}
+.btn-menu{display:none;border:2px solid var(--texto);background:none;border-radius:999px;padding:7px 14px;font:700 14px "DM Sans";color:var(--texto);cursor:pointer}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:66px 0 auto;background:var(--leite);border-bottom:2px solid var(--borda);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:var(--texto);font-weight:700;text-decoration:none;padding:15px 22px;border-radius:999px;border:2px solid var(--texto);cursor:pointer;font-size:16px;box-shadow:0 4px 0 var(--texto);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:#ffd566}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 var(--texto)}
+.btn-claro{background:#fff}
+.btn-claro:hover{background:#fff4dc}
+
+/* bento */
+.bento{display:grid;gap:14px;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(120px,auto);padding:18px 0 14px}
+.bloco{border-radius:var(--raio);padding:26px;position:relative;overflow:hidden}
+.b-capa{grid-column:span 4;grid-row:span 2;background:var(--marinho);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px}
+.b-capa h1{font:700 clamp(40px,6.4vw,74px)/.98 "Space Grotesk",sans-serif;letter-spacing:-.04em;margin:0 0 14px;max-width:12ch}
+.b-capa h1 span{color:var(--sol)}
+.b-capa p{margin:0 0 22px;max-width:40ch;color:#d6e2f0;font-size:17px}
+.b-capa .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.orbitas{position:absolute;right:-90px;top:-90px;width:360px;height:360px;pointer-events:none}
+.orbitas circle{fill:none;stroke:#2c5b8e}
+.orbitas .planeta{fill:var(--sol)}
+.giro{transform-origin:180px 180px;animation:gira 26s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.b-status{grid-column:span 2;background:var(--sol);border:2px solid var(--texto)}
+.b-status b{display:block;font:700 28px/1.1 "Space Grotesk";letter-spacing:-.02em;margin:6px 0}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--texto);margin-right:6px}
+.ponto.on{background:#167A3E;box-shadow:0 0 0 4px rgba(22,122,62,.2)}
+.b-nota{grid-column:span 2;background:#fff;border:2px solid var(--borda)}
+.b-nota b{font:700 54px/1 "Space Grotesk";letter-spacing:-.04em}
+.b-nota small{display:block;color:var(--suave);font-size:14px;margin-top:6px}
+@media (max-width:900px){.b-capa{grid-column:span 6}.b-status,.b-nota{grid-column:span 3}}
+@media (max-width:520px){.b-status,.b-nota{grid-column:span 6}.b-capa{min-height:460px}}
+
+section{padding:64px 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+h2{font:700 clamp(30px,4.6vw,48px)/1.02 "Space Grotesk",sans-serif;letter-spacing:-.035em;margin:0}
+.pill{display:inline-block;background:#fff;border:2px solid var(--texto);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;margin-bottom:10px}
+.exemplo{font-size:13px;background:#FFF1CF;border:1px dashed #C99A1E;padding:6px 10px;border-radius:10px;color:#5a4410}
+
+/* duas portas: clínica e pet shop */
+.portas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.porta{border-radius:var(--raio);padding:28px;border:2px solid var(--texto);display:flex;flex-direction:column;gap:14px}
+.porta.clinica{background:#fff}
+.porta.shop{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+.porta h3{font:700 28px/1.1 "Space Grotesk";margin:0;letter-spacing:-.02em}
+.porta ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.porta li{border:1.5px solid currentColor;border-radius:999px;padding:6px 12px;font-size:14px}
+.porta p{margin:0}
+.porta.shop p{color:#d6e2f0}
+.porta .btn{align-self:flex-start;margin-top:auto}
+@media (max-width:760px){.portas{grid-template-columns:1fr}}
+
+/* formulário ração */
+.racao{display:grid;grid-template-columns:.9fr 1.1fr;gap:14px;align-items:stretch}
+.racao .info{background:var(--sol);border:2px solid var(--texto);border-radius:var(--raio);padding:28px}
+.racao .info h2{margin-bottom:12px}
+.racao form{background:#fff;border:2px solid var(--borda);border-radius:var(--raio);padding:26px;display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.racao label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.racao input,.racao select{font:inherit;padding:12px 14px;border:2px solid var(--borda);border-radius:12px;background:var(--leite);color:var(--texto)}
+.racao input:focus,.racao select:focus{border-color:var(--marinho);outline:none}
+.racao .cheio{grid-column:1/-1}
+@media (max-width:760px){.racao{grid-template-columns:1fr}.racao form{grid-template-columns:1fr}}
+
+/* agendar */
+.agendar{background:var(--marinho);color:#fff;border-radius:var(--raio);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.agendar h2{color:#fff}
+.agendar p{color:#d6e2f0}
+.opcoes{display:grid;gap:10px}
+.opcoes button{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:var(--marinho-2);color:#fff;border:2px solid #2c5b8e;border-radius:16px;padding:16px 18px;font:500 17px "DM Sans";cursor:pointer;transition:background .2s,border-color .2s,transform .12s}
+.opcoes button:hover,.opcoes button:focus-visible{background:#23578f;border-color:var(--sol)}
+.opcoes button:active{transform:scale(.98)}
+.opcoes button span{color:var(--sol);font-weight:700}
+@media (max-width:760px){.agendar{grid-template-columns:1fr;padding:26px}}
+.aviso-urg{margin-top:16px;font-size:14px;color:#d6e2f0;border-left:3px solid var(--sol);padding-left:12px}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
+.onde .bloco{background:#fff;border:2px solid var(--borda)}
+.onde h3{font:700 24px "Space Grotesk";margin:0 0 10px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.horas li.hoje{font-weight:700;color:var(--marinho-2)}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+footer{padding:36px 0 100px;color:var(--suave);font-size:14px}
+footer b{color:var(--texto);font:700 20px "Space Grotesk";display:block}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30}
+
+.surge{opacity:0;transform:translateY(16px) scale(.99);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .giro{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.opcoes button{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Universo Pet. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="9" fill="#12355B"/><ellipse cx="17" cy="17" rx="16" ry="6" fill="none" stroke="#FFC83D" stroke-width="2.5" transform="rotate(-20 17 17)"/><circle cx="14" cy="14" r="2" fill="#FFC83D"/></svg>
+      Universo Pet
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#servicos">Clínica e pet shop</a></li>
+      <li><a href="#racao">Pedir ração</a></li>
+      <li><a href="#agendar">Agendar</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap bento">
+    <div class="bloco b-capa">
+      <svg class="orbitas" viewBox="0 0 360 360" aria-hidden="true">
+        <circle cx="180" cy="180" r="70"/><circle cx="180" cy="180" r="120"/><circle cx="180" cy="180" r="170"/>
+        <g class="giro"><circle class="planeta" cx="300" cy="180" r="9"/><circle class="planeta" cx="180" cy="60" r="5" opacity=".7"/></g>
+      </svg>
+      <span class="pill" style="background:var(--sol);border-color:var(--sol);color:var(--texto);align-self:flex-start">Boa Vista · Sete Lagoas</span>
+      <h1>Tudo do seu pet <span>num lugar só.</span></h1>
+      <p>Clínica veterinária e pet shop na Rua São Paulo. Marque o atendimento ou peça a ração pelo WhatsApp, com entrega.</p>
+      <div class="acoes">
+        <a class="btn" href="#agendar">Agendar atendimento</a>
+        <a class="btn btn-claro" href="#racao">Pedir ração</a>
+      </div>
+    </div>
+    <div class="bloco b-status surge">
+      <span id="status-txt"><span class="ponto" id="ponto"></span>Horário</span>
+      <b id="status-b">Seg a sex, 8h às 18h</b>
+      <span style="font-size:14px">Sábado, 8h ao meio-dia</span>
+    </div>
+    <div class="bloco b-nota surge">
+      <b>4,7</b>
+      <small>153 avaliações no Google<br>(consulta de 03/12/2026)</small>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="pill">Duas portas, um endereço</span><h2>Cuidar e abastecer.</h2></div>
+        <span class="exemplo">Lista de exemplo: a Universo Pet confirma o que oferece antes de publicar.</span>
+      </div>
+      <div class="portas">
+        <article class="porta clinica surge">
+          <h3>Clínica veterinária</h3>
+          <p>Atendimento com veterinário, com hora combinada pelo WhatsApp.</p>
+          <ul><li>Consultas</li><li>Vacinas</li><li>Retornos</li><li>Orientação</li></ul>
+          <a class="btn" href="#agendar">Marcar consulta</a>
+        </article>
+        <article class="porta shop surge">
+          <h3>Pet shop</h3>
+          <p>Ração, petiscos e acessórios, para buscar ou receber em casa.</p>
+          <ul><li>Rações</li><li>Petiscos</li><li>Acessórios</li><li>Higiene</li></ul>
+          <a class="btn" href="#racao">Pedir com entrega</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="racao" style="padding-top:0">
+    <div class="wrap racao">
+      <div class="info surge">
+        <span class="pill">Sem ligar, sem esperar</span>
+        <h2>A ração acabou? Pede aqui.</h2>
+        <p>Preencha o que você sabe. O WhatsApp da loja abre com o pedido pronto, e a equipe confirma valor e entrega.</p>
+      </div>
+      <form class="surge" id="f-racao" onsubmit="return false">
+        <label>Para quem?<select id="r-pet"><option>Cachorro</option><option>Gato</option><option>Outro</option></select></label>
+        <label>Porte<select id="r-porte"><option>Pequeno</option><option>Médio</option><option>Grande</option><option>Filhote</option></select></label>
+        <label class="cheio">Marca ou ração que você usa<input id="r-marca" type="text" placeholder="Ex.: a mesma da última vez"></label>
+        <label>Tamanho do saco<select id="r-kg"><option>Não sei</option><option>1 kg</option><option>3 kg</option><option>10 kg</option><option>15 kg ou mais</option></select></label>
+        <label>Entregar ou buscar?<select id="r-modo"><option>Entregar em casa</option><option>Vou buscar na loja</option></select></label>
+        <label class="cheio">Bairro<input id="r-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Boa Vista"></label>
+        <a class="btn cheio" id="r-enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="agendar" style="padding-top:0">
+    <div class="wrap agendar surge">
+      <div>
+        <span class="pill" style="background:var(--sol);border-color:var(--sol)">Agenda</span>
+        <h2>O que o seu pet precisa?</h2>
+        <p>Toque numa opção. A mensagem já vai com o motivo, e a clínica responde com o horário livre.</p>
+        <p class="aviso-urg">Se for urgente, ligue antes de ir para confirmar se há veterinário disponível na hora.</p>
+      </div>
+      <div class="opcoes" id="opcoes">
+        <button type="button" data-m="uma consulta">Consulta <span>→</span></button>
+        <button type="button" data-m="vacina">Vacina <span>→</span></button>
+        <button type="button" data-m="um retorno">Retorno <span>→</span></button>
+        <button type="button" data-m="tirar uma dúvida">Só uma dúvida <span>→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge"><div><span class="pill">Visite</span><h2>No Boa Vista.</h2></div></div>
+      <div class="onde">
+        <div class="bloco surge">
+          <h3>Rua São Paulo, 158</h3>
+          <p style="margin:0 0 16px">Boa Vista · Sete Lagoas · MG<br><span style="color:var(--suave);font-size:15px">Acesso para cadeira de rodas, Wi-Fi e cartão de crédito, débito ou aproximação.</span></p>
+          <a class="btn btn-claro" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Veterin%C3%A1ria+Universo+Pet+Rua+S%C3%A3o+Paulo+158+Sete+Lagoas" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+        <div class="bloco surge">
+          <h3>Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Universo Pet</b>Rua São Paulo, 158 · Boa Vista · Sete Lagoas · (31) 97201-7610 · <a href="https://www.instagram.com/uniiverso_pet/" target="_blank" rel="noopener">Instagram</a></div></footer>
+<a class="btn zap" href="https://wa.me/5531972017610?text=Ol%C3%A1%2C%20Universo%20Pet!" target="_blank" rel="noopener" aria-label="Falar com a Universo Pet no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531972017610';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded',false);bm.textContent='Menu';});});
+
+  // aberto agora (Brasília)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var aberto=(d>=1&&d<=5&&h>=8&&h<18)||(d===6&&h>=8&&h<12);
+  document.getElementById('ponto').classList.toggle('on',aberto);
+  document.getElementById('status-txt').lastChild.textContent=aberto?'Aberto agora':'Fechado agora';
+  var sel=d===0?'0':(d===6?'6':'1-5'); var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // pedido de ração
+  var ids=['r-pet','r-porte','r-marca','r-kg','r-modo','r-bairro'], env=document.getElementById('r-enviar');
+  function v(i){return document.getElementById(i).value.trim();}
+  function monta(){
+    var t='Olá, Universo Pet! Queria pedir ração.\nPara: '+v('r-pet')+' ('+v('r-porte').toLowerCase()+')'
+      +(v('r-marca')?'\nRação: '+v('r-marca'):'')+(v('r-kg')!=='Não sei'?'\nTamanho: '+v('r-kg'):'')
+      +'\n'+v('r-modo')+(v('r-bairro')?'\nBairro: '+v('r-bairro'):'')+'\nPode me passar o valor?';
+    env.href=wa(t);
+  }
+  ids.forEach(function(i){var e=document.getElementById(i);e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  monta();
+
+  // agendar
+  document.querySelectorAll('#opcoes button').forEach(function(b){
+    b.addEventListener('click',function(){ window.open(wa('Olá, Universo Pet! Queria marcar '+b.dataset.m+' para o meu pet. Qual o próximo horário livre?'),'_blank','noopener'); });
+  });
+
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>

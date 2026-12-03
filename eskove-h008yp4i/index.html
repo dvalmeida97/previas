@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eskove Salão de Beleza · Centro de Sete Lagoas</title>
+<meta name="description" content="Escova, cachos, luzes, make, unhas, sobrancelhas e cílios no Centro de Sete Lagoas. Marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#141112; --noite-2:#231D1F; --rose:#F3E6E1; --rose-2:#E7D3CC;
+  --coral:#FF6B4A; --coral-escuro:#E2512F; --cinza:#B9ADA9; --texto:#2A2224;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:var(--rose);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.previa{background:var(--rose);color:var(--texto);font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:rgba(20,17,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2f2729}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{font:700 26px/1 "Bodoni Moda",serif;letter-spacing:.02em;text-decoration:none}
+.marca span{font:500 10px/1 Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--cinza);margin-left:10px;vertical-align:middle}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:30px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.8;transition:opacity .2s}
+nav a:hover,nav a:focus-visible{opacity:1}
+.btn-menu{display:none;background:none;border:1px solid var(--rose);color:var(--rose);padding:8px 14px;font:500 13px Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--noite);border-bottom:1px solid #2f2729;display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;gap:0;padding:6px 20px 14px}
+  nav a{display:block;padding:14px 0;border-bottom:1px solid #2f2729;opacity:1}
+}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coral);color:#1a0f0c;font-weight:600;text-decoration:none;padding:16px 26px;border:0;cursor:pointer;font-size:15px;letter-spacing:.02em;transition:background .2s,transform .15s}
+.btn:hover{background:#ff8466}
+.btn:active{transform:translateY(1px)}
+.btn-fio{background:transparent;color:var(--rose);border:1px solid var(--rose)}
+.btn-fio:hover{background:var(--rose);color:var(--noite)}
+
+/* capa editorial */
+.capa{padding:64px 0 0}
+.capa .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end}
+.capa .num{grid-column:1/3;font:500 12px Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--cinza);align-self:start;writing-mode:vertical-rl;transform:rotate(180deg)}
+.capa h1{grid-column:3/11;font:500 clamp(54px,11vw,148px)/.88 "Bodoni Moda",serif;letter-spacing:-.03em;margin:0}
+.capa h1 i{color:var(--coral)}
+.capa .lado{grid-column:3/9;font-size:18px;color:#d8cbc6;margin:28px 0 0;max-width:38ch}
+.capa .acoes{grid-column:3/12;display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.capa .nota{grid-column:9/13;justify-self:end;text-align:right;border-top:1px solid #3a3133;padding-top:14px;font-size:14px;color:var(--cinza)}
+.capa .nota b{display:block;font:500 44px/1 "Bodoni Moda",serif;color:var(--rose)}
+@media (max-width:760px){
+  .capa .wrap{grid-template-columns:1fr}
+  .capa .num{display:none}
+  .capa h1,.capa .lado,.capa .acoes,.capa .nota{grid-column:1}
+  .capa .nota{justify-self:start;text-align:left}
+}
+.mecha{margin-top:56px;height:120px;overflow:hidden}
+.mecha svg{width:100%;height:100%}
+
+/* serviços em lista editorial */
+section{padding:84px 0}
+.rotulo{font:600 12px Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--coral)}
+h2{font:500 clamp(36px,6vw,68px)/1 "Bodoni Moda",serif;letter-spacing:-.02em;margin:10px 0 0}
+.claro{background:var(--rose);color:var(--texto)}
+.claro .rotulo{color:#B23A1E}
+.servicos{margin-top:40px;border-top:1px solid var(--texto)}
+.serv{display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rose-2);cursor:pointer;transition:padding .25s ease,background .25s ease}
+.serv:hover,.serv:focus-within{padding-left:10px;background:#efdcd5}
+.serv .n{font:500 14px Inter;color:#8a6e66}
+.serv h3{font:500 clamp(24px,3.4vw,36px)/1.1 "Bodoni Moda",serif;margin:0}
+.serv p{margin:6px 0 0;color:#5b4a46;font-size:15px}
+.serv button{background:none;border:1px solid var(--texto);color:var(--texto);padding:10px 16px;font:500 13px Inter;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.serv button:hover,.serv button:focus-visible{background:var(--texto);color:var(--rose)}
+.obs{margin-top:18px;font-size:14px;color:#5b4a46}
+@media (max-width:640px){.serv{grid-template-columns:1fr auto}.serv .n{display:none}}
+
+/* agendamento */
+.agenda{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.agenda p.sub{color:#d8cbc6;font-size:17px;max-width:36ch}
+form.marcar{background:var(--noite-2);border:1px solid #3a3133;padding:28px}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font:600 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{border:1px solid #4a3f41;padding:10px 14px;cursor:pointer;font-size:14px;transition:border-color .2s,background .2s}
+.chips label:hover{border-color:var(--rose)}
+.chips input:checked + label{background:var(--rose);color:var(--noite);border-color:var(--rose)}
+.chips input:focus-visible + label{outline:3px solid var(--coral);outline-offset:2px}
+form.marcar input[type=date]{background:var(--noite);color:var(--rose);border:1px solid #4a3f41;padding:12px;font:inherit;width:100%;color-scheme:dark}
+form.marcar .btn{width:100%;margin-top:6px}
+.dica{font-size:13px;color:var(--cinza);margin-top:12px}
+@media (max-width:860px){.agenda{grid-template-columns:1fr;gap:28px}}
+
+/* vozes reais */
+.vozes{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;margin-top:40px}
+.voz{margin:0;border-top:1px solid #3a3133;padding-top:22px}
+.voz blockquote{margin:0;font:500 italic clamp(22px,2.8vw,30px)/1.3 "Bodoni Moda",serif}
+.voz:nth-child(2) blockquote{font-size:20px}
+.voz figcaption{margin-top:12px;font-size:13px;color:var(--cinza)}
+@media (max-width:760px){.vozes{grid-template-columns:1fr}}
+
+/* visita */
+.visita{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--texto)}
+.visita > div{padding:30px}
+.visita > div + div{border-left:1px solid var(--texto)}
+.horas{list-style:none;padding:0;margin:14px 0 0}
+.horas li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--rose-2)}
+.horas li.hoje{font-weight:600;color:#B23A1E}
+@media (max-width:760px){.visita{grid-template-columns:1fr}.visita > div + div{border-left:0;border-top:1px solid var(--texto)}}
+.visita h3{font:500 30px "Bodoni Moda",serif;margin:0}
+.visita .btn-fio{color:var(--texto);border-color:var(--texto);margin-top:18px}
+.visita .btn-fio:hover{background:var(--texto);color:var(--rose)}
+
+footer{padding:40px 0 100px;font-size:14px;color:var(--cinza)}
+footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:760px){.fixo{display:flex}}
+
+.sobe{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.sobe.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .sobe{opacity:1;transform:none;transition:none}
+  .serv,.btn,.chips label{transition:none}
+  .mecha path{animation:none!important}
+}
+.mecha path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:traco 3.2s ease forwards}
+@keyframes traco{to{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para o Eskove Salão de Beleza. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">Eskove<span>Salão de beleza</span></a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções">
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#marcar">Marcar horário</a></li>
+        <li><a href="#visita">Onde fica</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" style="padding-bottom:0">
+    <div class="wrap">
+      <span class="num">Centro · Sete Lagoas</span>
+      <h1>Seu cabelo,<br>no <i>seu</i> horário.</h1>
+      <p class="lado">Escova, cachos, luzes, make, unhas, sobrancelhas e cílios na Rua Margarida Cortona. Atendimento com hora marcada.</p>
+      <div class="acoes">
+        <a class="btn" href="#marcar">Marcar meu horário</a>
+        <a class="btn btn-fio" href="#servicos">Ver serviços</a>
+      </div>
+      <p class="nota"><b>4,8</b>130 avaliações no Google<br>(consulta de 03/12/2026)</p>
+    </div>
+    <div class="mecha" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 70 C150 10 260 120 420 60 S700 0 860 64 1100 120 1200 40" fill="none" stroke="#FF6B4A" stroke-width="2"/><path d="M0 90 C180 40 300 130 460 80 S760 30 900 86 1120 120 1200 70" fill="none" stroke="#F3E6E1" stroke-width="1" opacity=".5"/></svg>
+    </div>
+  </section>
+
+  <section class="claro" id="servicos">
+    <div class="wrap">
+      <span class="rotulo">O que a gente faz</span>
+      <h2 class="sobe">Escolha o serviço<br>e já peça o horário.</h2>
+      <div class="servicos">
+        <div class="serv sobe" data-s="Escova"><span class="n">01</span><div><h3>Escova e finalização</h3><p>Lavagem com massagem e escova do jeito que você gosta.</p></div><button type="button">Quero este</button></div>
+        <div class="serv sobe" data-s="Cachos"><span class="n">02</span><div><h3>Cachos</h3><p>Cuidado e definição para cabelo cacheado e crespo.</p></div><button type="button">Quero este</button></div>
+        <div class="serv sobe" data-s="Luzes e coloração"><span class="n">03</span><div><h3>Luzes e coloração</h3><p>Converse antes com a profissional sobre o tom que você quer.</p></div><button type="button">Quero este</button></div>
+        <div class="serv sobe" data-s="Make e penteado"><span class="n">04</span><div><h3>Make e penteado</h3><p>Para festa, formatura ou um dia especial.</p></div><button type="button">Quero este</button></div>
+        <div class="serv sobe" data-s="Unhas"><span class="n">05</span><div><h3>Unhas</h3><p>Mãos e pés.</p></div><button type="button">Quero este</button></div>
+        <div class="serv sobe" data-s="Sobrancelhas e cílios"><span class="n">06</span><div><h3>Sobrancelhas e cílios</h3><p>Design e cuidado do olhar.</p></div><button type="button">Quero este</button></div>
+      </div>
+      <p class="obs">Serviços tirados das avaliações e do perfil público do salão. Os preços entram aqui quando o Eskove quiser mostrar; por enquanto, sob consulta.</p>
+    </div>
+  </section>
+
+  <section id="marcar">
+    <div class="wrap agenda">
+      <div class="sobe">
+        <span class="rotulo">Hora marcada</span>
+        <h2>Três toques e<br>seu pedido chega.</h2>
+        <p class="sub">Escolha o serviço, o dia e o período. O WhatsApp do salão abre com tudo escrito, e a equipe confirma o horário livre.</p>
+      </div>
+      <form class="marcar sobe" id="form" novalidate>
+        <fieldset><legend>Serviço</legend>
+          <div class="chips" id="chips-serv"></div>
+        </fieldset>
+        <fieldset><legend>Dia</legend>
+          <input type="date" id="dia" aria-label="Dia desejado">
+        </fieldset>
+        <fieldset><legend>Período</legend>
+          <div class="chips">
+            <input type="radio" name="per" id="p1" value="manhã" checked><label for="p1">Manhã</label>
+            <input type="radio" name="per" id="p2" value="tarde"><label for="p2">Tarde</label>
+            <input type="radio" name="per" id="p3" value="qualquer horário"><label for="p3">Tanto faz</label>
+          </div>
+        </fieldset>
+        <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Pedir horário no WhatsApp</a>
+        <p class="dica" id="aviso-dia">Domingo e segunda o salão não abre.</p>
+      </form>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <span class="rotulo">Quem já foi</span>
+      <div class="vozes">
+        <figure class="voz sobe"><blockquote>Profissionais excelentes, respeito aos horários marcado. Não tem dessa de chegar e ficar aquele tempão esperando.</blockquote><figcaption>Avaliação pública no Google Maps · consultada em 03/12/2026</figcaption></figure>
+        <figure class="voz sobe"><blockquote>A massagem quando lavaram meu cabelo foi excelente e a escova ficou impecável.</blockquote><figcaption>Avaliação pública no Google Maps · consultada em 03/12/2026</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro" id="visita">
+    <div class="wrap">
+      <span class="rotulo">Visite</span>
+      <h2 class="sobe" style="margin-bottom:36px">No Centro, com<br>hora marcada.</h2>
+      <div class="visita sobe">
+        <div>
+          <h3>Endereço</h3>
+          <p>Rua Margarida Cortona, 189<br>Centro · Sete Lagoas · MG</p>
+          <p style="font-size:14px;color:#5b4a46">Acesso para cadeira de rodas. Cartão de crédito, débito e aproximação.</p>
+          <a class="btn btn-fio" href="https://www.google.com/maps/search/?api=1&query=Eskove+Sal%C3%A3o+de+Beleza+Rua+Margarida+Cortona+189+Sete+Lagoas" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+        <div>
+          <h3>Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="2"><span>Terça e quarta</span><span>9h às 18h</span></li>
+            <li data-d="4"><span>Quinta a sábado</span><span>8h às 18h</span></li>
+            <li data-d="0"><span>Domingo e segunda</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><b>Eskove</b>Rua Margarida Cortona, 189 · Centro · Sete Lagoas · WhatsApp (31) 99667-0038 · <a href="https://www.instagram.com/eskovesalaodebeleza/" target="_blank" rel="noopener">Instagram</a></div>
+</footer>
+<a class="btn fixo" href="#marcar">Marcar meu horário</a>
+
+<script>
+(function(){
+  var ZAP='5531996670038';
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded',false);bm.textContent='Menu';});});
+
+  // chips de serviço a partir da lista
+  var lista=[].map.call(document.querySelectorAll('.serv'),function(s){return s.dataset.s});
+  var box=document.getElementById('chips-serv');
+  lista.forEach(function(s,i){
+    box.insertAdjacentHTML('beforeend','<input type="checkbox" id="s'+i+'" value="'+s+'"><label for="s'+i+'">'+s+'</label>');
+  });
+  document.querySelectorAll('.serv').forEach(function(el,i){
+    el.querySelector('button').addEventListener('click',function(){
+      var c=document.getElementById('s'+i); c.checked=true; atualiza();
+      document.getElementById('marcar').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      setTimeout(function(){c.nextElementSibling && document.getElementById('dia').focus({preventScroll:true});},500);
+    });
+  });
+
+  // data mínima = hoje (Brasília)
+  var hoje=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var iso=hoje.getFullYear()+'-'+String(hoje.getMonth()+1).padStart(2,'0')+'-'+String(hoje.getDate()).padStart(2,'0');
+  var dia=document.getElementById('dia'); dia.min=iso;
+  var dd=hoje.getDay(), sel=dd===0||dd===1?'0':(dd<=3?'2':'4');
+  var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  var env=document.getElementById('enviar'), aviso=document.getElementById('aviso-dia');
+  function atualiza(){
+    var servs=[].filter.call(document.querySelectorAll('#chips-serv input'),function(c){return c.checked}).map(function(c){return c.value});
+    var per=document.querySelector('input[name=per]:checked').value;
+    var txtDia='';
+    if(dia.value){
+      var p=dia.value.split('-'), d=new Date(+p[0],+p[1]-1,+p[2]);
+      var w=d.getDay();
+      aviso.textContent = (w===0||w===1) ? 'Esse dia o salão está fechado. Escolha de terça a sábado.' : 'Domingo e segunda o salão não abre.';
+      txtDia=' no dia '+p[2]+'/'+p[1];
+    }
+    var t='Olá, Eskove! Queria marcar '+(servs.length?servs.join(', '):'um horário')+txtDia+', de preferência '+(per==='qualquer horário'?'em qualquer horário':'de '+per)+'. Tem horário?';
+    env.href='https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);
+  }
+  document.getElementById('form').addEventListener('change',atualiza);
+  dia.addEventListener('input',atualiza);
+  atualiza();
+
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.12});
+    document.querySelectorAll('.sobe').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.sobe').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>

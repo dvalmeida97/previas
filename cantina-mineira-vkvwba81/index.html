@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cantina Mineira · Almoço caseiro no Centro de Sete Lagoas</title>
+<meta name="description" content="Almoço caseiro de segunda a sábado na Rua Prof. Abeylard, Centro de Sete Lagoas. Peça pelo WhatsApp para retirar ou receber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F6EFE3; --papel:#FFFBF4; --cafe:#3B2A20; --cafe-2:#5C4536;
+  --brasa:#B93A12; --brasa-escura:#8F2C0C; --linha:#E3D6C2; --verde:#2F5D3A;
+  --raio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--cafe);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:3px;border-radius:6px}
+.previa{background:var(--cafe);color:#F6EFE3;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* topo */
+header.topo{position:sticky;top:0;z-index:20;background:rgba(246,239,227,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{font:900 22px/1 "Fraunces",serif;letter-spacing:-.02em;text-decoration:none}
+.marca small{display:block;font:500 11px/1 "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--cafe-2);margin-top:4px}
+nav.menu ul{list-style:none;margin:0;padding:0;display:flex;gap:28px}
+nav.menu a{text-decoration:none;font-weight:500;position:relative}
+nav.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:2px;background:var(--brasa);transition:right .25s ease}
+nav.menu a:hover::after,nav.menu a:focus-visible::after{right:0}
+.btn-menu{display:none;background:none;border:1px solid var(--cafe);border-radius:999px;padding:8px 14px;font:500 14px "DM Sans";color:var(--cafe);cursor:pointer}
+@media (max-width:760px){
+  .btn-menu{display:inline-block}
+  nav.menu{position:absolute;inset:64px 0 auto 0;background:var(--creme);border-bottom:1px solid var(--linha);display:none}
+  nav.menu.aberto{display:block}
+  nav.menu ul{flex-direction:column;gap:0;padding:8px 20px 16px}
+  nav.menu a{display:block;padding:12px 0;border-bottom:1px dashed var(--linha)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brasa);color:#fff;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:999px;border:0;cursor:pointer;font-size:16px;transition:background .2s ease,transform .15s ease}
+.btn:hover{background:var(--brasa-escura)}
+.btn:active{transform:scale(.97)}
+.btn-linha{background:transparent;color:var(--cafe);border:1.5px solid var(--cafe)}
+.btn-linha:hover{background:var(--cafe);color:var(--creme)}
+
+/* abertura */
+.abertura{padding:56px 0 40px;position:relative;overflow:hidden}
+.abertura .wrap{display:grid;gap:36px;grid-template-columns:1.15fr .85fr;align-items:end}
+.selo-status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;background:var(--papel);border:1px solid var(--linha);padding:6px 12px;border-radius:999px}
+.selo-status i{width:9px;height:9px;border-radius:50%;background:#9a8b7d}
+.selo-status.aberto i{background:#2E8B4A;box-shadow:0 0 0 4px rgba(46,139,74,.18)}
+h1{font:900 clamp(42px,8vw,86px)/.95 "Fraunces",serif;letter-spacing:-.035em;margin:18px 0 18px}
+h1 em{font-style:italic;font-weight:500;color:var(--brasa)}
+.abertura p.lead{font-size:19px;max-width:30ch;color:var(--cafe-2);margin:0 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.prato-arte{aspect-ratio:1/1;background:var(--papel);border:1px solid var(--linha);border-radius:50%;display:grid;place-items:center;position:relative}
+.prato-arte::before{content:"";position:absolute;inset:-14px;border:1px dashed #cdbba1;border-radius:50%}
+.nota-google{margin-top:26px;font-size:14px;color:var(--cafe-2)}
+.nota-google b{color:var(--cafe);font-size:18px}
+@media (max-width:760px){.abertura .wrap{grid-template-columns:1fr}.prato-arte{width:72%;margin:0 auto;order:-1}}
+
+/* faixa */
+.faixa{background:var(--cafe);color:var(--creme);overflow:hidden;white-space:nowrap;padding:14px 0;font:500 italic 22px "Fraunces",serif}
+.faixa span{display:inline-block;padding-right:2em;animation:corre 28s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* cardápio */
+section{padding:72px 0}
+.titulo-secao{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+h2{font:700 clamp(30px,5vw,48px)/1.05 "Fraunces",serif;letter-spacing:-.025em;margin:0}
+.etiqueta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--brasa)}
+.aviso-exemplo{font-size:13px;background:#FFF1CF;border:1px solid #EBD28E;color:#5a4410;padding:6px 10px;border-radius:8px}
+.quadro{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.lista-pratos{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:8px 24px}
+.prato{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0;border-bottom:1px dashed var(--linha);align-items:start}
+.prato:last-child{border-bottom:0}
+.prato h3{font:700 20px/1.25 "Fraunces",serif;margin:0}
+.prato p{margin:0;color:var(--cafe-2);font-size:15px;grid-column:1}
+.prato .preco{font-weight:700;white-space:nowrap}
+.qtd{display:flex;align-items:center;gap:8px;grid-column:2;grid-row:2}
+.qtd button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--cafe);background:transparent;font-size:18px;line-height:1;cursor:pointer;color:var(--cafe);transition:background .15s}
+.qtd button:hover{background:var(--cafe);color:var(--creme)}
+.qtd output{min-width:18px;text-align:center;font-weight:700}
+.pedido{background:var(--cafe);color:var(--creme);border-radius:var(--raio);padding:26px;position:sticky;top:84px;align-self:start}
+.pedido h3{font:700 26px "Fraunces",serif;margin:0 0 6px}
+.pedido p{color:#d9c9b5;margin:0 0 16px;font-size:15px}
+.pedido ul{list-style:none;padding:0;margin:0 0 16px;min-height:28px}
+.pedido li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(246,239,227,.15)}
+.campo{display:block;margin:12px 0}
+.campo span{display:block;font-size:13px;margin-bottom:6px;color:#d9c9b5}
+.campo select,.campo input{width:100%;padding:12px;border-radius:10px;border:1px solid #6b5444;background:#4a372b;color:#fff;font:inherit}
+.pedido .btn{width:100%;justify-content:center;margin-top:8px}
+.pedido .vazio{color:#bfae99;font-size:14px}
+@media (max-width:860px){.quadro{grid-template-columns:1fr}.pedido{position:static}}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--cafe)}
+.passo{padding:24px 24px 0 0}
+.passo + .passo{padding-left:24px;border-left:1px solid var(--linha)}
+.passo b{font:900 54px/1 "Fraunces",serif;color:var(--brasa)}
+.passo h3{font:700 20px "Fraunces",serif;margin:10px 0 6px}
+.passo p{margin:0;color:var(--cafe-2)}
+@media (max-width:760px){.passos{grid-template-columns:1fr}.passo,.passo+.passo{padding:20px 0;border-left:0;border-bottom:1px solid var(--linha)}}
+
+/* depoimento real */
+.citacao{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:36px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.citacao blockquote{margin:0;font:500 italic clamp(22px,3.4vw,32px)/1.3 "Fraunces",serif}
+.citacao cite{display:block;margin-top:14px;font:400 normal 14px "DM Sans";color:var(--cafe-2)}
+.estrela{font:900 64px/1 "Fraunces",serif;color:var(--brasa)}
+@media (max-width:640px){.citacao{grid-template-columns:1fr;padding:26px}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:26px}
+.cartao h3{font:700 22px "Fraunces",serif;margin:0 0 12px}
+.horas{width:100%;border-collapse:collapse;font-size:16px}
+.horas td{padding:8px 0;border-bottom:1px dashed var(--linha)}
+.horas td:last-child{text-align:right;font-weight:500}
+.horas tr.hoje td{color:var(--brasa);font-weight:700}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+footer{background:var(--cafe);color:#d9c9b5;padding:40px 0 90px;font-size:14px}
+footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;margin-bottom:6px}
+.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 30px rgba(59,42,32,.35)}
+
+.revela{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.revela.visivel{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .faixa span{animation:none}
+  .revela{opacity:1;transform:none;transition:none}
+  .btn,.qtd button{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Cantina Mineira. Ainda não é o site oficial.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio">Cantina Mineira<small>Sete Lagoas · Centro</small></a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Seções">
+      <ul>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#como">Como pedir</a></li>
+        <li><a href="#onde">Horário e endereço</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="abertura">
+    <div class="wrap">
+      <div>
+        <span class="selo-status" id="status"><i></i><span>Confira o horário</span></span>
+        <h1>Almoço de casa,<br><em>do jeito mineiro.</em></h1>
+        <p class="lead">Comida caseira no Centro de Sete Lagoas, de segunda a sábado. Coma aqui, leve para viagem ou peça pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#cardapio">Ver o cardápio e pedir</a>
+          <a class="btn btn-linha" href="#onde">Como chegar</a>
+        </div>
+        <p class="nota-google"><b>4,8</b> no Google · 10 avaliações (consulta de 03/12/2026)</p>
+      </div>
+      <div class="prato-arte" aria-hidden="true">
+        <svg viewBox="0 0 200 200" width="78%">
+          <circle cx="100" cy="100" r="92" fill="#fff" stroke="#E3D6C2" stroke-width="2"/>
+          <circle cx="100" cy="100" r="70" fill="#FFFBF4" stroke="#E3D6C2"/>
+          <path d="M58 92c8-22 34-30 50-18 10-14 34-8 36 12 4 20-14 30-30 30H74c-14 0-20-12-16-24z" fill="#F1E3B8"/>
+          <g fill="#3B2A20"><circle cx="86" cy="88" r="3"/><circle cx="96" cy="94" r="3"/><circle cx="90" cy="100" r="3"/><circle cx="104" cy="86" r="3"/><circle cx="100" cy="102" r="3"/></g>
+          <path d="M110 108c6-10 26-10 30 2 2 10-8 16-18 16s-16-8-12-18z" fill="#B93A12"/>
+          <path d="M66 118c10 6 28 8 40 2" stroke="#2F5D3A" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M74 122c8 3 18 3 26 0" stroke="#4C8A57" stroke-width="5" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><span>arroz soltinho · feijão de caldo grosso · tutu · couve na hora · torresmo · almoço executivo · comida de verdade · </span><span>arroz soltinho · feijão de caldo grosso · tutu · couve na hora · torresmo · almoço executivo · comida de verdade · </span></div>
+
+  <section id="cardapio">
+    <div class="wrap">
+      <div class="titulo-secao revela">
+        <div><span class="etiqueta">Cardápio do dia</span><h2>Escolha, some e mande.</h2></div>
+        <span class="aviso-exemplo">Pratos e preços de exemplo: aqui entra o cardápio real de vocês, trocado todo dia.</span>
+      </div>
+      <div class="quadro">
+        <div class="lista-pratos revela" id="pratos">
+          <article class="prato" data-nome="Executivo do dia" data-preco="0">
+            <h3>Executivo do dia</h3><span class="preco">R$ 00,00</span>
+            <p>Arroz, feijão, salada, guarnição e a carne do dia.</p>
+            <div class="qtd"><button type="button" aria-label="Tirar um Executivo do dia">−</button><output>0</output><button type="button" aria-label="Pôr mais um Executivo do dia">+</button></div>
+          </article>
+          <article class="prato" data-nome="Frango com quiabo" data-preco="0">
+            <h3>Frango com quiabo</h3><span class="preco">R$ 00,00</span>
+            <p>Com angu, arroz e feijão.</p>
+            <div class="qtd"><button type="button" aria-label="Tirar um Frango com quiabo">−</button><output>0</output><button type="button" aria-label="Pôr mais um Frango com quiabo">+</button></div>
+          </article>
+          <article class="prato" data-nome="Tutu com linguiça" data-preco="0">
+            <h3>Tutu com linguiça</h3><span class="preco">R$ 00,00</span>
+            <p>Tutu de feijão, couve, ovo e torresmo.</p>
+            <div class="qtd"><button type="button" aria-label="Tirar um Tutu com linguiça">−</button><output>0</output><button type="button" aria-label="Pôr mais um Tutu com linguiça">+</button></div>
+          </article>
+          <article class="prato" data-nome="Marmita" data-preco="0">
+            <h3>Marmita para levar</h3><span class="preco">R$ 00,00</span>
+            <p>O prato do dia na embalagem, para retirar ou receber.</p>
+            <div class="qtd"><button type="button" aria-label="Tirar uma Marmita">−</button><output>0</output><button type="button" aria-label="Pôr mais uma Marmita">+</button></div>
+          </article>
+        </div>
+
+        <aside class="pedido revela" aria-labelledby="titulo-pedido">
+          <h3 id="titulo-pedido">Seu pedido</h3>
+          <p>O WhatsApp abre com tudo escrito. É só conferir e enviar.</p>
+          <ul id="itens"><li class="vazio">Use o + para escolher os pratos.</li></ul>
+          <label class="campo"><span>Como você quer?</span>
+            <select id="modo"><option>Vou buscar no balcão</option><option>Quero receber (entrega)</option><option>Vou comer aí</option></select>
+          </label>
+          <label class="campo"><span>Seu bairro (para entrega)</span>
+            <input id="bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Centro">
+          </label>
+          <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" style="padding-top:24px">
+    <div class="wrap">
+      <div class="titulo-secao revela"><div><span class="etiqueta">Sem fila no telefone</span><h2>Pedir leva menos de um minuto.</h2></div></div>
+      <div class="passos revela">
+        <div class="passo"><b>1</b><h3>Veja o prato do dia</h3><p>O cardápio fica aqui, atualizado pela Cantina, antes do almoço.</p></div>
+        <div class="passo"><b>2</b><h3>Monte o pedido</h3><p>Escolha os pratos, a quantidade e se vai buscar ou receber.</p></div>
+        <div class="passo"><b>3</b><h3>Envie no WhatsApp</h3><p>A mensagem chega pronta para a Cantina confirmar o valor e o horário.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <figure class="citacao revela">
+        <span class="estrela" aria-hidden="true">“</span>
+        <div>
+          <blockquote>Uma ótima opção de almoço executivo na cidade. Comida caseira e com preço justo pro dia a dia.</blockquote>
+          <cite>Avaliação pública no Google Maps · consultada em 03/12/2026</cite>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="titulo-secao revela"><div><span class="etiqueta">Onde estamos</span><h2>No Centro, pertinho de você.</h2></div></div>
+      <div class="onde">
+        <div class="cartao revela">
+          <h3>Horário</h3>
+          <table class="horas" id="horas">
+            <tr data-dia="1"><td>Segunda</td><td>8h às 15h</td></tr>
+            <tr data-dia="2"><td>Terça</td><td>8h às 15h</td></tr>
+            <tr data-dia="3"><td>Quarta</td><td>8h às 15h</td></tr>
+            <tr data-dia="4"><td>Quinta</td><td>8h às 15h</td></tr>
+            <tr data-dia="5"><td>Sexta</td><td>8h às 15h</td></tr>
+            <tr data-dia="6"><td>Sábado</td><td>8h às 15h</td></tr>
+            <tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr>
+          </table>
+        </div>
+        <div class="cartao revela">
+          <h3>Endereço</h3>
+          <p style="margin:0 0 6px">Rua Prof. Abeylard, 637b<br>Centro · Sete Lagoas · MG</p>
+          <p style="margin:0 0 18px;color:var(--cafe-2);font-size:15px">Para comer no local, levar ou receber. Aceita cartão de crédito, débito e pagamento por aproximação.</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cantina+Mineira+Rua+Prof.+Abeylard+637+Sete+Lagoas" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://www.instagram.com/acantinamineira/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Cantina Mineira</strong>
+    Rua Prof. Abeylard, 637b · Centro · Sete Lagoas · WhatsApp (31) 99956-4162
+  </div>
+</footer>
+
+<a class="btn zap-fixo" href="https://wa.me/5531999564162?text=Ol%C3%A1%2C%20Cantina%20Mineira!%20Qual%20%C3%A9%20o%20card%C3%A1pio%20de%20hoje%3F" target="_blank" rel="noopener" aria-label="Falar com a Cantina Mineira no WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
+  Pedir
+</a>
+
+<script>
+(function(){
+  var ZAP = '5531999564162';
+  // menu do celular
+  var bm = document.querySelector('.btn-menu'), menu = document.getElementById('menu');
+  bm.addEventListener('click', function(){
+    var a = menu.classList.toggle('aberto'); bm.setAttribute('aria-expanded', a); bm.textContent = a ? 'Fechar' : 'Menu';
+  });
+  menu.querySelectorAll('a').forEach(function(l){ l.addEventListener('click', function(){ menu.classList.remove('aberto'); bm.setAttribute('aria-expanded', false); bm.textContent='Menu'; }); });
+
+  // aberto agora (horário de Brasília)
+  var agora = new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d = agora.getDay(), h = agora.getHours() + agora.getMinutes()/60;
+  var aberto = d >= 1 && d <= 6 && h >= 8 && h < 15;
+  var st = document.getElementById('status');
+  st.classList.toggle('aberto', aberto);
+  st.lastElementChild.textContent = aberto ? 'Aberto agora · até as 15h' : (d === 0 || (d === 6 && h >= 15) ? 'Fechado · abre segunda às 8h' : (h < 8 ? 'Abre hoje às 8h' : 'Fechado · abre amanhã às 8h'));
+  var hoje = document.querySelector('#horas tr[data-dia="'+d+'"]'); if (hoje) hoje.classList.add('hoje');
+
+  // montar pedido
+  var itens = {};
+  document.querySelectorAll('.prato').forEach(function(p){
+    var nome = p.dataset.nome, out = p.querySelector('output'), bts = p.querySelectorAll('button');
+    function muda(n){ itens[nome] = Math.max(0,(itens[nome]||0)+n); out.textContent = itens[nome]; desenha(); }
+    bts[0].addEventListener('click', function(){ muda(-1); });
+    bts[1].addEventListener('click', function(){ muda(1); });
+  });
+  var ul = document.getElementById('itens'), env = document.getElementById('enviar');
+  function texto(){
+    var linhas = Object.keys(itens).filter(function(k){return itens[k]>0}).map(function(k){return itens[k]+'x '+k});
+    var modo = document.getElementById('modo').value, bairro = document.getElementById('bairro').value.trim();
+    var t = 'Olá, Cantina Mineira! Quero fazer um pedido:\n' + (linhas.length ? linhas.join('\n') : '(ainda vou escolher)') + '\n' + modo + (bairro ? '\nBairro: ' + bairro : '');
+    return 'https://wa.me/' + ZAP + '?text=' + encodeURIComponent(t);
+  }
+  function desenha(){
+    var ks = Object.keys(itens).filter(function(k){return itens[k]>0});
+    ul.innerHTML = ks.length ? ks.map(function(k){return '<li><span>'+k+'</span><span>'+itens[k]+'x</span></li>'}).join('') : '<li class="vazio">Use o + para escolher os pratos.</li>';
+    env.href = texto();
+  }
+  document.getElementById('modo').addEventListener('change', desenha);
+  document.getElementById('bairro').addEventListener('input', desenha);
+  desenha();
+
+  // revelação ao rolar
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visivel'); io.unobserve(e.target);} }); }, {threshold:.12});
+    document.querySelectorAll('.revela').forEach(function(el){ io.observe(el); });
+  } else { document.querySelectorAll('.revela').forEach(function(el){ el.classList.add('visivel'); }); }
+})();
+</script>
+</body>
+</html>
