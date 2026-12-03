@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mundo Arko · Moda infantil na Praça Tiradentes, Centro de Sete Lagoas</title>
+<meta name="description" content="Loja de moda infantil na Praça Tiradentes, 208, Centro de Sete Lagoas. Monte um pedido de presente, pergunte pelo tamanho e veja se a loja está aberta agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ceu:#DCEFFA; --ceu-2:#C3E4F6; --ceu-3:#7CC3E8;
+  --papel:#FFFDF6; --manteiga:#FFEBA6; --manteiga-2:#FFF4CF;
+  --coral:#FF8A73; --coral-2:#FF9F8C; --coral-claro:#FFC9BC; --coral-texto:#B23C27;
+  --tinta:#16324A; --suave:#3F5A70; --madeira:#F1D59C;
+  --raio:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ceu);color:var(--tinta);font:500 16px/1.6 "Quicksand",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:10px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Sniglet",system-ui,sans-serif;font-weight:800;margin:0;letter-spacing:-.01em}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--ceu);border-bottom:2px solid var(--ceu-2)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 23px "Sniglet",sans-serif}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:var(--papel)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:var(--papel);border-radius:14px;padding:8px 14px;font:700 15px "Quicksand";color:var(--tinta);cursor:pointer;box-shadow:0 3px 0 var(--tinta)}
+.btn-menu:active{transform:translateY(3px);box-shadow:none}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--ceu);border-bottom:2px solid var(--ceu-2);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões de "bloco de madeira" */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coral);color:var(--tinta);font:700 16px "Quicksand",sans-serif;text-decoration:none;padding:14px 22px;border-radius:14px;border:2px solid var(--tinta);cursor:pointer;box-shadow:0 5px 0 var(--tinta);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--coral-2)}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--tinta)}
+.btn-claro{background:var(--papel)}
+.btn-claro:hover{background:var(--manteiga-2)}
+.btn-amarelo{background:var(--manteiga)}
+.btn-amarelo:hover{background:#FFF0BD}
+
+.etiqueta{display:inline-block;font:700 13px "Quicksand";background:var(--papel);border:2px solid var(--tinta);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.exemplo{display:inline-block;font-size:13px;font-weight:600;background:var(--manteiga-2);border:1.5px dashed #A67C12;padding:6px 12px;border-radius:10px;color:#5A430A}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.02}
+.lead{font-size:18px;color:var(--suave);max-width:46ch;margin:12px 0 0}
+section{padding:72px 0}
+
+/* capa */
+.capa{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:40px 0 24px}
+.capa h1{font-size:clamp(40px,7vw,78px);line-height:.98}
+.capa h1 .c{color:var(--coral-texto)}
+.capa p{font-size:18px;color:var(--suave);max-width:44ch;margin:18px 0 24px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.arte{position:relative}
+.arte svg{display:block;width:100%;height:auto}
+.arco{transform-origin:220px 220px;animation:balanca 6s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.cai{animation:cai .7s cubic-bezier(.3,1.4,.5,1) both}
+.cai:nth-of-type(2){animation-delay:.08s}.cai:nth-of-type(3){animation-delay:.16s}.cai:nth-of-type(4){animation-delay:.24s}
+@keyframes cai{from{transform:translateY(-60px);opacity:0}to{transform:none;opacity:1}}
+.barco{animation:boia 4s ease-in-out infinite}
+@keyframes boia{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (max-width:820px){.capa{grid-template-columns:1fr}.arte{max-width:460px;margin-inline:auto;width:100%}}
+
+/* faixa de fatos */
+.fatos{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:14px;padding-bottom:8px}
+.fato{background:var(--papel);border:2px solid var(--tinta);border-radius:var(--raio);padding:18px 20px}
+.fato small{display:block;font-size:13px;color:var(--suave);font-weight:600}
+.fato b{display:block;font:800 22px/1.15 "Sniglet";margin:4px 0}
+.fato.status{background:var(--manteiga)}
+.fato.nota b{font-size:38px;line-height:1}
+.ponto{display:inline-block;width:11px;height:11px;border-radius:50%;background:#8A99A6;margin-right:7px;vertical-align:1px}
+.ponto.on{background:#1C7A43;box-shadow:0 0 0 4px rgba(28,122,67,.22)}
+@media (max-width:820px){.fatos{grid-template-columns:1fr 1fr}.fato.status{grid-column:1/-1}}
+@media (max-width:480px){.fatos{grid-template-columns:1fr}}
+
+/* presente */
+.presente{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.presente form{background:var(--papel);border:2px solid var(--tinta);border-radius:var(--raio);padding:24px;display:grid;gap:18px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.rot{font-weight:700;font-size:15px;margin-bottom:8px;padding:0;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;padding:8px 14px;border:2px solid var(--tinta);border-radius:12px;background:#fff;font-weight:600;font-size:15px;cursor:pointer;transition:background .15s,transform .12s}
+.chip span:hover{background:var(--manteiga-2)}
+.chip input:checked+span{background:var(--tinta);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--coral-texto);outline-offset:2px}
+.chip input:active+span{transform:scale(.96)}
+select,input[type=text]{font:inherit;width:100%;padding:12px 14px;border:2px solid var(--ceu-3);border-radius:12px;background:#fff;color:var(--tinta)}
+select:focus,input[type=text]:focus{border-color:var(--tinta);outline:none;box-shadow:0 0 0 3px var(--ceu-2)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duas label{display:grid;gap:6px;font-weight:700;font-size:15px}
+@media (max-width:520px){.duas{grid-template-columns:1fr}}
+.bilhete-lado{position:sticky;top:90px}
+.bilhete{position:relative;background:var(--manteiga);border:2px solid var(--tinta);border-radius:18px 18px 18px 18px;padding:26px 24px 24px 24px;margin-top:22px}
+.bilhete::before{content:"";position:absolute;left:24px;top:-13px;width:22px;height:22px;border-radius:50%;background:var(--ceu);border:2px solid var(--tinta)}
+.bilhete h3{font-size:20px;margin-bottom:10px}
+.bilhete pre{margin:0 0 18px;white-space:pre-wrap;word-break:break-word;font:600 15px/1.55 "Quicksand",sans-serif;background:var(--papel);border-radius:12px;padding:14px;border:1.5px dashed #A67C12}
+.nota-rodape{font-size:14px;color:var(--suave);margin:14px 0 0}
+@media (max-width:860px){.presente{grid-template-columns:1fr}.presente>div{display:contents}.presente form{order:2}.bilhete-lado{position:static;order:3}.bilhete{margin-top:0}}
+
+/* tamanho: varal */
+.tam{background:var(--papel);border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.varal{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;overflow:hidden;padding-top:6px}
+.peca{position:relative;padding-top:18px}
+.peca::before{content:"";position:absolute;left:-8px;right:-8px;top:10px;height:3px;background:var(--tinta);border-radius:3px}
+.peca input{position:absolute;opacity:0;width:1px;height:1px}
+.peca label{display:block;cursor:pointer;text-align:center;position:relative}
+.peca .pregador{position:absolute;left:50%;top:-14px;width:10px;height:22px;margin-left:-5px;background:var(--madeira);border:2px solid var(--tinta);border-radius:4px;z-index:2}
+.peca .roupa{display:block;background:var(--ceu);border:2px solid transparent;border-radius:16px;padding:10px 8px 12px;transition:transform .25s ease,border-color .2s,background .2s;transform-origin:50% 0}
+.peca label:hover .roupa{transform:rotate(-2deg)}
+.peca input:checked+label .roupa{border-color:var(--tinta);background:var(--manteiga)}
+.peca input:focus-visible+label .roupa{outline:3px solid var(--coral-texto);outline-offset:3px}
+.peca svg{width:100%;max-width:110px;height:auto;display:block;margin:0 auto}
+.peca strong{display:block;font:800 16px/1.2 "Sniglet";margin-top:4px}
+.peca em{display:block;font-style:normal;font-size:13px;color:var(--suave);font-weight:600}
+@media (max-width:900px){.varal{grid-template-columns:repeat(3,1fr);row-gap:26px}}
+@media (max-width:480px){.varal{grid-template-columns:repeat(2,1fr)}}
+.painel-tam{margin-top:30px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:end;background:var(--ceu);border:2px solid var(--tinta);border-radius:var(--raio);padding:24px}
+.painel-tam .chips span{min-width:48px;text-align:center}
+.painel-tam .lado{display:grid;gap:14px}
+.painel-tam label{display:grid;gap:6px;font-weight:700;font-size:15px}
+@media (max-width:820px){.painel-tam{grid-template-columns:1fr}}
+
+/* visita */
+.visita{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+.cartao{background:var(--papel);border:2px solid var(--tinta);border-radius:var(--raio);padding:26px}
+.cartao h3{font-size:24px;margin-bottom:6px}
+.agora{display:flex;align-items:center;gap:12px;background:var(--manteiga);border:2px solid var(--tinta);border-radius:16px;padding:14px 16px;margin:16px 0 18px;font-weight:700}
+.agora b{font:800 22px "Sniglet"}
+.horas{list-style:none;margin:0 0 20px;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dotted var(--ceu-3)}
+.horas li.hoje{font-weight:700;color:var(--coral-texto)}
+.horas li.hoje span:first-child::after{content:" · hoje"}
+.endereco{font-size:18px;font-weight:700;margin:0 0 4px}
+.lado-visita{display:grid;gap:18px;align-content:start}
+.avaliacao{background:var(--tinta);color:#fff;border-radius:var(--raio);padding:26px;position:relative;overflow:hidden}
+.avaliacao .num{font:800 64px/1 "Sniglet";color:var(--manteiga)}
+.avaliacao small{display:block;color:#C9DDEC;font-size:14px;margin-top:4px}
+.avaliacao blockquote{margin:18px 0 0;font-size:19px;line-height:1.45;font-weight:600}
+.avaliacao cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:#C9DDEC}
+.avaliacao svg{position:absolute;right:-30px;top:-30px;opacity:.9}
+.praca svg{display:block;width:100%;height:auto;border-radius:16px}
+@media (max-width:820px){.visita{grid-template-columns:1fr}}
+
+footer{padding:40px 0 110px;color:var(--suave);font-size:15px;border-top:2px solid var(--ceu-2)}
+footer b{color:var(--tinta);font:800 22px "Sniglet";display:block;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:18px;z-index:30;padding:13px 18px}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .arco,.cai,.barco{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip span,.peca .roupa{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Mundo Arko. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Mundo Arko, início">
+      <svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M4 28 A16 16 0 0 1 36 28" fill="none" stroke="#FF8A73" stroke-width="6"/><path d="M11 28 A9 9 0 0 1 29 28" fill="none" stroke="#FFD86B" stroke-width="6"/><circle cx="20" cy="27" r="3" fill="#16324A"/></svg>
+      Mundo Arko
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#presente">Presente</a></li>
+      <li><a href="#tamanho">Tem no tamanho?</a></li>
+      <li><a href="#visita">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap capa">
+    <div>
+      <span class="etiqueta">Centro · Sete Lagoas</span>
+      <h1>Moda infantil na <span class="c">Praça Tiradentes.</span></h1>
+      <p>A Mundo Arko fica no número 208. Por aqui você monta o pedido de um presente, pergunta se tem a peça no tamanho certo e vê se a loja está aberta agora. Tudo segue pelo WhatsApp da loja.</p>
+      <div class="acoes">
+        <a class="btn" href="#presente">Montar um presente</a>
+        <a class="btn btn-claro" href="#tamanho">Tem no tamanho?</a>
+      </div>
+    </div>
+    <div class="arte" aria-hidden="true">
+      <svg viewBox="0 0 440 350">
+        <g class="arco">
+          <path d="M74 220 A146 146 0 0 1 366 220" fill="none" stroke="#FF8A73" stroke-width="30"/>
+          <path d="M107 220 A113 113 0 0 1 333 220" fill="none" stroke="#FFD86B" stroke-width="30"/>
+          <path d="M140 220 A80 80 0 0 1 300 220" fill="none" stroke="#7CC3E8" stroke-width="30"/>
+          <path d="M173 220 A47 47 0 0 1 267 220" fill="none" stroke="#FFC9BC" stroke-width="30"/>
+          <path d="M74 220 A146 146 0 0 1 366 220 M59 220 A161 161 0 0 1 381 220" fill="none" stroke="#16324A" stroke-width="2" opacity=".25"/>
+        </g>
+        <rect x="40" y="220" width="360" height="16" rx="8" fill="#F1D59C" stroke="#16324A" stroke-width="2"/>
+        <g font-family="Sniglet, sans-serif" font-weight="800" font-size="34" text-anchor="middle" fill="#16324A">
+          <g class="cai"><rect x="20" y="256" width="58" height="58" rx="10" fill="#FFEBA6" stroke="#16324A" stroke-width="2"/><text x="49" y="297">A</text></g>
+          <g class="cai"><rect x="84" y="256" width="58" height="58" rx="10" fill="#FF8A73" stroke="#16324A" stroke-width="2"/><text x="113" y="297">R</text></g>
+          <g class="cai"><rect x="148" y="256" width="58" height="58" rx="10" fill="#FFFDF6" stroke="#16324A" stroke-width="2"/><text x="177" y="297">K</text></g>
+          <g class="cai"><rect x="212" y="256" width="58" height="58" rx="10" fill="#7CC3E8" stroke="#16324A" stroke-width="2"/><text x="241" y="297">O</text></g>
+        </g>
+        <g class="barco">
+          <rect x="324" y="248" width="56" height="30" rx="4" fill="#FFEBA6" stroke="#16324A" stroke-width="2"/>
+          <path d="M318 250 L352 228 L386 250 Z" fill="#16324A"/>
+          <circle cx="352" cy="263" r="6" fill="#7CC3E8" stroke="#16324A" stroke-width="2"/>
+          <path d="M292 278 L420 278 L400 312 L312 312 Z" fill="#FF8A73" stroke="#16324A" stroke-width="2"/>
+          <circle cx="330" cy="295" r="5" fill="#FFFDF6"/><circle cx="356" cy="295" r="5" fill="#FFFDF6"/><circle cx="382" cy="295" r="5" fill="#FFFDF6"/>
+        </g>
+        <path d="M284 322 q14 -10 28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#7CC3E8" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="60" cy="40" r="10" fill="#FFEBA6" stroke="#16324A" stroke-width="2"/>
+        <rect x="380" y="34" width="24" height="24" rx="5" fill="#FFC9BC" stroke="#16324A" stroke-width="2" transform="rotate(14 392 46)"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="wrap fatos">
+    <div class="fato status surge">
+      <small id="st-rot"><span class="ponto" id="st-ponto"></span>Horário da loja</small>
+      <b id="st-b">Seg a sex, 9h às 19h</b>
+      <span id="st-sub" style="font-size:15px">Sábado, 9h às 14h · domingo fechado</span>
+    </div>
+    <div class="fato nota surge">
+      <small>Nota no Google</small>
+      <b>4,9</b>
+      <span style="font-size:14px;color:var(--suave)">19 avaliações (consulta de 03/12/2026)</span>
+    </div>
+    <div class="fato surge">
+      <small>Endereço</small>
+      <b style="font-size:19px">Pça Tiradentes, 208</b>
+      <span style="font-size:14px;color:var(--suave)">Centro · Sete Lagoas · MG · 35700-037</span>
+    </div>
+  </div>
+
+  <!-- 1. presente -->
+  <section id="presente">
+    <div class="wrap presente">
+      <div>
+        <div class="surge">
+          <span class="etiqueta" style="background:var(--manteiga)">Presente para criança</span>
+          <h2>Vai dar um presente e não sabe por onde começar?</h2>
+          <p class="lead">Marque a idade, a ocasião e o que você imagina. O WhatsApp da Mundo Arko abre com a mensagem pronta, e a loja vê e responde por lá.</p>
+        </div>
+        <div class="bilhete-lado surge">
+          <div class="bilhete">
+            <h3>Sua mensagem vai assim:</h3>
+            <pre id="p-previa" aria-live="polite"></pre>
+            <a class="btn" id="p-enviar" href="https://wa.me/5531975873333" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <form id="f-presente" class="surge" onsubmit="return false" aria-label="Montar pedido de presente">
+        <fieldset>
+          <legend>Idade da criança</legend>
+          <div class="chips" id="p-idade">
+            <label class="chip"><input type="radio" name="idade" value="recém-nascido (0 a 6 meses)" checked><span>0 a 6 meses</span></label>
+            <label class="chip"><input type="radio" name="idade" value="6 meses a 1 ano"><span>6 m a 1 ano</span></label>
+            <label class="chip"><input type="radio" name="idade" value="1 a 2 anos"><span>1 a 2 anos</span></label>
+            <label class="chip"><input type="radio" name="idade" value="3 a 4 anos"><span>3 a 4 anos</span></label>
+            <label class="chip"><input type="radio" name="idade" value="5 a 6 anos"><span>5 a 6 anos</span></label>
+            <label class="chip"><input type="radio" name="idade" value="7 a 9 anos"><span>7 a 9 anos</span></label>
+            <label class="chip"><input type="radio" name="idade" value="10 anos ou mais"><span>10 anos ou mais</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Qual a ocasião?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="ocasiao" value="aniversário" checked><span>Aniversário</span></label>
+            <label class="chip"><input type="radio" name="ocasiao" value="Natal"><span>Natal</span></label>
+            <label class="chip"><input type="radio" name="ocasiao" value="nascimento / chá de bebê"><span>Nascimento ou chá</span></label>
+            <label class="chip"><input type="radio" name="ocasiao" value="batizado"><span>Batizado</span></label>
+            <label class="chip"><input type="radio" name="ocasiao" value="sem data especial"><span>Só porque sim</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Roupa ou brinquedo?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="tipo" value="roupa" checked><span>Roupa</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="brinquedo"><span>Brinquedo</span></label>
+            <label class="chip"><input type="radio" name="tipo" value="roupa ou brinquedo, tanto faz"><span>Tanto faz</span></label>
+          </div>
+        </fieldset>
+        <div class="duas">
+          <label>Quanto pensa em gastar?
+            <select id="p-valor">
+              <option value="">Prefiro ver opções antes</option>
+              <option>até R$ 50</option>
+              <option>de R$ 50 a R$ 100</option>
+              <option>de R$ 100 a R$ 200</option>
+              <option>acima de R$ 200</option>
+            </select>
+          </label>
+          <label>Para
+            <select id="p-para">
+              <option value="">Prefiro não dizer</option>
+              <option>menina</option>
+              <option>menino</option>
+            </select>
+          </label>
+        </div>
+        <label style="display:grid;gap:6px;font-weight:700;font-size:15px">Algum detalhe? (opcional)
+          <input type="text" id="p-obs" maxlength="140" placeholder="Ex.: gosta de dinossauro, usa tamanho 4">
+        </label>
+        <p class="nota-rodape" style="margin:0">As faixas de valor são só uma pergunta para orientar a conversa, não são preços da loja.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 2. tamanho -->
+  <section id="tamanho" class="tam">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="etiqueta" style="background:var(--coral-claro)">Antes de sair de casa</span>
+          <h2>Tem no tamanho?</h2>
+          <p class="lead">Escolha a peça no varal, toque no tamanho e pergunte direto para a loja.</p>
+        </div>
+        <span class="exemplo">Peças e preços de exemplo: aqui entram as de vocês.</span>
+      </div>
+
+      <div class="varal surge" role="radiogroup" aria-label="Peça de exemplo">
+        <div class="peca"><input type="radio" name="peca" id="pc1" value="conjunto de moletom" checked><label for="pc1"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 20 L42 14 Q50 22 58 14 L70 20 L86 38 L76 48 L70 42 L70 86 L30 86 L30 42 L24 48 L14 38 Z" fill="#FF8A73" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#FFEBA6" stroke="#16324A" stroke-width="2"/></svg>
+          <strong>Conjunto de moletom</strong><em>R$ 00,00</em></span></label></div>
+        <div class="peca"><input type="radio" name="peca" id="pc2" value="vestido"><label for="pc2"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M39 12 L45 12 Q50 20 55 12 L61 12 L63 36 L82 88 L18 88 L37 36 Z" fill="#FFEBA6" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><path d="M37 36 L63 36" stroke="#16324A" stroke-width="2.5"/><circle cx="40" cy="62" r="4" fill="#FF8A73"/><circle cx="58" cy="72" r="4" fill="#FF8A73"/><circle cx="48" cy="50" r="3" fill="#7CC3E8"/></svg>
+          <strong>Vestido</strong><em>R$ 00,00</em></span></label></div>
+        <div class="peca"><input type="radio" name="peca" id="pc3" value="body"><label for="pc3"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M34 16 L44 12 Q50 19 56 12 L66 16 L78 28 L70 37 L66 33 L66 68 Q62 82 56 86 L44 86 Q38 82 34 68 L34 33 L30 37 L22 28 Z" fill="#FFFDF6" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><circle cx="46" cy="80" r="2" fill="#16324A"/><circle cx="54" cy="80" r="2" fill="#16324A"/><path d="M42 48 q8 8 16 0" fill="none" stroke="#FF8A73" stroke-width="3" stroke-linecap="round"/></svg>
+          <strong>Body</strong><em>R$ 00,00</em></span></label></div>
+        <div class="peca"><input type="radio" name="peca" id="pc4" value="bermuda"><label for="pc4"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M24 22 L76 22 L82 78 L56 78 L50 46 L44 78 L18 78 Z" fill="#7CC3E8" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 30 L76 30" stroke="#16324A" stroke-width="2"/><path d="M60 40 q8 2 10 10" fill="none" stroke="#16324A" stroke-width="2"/></svg>
+          <strong>Bermuda</strong><em>R$ 00,00</em></span></label></div>
+        <div class="peca"><input type="radio" name="peca" id="pc5" value="pijama"><label for="pc5"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 20 L42 14 Q50 22 58 14 L70 20 L86 38 L76 48 L70 42 L70 86 L30 86 L30 42 L24 48 L14 38 Z" fill="#C3E4F6" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 50 H70 M30 62 H70 M30 74 H70" stroke="#FF8A73" stroke-width="4"/><path d="M58 30 l3 6 6 1 -4 4 1 6 -6 -3 -6 3 1 -6 -4 -4 6 -1 z" fill="#FFEBA6" stroke="#16324A" stroke-width="1.5"/></svg>
+          <strong>Pijama</strong><em>sob consulta</em></span></label></div>
+        <div class="peca"><input type="radio" name="peca" id="pc6" value="jardineira"><label for="pc6"><span class="pregador"></span><span class="roupa">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 12 L42 12 L42 34 L58 34 L58 12 L64 12 L64 42 L74 88 L54 88 L50 66 L46 88 L26 88 L36 42 Z" fill="#FFC9BC" stroke="#16324A" stroke-width="2.5" stroke-linejoin="round"/><rect x="43" y="40" width="14" height="12" rx="3" fill="#FFFDF6" stroke="#16324A" stroke-width="2"/><circle cx="39" cy="18" r="2.5" fill="#16324A"/><circle cx="61" cy="18" r="2.5" fill="#16324A"/></svg>
+          <strong>Jardineira</strong><em>sob consulta</em></span></label></div>
+      </div>
+
+      <div class="painel-tam surge">
+        <fieldset>
+          <legend>Qual tamanho?</legend>
+          <div class="chips" id="t-tam">
+            <label class="chip"><input type="radio" name="tam" value="RN"><span>RN</span></label>
+            <label class="chip"><input type="radio" name="tam" value="P"><span>P</span></label>
+            <label class="chip"><input type="radio" name="tam" value="M"><span>M</span></label>
+            <label class="chip"><input type="radio" name="tam" value="G"><span>G</span></label>
+            <label class="chip"><input type="radio" name="tam" value="1"><span>1</span></label>
+            <label class="chip"><input type="radio" name="tam" value="2" checked><span>2</span></label>
+            <label class="chip"><input type="radio" name="tam" value="3"><span>3</span></label>
+            <label class="chip"><input type="radio" name="tam" value="4"><span>4</span></label>
+            <label class="chip"><input type="radio" name="tam" value="6"><span>6</span></label>
+            <label class="chip"><input type="radio" name="tam" value="8"><span>8</span></label>
+            <label class="chip"><input type="radio" name="tam" value="10"><span>10</span></label>
+            <label class="chip"><input type="radio" name="tam" value="12"><span>12</span></label>
+            <label class="chip"><input type="radio" name="tam" value="14"><span>14</span></label>
+          </div>
+        </fieldset>
+        <div class="lado">
+          <label>Cor ou estampa (opcional)<input type="text" id="t-cor" maxlength="60" placeholder="Ex.: azul, de bichinho"></label>
+          <a class="btn" id="t-enviar" href="https://wa.me/5531975873333" target="_blank" rel="noopener">Perguntar se tem</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. visita -->
+  <section id="visita">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="etiqueta">Para passar na loja</span>
+          <h2>Está aberto agora?</h2>
+        </div>
+      </div>
+      <div class="visita">
+        <div class="cartao surge">
+          <h3>Mundo Arko</h3>
+          <p class="endereco">Pça Tiradentes, 208 · Centro</p>
+          <p style="margin:0;color:var(--suave)">Sete Lagoas · MG · CEP 35700-037</p>
+          <div class="agora" aria-live="polite"><span class="ponto" id="v-ponto"></span><div><b id="v-b">Horário</b><br><span id="v-sub" style="font-weight:600;font-size:15px">Seg a sex, 9h às 19h</span></div></div>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>9h às 19h</span></li>
+            <li data-d="6"><span>Sábado</span><span>9h às 14h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <div class="acoes">
+            <a class="btn btn-amarelo" href="https://www.google.com/maps/search/?api=1&query=Mundo+Arko+P%C3%A7a+Tiradentes+208+Centro+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-claro" id="v-zap" href="https://wa.me/5531975873333" target="_blank" rel="noopener">Avisar que vou passar</a>
+          </div>
+        </div>
+        <div class="lado-visita">
+          <div class="avaliacao surge">
+            <svg width="140" height="80" viewBox="0 0 140 80" aria-hidden="true"><path d="M10 80 A60 60 0 0 1 130 80" fill="none" stroke="#FF8A73" stroke-width="14"/><path d="M34 80 A36 36 0 0 1 106 80" fill="none" stroke="#FFEBA6" stroke-width="14"/></svg>
+            <div class="num">4,9</div>
+            <small>Nota no Google, 19 avaliações (consulta de 03/12/2026)</small>
+            <blockquote>“Atendimento sempre impecável, coisas lindas e de qualidade para nossos pequenos!”</blockquote>
+            <cite>Avaliação no Google</cite>
+          </div>
+          <div class="praca surge" aria-hidden="true">
+            <svg viewBox="0 0 400 150">
+              <rect width="400" height="150" fill="#C3E4F6"/>
+              <rect y="112" width="400" height="38" fill="#F1D59C"/>
+              <circle cx="70" cy="76" r="30" fill="#7CC3E8" stroke="#16324A" stroke-width="2"/><rect x="66" y="100" width="8" height="14" fill="#16324A"/>
+              <circle cx="330" cy="70" r="34" fill="#7CC3E8" stroke="#16324A" stroke-width="2"/><rect x="326" y="98" width="8" height="16" fill="#16324A"/>
+              <rect x="150" y="56" width="110" height="58" rx="6" fill="#FFFDF6" stroke="#16324A" stroke-width="2"/>
+              <path d="M144 58 L205 26 L266 58 Z" fill="#FF8A73" stroke="#16324A" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="192" y="80" width="26" height="34" rx="4" fill="#FFEBA6" stroke="#16324A" stroke-width="2"/>
+              <rect x="162" y="74" width="20" height="16" rx="3" fill="#C3E4F6" stroke="#16324A" stroke-width="2"/>
+              <rect x="228" y="74" width="20" height="16" rx="3" fill="#C3E4F6" stroke="#16324A" stroke-width="2"/>
+              <text x="205" y="138" text-anchor="middle" font-family="Sniglet, sans-serif" font-weight="800" font-size="16" fill="#16324A">208</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Mundo Arko</b>Moda infantil · Pça Tiradentes, 208 · Centro · Sete Lagoas · MG · WhatsApp (31) 97587-3333</div></footer>
+<a class="btn zap" href="https://wa.me/5531975873333?text=Ol%C3%A1%2C%20Mundo%20Arko!" target="_blank" rel="noopener" aria-label="Falar com a Mundo Arko no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531975873333';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function marcado(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function val(id){return document.getElementById(id).value.trim();}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (horário de Brasília)
+  var H={0:null,1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,14]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hj=H[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]),titulo,sub;
+  if(aberto){titulo='Aberto agora';sub='Hoje fecha às '+hj[1]+'h';}
+  else{
+    titulo='Fechado agora';
+    if(hj&&h<hj[0]) sub='Abre hoje às '+hj[0]+'h';
+    else{for(var i=1;i<=7;i++){var dd=(d+i)%7;if(H[dd]){sub='Abre '+(i===1?'amanhã':NOMES[dd])+' às '+H[dd][0]+'h';break;}}}
+  }
+  ['st','v'].forEach(function(p){document.getElementById(p+'-ponto').classList.toggle('on',aberto);});
+  var rot=document.getElementById('st-rot');rot.lastChild.textContent=titulo;
+  document.getElementById('st-b').textContent=sub;
+  document.getElementById('st-sub').textContent='Seg a sex 9h às 19h · sáb 9h às 14h · dom fechado';
+  document.getElementById('v-b').textContent=titulo;
+  document.getElementById('v-sub').textContent=sub;
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':(d===6?'6':'1-5'))+'"]');if(li)li.classList.add('hoje');
+  document.getElementById('v-zap').href=wa('Olá, Mundo Arko! Estou pensando em passar na loja '+(aberto?'agora':'no próximo horário')+'. Queria dar uma olhada nas peças.');
+
+  // presente
+  var pPrev=document.getElementById('p-previa'),pBtn=document.getElementById('p-enviar');
+  function montaPresente(){
+    var t='Olá, Mundo Arko! Estou procurando um presente.'
+      +'\nIdade: '+marcado('idade')
+      +'\nOcasião: '+marcado('ocasiao')
+      +'\nTipo: '+marcado('tipo')
+      +(val('p-para')?'\nPara: '+val('p-para'):'')
+      +(val('p-valor')?'\nQuanto penso em gastar: '+val('p-valor'):'')
+      +(val('p-obs')?'\nDetalhe: '+val('p-obs'):'')
+      +'\nO que vocês têm para me mostrar?';
+    pPrev.textContent=t;pBtn.href=wa(t);
+  }
+  var fp=document.getElementById('f-presente');
+  fp.addEventListener('input',montaPresente);fp.addEventListener('change',montaPresente);
+  montaPresente();
+
+  // tamanho
+  var tBtn=document.getElementById('t-enviar');
+  function montaTam(){
+    var t='Olá, Mundo Arko! Queria saber se tem '+marcado('peca')+' no tamanho '+marcado('tam')
+      +(val('t-cor')?' (cor ou estampa: '+val('t-cor')+')':'')+'. Pode me mandar as opções?';
+    tBtn.href=wa(t);
+  }
+  document.querySelectorAll('input[name="peca"],input[name="tam"],#t-cor').forEach(function(e){e.addEventListener('input',montaTam);e.addEventListener('change',montaTam);});
+  montaTam();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

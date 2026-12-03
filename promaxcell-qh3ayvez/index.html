@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PROMAXCELL · Loja de celulares no Boa Vista, Sete Lagoas</title>
+<meta name="description" content="Loja de celulares na Rua Cel. Randolfo Simões, 608, Boa Vista, Sete Lagoas. Peça orçamento de troca de tela ou pergunte por acessório pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vitrine:#F3F5F8; --balcao:#FFFFFF; --tinta:#0E1116; --tinta-2:#1B2029;
+  --suave:#4E5665; --linha:#DCE1E8; --eletrico:#1F4DFF; --eletrico-esc:#1438CC; --eletrico-claro:#E6ECFF;
+  --ok:#0F7A3D; --raio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--vitrine);color:var(--tinta);font:400 16px/1.6 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--eletrico);outline-offset:3px;border-radius:6px}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Sora",sans-serif;letter-spacing:-.035em;margin:0}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--vitrine);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px "Sora",sans-serif;letter-spacing:-.02em}
+.marca i{font-style:normal;color:var(--eletrico)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:8px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--eletrico-claro);color:var(--eletrico-esc)}
+.btn-menu{display:none;border:1.5px solid var(--tinta);background:var(--balcao);border-radius:8px;padding:8px 14px;font:600 14px "Inter Tight";color:var(--tinta);cursor:pointer}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--vitrine);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--eletrico);color:#fff;font:600 16px "Inter Tight";text-decoration:none;padding:15px 22px;border-radius:10px;border:0;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--eletrico-esc)}
+.btn:active{transform:scale(.97)}
+.btn-linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.btn-linha:hover{background:var(--tinta);color:#fff}
+.rotulo{display:inline-block;font:600 12px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--eletrico-esc);margin-bottom:12px}
+.exemplo{display:inline-block;font-size:13px;background:#FFF6D6;border:1px dashed #A8800F;color:#5A4406;padding:6px 10px;border-radius:8px}
+
+/* capa */
+.capa{padding:44px 0 56px}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.capa h1{font-weight:800;font-size:clamp(38px,6.4vw,76px);line-height:.98;max-width:13ch}
+.capa h1 em{font-style:normal;color:var(--eletrico)}
+.capa p.lead{font-size:18px;color:var(--suave);max-width:44ch;margin:20px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.fatos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding-top:20px;border-top:1px solid var(--linha);font-size:15px}
+.fatos b{font-family:"Sora";font-weight:700}
+.ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#9AA3B2;margin-right:7px;vertical-align:1px}
+.ponto.on{background:var(--ok);box-shadow:0 0 0 4px rgba(15,122,61,.18)}
+
+.vitrine-art{position:relative;background:var(--balcao);border:1px solid var(--linha);border-radius:22px;padding:26px 20px 0;overflow:hidden;min-height:400px;display:flex;justify-content:center;align-items:flex-end}
+.vitrine-art .prateleira{position:absolute;left:0;right:0;bottom:0;height:18px;background:var(--tinta)}
+.vitrine-art svg{position:relative;z-index:1;width:100%;max-width:340px;height:auto;display:block}
+.trinca{stroke-dasharray:240;stroke-dashoffset:0;animation:conserta 5s ease-in-out infinite}
+@keyframes conserta{0%,30%{stroke-dashoffset:0;opacity:1}55%,85%{stroke-dashoffset:240;opacity:0}100%{stroke-dashoffset:0;opacity:1}}
+.brilho{animation:brilha 5s ease-in-out infinite;opacity:0}
+@keyframes brilha{0%,45%{opacity:0}60%,85%{opacity:1}100%{opacity:0}}
+.etq{position:absolute;z-index:2;background:var(--eletrico);color:#fff;font:700 13px "Sora";padding:7px 12px;border-radius:6px;transform:rotate(-4deg)}
+.etq.um{top:24px;left:18px}
+.etq.dois{top:74px;right:16px;background:var(--tinta);transform:rotate(3deg)}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.vitrine-art{min-height:340px}}
+
+section{padding:72px 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+h2{font-weight:700;font-size:clamp(30px,4.4vw,50px);line-height:1.02;max-width:18ch}
+.cab p{margin:10px 0 0;color:var(--suave);max-width:48ch}
+
+/* orçamento */
+.conserto{background:var(--tinta);color:#fff}
+.conserto h2{color:#fff}
+.conserto .cab p{color:#BAC2D0}
+.conserto .rotulo{color:#9DB2FF}
+.orc{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.orc form{background:var(--tinta-2);border:1px solid #2C3442;border-radius:var(--raio);padding:26px;display:grid;gap:18px;grid-template-columns:1fr 1fr;min-width:0}
+.orc label,.orc fieldset{display:grid;gap:7px;font-size:14px;font-weight:500;color:#DDE3EC;min-width:0}
+.orc fieldset{border:0;margin:0;padding:0}
+.orc legend{padding:0;margin-bottom:8px;font-weight:500}
+.orc .cheio{grid-column:1/-1}
+.orc input[type=text],.orc select{font:inherit;color:#fff;background:#11151C;border:1.5px solid #3A4456;border-radius:10px;padding:12px 14px;width:100%}
+.orc input[type=text]::placeholder{color:#8C95A5}
+.orc input[type=text]:focus,.orc select:focus{border-color:#7F9BFF;outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;color:#fff}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:9px 14px;border:1.5px solid #3A4456;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s}
+.chips input:checked+span{background:var(--eletrico);border-color:var(--eletrico)}
+.chips input:focus-visible+span{outline:3px solid #9DB2FF;outline-offset:2px}
+.chips span:hover{border-color:#7F9BFF}
+.foto{display:flex!important;align-items:flex-start;gap:10px;grid-template-columns:none!important}
+.foto input{width:20px;height:20px;accent-color:var(--eletrico);margin-top:2px;flex:none}
+.orc .nota-ex{font-size:13px;color:#BAC2D0}
+.recibo{background:var(--balcao);color:var(--tinta);border-radius:var(--raio);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.recibo h3{font-size:18px;font-weight:700}
+.recibo pre{margin:0;white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Inter Tight";background:var(--vitrine);border-left:3px solid var(--eletrico);padding:14px 16px;border-radius:0 10px 10px 0;flex:1}
+.recibo small{color:var(--suave);font-size:13px}
+@media (max-width:860px){.orc{grid-template-columns:1fr}}
+@media (max-width:520px){.orc form{grid-template-columns:1fr;padding:20px}}
+
+/* tem na loja */
+.prateleiras{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--tinta)}
+.item{position:relative;background:transparent;border:0;border-bottom:1.5px solid var(--tinta);border-right:1px solid var(--linha);padding:22px 18px 18px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:12px;min-height:170px;transition:background .2s}
+.item:nth-child(4n){border-right:0}
+.item:hover{background:var(--balcao)}
+.item[aria-pressed=true]{background:var(--eletrico-claro)}
+.item svg{width:44px;height:44px}
+.item b{font:600 17px "Sora";letter-spacing:-.02em}
+.item .preco{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--suave)}
+.item .marca-sel{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--tinta);display:grid;place-items:center;font-size:14px;font-weight:700;color:#fff}
+.item[aria-pressed=true] .marca-sel{background:var(--eletrico);border-color:var(--eletrico)}
+.item.largo{grid-column:span 2;background:var(--tinta);color:#fff}
+.item.largo .preco{color:#BAC2D0}
+.item.largo:hover{background:var(--tinta-2)}
+.item.largo[aria-pressed=true]{background:var(--eletrico)}
+.item.largo .marca-sel{border-color:#fff}
+.pergunta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:22px;background:var(--balcao);border:1px solid var(--linha);border-radius:var(--raio);padding:16px 18px}
+.pergunta label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:500;flex:1 1 260px}
+.pergunta input{font:inherit;flex:1 1 180px;min-width:0;padding:11px 13px;border:1.5px solid var(--linha);border-radius:10px;background:var(--vitrine);color:var(--tinta)}
+.pergunta input:focus{border-color:var(--eletrico);outline:none}
+#sel-txt{font-size:14px;color:var(--suave);flex-basis:100%}
+@media (max-width:860px){.prateleiras{grid-template-columns:repeat(2,1fr)}.item:nth-child(4n){border-right:1px solid var(--linha)}.item:nth-child(2n){border-right:0}.item.largo{grid-column:span 2}}
+
+/* avaliação */
+.voz{padding:0 0 72px}
+.voz .wrap{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:40px 0}
+.nota b{display:block;font:800 clamp(64px,10vw,104px)/.9 "Sora";letter-spacing:-.05em;color:var(--eletrico)}
+.nota span{font-size:14px;color:var(--suave)}
+.estrelas{color:var(--tinta);letter-spacing:3px;font-size:18px;margin:8px 0 2px}
+blockquote{margin:0}
+blockquote p{font:600 clamp(22px,3.2vw,34px)/1.25 "Sora";letter-spacing:-.025em;margin:0 0 12px}
+blockquote footer{font-size:14px;color:var(--suave)}
+@media (max-width:640px){.voz .wrap{grid-template-columns:1fr;gap:18px}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.painel{background:var(--balcao);border:1px solid var(--linha);border-radius:var(--raio);padding:28px}
+.painel h3{font-size:24px;font-weight:700;margin-bottom:8px}
+.status-grande{font:700 26px/1.15 "Sora";letter-spacing:-.02em;margin:4px 0 4px}
+#status-sub{color:var(--suave);margin:0 0 18px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--linha)}
+.horas li:last-child{border-bottom:0}
+.horas li.hoje{font-weight:700;color:var(--eletrico-esc)}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:500}
+.mapa-art{margin:18px 0 20px;border-radius:10px;background:var(--vitrine);border:1px solid var(--linha);overflow:hidden}
+.mapa-art svg{display:block;width:100%;height:auto}
+@media (max-width:780px){.onde{grid-template-columns:1fr}}
+
+footer.rodape{padding:36px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
+footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(14,17,22,.25);display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .trinca,.brilho{animation:none}
+  .brilho{opacity:0}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.item,nav a,.chips span{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a PROMAXCELL. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="PROMAXCELL, início">
+      <svg width="26" height="32" viewBox="0 0 26 32" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="29" rx="5" fill="none" stroke="#0E1116" stroke-width="3"/><rect x="6" y="6" width="14" height="17" rx="2" fill="#1F4DFF"/><circle cx="13" cy="26.5" r="1.6" fill="#0E1116"/></svg>
+      <span>PROMAX<i>CELL</i></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#conserto">Orçamento de conserto</a></li>
+      <li><a href="#loja">Tem na loja?</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa">
+    <div class="wrap">
+      <div>
+        <span class="rotulo">Loja de celulares · Boa Vista, Sete Lagoas</span>
+        <h1>Tela quebrou? <em>Conta o modelo</em> e pede o orçamento.</h1>
+        <p class="lead">A PROMAXCELL fica na Rua Cel. Randolfo Simões, 608. Monte aqui a mensagem do conserto ou pergunte por um acessório: o WhatsApp da loja abre com o texto pronto.</p>
+        <div class="acoes">
+          <a class="btn" href="#conserto">Pedir orçamento de conserto</a>
+          <a class="btn btn-linha" href="#loja">Perguntar se tem</a>
+        </div>
+        <div class="fatos">
+          <span><span class="ponto" id="ponto-capa"></span><b id="status-capa">Horário</b></span>
+          <span><b>5,0</b> no Google · 53 avaliações (consulta de 03/12/2026)</span>
+        </div>
+      </div>
+      <div class="vitrine-art surge" aria-hidden="true">
+        <span class="etq um">Troca de tela</span>
+        <span class="etq dois">Sob consulta</span>
+        <svg viewBox="0 0 340 380">
+          <rect x="70" y="20" width="200" height="360" rx="30" fill="#0E1116"/>
+          <rect x="82" y="34" width="176" height="340" rx="20" fill="#1F4DFF"/>
+          <rect x="146" y="44" width="48" height="10" rx="5" fill="#0E1116"/>
+          <g class="brilho"><path d="M100 70 L150 70 L104 140 Z" fill="#fff" opacity=".18"/><rect x="110" y="250" width="120" height="10" rx="5" fill="#fff" opacity=".35"/><rect x="110" y="270" width="80" height="10" rx="5" fill="#fff" opacity=".25"/></g>
+          <path class="trinca" d="M200 92 L176 140 L196 168 L150 222 L170 250 L128 318 M176 140 L222 150 M196 168 L236 200 M150 222 L104 214 M170 250 L214 276" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="20" y="300" width="56" height="80" rx="8" fill="#E6ECFF" stroke="#0E1116" stroke-width="2"/>
+          <rect x="30" y="312" width="36" height="6" rx="3" fill="#0E1116"/>
+          <rect x="264" y="318" width="58" height="62" rx="10" fill="#fff" stroke="#0E1116" stroke-width="2"/>
+          <path d="M293 318 V296 Q293 286 303 286" fill="none" stroke="#0E1116" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="prateleira"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="conserto" class="conserto">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">Problema 1 · Orçamento</span>
+          <h2>Monte o pedido de orçamento em quatro toques.</h2>
+          <p>Marca, modelo e o que está acontecendo. A mensagem sai pronta e a loja vê no WhatsApp e responde por lá.</p>
+        </div>
+      </div>
+      <div class="orc">
+        <form id="f-orc" class="surge" onsubmit="return false">
+          <label>Marca
+            <select id="o-marca"><option>Samsung</option><option>Motorola</option><option>iPhone</option><option>Xiaomi</option><option>Outra</option></select>
+          </label>
+          <label>Modelo
+            <input id="o-modelo" type="text" placeholder="Ex.: Galaxy A15" autocomplete="off">
+          </label>
+          <fieldset class="cheio">
+            <legend>O que está acontecendo?</legend>
+            <div class="chips" id="o-defeitos">
+              <label><input type="checkbox" value="tela quebrada ou trincada" checked><span>Tela quebrada</span></label>
+              <label><input type="checkbox" value="touch falhando"><span>Touch falhando</span></label>
+              <label><input type="checkbox" value="não carrega"><span>Não carrega</span></label>
+              <label><input type="checkbox" value="bateria acabando rápido"><span>Bateria</span></label>
+              <label><input type="checkbox" value="caiu na água"><span>Caiu na água</span></label>
+            </div>
+            <span class="nota-ex">Opções de exemplo: a PROMAXCELL ajusta a lista ao que atende.</span>
+          </fieldset>
+          <label class="cheio">Quer contar mais alguma coisa? (opcional)
+            <input id="o-obs" type="text" placeholder="Ex.: caiu ontem, a parte de baixo não responde" autocomplete="off">
+          </label>
+          <label class="foto cheio"><input id="o-foto" type="checkbox" checked><span>Vou mandar uma foto do aparelho na conversa (o WhatsApp não anexa foto pelo link, então é só enviar depois que abrir).</span></label>
+        </form>
+        <div class="recibo surge" aria-live="polite">
+          <h3>Sua mensagem</h3>
+          <pre id="o-previa"></pre>
+          <a class="btn" id="o-enviar" href="https://wa.me/5531997180839" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <small>Abre o WhatsApp da PROMAXCELL com esse texto. Você ainda pode editar antes de enviar.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="loja">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">Problema 2 · Estoque</span>
+          <h2>Antes de sair de casa, pergunte se tem.</h2>
+          <p>Marque o que procura, diga o modelo do seu celular e mande a pergunta de uma vez.</p>
+        </div>
+        <span class="exemplo">Itens de exemplo, sem preço: aqui entram os da PROMAXCELL.</span>
+      </div>
+      <div class="prateleiras surge" id="itens">
+        <button type="button" class="item" aria-pressed="false" data-i="capinha">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="11" y="3" width="22" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="17" cy="10" r="2.5" fill="currentColor"/></svg>
+          <b>Capinha</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item" aria-pressed="false" data-i="película">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="11" y="3" width="22" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 12 L29 26 M15 20 L25 30" stroke="#1F4DFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <b>Película</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item" aria-pressed="false" data-i="carregador">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="14" width="24" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M17 14 V6 M27 14 V6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M23 19 L19 26 H25 L21 32" fill="none" stroke="#1F4DFF" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          <b>Carregador</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item" aria-pressed="false" data-i="cabo USB">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36 Q8 22 22 22 Q36 22 36 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><rect x="31" y="3" width="10" height="9" rx="2" fill="#1F4DFF"/><rect x="3" y="34" width="10" height="8" rx="2" fill="currentColor"/></svg>
+          <b>Cabo</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item" aria-pressed="false" data-i="fone de ouvido">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 28 V22 A14 14 0 0 1 36 22 V28" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="5" y="26" width="9" height="13" rx="3" fill="#1F4DFF"/><rect x="30" y="26" width="9" height="13" rx="3" fill="#1F4DFF"/></svg>
+          <b>Fone</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item" aria-pressed="false" data-i="suporte veicular">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="14" y="5" width="16" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 12 V24 M34 12 V24 M22 31 V40 M14 40 H30" stroke="#1F4DFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <b>Suporte</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+        <button type="button" class="item largo" aria-pressed="false" data-i="celular (aparelho)">
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="3" width="20" height="38" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="16" y="8" width="12" height="24" rx="2" fill="#7F9BFF"/></svg>
+          <b>Aparelho celular</b><span class="preco">Modelos e valores sob consulta <span class="marca-sel">✓</span></span>
+        </button>
+      </div>
+      <div class="pergunta surge">
+        <label for="l-modelo">Para qual celular?
+          <input id="l-modelo" type="text" placeholder="Ex.: Samsung A15" autocomplete="off">
+        </label>
+        <a class="btn" id="l-enviar" href="https://wa.me/5531997180839" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+        <span id="sel-txt" aria-live="polite">Nada marcado ainda: toque nos itens acima.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="voz" aria-label="Avaliação">
+    <div class="wrap surge">
+      <div class="nota">
+        <b>5,0</b>
+        <div class="estrelas" aria-hidden="true">★★★★★</div>
+        <span>53 avaliações no Google<br>(consulta de 03/12/2026)</span>
+      </div>
+      <blockquote>
+        <p>“Troquei a tela da Samsung ficou muito boa obrigado”</p>
+        <footer>Avaliação no Google</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">Problema 3 · Está aberto?</span>
+          <h2>Sábado a loja fecha às 14h.</h2>
+        </div>
+      </div>
+      <div class="onde">
+        <div class="painel surge">
+          <p style="margin:0"><span class="ponto" id="ponto"></span><span id="status-mini">Horário</span></p>
+          <p class="status-grande" id="status-b">Seg a sex, 8h30 às 18h30</p>
+          <p id="status-sub">Horário de Brasília.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>08:30 às 18:30</span></li>
+            <li data-d="6"><span>Sábado</span><span>08:00 às 14:00</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="painel surge">
+          <h3>R. Cel. Randolfo Simões, 608, loja 3</h3>
+          <p style="margin:0;color:var(--suave)">Boa Vista · Sete Lagoas · MG · 35700-102</p>
+          <div class="mapa-art" aria-hidden="true">
+            <svg viewBox="0 0 400 140"><path d="M0 92 H400" stroke="#DCE1E8" stroke-width="16"/><path d="M150 0 V140" stroke="#DCE1E8" stroke-width="12"/><path d="M300 0 L330 140" stroke="#DCE1E8" stroke-width="10"/><path d="M0 92 H400" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/><circle cx="226" cy="72" r="20" fill="#1F4DFF"/><circle cx="226" cy="72" r="7" fill="#fff"/><path d="M216 88 L226 104 L236 88 Z" fill="#1F4DFF"/></svg>
+          </div>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=PROMAXCELL%2C%20R.%20Cel.%20Randolfo%20Sim%C3%B5es%2C%20608%2C%20Boa%20Vista%2C%20Sete%20Lagoas%20-%20MG%2C%2035700-102" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://www.instagram.com/promaxcell7l/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap"><b>PROMAX<span style="color:var(--eletrico)">CELL</span></b>R. Cel. Randolfo Simões, 608, LJ3 · Boa Vista · Sete Lagoas - MG · WhatsApp (31) 99718-0839 · <a href="https://www.instagram.com/promaxcell7l/" target="_blank" rel="noopener">@promaxcell7l</a></div></footer>
+<a class="btn zap" id="zap" href="https://wa.me/5531997180839?text=Ol%C3%A1%2C%20PROMAXCELL!" target="_blank" rel="noopener" aria-label="Falar com a PROMAXCELL no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531997180839';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var H={1:[8.5,18.5],2:[8.5,18.5],3:[8.5,18.5],4:[8.5,18.5],5:[8.5,18.5],6:[8,14]};
+  var NOME=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function fmt(x){var hh=Math.floor(x),mm=Math.round((x-hh)*60);return hh+'h'+(mm?String(mm).padStart(2,'0'):'');}
+  var hoje=H[d],aberto=!!hoje&&h>=hoje[0]&&h<hoje[1],titulo,sub;
+  if(aberto){
+    titulo='Aberto agora';
+    sub='Hoje fecha às '+fmt(hoje[1])+'.';
+  }else{
+    titulo='Fechado agora';
+    var prox,quando;
+    if(hoje&&h<hoje[0]){prox=hoje;quando='hoje';}
+    else{for(var i=1;i<=7;i++){var dd=(d+i)%7;if(H[dd]){prox=H[dd];quando=i===1?'amanhã':NOME[dd];break;}}}
+    sub='Abre '+quando+' às '+fmt(prox[0])+'.';
+  }
+  document.getElementById('ponto').classList.toggle('on',aberto);
+  document.getElementById('ponto-capa').classList.toggle('on',aberto);
+  document.getElementById('status-mini').textContent=titulo;
+  document.getElementById('status-b').textContent=sub;
+  document.getElementById('status-sub').textContent='Horário de Brasília. Domingo a loja não abre.';
+  document.getElementById('status-capa').textContent=titulo+' · '+sub.replace(/\.$/,'').toLowerCase();
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // orçamento de conserto
+  var prev=document.getElementById('o-previa'),env=document.getElementById('o-enviar');
+  function v(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var defs=[].map.call(document.querySelectorAll('#o-defeitos input:checked'),function(c){return c.value;});
+    var t='Olá, PROMAXCELL! Queria um orçamento de conserto.\nAparelho: '+v('o-marca')+(v('o-modelo')?' '+v('o-modelo'):' (modelo: ainda vou confirmar)')
+      +'\nO que está acontecendo: '+(defs.length?defs.join(', '):'ainda vou explicar')
+      +(v('o-obs')?'\nDetalhe: '+v('o-obs'):'')
+      +(document.getElementById('o-foto').checked?'\nVou mandar uma foto do aparelho aqui em seguida.':'')
+      +'\nQuanto fica?';
+    prev.textContent=t;env.href=wa(t);
+  }
+  document.getElementById('f-orc').addEventListener('input',monta);
+  document.getElementById('f-orc').addEventListener('change',monta);
+  monta();
+
+  // tem na loja?
+  var itens=document.querySelectorAll('#itens .item'),lenv=document.getElementById('l-enviar'),stxt=document.getElementById('sel-txt');
+  function lista(){
+    var s=[].filter.call(itens,function(b){return b.getAttribute('aria-pressed')==='true';}).map(function(b){return b.dataset.i;});
+    var m=v('l-modelo');
+    stxt.textContent=s.length?'Marcado: '+s.join(', ')+'.':'Nada marcado ainda: toque nos itens acima.';
+    var t='Olá, PROMAXCELL! Vocês têm '+(s.length?s.join(', '):'acessório')+(m?' para '+m:'')+'?\nSe tiver, qual o valor?';
+    lenv.href=wa(t);
+  }
+  itens.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');lista();});});
+  document.getElementById('l-modelo').addEventListener('input',lista);
+  lista();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  }else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

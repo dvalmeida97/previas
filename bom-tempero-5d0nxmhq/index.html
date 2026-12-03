@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Restaurante Bom Tempero · Refeição no local e marmitex no Centro de Sete Lagoas</title>
+<meta name="description" content="Restaurante Bom Tempero, na Rua Quintino Bocaiúva, 280, Centro de Sete Lagoas. Refeição no local e marmitex, de segunda a sábado, das 7h às 15h. Monte o pedido e mande pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gema:#FBE3A0; --gema-forte:#F5C443; --gema-clara:#FFF4D2;
+  --lousa:#1E3A2A; --lousa-2:#28503A; --giz:#F4F1E6; --giz-suave:#C9D6C9;
+  --tomate:#C8372D; --tomate-esc:#A62A21;
+  --tinta:#1B2A20; --suave:#4C5A4F; --linha:#E7C76E;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gema);color:var(--tinta);font:400 16px/1.6 "Mulish",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--tomate);outline-offset:3px;border-radius:6px}
+.lousa :focus-visible,.escuro :focus-visible{outline-color:var(--gema-forte)}
+.previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Caprasimo",Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--gema);border-bottom:2px solid var(--tinta)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 21px "Caprasimo",serif}
+.marca small{display:block;font:800 10px "Mulish";letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:800;font-size:15px;padding:8px 12px;border-radius:6px;transition:background .2s}
+nav a:hover,nav a:focus-visible{background:var(--gema-forte)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:var(--gema-clara);border-radius:6px;padding:7px 14px;font:800 14px "Mulish";color:var(--tinta);cursor:pointer}
+.btn-menu:active{transform:translateY(1px)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--gema);border-bottom:2px solid var(--tinta);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px}
+}
+
+/* botões: vermelho-tomate só aqui */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--tomate);color:#fff;font:800 16px "Mulish";text-decoration:none;padding:14px 22px;border-radius:8px;border:2px solid var(--tinta);cursor:pointer;box-shadow:4px 4px 0 var(--tinta);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--tomate-esc)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+.btn-giz{background:transparent;color:var(--giz);border-color:var(--giz);box-shadow:none}
+.btn-giz:hover{background:var(--lousa-2)}
+.btn-giz:active{transform:translateY(2px)}
+
+/* capa: quadro de giz */
+.capa{padding:22px 0 10px}
+.lousa{background:var(--lousa);color:var(--giz);border:10px solid #8A5A2B;border-radius:6px;box-shadow:inset 0 0 0 2px #14281D,0 6px 0 var(--tinta);position:relative;overflow:hidden}
+.lousa::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(ellipse at 20% 30%,rgba(255,255,255,.05),transparent 55%),
+  radial-gradient(ellipse at 80% 80%,rgba(255,255,255,.04),transparent 50%)}
+.capa .lousa{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;padding:40px 36px;min-height:440px}
+.giz-tag{display:inline-block;font:800 12px "Mulish";letter-spacing:.16em;text-transform:uppercase;color:var(--gema-forte);border-bottom:2px dashed var(--gema-forte);padding-bottom:4px;margin-bottom:18px}
+.capa h1{font-size:clamp(38px,6.6vw,74px);color:var(--giz);max-width:13ch;letter-spacing:-.01em}
+.capa h1 em{font-style:normal;color:var(--gema-forte)}
+.capa p{color:var(--giz-suave);font-size:18px;max-width:40ch;margin:18px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.arte{position:relative;display:flex;align-items:center;justify-content:center}
+.arte svg{width:100%;max-width:320px;height:auto}
+.vapor path{stroke-dasharray:6 8;animation:sobe 3.2s ease-in-out infinite}
+.vapor path:nth-child(2){animation-delay:.6s}.vapor path:nth-child(3){animation-delay:1.2s}
+@keyframes sobe{0%{opacity:0;transform:translateY(8px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+@media (max-width:820px){.capa .lousa{grid-template-columns:1fr;padding:30px 22px}.arte svg{max-width:230px}}
+
+/* faixa de fatos */
+.fatos{display:grid;grid-template-columns:1.1fr 1fr 1.3fr;gap:0;border:2px solid var(--tinta);background:var(--gema-clara);margin-top:22px;border-radius:6px;overflow:hidden}
+.fato{padding:18px 20px;border-right:2px solid var(--tinta)}
+.fato:last-child{border-right:0}
+.fato .rot{font:800 11px "Mulish";letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.fato b{display:block;font:400 26px/1.15 "Caprasimo";margin:4px 0 2px}
+.fato small{color:var(--suave);font-size:14px}
+.ponto{display:inline-block;width:11px;height:11px;border-radius:50%;background:#7a7a7a;margin-right:6px;vertical-align:1px}
+.ponto.on{background:#1C7A3A;box-shadow:0 0 0 4px rgba(28,122,58,.22)}
+.selos{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.selos span{font-size:13px;font-weight:600;border:1.5px solid var(--tinta);border-radius:999px;padding:2px 10px;background:#fff}
+@media (max-width:820px){.fatos{grid-template-columns:1fr 1fr}.fato:nth-child(2){border-right:0}.fato:last-child{grid-column:1/-1;border-top:2px solid var(--tinta)}}
+@media (max-width:480px){.fatos{grid-template-columns:1fr}.fato{border-right:0;border-bottom:2px solid var(--tinta)}.fato:last-child{border-bottom:0;border-top:0}}
+
+section{padding:68px 0}
+h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.01em}
+.sobre{font:800 12px "Mulish";letter-spacing:.16em;text-transform:uppercase;color:var(--tomate-esc);display:block;margin-bottom:10px}
+.exemplo{display:inline-block;font-size:13px;font-weight:600;background:var(--gema-clara);border:1.5px dashed var(--tinta);padding:6px 10px;border-radius:6px;color:var(--tinta)}
+
+/* cardápio do dia */
+.cardapio{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+.cardapio .lousa{padding:30px 28px 26px}
+.cardapio .lousa h3{font-size:30px;color:var(--gema-forte);margin-bottom:4px}
+.dia{color:var(--giz-suave);font-size:14px;margin-bottom:18px}
+.pratos{list-style:none;margin:0;padding:0}
+.pratos li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1.5px dashed rgba(244,241,230,.28);font-size:17px}
+.pratos li .n{flex:1;min-width:0}
+.pratos li .n small{display:block;color:var(--giz-suave);font-size:13px}
+.pratos li .p{font-weight:800;color:var(--gema-forte);white-space:nowrap}
+.acomp{margin-top:16px;color:var(--giz-suave);font-size:14px}
+.acomp b{color:var(--giz)}
+.cardapio .texto p{font-size:18px;max-width:44ch}
+.passos{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start}
+.passos li::before{content:counter(p);font:400 22px/42px "Caprasimo";text-align:center;width:42px;height:42px;border:2px solid var(--tinta);border-radius:50%;background:var(--gema-clara)}
+@media (max-width:820px){.cardapio{grid-template-columns:1fr}.cardapio .lousa{order:2}}
+
+/* pedido: comanda */
+.pedido{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--tinta);border-radius:6px;overflow:hidden;background:var(--gema-clara);box-shadow:6px 6px 0 var(--tinta)}
+.pedido .info{background:var(--lousa);color:var(--giz);padding:34px 30px;display:flex;flex-direction:column;gap:14px}
+.pedido .info h2{color:var(--giz)}
+.pedido .info p{color:var(--giz-suave);margin:0}
+.pedido .info .exemplo{background:transparent;color:var(--giz);border-color:var(--giz-suave);align-self:flex-start}
+.comanda{padding:28px;display:grid;gap:18px;background:
+  repeating-linear-gradient(transparent 0 31px,rgba(27,42,32,.08) 31px 32px),var(--gema-clara)}
+.comanda fieldset{border:0;padding:0;margin:0;min-width:0}
+.comanda legend,.comanda label>span{font-weight:800;font-size:14px;display:block;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:block;border:2px solid var(--tinta);border-radius:6px;padding:9px 14px;font-weight:600;background:#fff;transition:background .15s,transform .12s}
+.opts input:checked+span{background:var(--lousa);color:var(--giz)}
+.opts input:focus-visible+span{outline:3px solid var(--tomate);outline-offset:2px}
+.opts label:active span{transform:translateY(1px)}
+.qtd{display:inline-flex;align-items:center;border:2px solid var(--tinta);border-radius:6px;background:#fff;overflow:hidden}
+.qtd button{width:46px;height:46px;border:0;background:#fff;font:800 22px "Mulish";color:var(--tinta);cursor:pointer}
+.qtd button:hover{background:var(--gema)}
+.qtd output{min-width:48px;text-align:center;font:400 22px "Caprasimo";border-inline:2px solid var(--tinta);line-height:46px}
+.comanda input[type=text],.comanda textarea{width:100%;font:inherit;padding:11px 13px;border:2px solid var(--tinta);border-radius:6px;background:#fff;color:var(--tinta)}
+.comanda textarea{min-height:76px;resize:vertical}
+.comanda input[type=text]:focus,.comanda textarea:focus{outline:3px solid var(--tomate);outline-offset:1px}
+.nota-ent{font-size:14px;color:var(--suave);margin:6px 0 0}
+#campo-bairro[hidden]{display:none}
+.previa-msg{font-size:14px;background:#fff;border:1.5px dashed var(--tinta);border-radius:6px;padding:10px 12px;white-space:pre-line;color:var(--suave)}
+@media (max-width:820px){.pedido{grid-template-columns:1fr}.comanda{padding:22px}}
+
+/* aberto agora + endereço */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cartao{background:var(--gema-clara);border:2px solid var(--tinta);border-radius:6px;padding:28px}
+.cartao h3{font-size:28px;margin-bottom:8px}
+.status-grande{font:400 clamp(30px,4.4vw,42px)/1.05 "Caprasimo";margin:6px 0 4px}
+.horas{list-style:none;margin:18px 0 0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1.5px dashed var(--linha)}
+.horas li.hoje{font-weight:800}
+.horas li.hoje span:first-child::after{content:" · hoje";color:var(--tomate-esc)}
+.onde .cartao.escuro{background:var(--lousa);color:var(--giz);border-color:var(--tinta)}
+.cartao.escuro p{color:var(--giz-suave)}
+.cartao.escuro h3{color:var(--gema-forte)}
+.mapa-svg{width:100%;height:auto;margin:6px 0 18px;display:block}
+@media (max-width:820px){.onde{grid-template-columns:1fr}}
+
+/* avaliação */
+.voz{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta);padding:34px 0}
+.voz .nota{font:400 clamp(64px,10vw,104px)/.9 "Caprasimo";color:var(--lousa)}
+.voz .nota small{display:block;font:600 14px/1.4 "Mulish";color:var(--suave);margin-top:8px;max-width:20ch}
+.voz blockquote{margin:0;font:400 clamp(22px,3.2vw,32px)/1.25 "Caprasimo";color:var(--tinta)}
+.voz cite{display:block;font:600 14px "Mulish";font-style:normal;color:var(--suave);margin-top:12px}
+@media (max-width:640px){.voz{grid-template-columns:1fr;gap:16px}}
+
+footer{background:var(--lousa);color:var(--giz-suave);padding:36px 0 110px;font-size:15px}
+footer b{color:var(--giz);font:400 24px "Caprasimo";display:block;margin-bottom:6px}
+footer a{color:var(--gema-forte)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vapor path{animation:none;opacity:.8}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.opts span,nav a{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para o Restaurante Bom Tempero. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Restaurante Bom Tempero, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="14" width="30" height="17" rx="3" fill="#1E3A2A"/><rect x="1.5" y="10" width="33" height="6" rx="2" fill="#F5C443" stroke="#1B2A20" stroke-width="1.5"/><path d="M14 7c3-4 6-4 8 0" fill="none" stroke="#1E3A2A" stroke-width="2" stroke-linecap="round"/><path d="M10 23h16" stroke="#F4F1E6" stroke-width="2" stroke-dasharray="3 3"/></svg>
+      <span>Bom Tempero<small>Refeição no local · Marmitex</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#cardapio">Cardápio do dia</a></li>
+      <li><a href="#pedido">Montar marmitex</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="wrap capa">
+    <div class="lousa">
+      <div style="position:relative">
+        <span class="giz-tag">Centro · Sete Lagoas</span>
+        <h1>Almoço no Centro, <em>no prato ou na marmita.</em></h1>
+        <p>Refeição no local e marmitex na Rua Quintino Bocaiúva, 280. De segunda a sábado, das 7h às 15h.</p>
+        <div class="acoes">
+          <a class="btn" href="#pedido">Montar meu marmitex</a>
+          <a class="btn btn-giz" href="#cardapio">Ver o quadro de hoje</a>
+        </div>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 300 280">
+          <g class="vapor" fill="none" stroke="#F4F1E6" stroke-width="3" stroke-linecap="round">
+            <path d="M110 70c-10-14 10-22 0-38"/><path d="M150 64c-10-14 10-22 0-38"/><path d="M190 70c-10-14 10-22 0-38"/>
+          </g>
+          <!-- marmita em giz -->
+          <rect x="40" y="100" width="220" height="140" rx="12" fill="none" stroke="#F4F1E6" stroke-width="4"/>
+          <path d="M40 150h220M150 150v90" stroke="#F4F1E6" stroke-width="3" stroke-dasharray="7 7"/>
+          <rect x="30" y="86" width="240" height="22" rx="6" fill="#F5C443" stroke="#F4F1E6" stroke-width="3"/>
+          <circle cx="78" cy="125" r="5" fill="#F4F1E6"/><circle cx="96" cy="128" r="5" fill="#F4F1E6"/><circle cx="114" cy="123" r="5" fill="#F4F1E6"/><circle cx="132" cy="127" r="5" fill="#F4F1E6"/>
+          <ellipse cx="205" cy="126" rx="34" ry="12" fill="none" stroke="#F5C443" stroke-width="3"/>
+          <path d="M70 200c14-22 40-22 56 0" fill="none" stroke="#C9D6C9" stroke-width="3"/>
+          <path d="M80 214h40M76 226h48" stroke="#C9D6C9" stroke-width="3" stroke-linecap="round"/>
+          <!-- ramo de ervas -->
+          <path d="M180 230c20-30 40-50 64-62" fill="none" stroke="#8FBF8A" stroke-width="3" stroke-linecap="round"/>
+          <path d="M200 205c-4-12 4-20 14-20-2 12-6 18-14 20zM218 190c0-12 10-18 20-14-4 10-10 14-20 14zM196 214c-12-2-18 6-16 16 10-2 14-8 16-16z" fill="#8FBF8A"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="fatos">
+      <div class="fato">
+        <span class="rot">Agora</span>
+        <b id="status-curto"><span class="ponto" id="ponto"></span><span id="status-txt">Seg a sáb, 7h às 15h</span></b>
+        <small id="status-sub">Domingo fechado</small>
+      </div>
+      <div class="fato">
+        <span class="rot">Google</span>
+        <b>4,9</b>
+        <small>29 avaliações (consulta de 03/12/2026)</small>
+      </div>
+      <div class="fato">
+        <span class="rot">No cadastro do Google</span>
+        <div class="selos"><span>Empresa de empreendedoras</span><span>Acolhe a comunidade LGBTQ+</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="cardapio">
+    <div class="wrap cardapio">
+      <div class="lousa surge">
+        <h3>Hoje no quadro</h3>
+        <div class="dia" id="dia-hoje">Cardápio do dia</div>
+        <ul class="pratos">
+          <li><span class="n">Prato do dia 1<small>exemplo: a carne ou o prato principal de hoje</small></span><span class="p">R$ 00,00</span></li>
+          <li><span class="n">Prato do dia 2<small>exemplo: segunda opção do dia</small></span><span class="p">R$ 00,00</span></li>
+          <li><span class="n">Prato do dia 3<small>exemplo: outra opção, se houver</small></span><span class="p">R$ 00,00</span></li>
+          <li><span class="n">Marmitex<small>exemplo de tamanhos: pequena, média, grande</small></span><span class="p">R$ 00,00</span></li>
+        </ul>
+        <p class="acomp"><b>Acompanhamentos:</b> exemplo, aqui entram os de hoje.</p>
+      </div>
+      <div class="texto surge">
+        <span class="sobre">Cardápio do dia</span>
+        <h2>O quadro de giz, no celular.</h2>
+        <p>Quem almoça no Centro quer saber o que tem antes de sair. Aqui o restaurante pode pôr o quadro do dia, e o cliente vê de casa ou do trabalho.</p>
+        <span class="exemplo">Pratos e preços de exemplo: aqui entram os de vocês.</span>
+        <ol class="passos">
+          <li><span>Vê o que tem hoje no quadro.</span></li>
+          <li><span>Monta o marmitex logo abaixo: tamanho, quantidade e como quer receber.</span></li>
+          <li><span>O WhatsApp abre com o pedido escrito, e o restaurante vê e responde.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="pedido" style="padding-top:0">
+    <div class="wrap">
+      <div class="pedido surge">
+        <div class="info">
+          <span class="sobre" style="color:var(--gema-forte)">Montar marmitex</span>
+          <h2>Seu pedido, já escrito.</h2>
+          <p>Escolha o tamanho, a quantidade e se vai comer aí, buscar ou pedir entrega. O botão abre o WhatsApp do Bom Tempero com a mensagem pronta para você revisar e enviar.</p>
+          <p>Entrega: você pede e o restaurante confirma se atende o seu bairro e como fica.</p>
+          <span class="exemplo">Tamanhos de exemplo: aqui entram os de vocês.</span>
+        </div>
+        <form class="comanda" id="comanda" onsubmit="return false" aria-label="Montar pedido de marmitex">
+          <fieldset>
+            <legend>Tamanho (exemplo)</legend>
+            <div class="opts">
+              <label><input type="radio" name="tam" value="pequena"><span>Pequena</span></label>
+              <label><input type="radio" name="tam" value="média" checked><span>Média</span></label>
+              <label><input type="radio" name="tam" value="grande"><span>Grande</span></label>
+            </div>
+          </fieldset>
+          <div>
+            <span style="font-weight:800;font-size:14px;display:block;margin-bottom:8px" id="lb-qtd">Quantidade</span>
+            <div class="qtd" role="group" aria-labelledby="lb-qtd">
+              <button type="button" id="menos" aria-label="Diminuir quantidade">−</button>
+              <output id="qtd" aria-live="polite">1</output>
+              <button type="button" id="mais" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+          <fieldset>
+            <legend>Como vai ser?</legend>
+            <div class="opts">
+              <label><input type="radio" name="modo" value="aqui"><span>Comer aí</span></label>
+              <label><input type="radio" name="modo" value="buscar" checked><span>Vou buscar</span></label>
+              <label><input type="radio" name="modo" value="entrega"><span>Pedir entrega</span></label>
+            </div>
+          </fieldset>
+          <label id="campo-bairro" hidden><span>Bairro para a entrega</span><input type="text" id="bairro" autocomplete="address-level3" placeholder="Ex.: Centro"></label>
+          <label><span>Observação</span><textarea id="obs" placeholder="Ex.: sem cebola, mais salada, horário que vou buscar"></textarea></label>
+          <div class="previa-msg" id="previa-msg" aria-live="polite"></div>
+          <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap onde">
+      <div class="cartao surge">
+        <span class="sobre">Aberto agora?</span>
+        <div class="status-grande"><span class="ponto" id="ponto2"></span><span id="status-grande">Seg a sáb, 7h às 15h</span></div>
+        <p id="status-frase" style="margin:0;color:var(--suave)">Horário de Brasília.</p>
+        <ul class="horas" id="horas">
+          <li data-d="1-6"><span>Segunda a sábado</span><span>7h às 15h</span></li>
+          <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+        </ul>
+      </div>
+      <div class="cartao escuro surge">
+        <span class="sobre" style="color:var(--gema-forte)">Endereço</span>
+        <h3>R. Quintino Bocaiúva, 280</h3>
+        <p style="margin:0">Centro · Sete Lagoas · MG · 35700-845</p>
+        <svg class="mapa-svg" viewBox="0 0 400 120" aria-hidden="true">
+          <path d="M0 70h400M120 0v120M300 0v120" stroke="#3E6A50" stroke-width="10"/>
+          <path d="M0 70h400" stroke="#F4F1E6" stroke-width="2" stroke-dasharray="10 10"/>
+          <circle cx="210" cy="56" r="12" fill="#F5C443" stroke="#14281D" stroke-width="3"/>
+          <path d="M210 68v14" stroke="#F5C443" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <div class="acoes">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Restaurante%20Bom%20Tempero%20R.%20Quintino%20Bocai%C3%BAva%20280%20Centro%20Sete%20Lagoas%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-giz" id="zap-onde" href="https://wa.me/5531983245557?text=Ol%C3%A1%2C%20Bom%20Tempero!%20Queria%20saber%20o%20card%C3%A1pio%20de%20hoje." target="_blank" rel="noopener">Perguntar o cardápio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap voz surge">
+      <div class="nota">4,9<small>29 avaliações no Google (consulta de 03/12/2026)</small></div>
+      <figure style="margin:0">
+        <blockquote>“Comida maravilhosa, muito saborosa, no ponto! Vem tudo muito bem embalado e separadinho.”</blockquote>
+        <cite>Avaliação no Google</cite>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Restaurante Bom Tempero</b>Refeição no local e marmitex · R. Quintino Bocaiúva, 280 · Centro · Sete Lagoas · MG · Seg a sáb, 7h às 15h · <a href="https://wa.me/5531983245557?text=Ol%C3%A1%2C%20Bom%20Tempero!" target="_blank" rel="noopener">WhatsApp (31) 98324-5557</a></div></footer>
+<a class="btn zap" href="https://wa.me/5531983245557?text=Ol%C3%A1%2C%20Bom%20Tempero!%20Queria%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Falar com o Restaurante Bom Tempero no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531983245557';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo), seg a sáb 7h-15h
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var aberto=d>=1&&d<=6&&h>=7&&h<15;
+  var dias=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var curto,sub,frase;
+  if(aberto){
+    curto='Aberto agora';sub='Fecha às 15h';
+    var falta=15-h;frase=falta<=1?'Fecha às 15h: falta menos de uma hora.':'Fecha às 15h (horário de Brasília).';
+  }else{
+    var prox;
+    if(d>=1&&d<=6&&h<7) prox='hoje às 7h';
+    else if(d===6||d===0) prox='segunda às 7h';
+    else prox='amanhã às 7h';
+    curto='Fechado agora';sub='Abre '+prox;frase='Abre '+prox+' (horário de Brasília).';
+  }
+  document.getElementById('status-txt').textContent=curto;
+  document.getElementById('status-sub').textContent=sub;
+  document.getElementById('status-grande').textContent=curto;
+  document.getElementById('status-frase').textContent=frase;
+  ['ponto','ponto2'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':'1-6')+'"]'); if(li) li.classList.add('hoje');
+  document.getElementById('dia-hoje').textContent='Cardápio de '+dias[d]+' (exemplo)';
+
+  // montar marmitex
+  var q=1,out=document.getElementById('qtd'),env=document.getElementById('enviar'),pm=document.getElementById('previa-msg');
+  var campoB=document.getElementById('campo-bairro');
+  function val(nm){var e=document.querySelector('input[name="'+nm+'"]:checked');return e?e.value:'';}
+  function monta(){
+    var tam=val('tam'),modo=val('modo'),b=document.getElementById('bairro').value.trim(),o=document.getElementById('obs').value.trim();
+    campoB.hidden=modo!=='entrega';
+    var item=q+' marmitex tamanho '+tam;
+    var t;
+    if(modo==='aqui') t='Olá, Bom Tempero! Vou almoçar aí hoje: '+q+(q>1?' pessoas':' pessoa')+'.';
+    else if(modo==='entrega') t='Olá, Bom Tempero! Queria pedir '+item+' com entrega'+(b?' no bairro '+b:'')+'. Vocês entregam aqui? Como fica?';
+    else t='Olá, Bom Tempero! Queria pedir '+item+' para buscar aí.';
+    if(o) t+='\nObservação: '+o;
+    if(modo!=='entrega') t+='\nQual o cardápio de hoje?';
+    env.href=wa(t);pm.textContent=t;
+  }
+  document.getElementById('menos').addEventListener('click',function(){if(q>1){q--;out.textContent=q;monta();}});
+  document.getElementById('mais').addEventListener('click',function(){if(q<30){q++;out.textContent=q;monta();}});
+  document.querySelectorAll('#comanda input,#comanda textarea').forEach(function(e){e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  monta();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>

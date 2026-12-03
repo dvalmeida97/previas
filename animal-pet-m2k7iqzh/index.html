@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Animal Pet · Clínica veterinária e pet shop no São Geraldo, Sete Lagoas</title>
+<meta name="description" content="Animal Pet, clínica veterinária e pet shop na Rua São José, 537, São Geraldo, Sete Lagoas. Marque atendimento, peça ração e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700;7..72,800&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --salvia:#E3EBE4; --salvia-2:#CFDDD2; --salvia-3:#9DB5A3; --papel:#F8FAF7;
+  --ameixa:#3A1F33; --ameixa-2:#52304A; --ameixa-3:#6B4462;
+  --pessego:#F7B38E; --pessego-2:#F49D6E;
+  --texto:#24151F; --suave:#4B5A4F; --linha:#C3D3C7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--salvia);color:var(--texto);font:400 16px/1.6 "Albert Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--ameixa);outline-offset:3px;border-radius:6px}
+.escuro :focus-visible,.escuro:focus-visible{outline-color:var(--pessego)}
+.previa{background:var(--ameixa);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+.serif{font-family:"Literata",Georgia,serif}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--salvia);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px/1 "Literata",serif;letter-spacing:-.02em}
+.marca small{display:block;font:500 11px "Albert Sans";letter-spacing:.08em;text-transform:uppercase;color:var(--suave);margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:8px;transition:background .2s,color .2s}
+nav a:hover{background:var(--salvia-2)}
+.btn-menu{display:none;border:1.5px solid var(--ameixa);background:var(--papel);border-radius:8px;padding:8px 14px;font:600 14px "Albert Sans";color:var(--ameixa);cursor:pointer}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--papel);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:13px 12px;font-size:16px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--pessego);color:var(--ameixa);font:700 16px "Albert Sans";text-decoration:none;padding:15px 22px;border-radius:10px;border:0;cursor:pointer;transition:background .2s,transform .12s}
+.btn:hover{background:var(--pessego-2)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--ameixa);box-shadow:inset 0 0 0 1.5px var(--ameixa)}
+.btn-linha:hover{background:var(--salvia-2)}
+.escuro .btn-linha{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.escuro .btn-linha:hover{background:var(--ameixa-2)}
+.seta{display:inline-block;transition:transform .2s}
+.btn:hover .seta{transform:translateX(3px)}
+
+/* rótulo de seção estilo prontuário */
+.rotulo{display:flex;align-items:center;gap:10px;font:600 12px "Albert Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin-bottom:14px}
+.rotulo b{font:800 13px "Literata",serif;letter-spacing:0;color:var(--ameixa);background:var(--papel);border:1px solid var(--linha);border-radius:6px;padding:1px 8px}
+.escuro .rotulo{color:#E7D3E0}
+.escuro .rotulo b{background:var(--pessego);border-color:var(--pessego)}
+h1,h2,h3{font-family:"Literata",Georgia,serif;margin:0}
+h2{font-weight:700;font-size:clamp(30px,4.4vw,46px);line-height:1.06;letter-spacing:-.025em}
+.exemplo{display:inline-block;font-size:13px;line-height:1.45;background:#FFF0E6;border:1px dashed #C46A3C;color:#6A3315;padding:6px 10px;border-radius:8px}
+
+/* capa */
+.capa{padding:44px 0 56px}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.capa h1{font-weight:800;font-size:clamp(38px,6.2vw,72px);line-height:1;letter-spacing:-.035em;margin-bottom:18px}
+.capa h1 em{font-style:italic;font-weight:500;color:var(--ameixa-3)}
+.capa .lead{font-size:18px;max-width:44ch;color:var(--suave);margin:0 0 26px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.ficha{background:var(--papel);border:1px solid var(--linha);border-radius:18px;position:relative;overflow:hidden}
+.ficha-arte{background:var(--ameixa);height:230px;position:relative}
+.ficha-arte svg{position:absolute;inset:0;width:100%;height:100%}
+.ficha-corpo{padding:20px 22px 22px;display:grid;gap:0}
+.ficha-linha{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.ficha-linha:last-child{border-bottom:0}
+.ficha-linha span:first-child{color:var(--suave);font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.ficha-linha strong{text-align:right}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8A3B2A;margin-right:7px;vertical-align:1px}
+.ponto.on{background:#1E7A45;box-shadow:0 0 0 4px rgba(30,122,69,.18)}
+.nota-num{font:800 28px/1 "Literata",serif}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.ficha{max-width:520px}}
+
+section{padding:72px 0}
+
+/* agendar */
+.agenda{background:var(--ameixa);color:#fff}
+.agenda .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.agenda h2{color:#fff;margin-bottom:14px}
+.agenda .intro p{color:#E7D3E0;margin:0 0 14px}
+.urgente{border-left:3px solid var(--pessego);padding:4px 0 4px 14px;color:#fff;font-size:15px;margin-top:22px}
+.urgente a{color:var(--pessego);font-weight:700}
+.form-ag{background:var(--ameixa-2);border-radius:18px;padding:26px;display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.campo>span{display:block;font-weight:600;font-size:14px;margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-block;padding:9px 15px;border-radius:999px;border:1.5px solid #8C6A84;font-size:15px;cursor:pointer;transition:background .15s,border-color .15s,color .15s;user-select:none}
+.chip span:hover{border-color:var(--pessego)}
+.chip input:checked+span{background:var(--pessego);border-color:var(--pessego);color:var(--ameixa);font-weight:700}
+.chip input:focus-visible+span{outline:3px solid var(--pessego);outline-offset:2px}
+.chip input:disabled+span{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.campo{display:block}
+.form-ag select,.form-ag input[type=text]{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid #8C6A84;background:var(--ameixa);color:#fff}
+.form-ag select:focus,.form-ag input[type=text]:focus{outline:none;border-color:var(--pessego)}
+.form-ag input::placeholder{color:#C9B3C3}
+.dica{font-size:13px;color:#E7D3E0;margin:6px 0 0}
+.previa-msg{background:var(--ameixa);border:1px dashed #8C6A84;border-radius:12px;padding:14px 16px;font-size:14px;color:#F3E6EE;white-space:pre-line}
+.previa-msg b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--pessego);margin-bottom:4px}
+.agenda .exemplo{background:transparent;border-color:#C9A2BE;color:#F3E6EE}
+@media (max-width:860px){.agenda .wrap{grid-template-columns:1fr;gap:26px}}
+@media (max-width:480px){.dupla{grid-template-columns:1fr}.form-ag{padding:20px}}
+
+/* as duas frentes */
+.frentes .topo{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.livro{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ameixa)}
+.pagina{padding:26px 28px 28px 0}
+.pagina+.pagina{padding:26px 0 28px 28px;border-left:1px solid var(--linha)}
+.pagina h3{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:6px}
+.pagina>p{color:var(--suave);margin:0 0 16px}
+.indice{list-style:none;margin:0 0 22px;padding:0;counter-reset:i}
+.indice li{counter-increment:i;display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--salvia-3)}
+.indice li::before{content:counter(i,decimal-leading-zero);font:700 13px "Literata",serif;color:var(--ameixa-3);min-width:22px}
+@media (max-width:760px){.livro{grid-template-columns:1fr}.pagina,.pagina+.pagina{padding:24px 0;border-left:0}.pagina+.pagina{border-top:1px solid var(--linha)}}
+
+/* pedido */
+.pedido{background:var(--papel);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.pedido .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.pedido h2{margin-bottom:14px}
+.pedido .intro p{color:var(--suave);margin:0 0 14px}
+.sacola{border:1.5px solid var(--ameixa);border-radius:18px;padding:24px;display:grid;gap:16px;background:#fff}
+.sacola label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.sacola input,.sacola select,.sacola textarea{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid var(--linha);border-radius:10px;background:var(--papel);color:var(--texto);width:100%}
+.sacola textarea{resize:vertical;min-height:84px}
+.sacola input:focus,.sacola select:focus,.sacola textarea:focus{outline:none;border-color:var(--ameixa)}
+.modo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.modo label{display:flex;gap:10px;align-items:flex-start;font-weight:500;border:1.5px solid var(--linha);border-radius:12px;padding:12px;cursor:pointer;transition:border-color .15s,background .15s}
+.modo label:has(input:checked){border-color:var(--ameixa);background:var(--salvia)}
+.modo input{accent-color:var(--ameixa);margin-top:4px;width:auto}
+.oculto{display:none!important}
+@media (max-width:860px){.pedido .wrap{grid-template-columns:1fr;gap:26px}}
+@media (max-width:480px){.modo{grid-template-columns:1fr}}
+
+/* avaliação */
+.voz .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.selo{width:180px;height:180px;border-radius:50%;background:var(--pessego);color:var(--ameixa);display:grid;place-content:center;text-align:center}
+.selo b{font:800 56px/1 "Literata",serif;letter-spacing:-.03em}
+.selo small{font-size:13px;font-weight:600;line-height:1.3}
+blockquote{margin:0}
+blockquote p{font:500 italic clamp(22px,3vw,32px)/1.3 "Literata",serif;margin:0 0 14px;letter-spacing:-.01em}
+blockquote footer{color:var(--suave);font-size:14px}
+@media (max-width:640px){.voz .wrap{grid-template-columns:1fr;gap:24px}.selo{width:150px;height:150px}.selo b{font-size:46px}}
+
+/* onde e quando */
+.onde .grade{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1.5px solid var(--ameixa);border-radius:18px;overflow:hidden;background:var(--papel)}
+.onde .lado{padding:30px}
+.onde .lado+.lado{border-left:1.5px solid var(--ameixa)}
+.agora{font:700 clamp(28px,4vw,40px)/1.1 "Literata",serif;letter-spacing:-.02em;margin:4px 0 6px}
+.prox{color:var(--suave);margin:0 0 22px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--linha)}
+.horas li:last-child{border-bottom:0}
+.horas li.hoje{font-weight:700;color:var(--ameixa)}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:500;color:var(--ameixa-3)}
+.endereco{font:700 26px/1.2 "Literata",serif;margin:0 0 6px}
+.mapa-arte{margin:20px 0 22px;border-radius:12px;background:var(--salvia);height:140px;position:relative;overflow:hidden}
+.mapa-arte svg{position:absolute;inset:0;width:100%;height:100%}
+.onde .acoes{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:820px){.onde .grade{grid-template-columns:1fr}.onde .lado+.lado{border-left:0;border-top:1.5px solid var(--ameixa)}.onde .lado{padding:24px}}
+
+footer.rodape{background:var(--ameixa);color:#E7D3E0;padding:36px 0 110px;font-size:14px}
+footer.rodape b{color:#fff;font:700 20px "Literata",serif;display:block;margin-bottom:6px}
+footer.rodape a{color:#fff}
+
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(36,21,31,.25)}
+.zap svg{width:20px;height:20px}
+@media (min-width:821px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+.balanco{transform-origin:50% 100%;animation:balanca 5s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .surge{opacity:1;transform:none;transition:none}
+  .balanco{animation:none}
+  .btn,.chip span,nav a,.seta{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a Animal Pet - Clínica veterinária e PetShop. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Animal Pet, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#3A1F33"/><path d="M15 9h6v6h6v6h-6v6h-6v-6H9v-6h6z" fill="#F7B38E"/><circle cx="18" cy="18" r="2.6" fill="#3A1F33"/></svg>
+      <span>Animal Pet<small>Clínica veterinária e pet shop</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#agendar">Marcar horário</a></li>
+      <li><a href="#frentes">Clínica e loja</a></li>
+      <li><a href="#pedido">Pedir ração</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa">
+    <div class="wrap">
+      <div>
+        <div class="rotulo"><b>R. São José, 537</b> São Geraldo · Sete Lagoas</div>
+        <h1>Clínica e pet shop <em>na mesma porta</em> do São Geraldo.</h1>
+        <p class="lead">Marque o atendimento do seu bicho, peça a ração de sempre e confira se a Animal Pet está aberta, tudo daqui, com a mensagem pronta no WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#agendar">Marcar horário <span class="seta" aria-hidden="true">→</span></a>
+          <a class="btn btn-linha" href="#pedido">Pedir ração ou produto</a>
+        </div>
+      </div>
+
+      <aside class="ficha surge" aria-label="Resumo: horário de hoje e avaliação">
+        <div class="ficha-arte" aria-hidden="true">
+          <svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice">
+            <g stroke="#52304A" stroke-width="1">
+              <line x1="0" y1="40" x2="400" y2="40"/><line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="160" x2="400" y2="160"/><line x1="0" y1="200" x2="400" y2="200"/>
+            </g>
+            <circle cx="292" cy="112" r="86" fill="#F7B38E"/>
+            <!-- gato sentado -->
+            <g fill="#3A1F33">
+              <path class="balanco" d="M318 214c34-4 46-30 34-52-6-11-18-13-24-6 10-2 17 6 13 18-5 15-18 22-33 24z"/>
+              <path d="M240 214c-6-36 4-70 28-84l40 0c22 16 30 50 22 84z"/>
+              <path d="M258 140l-6-40 22 22h22l22-22-6 40c0 22-18 34-27 34s-27-12-27-34z"/>
+            </g>
+            <g fill="#F7B38E"><ellipse cx="274" cy="138" rx="4" ry="5"/><ellipse cx="300" cy="138" rx="4" ry="5"/><path d="M283 150h8l-4 5z"/></g>
+            <!-- cão, só a cabeça, à esquerda -->
+            <g fill="#CFDDD2">
+              <path d="M70 214c0-40 22-66 56-66s56 26 56 66z"/>
+              <path d="M86 156c-14 6-24 30-16 46 10-6 18-22 22-36z"/>
+              <path d="M166 156c14 6 24 30 16 46-10-6-18-22-22-36z"/>
+            </g>
+            <g fill="#3A1F33"><circle cx="110" cy="182" r="5"/><circle cx="142" cy="182" r="5"/><ellipse cx="126" cy="200" rx="9" ry="6"/></g>
+            <path d="M40 30h14v14h14v14H54v14H40V58H26V44h14z" fill="#9DB5A3" opacity=".55"/>
+          </svg>
+        </div>
+        <div class="ficha-corpo">
+          <div class="ficha-linha"><span>Agora</span><strong><span class="ponto" id="ponto"></span><span id="status-curto">Horário</span></strong></div>
+          <div class="ficha-linha"><span>Hoje</span><strong id="hoje-txt">Seg a sex, 8h às 18h</strong></div>
+          <div class="ficha-linha"><span>Google</span><strong><span class="nota-num">4,8</span> · 215 avaliações<br><small style="font-weight:400;color:var(--suave)">consulta de 03/12/2026</small></strong></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="agenda escuro" id="agendar">
+    <div class="wrap">
+      <div class="intro surge">
+        <div class="rotulo"><b>1</b> Marcar horário</div>
+        <h2>Escolha o motivo, o dia e o período.</h2>
+        <p>O WhatsApp da Animal Pet abre com tudo escrito. A clínica vê a mensagem e responde por lá.</p>
+        <p class="exemplo">Motivos de exemplo: a clínica confirma o que atende.</p>
+        <p class="urgente">Se for urgente, ligue antes de sair de casa para confirmar se há veterinário disponível na hora: <a href="tel:+5531988058849">(31) 98805-8849</a>.</p>
+      </div>
+
+      <form class="form-ag surge" id="f-ag" onsubmit="return false" aria-label="Montar mensagem de agendamento">
+        <fieldset>
+          <legend>Motivo</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="motivo" value="uma consulta" checked><span>Consulta</span></label>
+            <label class="chip"><input type="radio" name="motivo" value="vacina"><span>Vacina</span></label>
+            <label class="chip"><input type="radio" name="motivo" value="banho"><span>Banho</span></label>
+            <label class="chip"><input type="radio" name="motivo" value="outro atendimento"><span>Outro</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Espécie</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="especie" value="cachorro" checked><span>Cachorro</span></label>
+            <label class="chip"><input type="radio" name="especie" value="gato"><span>Gato</span></label>
+            <label class="chip"><input type="radio" name="especie" value="outro bichinho"><span>Outro</span></label>
+          </div>
+        </fieldset>
+        <div class="dupla">
+          <label class="campo"><span>Porte</span>
+            <select id="a-porte"><option value="pequeno">Pequeno</option><option value="médio" selected>Médio</option><option value="grande">Grande</option><option value="filhote">Filhote</option><option value="">Não sei</option></select>
+          </label>
+          <label class="campo"><span>Nome do pet (opcional)</span>
+            <input type="text" id="a-nome" maxlength="40" placeholder="Ex.: Mel">
+          </label>
+        </div>
+        <div class="dupla">
+          <label class="campo"><span>Dia que prefere</span>
+            <select id="a-dia"></select>
+          </label>
+          <fieldset>
+            <legend>Período</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="periodo" value="de manhã" checked><span>Manhã</span></label>
+              <label class="chip"><input type="radio" name="periodo" value="à tarde" id="p-tarde"><span>Tarde</span></label>
+            </div>
+            <p class="dica" id="dica-sab" hidden>Sábado vai até as 13h, então só manhã.</p>
+          </fieldset>
+        </div>
+        <div class="previa-msg" aria-live="polite"><b>Como a mensagem sai</b><span id="a-texto"></span></div>
+        <a class="btn" id="a-enviar" href="https://wa.me/5531988058849" target="_blank" rel="noopener">Abrir no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+      </form>
+    </div>
+  </section>
+
+  <section class="frentes" id="frentes">
+    <div class="wrap">
+      <div class="topo surge">
+        <div><div class="rotulo"><b>2</b> Clínica e loja</div><h2>Dois balcões, um endereço.</h2></div>
+        <span class="exemplo">Lista de exemplo: a Animal Pet confirma o que oferece antes de publicar.</span>
+      </div>
+      <div class="livro">
+        <article class="pagina surge">
+          <h3>Clínica veterinária</h3>
+          <p>Atendimento com hora combinada pelo WhatsApp. Valores, só com a clínica.</p>
+          <ol class="indice"><li>Consultas</li><li>Vacinas</li><li>Retornos</li><li>Orientação para filhotes</li></ol>
+          <a class="btn btn-linha" href="#agendar">Marcar horário</a>
+        </article>
+        <article class="pagina surge">
+          <h3>Pet shop</h3>
+          <p>Para comprar na loja ou perguntar pelo WhatsApp se tem.</p>
+          <ol class="indice"><li>Rações</li><li>Petiscos</li><li>Higiene e banho</li><li>Acessórios</li></ol>
+          <a class="btn btn-linha" href="#pedido">Pedir ração ou produto</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pedido" id="pedido">
+    <div class="wrap">
+      <div class="intro surge">
+        <div class="rotulo"><b>3</b> Pedir ração ou produto</div>
+        <h2>A ração está no fim? Deixe o pedido escrito.</h2>
+        <p>Diga o que precisa e se vai buscar. Quem prefere receber em casa pode perguntar se há entrega para o seu bairro. A loja vê a mensagem e responde.</p>
+        <p class="exemplo">Sem preços aqui de propósito: valores de exemplo seriam "sob consulta".</p>
+      </div>
+      <form class="sacola surge" id="f-ped" onsubmit="return false" aria-label="Montar pedido de ração ou produto">
+        <label>O que você precisa
+          <textarea id="p-item" maxlength="300" placeholder="Ex.: a ração que eu sempre levo, saco de 10 kg"></textarea>
+        </label>
+        <label>Para
+          <select id="p-pet"><option>Cachorro</option><option>Gato</option><option>Outro bichinho</option></select>
+        </label>
+        <fieldset>
+          <legend style="font-size:14px;font-weight:600;margin-bottom:8px">Como prefere</legend>
+          <div class="modo">
+            <label><input type="radio" name="modo" value="buscar" checked><span>Vou buscar na loja</span></label>
+            <label><input type="radio" name="modo" value="entrega"><span>Queria saber se tem entrega</span></label>
+          </div>
+        </fieldset>
+        <label id="p-bairro-w" class="oculto">Seu bairro
+          <input type="text" id="p-bairro" maxlength="60" autocomplete="address-level3" placeholder="Ex.: São Geraldo">
+        </label>
+        <a class="btn" id="p-enviar" href="https://wa.me/5531988058849" target="_blank" rel="noopener">Mandar pedido no WhatsApp <span class="seta" aria-hidden="true">→</span></a>
+      </form>
+    </div>
+  </section>
+
+  <section class="voz">
+    <div class="wrap surge">
+      <div class="selo" aria-label="Nota 4,8 no Google, 215 avaliações"><b>4,8</b><small>215 avaliações<br>no Google</small></div>
+      <blockquote>
+        <p>“Uma clínica impecável; as recepcionistas são maravilhosas; cuidaram da minha gatinha muito bem.”</p>
+        <footer>Avaliação no Google · nota e trecho da consulta de 03/12/2026</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="rotulo surge"><b>4</b> Horário e endereço</div>
+      <div class="grade surge">
+        <div class="lado">
+          <span><span class="ponto" id="ponto2"></span><span id="status-rot">Horário</span></span>
+          <p class="agora" id="agora">Seg a sex, 8h às 18h</p>
+          <p class="prox" id="prox">Sábado até as 13h. Domingo fechado.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 13h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="lado">
+          <p class="endereco">R. São José, 537</p>
+          <p style="margin:0;color:var(--suave)">São Geraldo · Sete Lagoas · MG · 35700-209</p>
+          <div class="mapa-arte" aria-hidden="true">
+            <svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMid slice">
+              <g stroke="#F8FAF7" stroke-width="14" fill="none"><path d="M-10 92H410"/><path d="M120 -10V150"/><path d="M290 -10L250 150"/></g>
+              <g stroke="#CFDDD2" stroke-width="6" fill="none"><path d="M-10 30C80 40 160 20 410 44"/></g>
+              <circle cx="205" cy="70" r="16" fill="#3A1F33"/><circle cx="205" cy="70" r="6" fill="#F7B38E"/>
+            </svg>
+          </div>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Animal+Pet+R.+S%C3%A3o+Jos%C3%A9%2C+537+S%C3%A3o+Geraldo+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa <span class="seta" aria-hidden="true">→</span></a>
+            <a class="btn btn-linha" id="z-onde" href="https://wa.me/5531988058849" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape escuro">
+  <div class="wrap">
+    <b>Animal Pet - Clínica veterinária e PetShop</b>
+    R. São José, 537 · São Geraldo · Sete Lagoas - MG · 35700-209<br>
+    WhatsApp <a href="https://wa.me/5531988058849?text=Ol%C3%A1%2C%20Animal%20Pet!" target="_blank" rel="noopener">(31) 98805-8849</a> · Seg a sex 8h às 18h · Sáb 8h às 13h · Dom fechado
+  </div>
+</footer>
+
+<a class="btn zap" href="https://wa.me/5531988058849?text=Ol%C3%A1%2C%20Animal%20Pet!" target="_blank" rel="noopener" aria-label="Falar com a Animal Pet no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var ZAP='5531988058849';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (Brasília)
+  var HOR={0:null,1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,13]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var CURTO=['dom','seg','ter','qua','qui','sex','sáb'];
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60,hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  function proxAbre(){
+    for(var i=0;i<8;i++){
+      var dd=(d+i)%7,x=HOR[dd];
+      if(!x)continue;
+      if(i===0&&h<x[0])return 'Abre hoje às '+x[0]+'h.';
+      if(i===0)continue;
+      return 'Abre '+(i===1?'amanhã':(dd===1?'segunda':DIAS[dd]))+' às '+x[0]+'h.';
+    }
+    return '';
+  }
+  ['ponto','ponto2'].forEach(function(i){$(i).classList.toggle('on',aberto);});
+  $('status-curto').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('status-rot').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('hoje-txt').textContent=hj?(CURTO[d].charAt(0).toUpperCase()+CURTO[d].slice(1)+', '+hj[0]+'h às '+hj[1]+'h'):'Domingo, fechado';
+  if(aberto){
+    var falta=hj[1]-h, hh=Math.floor(falta), mm=Math.round((falta-hh)*60);
+    $('agora').textContent='Aberto até as '+hj[1]+'h';
+    $('prox').textContent=falta<=1?'Fecha em '+(hh?hh+'h ':'')+mm+' min. Se for passar, vale avisar pelo WhatsApp.':'Hoje fecha às '+hj[1]+'h. Sábado vai até as 13h.';
+  }else{
+    $('agora').textContent='Fechado agora';
+    $('prox').textContent=proxAbre()+' Dá para deixar a mensagem no WhatsApp.';
+  }
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // dias para agendar (próximos 6 dias com expediente)
+  var dia=$('a-dia');
+  dia.add(new Option('O primeiro que tiver','primeiro'));
+  for(var i=0,c=0;c<6&&i<14;i++){
+    var t=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i),wd=t.getDay(),x=HOR[wd];
+    if(!x)continue;
+    if(i===0&&h>=x[1]-1)continue;
+    var dt=('0'+t.getDate()).slice(-2)+'/'+('0'+(t.getMonth()+1)).slice(-2);
+    var o=new Option((i===0?'Hoje':i===1?'Amanhã':CURTO[wd].charAt(0).toUpperCase()+CURTO[wd].slice(1))+', '+dt,(i===0?'hoje':i===1?'amanhã':DIAS[wd])+' ('+dt+')');
+    o.dataset.wd=wd; dia.add(o); c++;
+  }
+
+  // agendar
+  var fa=$('f-ag'),tarde=$('p-tarde'),dica=$('dica-sab');
+  function val(nm){var r=fa.querySelector('input[name="'+nm+'"]:checked');return r?r.value:'';}
+  function montaAg(){
+    var op=dia.options[dia.selectedIndex],sab=op&&op.dataset.wd==='6';
+    tarde.disabled=sab; dica.hidden=!sab;
+    if(sab&&tarde.checked){fa.querySelector('input[name="periodo"][value="de manhã"]').checked=true;}
+    var nome=$('a-nome').value.trim(),porte=$('a-porte').value,esp=val('especie');
+    var quem=(esp==='outro bichinho'?'o meu bichinho':'o meu '+esp)+(nome?' '+nome:'')+(porte?(porte==='filhote'?' (filhote)':' (porte '+porte+')'):'');
+    var quando=dia.value==='primeiro'?'no primeiro dia que tiver, '+val('periodo'):dia.value+', '+val('periodo');
+    var txt='Olá, Animal Pet! Queria marcar '+val('motivo')+' para '+quem+'.\nPrefiro '+quando+'.\nVocês têm horário?';
+    $('a-texto').textContent=txt; $('a-enviar').href=wa(txt);
+  }
+  fa.addEventListener('input',montaAg); fa.addEventListener('change',montaAg); montaAg();
+
+  // pedido
+  var fp=$('f-ped'),bw=$('p-bairro-w');
+  function montaPed(){
+    var modo=fp.querySelector('input[name="modo"]:checked').value,item=$('p-item').value.trim(),b=$('p-bairro').value.trim();
+    bw.classList.toggle('oculto',modo!=='entrega');
+    var txt='Olá, Animal Pet! Queria fazer um pedido para o meu '+($('p-pet').value==='Outro bichinho'?'bichinho':$('p-pet').value.toLowerCase())+'.'
+      +(item?'\nPreciso de: '+item:'\nQueria saber sobre ração e produtos.')
+      +(modo==='buscar'?'\nVou buscar na loja.':'\nVocês fazem entrega'+(b?' no '+b:'')+'?')
+      +'\nTem disponível? Qual o valor?';
+    $('p-enviar').href=wa(txt);
+  }
+  fp.addEventListener('input',montaPed); fp.addEventListener('change',montaPed); montaPed();
+
+  $('z-onde').href=wa('Olá, Animal Pet! Queria confirmar se vocês estão atendendo hoje.');
+
+  // revelação
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  }else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

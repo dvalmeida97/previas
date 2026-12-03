@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>QG du Corte · Barbearia na Rua Santana, Boa Vista, Sete Lagoas</title>
+<meta name="description" content="Barbearia QG du Corte na Rua Santana, 37, Boa Vista, Sete Lagoas. Peça seu horário pelo WhatsApp: terça a sexta das 9h às 19h, sábado das 9h às 15h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordo:#3B0F18; --bordo-2:#4E1722; --bordo-3:#6A2331;
+  --creme:#F2E8D5; --creme-2:#E6D8BD; --papel:#FBF6EC;
+  --latao:#BE9A52; --latao-claro:#D3B477; --latao-texto:#76591C;
+  --tinta:#2A0A11; --suave:#5E4A44; --rosado:#E3CFC4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 16px/1.6 "Libre Franklin",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--latao);outline-offset:3px}
+.claro :focus-visible,.claro:focus-visible{outline-color:var(--bordo)}
+.previa{background:var(--tinta);color:var(--creme);font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+.versal{font:700 12px/1.2 "Libre Franklin",sans-serif;letter-spacing:.22em;text-transform:uppercase}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--bordo);color:var(--creme);border-bottom:3px double var(--latao)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px/1 "Abril Fatface",serif;letter-spacing:.01em}
+.marca small{font:700 10px "Libre Franklin";letter-spacing:.24em;text-transform:uppercase;color:var(--latao-claro);display:block;margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--latao);color:var(--latao-claro)}
+.btn-menu{display:none;border:2px solid var(--latao);background:none;color:var(--creme);padding:7px 14px;font:700 13px "Libre Franklin";letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--bordo);border-bottom:3px double var(--latao);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 18px}
+  nav a{padding:13px 6px;border-bottom:1px solid var(--bordo-3)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--latao);color:var(--tinta);font:800 15px/1.2 "Libre Franklin";letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:16px 22px;border:2px solid var(--latao);cursor:pointer;transition:background .2s,transform .12s,box-shadow .12s;box-shadow:4px 4px 0 var(--tinta)}
+.btn:hover{background:var(--latao-claro)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+.btn-linha{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+.btn-linha:hover{background:var(--creme);color:var(--bordo)}
+.btn-linha:active{transform:scale(.98)}
+.btn-bordo{background:var(--bordo);color:var(--creme);border-color:var(--bordo);box-shadow:4px 4px 0 var(--latao)}
+.btn-bordo:hover{background:var(--bordo-3)}
+
+/* capa: letreiro */
+.capa{background:var(--bordo);color:var(--creme);position:relative;overflow:hidden;padding:52px 0 64px}
+.capa::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(190,154,82,.06) 46px 47px);pointer-events:none}
+.capa .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.placa{border:2px solid var(--latao);padding:34px 30px 30px;position:relative}
+.placa::before{content:"";position:absolute;inset:7px;border:1px solid rgba(190,154,82,.55);pointer-events:none}
+.placa .canto{position:absolute;width:18px;height:18px;background:var(--latao);transform:rotate(45deg)}
+.c1{top:-10px;left:-10px}.c2{top:-10px;right:-10px}.c3{bottom:-10px;left:-10px}.c4{bottom:-10px;right:-10px}
+.placa .versal{color:var(--latao-claro)}
+.placa h1{font:400 clamp(58px,13vw,148px)/.86 "Abril Fatface",serif;margin:16px 0 6px;letter-spacing:-.01em}
+.placa h1 em{font-style:normal;color:var(--latao)}
+.placa .sob{font:400 clamp(22px,3.4vw,34px)/1.1 "Abril Fatface",serif;margin:0 0 20px;color:var(--rosado)}
+.placa p{max-width:44ch;margin:0 0 26px;color:var(--rosado);font-size:17px}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.filete{display:flex;align-items:center;gap:12px;margin:0 0 4px;color:var(--latao)}
+.filete i{flex:1;height:1px;background:currentColor;opacity:.6}
+
+/* poste */
+.coluna-poste{display:flex;flex-direction:column;align-items:center;gap:22px}
+.poste{width:96px;height:300px;position:relative}
+.poste .vidro{position:absolute;left:18px;right:18px;top:40px;bottom:40px;overflow:hidden;border-left:2px solid var(--latao);border-right:2px solid var(--latao)}
+.poste .listras{position:absolute;left:0;right:0;top:-120px;height:440px;background:repeating-linear-gradient(-35deg,var(--creme) 0 16px,var(--bordo-3) 16px 32px,var(--latao) 32px 38px,var(--bordo-3) 38px 54px);animation:sobe 6s linear infinite}
+@keyframes sobe{to{transform:translateY(64px)}}
+.poste .tampa{position:absolute;left:8px;right:8px;height:40px;background:var(--latao);border-radius:40px 40px 4px 4px}
+.poste .tampa.b{bottom:0;border-radius:4px 4px 40px 40px}
+.poste .tampa::after{content:"";position:absolute;left:10px;right:10px;height:4px;background:var(--bordo);opacity:.45}
+.poste .tampa.t::after{bottom:8px}.poste .tampa.b::after{top:8px}
+.quadro{background:var(--tinta);border:1px solid var(--bordo-3);padding:20px 22px;width:100%;max-width:300px}
+.quadro .versal{color:var(--latao-claro)}
+.status{display:flex;align-items:center;gap:10px;font:400 28px/1.1 "Abril Fatface",serif;margin:10px 0 4px}
+.luz{width:12px;height:12px;border-radius:50%;background:#8C7A74;flex:none}
+.luz.on{background:#7FD08A;box-shadow:0 0 0 4px rgba(127,208,138,.22)}
+.quadro p{margin:0;color:var(--rosado);font-size:15px}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr}
+  .coluna-poste{flex-direction:row;align-items:stretch}
+  .poste{width:64px;height:auto;min-height:180px;flex:none}
+  .poste .vidro{left:12px;right:12px;top:30px;bottom:30px}
+  .poste .tampa{height:30px;left:4px;right:4px}
+  .quadro{max-width:none}
+}
+@media (max-width:420px){.placa{padding:28px 20px 24px}}
+
+/* seções */
+section{padding:76px 0}
+.cab{margin-bottom:30px;max-width:640px}
+.cab .versal{color:var(--latao-texto)}
+h2{font:400 clamp(34px,5.4vw,58px)/1 "Abril Fatface",serif;margin:10px 0 12px;letter-spacing:-.005em;color:var(--bordo)}
+.cab p{margin:0;color:var(--suave);font-size:17px}
+.exemplo{display:inline-block;font-size:13px;font-weight:500;background:var(--papel);border:1px dashed var(--latao-texto);padding:6px 12px;color:var(--latao-texto)}
+
+/* pedir horário */
+.pedido{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border:2px solid var(--bordo);background:var(--papel)}
+.pedido .lado{background:var(--bordo);color:var(--creme);padding:34px 30px;display:flex;flex-direction:column;gap:16px}
+.pedido .lado h2{color:var(--creme);margin:0}
+.pedido .lado p{margin:0;color:var(--rosado)}
+.pedido .lado .versal{color:var(--latao-claro)}
+.passos{list-style:none;margin:6px 0 0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--bordo-3);color:var(--rosado);font-size:15px}
+.passos li::before{content:counter(p,upper-roman);font:400 20px/1 "Abril Fatface";color:var(--latao);min-width:30px}
+form.claro{padding:30px;display:grid;gap:24px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font:800 13px "Libre Franklin";letter-spacing:.16em;text-transform:uppercase;color:var(--bordo);margin-bottom:12px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:block;border:2px solid var(--creme-2);background:#fff;padding:10px 14px;font-weight:500;font-size:15px;cursor:pointer;transition:border-color .15s,background .15s,color .15s;line-height:1.25;text-align:center}
+.chip span small{display:block;font-size:12px;color:var(--suave);font-weight:400}
+.chip input:checked+span{background:var(--bordo);border-color:var(--bordo);color:var(--creme)}
+.chip input:checked+span small{color:var(--rosado)}
+.chip span:hover{border-color:var(--bordo-3)}
+.chip input:focus-visible+span{outline:3px solid var(--bordo);outline-offset:2px}
+.outra{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:var(--suave)}
+input[type=date],input[type=text]{font:inherit;color:var(--tinta);padding:11px 13px;border:2px solid var(--creme-2);background:#fff;min-width:0}
+input[type=date]:focus,input[type=text]:focus{border-color:var(--bordo);outline:none}
+.erro{color:#9B1C1C;font-size:14px;font-weight:500;margin:8px 0 0;min-height:0}
+.erro:empty{display:none}
+label.campo{display:grid;gap:8px;font:800 13px "Libre Franklin";letter-spacing:.16em;text-transform:uppercase;color:var(--bordo)}
+label.campo input{letter-spacing:0;text-transform:none;font-weight:400}
+.previa-msg{background:var(--creme);border-left:4px solid var(--latao);padding:14px 16px;font-size:14px;white-space:pre-line;color:var(--suave)}
+.previa-msg b{display:block;color:var(--bordo);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+@media (max-width:860px){.pedido{grid-template-columns:1fr}form.claro{padding:24px 18px}.pedido .lado{padding:28px 20px}}
+
+/* tabela de serviços */
+.tabela-sec{background:var(--papel);border-top:1px solid var(--creme-2);border-bottom:1px solid var(--creme-2)}
+.tabela-grade{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.letreiro{background:var(--tinta);color:var(--creme);padding:34px 30px;border:6px solid var(--bordo-2);outline:2px solid var(--latao);outline-offset:-14px}
+.letreiro h3{font:400 30px/1 "Abril Fatface";text-align:center;margin:6px 0 4px;color:var(--latao-claro)}
+.letreiro .versal{display:block;text-align:center;color:var(--rosado);margin-bottom:22px}
+.linha-s{display:flex;align-items:baseline;gap:10px;padding:13px 0}
+.linha-s .nome{font:400 22px/1.15 "Abril Fatface"}
+.linha-s .pontos{flex:1;border-bottom:2px dotted rgba(211,180,119,.55);transform:translateY(-5px);min-width:16px}
+.linha-s .preco{font-weight:700;color:var(--latao-claro);white-space:nowrap}
+.linha-s button{background:none;border:1px solid var(--latao);color:var(--creme);font:700 11px "Libre Franklin";letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;cursor:pointer;transition:background .15s,color .15s;white-space:nowrap}
+.linha-s button:hover,.linha-s button:focus-visible{background:var(--latao);color:var(--tinta)}
+.letreiro .rodape{margin:18px 0 0;font-size:13px;color:var(--rosado);text-align:center}
+.nota{display:grid;gap:18px}
+.nota .num{font:400 clamp(84px,14vw,132px)/.85 "Abril Fatface";color:var(--bordo)}
+.nota .num small{font:700 15px "Libre Franklin";color:var(--suave);letter-spacing:0;margin-left:10px;vertical-align:top;display:inline-block;max-width:16ch;line-height:1.35;margin-top:14px}
+blockquote{margin:0;border-top:3px double var(--bordo);border-bottom:3px double var(--bordo);padding:20px 0}
+blockquote p{font:400 clamp(24px,3.2vw,32px)/1.15 "Abril Fatface";margin:0 0 10px;color:var(--tinta)}
+blockquote cite{font-style:normal;font-size:14px;color:var(--suave)}
+@media (max-width:860px){.tabela-grade{grid-template-columns:1fr}.letreiro{padding:30px 22px}}
+@media (max-width:420px){.linha-s{flex-wrap:wrap}.linha-s .nome{font-size:20px}.linha-s button{margin-left:auto}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.cartao{border:2px solid var(--bordo);background:var(--papel);padding:28px}
+.cartao h3{font:400 30px/1.05 "Abril Fatface";margin:6px 0 10px;color:var(--bordo)}
+.cartao .versal{color:var(--latao-texto)}
+.cartao p{margin:0 0 20px;color:var(--suave)}
+.horas{list-style:none;margin:8px 0 0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--creme-2)}
+.horas li.fechado span:last-child{color:var(--suave)}
+.horas li.hoje{font-weight:700;color:var(--bordo);background:linear-gradient(90deg,var(--creme) 0,transparent);padding-left:10px;border-left:4px solid var(--latao)}
+@media (max-width:760px){.onde{grid-template-columns:1fr}.cartao{padding:24px 20px}}
+
+footer{background:var(--bordo);color:var(--rosado);padding:40px 0 110px;font-size:14px;border-top:3px double var(--latao)}
+footer b{color:var(--creme);font:400 24px "Abril Fatface";display:block;margin-bottom:6px}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none;padding:14px 18px}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .poste .listras{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip span,nav a,.linha-s button{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para o QG du Corte Barbearia e Tabacaria. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="QG du Corte, início">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#BE9A52" stroke-width="2"/><path d="M10 11l14 12M24 11L10 23" stroke="#F2E8D5" stroke-width="2.2" stroke-linecap="round"/><circle cx="9" cy="10" r="2.6" fill="none" stroke="#BE9A52" stroke-width="1.8"/><circle cx="25" cy="10" r="2.6" fill="none" stroke="#BE9A52" stroke-width="1.8"/></svg>
+      <span>QG du Corte<small>Barbearia · Boa Vista</small></span>
+    </a>
+    <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#horario">Pedir horário</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap">
+      <div class="placa">
+        <i class="canto c1" aria-hidden="true"></i><i class="canto c2" aria-hidden="true"></i><i class="canto c3" aria-hidden="true"></i><i class="canto c4" aria-hidden="true"></i>
+        <div class="filete versal"><span>Rua Santana, 37 · Sete Lagoas</span><i></i></div>
+        <h1>QG <em>du</em><br>Corte</h1>
+        <p class="sob">Barbearia no Boa Vista.</p>
+        <p>Escolha o serviço, o dia e o período aqui mesmo. O WhatsApp abre com o pedido escrito, e a barbearia vê e responde.</p>
+        <div class="acoes">
+          <a class="btn" href="#horario">Pedir horário</a>
+          <a class="btn btn-linha" href="#onde">Como chegar</a>
+        </div>
+      </div>
+      <div class="coluna-poste surge">
+        <div class="poste" aria-hidden="true">
+          <div class="tampa t"></div>
+          <div class="vidro"><div class="listras"></div></div>
+          <div class="tampa b"></div>
+        </div>
+        <div class="quadro" aria-live="polite">
+          <span class="versal">Quadro do dia</span>
+          <div class="status"><span class="luz" id="luz"></span><span id="status-txt">Horário</span></div>
+          <p id="status-det">Terça a sexta, 9h às 19h · Sábado, 9h às 15h</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="horario">
+    <div class="wrap">
+      <div class="pedido surge">
+        <div class="lado">
+          <span class="versal">Pedido de horário</span>
+          <h2>Marque a cadeira sem ficar no vai e volta.</h2>
+          <p>Três escolhas e a mensagem sai pronta para o WhatsApp do QG. A confirmação do horário vem pela conversa.</p>
+          <ol class="passos">
+            <li>Serviço que você quer</li>
+            <li>Dia: de terça a sábado</li>
+            <li>Período do dia</li>
+          </ol>
+        </div>
+        <form class="claro" id="f-horario" onsubmit="return false" novalidate>
+          <fieldset>
+            <legend>Serviço <span class="exemplo" style="margin-left:6px;letter-spacing:0;text-transform:none;font-weight:500">opções de exemplo</span></legend>
+            <div class="chips" id="g-serv">
+              <label class="chip"><input type="radio" name="serv" value="Corte" checked><span>Corte</span></label>
+              <label class="chip"><input type="radio" name="serv" value="Barba"><span>Barba</span></label>
+              <label class="chip"><input type="radio" name="serv" value="Corte + barba"><span>Corte + barba</span></label>
+              <label class="chip"><input type="radio" name="serv" value="Sobrancelha"><span>Sobrancelha</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Dia</legend>
+            <div class="chips" id="g-dia"></div>
+            <div class="outra">
+              <label for="outra-data">Outra data:</label>
+              <input type="date" id="outra-data" aria-describedby="erro-data">
+            </div>
+            <p class="erro" id="erro-data" role="alert"></p>
+          </fieldset>
+          <fieldset>
+            <legend>Período</legend>
+            <div class="chips" id="g-per">
+              <label class="chip"><input type="radio" name="per" value="manhã" checked><span>Manhã<small>9h às 12h</small></span></label>
+              <label class="chip"><input type="radio" name="per" value="tarde"><span>Tarde<small id="tarde-h">12h às 19h</small></span></label>
+              <label class="chip"><input type="radio" name="per" value="qualquer horário"><span>Tanto faz<small>o que tiver livre</small></span></label>
+            </div>
+          </fieldset>
+          <label class="campo">Seu nome (opcional)<input type="text" id="nome" autocomplete="given-name" placeholder="Como te chamam no QG"></label>
+          <div class="previa-msg" id="msg" aria-live="polite"><b>Mensagem que vai sair</b><span id="msg-txt"></span></div>
+          <a class="btn btn-bordo" id="enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="tabela-sec">
+    <div class="wrap tabela-grade">
+      <div class="letreiro surge">
+        <span class="versal" style="margin-bottom:6px">Tabela da casa</span>
+        <h3>Serviços</h3>
+        <span class="versal">QG du Corte</span>
+        <div class="linha-s"><span class="nome">Corte</span><span class="pontos"></span><span class="preco">R$ 00,00</span><button type="button" data-s="Corte">Pedir</button></div>
+        <div class="linha-s"><span class="nome">Barba</span><span class="pontos"></span><span class="preco">R$ 00,00</span><button type="button" data-s="Barba">Pedir</button></div>
+        <div class="linha-s"><span class="nome">Corte + barba</span><span class="pontos"></span><span class="preco">R$ 00,00</span><button type="button" data-s="Corte + barba">Pedir</button></div>
+        <div class="linha-s"><span class="nome">Sobrancelha</span><span class="pontos"></span><span class="preco">sob consulta</span><button type="button" data-s="Sobrancelha">Pedir</button></div>
+        <p class="rodape">Serviços e preços de exemplo: aqui entram os de vocês.</p>
+      </div>
+      <div class="nota surge">
+        <div class="cab" style="margin:0">
+          <span class="versal">Quem passou por lá</span>
+          <h2>A cadeira fala por si.</h2>
+        </div>
+        <div class="num">4,7<small>no Google, 15 avaliações (consulta de 03/12/2026)</small></div>
+        <blockquote>
+          <p>“Excelente barbearia, local limpo e organizado!”</p>
+          <cite>Avaliação no Google</cite>
+        </blockquote>
+        <div><a class="btn btn-bordo" href="#horario">Pedir meu horário</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="versal">Endereço do QG</span>
+        <h2>Rua Santana, 37.</h2>
+        <p>Boa Vista, Sete Lagoas. Segunda e domingo a porta fica fechada.</p>
+      </div>
+      <div class="onde">
+        <div class="cartao surge">
+          <span class="versal">Como chegar</span>
+          <h3>R. Santana, 37 · Boa Vista</h3>
+          <p>Sete Lagoas · MG · 35700-108</p>
+          <div class="acoes">
+            <a class="btn btn-bordo" href="https://www.google.com/maps/search/?api=1&amp;query=QG+du+Corte+Barbearia+R.+Santana+37+Boa+Vista+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn" id="zap-onde" href="https://wa.me/5531996664918?text=Ol%C3%A1%2C%20QG%20du%20Corte!%20Estou%20indo%20a%C3%AD%20na%20Rua%20Santana%2C%2037." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="cartao surge">
+          <span class="versal" id="status-2">Horário de funcionamento</span>
+          <ul class="horas" id="horas">
+            <li data-d="1" class="fechado"><span>Segunda</span><span>Fechado</span></li>
+            <li data-d="2"><span>Terça</span><span>9h às 19h</span></li>
+            <li data-d="3"><span>Quarta</span><span>9h às 19h</span></li>
+            <li data-d="4"><span>Quinta</span><span>9h às 19h</span></li>
+            <li data-d="5"><span>Sexta</span><span>9h às 19h</span></li>
+            <li data-d="6"><span>Sábado</span><span>9h às 15h</span></li>
+            <li data-d="0" class="fechado"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>QG du Corte Barbearia e Tabacaria</b>R. Santana, 37 · Boa Vista · Sete Lagoas · MG · 35700-108 · WhatsApp (31) 99666-4918</div></footer>
+<a class="btn zap" href="https://wa.me/5531996664918?text=Ol%C3%A1%2C%20QG%20du%20Corte!%20Queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar com o QG du Corte no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531996664918';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (America/Sao_Paulo): [abre, fecha] por dia da semana
+  var H={0:null,1:null,2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[9,15]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60;
+  var hj=H[d],aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  var txt,det;
+  if(aberto){txt='Aberto agora';det='Hoje até as '+hj[1]+'h.';}
+  else{
+    txt='Fechado agora';
+    if(hj&&h<hj[0]) det='Hoje abre às '+hj[0]+'h.';
+    else{var k=1;while(!H[(d+k)%7])k++;var nd=(d+k)%7;det='Abre '+(k===1?'amanhã ('+NOMES[nd]+')':NOMES[nd])+' às '+H[nd][0]+'h.';}
+  }
+  document.getElementById('luz').classList.toggle('on',aberto);
+  document.getElementById('status-txt').textContent=txt;
+  document.getElementById('status-det').textContent=det+' Terça a sexta, 9h às 19h · Sábado, 9h às 15h.';
+  document.getElementById('status-2').textContent='Horário · '+txt.toLowerCase();
+  var li=document.querySelector('#horas li[data-d="'+d+'"]');if(li)li.classList.add('hoje');
+
+  // dias disponíveis (terça a sábado), próximos 8
+  function dd(n){return (n<10?'0':'')+n;}
+  function rotulo(dt){return dd(dt.getDate())+'/'+dd(dt.getMonth()+1);}
+  function iso(dt){return dt.getFullYear()+'-'+dd(dt.getMonth()+1)+'-'+dd(dt.getDate());}
+  var gDia=document.getElementById('g-dia'),base=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
+  var dias=[],i=0;
+  while(dias.length<8&&i<20){
+    var dt=new Date(base);dt.setDate(base.getDate()+i);var w=dt.getDay();
+    if(H[w]&&!(i===0&&h>=H[w][1]-1)) dias.push({dt:dt,hoje:i===0,amanha:i===1});
+    i++;
+  }
+  dias.forEach(function(o,idx){
+    var w=o.dt.getDay(),nome=o.hoje?'Hoje':(o.amanha?'Amanhã':NOMES[w].charAt(0).toUpperCase()+NOMES[w].slice(1));
+    var lab=document.createElement('label');lab.className='chip';
+    lab.innerHTML='<input type="radio" name="dia" value="'+iso(o.dt)+'"'+(idx===0?' checked':'')+'><span>'+nome+'<small>'+rotulo(o.dt)+'</small></span>';
+    gDia.appendChild(lab);
+  });
+  var outra=document.getElementById('outra-data'),erro=document.getElementById('erro-data');
+  outra.min=iso(base);
+  var dtOutra=null;
+  function parse(v){var p=v.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+  outra.addEventListener('change',function(){
+    erro.textContent='';dtOutra=null;
+    if(!outra.value){monta();return;}
+    var x=parse(outra.value);
+    if(!H[x.getDay()]){erro.textContent='Nesse dia ('+NOMES[x.getDay()]+') o QG fica fechado. Escolha de terça a sábado.';outra.value='';}
+    else if(x<base){erro.textContent='Essa data já passou. Escolha uma data a partir de hoje.';outra.value='';}
+    else{dtOutra=x;gDia.querySelectorAll('input').forEach(function(r){r.checked=false;});}
+    monta();
+  });
+  gDia.addEventListener('change',function(){outra.value='';dtOutra=null;erro.textContent='';monta();});
+
+  function val(n){var r=document.querySelector('input[name="'+n+'"]:checked');return r?r.value:'';}
+  var env=document.getElementById('enviar'),msg=document.getElementById('msg-txt'),tardeH=document.getElementById('tarde-h');
+  function diaEscolhido(){
+    if(dtOutra) return dtOutra;
+    var v=val('dia');return v?parse(v):null;
+  }
+  function monta(){
+    var x=diaEscolhido();
+    tardeH.textContent=(x&&x.getDay()===6)?'12h às 15h (sábado)':'12h às 19h';
+    var diaTxt=x?(NOMES[x.getDay()]+', '+rotulo(x)):'a combinar';
+    var nome=document.getElementById('nome').value.trim();
+    var t='Olá, QG du Corte! Queria pedir um horário.\nServiço: '+val('serv')+'\nDia: '+diaTxt+'\nPeríodo: '+val('per')+(nome?'\nMeu nome: '+nome:'')+'\nTem horário livre?';
+    msg.textContent=t;env.href=wa(t);
+  }
+  document.getElementById('f-horario').addEventListener('change',monta);
+  document.getElementById('nome').addEventListener('input',monta);
+  monta();
+
+  // tabela -> formulário
+  document.querySelectorAll('.linha-s button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var r=document.querySelector('input[name="serv"][value="'+b.dataset.s+'"]');
+      if(r){r.checked=true;monta();}
+      document.getElementById('horario').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      if(r) r.focus({preventScroll:true});
+    });
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

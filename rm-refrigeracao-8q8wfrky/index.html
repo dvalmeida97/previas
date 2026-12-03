@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RM Refrigeração 7Minas · Conserto de refrigeradores no Bairro das Graças, Sete Lagoas</title>
+<meta name="description" content="Conserto de refrigeradores na R. Vista Alegre, 531, Bairro das Graças, Sete Lagoas. Descreva o defeito e mande o pedido de conserto pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --menta:#DDF2E6; --menta-2:#C9E9D7; --menta-3:#EEF9F2;
+  --grafite:#1F2427; --grafite-2:#2C3337; --grafite-3:#3B4449;
+  --sinal:#FFD21F; --sinal-2:#FFE066;
+  --suave:#46524F; --linha:#AFCFBE; --claro:#C9D3D0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--menta);color:var(--grafite);font:400 16px/1.6 "Barlow",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--grafite);outline-offset:3px}
+.escuro :focus-visible,.escuro:focus-visible{outline-color:var(--sinal)}
+.previa{background:var(--grafite);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.cond{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--menta);border-bottom:2px solid var(--grafite)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.marca small{display:block;font:600 12px/1 "Barlow",sans-serif;letter-spacing:.14em;color:var(--suave);margin-top:3px}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font:700 17px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:8px 14px;border:2px solid transparent;transition:border-color .2s,background .2s}
+nav a:hover{border-color:var(--grafite)}
+.btn-menu{display:none;border:2px solid var(--grafite);background:var(--menta-3);padding:7px 14px;font:700 16px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--grafite);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:800px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--menta);border-bottom:2px solid var(--grafite);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 10px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sinal);color:var(--grafite);font:800 19px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;padding:16px 22px;border:2px solid var(--grafite);cursor:pointer;box-shadow:5px 5px 0 var(--grafite);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--sinal-2)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--grafite)}
+.btn-linha{background:transparent}
+.btn-linha:hover{background:var(--menta-3)}
+.escuro .btn{box-shadow:5px 5px 0 #000}
+.escuro .btn-linha{color:#fff;border-color:#fff;box-shadow:5px 5px 0 #000}
+.escuro .btn-linha:hover{background:var(--grafite-3)}
+
+/* faixa de sinalização (lateral de furgão) */
+.faixa{height:18px;background:repeating-linear-gradient(-45deg,var(--sinal) 0 18px,var(--grafite) 18px 36px)}
+
+/* capa: porta do furgão */
+.capa{padding:34px 0 0}
+.porta{position:relative;background:var(--menta-3);border:3px solid var(--grafite);border-radius:18px 18px 6px 6px;overflow:hidden;display:grid;grid-template-columns:1.25fr .75fr}
+.porta::before{content:"";position:absolute;left:22px;right:22px;top:16px;height:8px;border:2px solid var(--grafite);border-radius:6px;opacity:.18}
+.adesivo{padding:52px 34px 34px;position:relative}
+.etq{display:inline-flex;align-items:center;gap:8px;background:var(--grafite);color:#fff;font:700 14px/1 "Barlow",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px}
+.capa h1{font:800 clamp(52px,10vw,118px)/.86 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:18px 0 6px}
+.capa h1 em{font-style:italic;display:inline-block;background:var(--grafite);color:var(--sinal);padding:0 .12em;transform:skewX(-6deg)}
+.servico{font:700 clamp(22px,3.4vw,32px)/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:12px 0 18px;max-width:22ch}
+.fone{display:inline-block;font:800 clamp(34px,6vw,58px)/1 "Barlow Condensed",sans-serif;letter-spacing:.01em;text-decoration:none;border-bottom:5px solid var(--sinal);margin-bottom:24px}
+.fone:hover{border-bottom-color:var(--grafite)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.lateral{border-left:3px solid var(--grafite);background:var(--menta-2);display:flex;flex-direction:column}
+.lateral .arte{flex:1;display:flex;align-items:center;justify-content:center;padding:30px 20px 10px}
+.lateral .arte svg{width:min(240px,100%);height:auto}
+.floco{transform-origin:150px 92px;animation:gira 18s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.status{border-top:3px solid var(--grafite);background:var(--grafite);color:#fff;padding:18px 22px}
+.status .l1{display:flex;align-items:center;gap:8px;font:700 14px "Barlow";letter-spacing:.08em;text-transform:uppercase;color:var(--claro)}
+.status b{display:block;font:800 34px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:6px 0 4px}
+.status span.sub{font-size:15px;color:var(--claro)}
+.luz{width:12px;height:12px;border-radius:50%;background:#7c8a86;flex:none}
+.luz.on{background:#3BE07A;box-shadow:0 0 0 4px rgba(59,224,122,.25)}
+.luz.on.pisca{animation:pisca 2.4s ease-in-out infinite}
+@keyframes pisca{50%{box-shadow:0 0 0 8px rgba(59,224,122,.05)}}
+.macaneta{position:absolute;right:22px;top:50%;width:14px;height:64px;border:3px solid var(--grafite);border-radius:8px;background:var(--menta-2);opacity:.35}
+@media (max-width:860px){
+  .porta{grid-template-columns:1fr}
+  .lateral{border-left:0;border-top:3px solid var(--grafite);display:grid;grid-template-columns:1fr 1.3fr}
+  .lateral .arte{padding:16px}
+  .status{border-top:0;border-left:3px solid var(--grafite)}
+  .macaneta{display:none}
+}
+@media (max-width:520px){
+  .adesivo{padding:44px 20px 26px}
+  .lateral{grid-template-columns:1fr}
+  .lateral .arte{display:none}
+  .status{border-left:0}
+  .acoes .btn{flex:1 1 100%}
+}
+
+/* nota */
+.nota-linha{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:18px 4px 0;font-size:15px;color:var(--suave)}
+.nota-linha b{font:800 30px/1 "Barlow Condensed",sans-serif;color:var(--grafite)}
+
+section{padding:72px 0}
+h2{font:800 clamp(38px,6vw,64px)/.92 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.005em;margin:0}
+.rot{display:inline-block;font:700 13px/1 "Barlow";letter-spacing:.14em;text-transform:uppercase;border:2px solid currentColor;padding:6px 10px;margin-bottom:14px}
+.exemplo{display:inline-block;font-size:14px;background:#FFF6CC;border:2px dashed #8A6D00;color:#4A3B00;padding:8px 12px}
+
+/* pedido de conserto */
+.pedido{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.pedido .intro p{max-width:46ch;margin:16px 0 0}
+form.os{grid-column:1;background:var(--menta-3);border:3px solid var(--grafite);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.os .cheio{grid-column:1/-1}
+form.os label,form.os legend{display:grid;gap:6px;font:700 15px "Barlow";}
+form.os input,form.os select,form.os textarea{font:inherit;font-weight:400;padding:12px 14px;border:2px solid var(--grafite);border-radius:0;background:#fff;color:var(--grafite);width:100%}
+form.os textarea{min-height:76px;resize:vertical}
+form.os input:focus,form.os select:focus,form.os textarea:focus{outline:3px solid var(--sinal);outline-offset:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips label{display:block;font-weight:600;position:relative}
+form.os .chips input{position:absolute;left:0;top:0;opacity:0;width:1px;height:1px;padding:0;border:0;margin:0}
+.chips span{display:inline-block;border:2px solid var(--grafite);padding:8px 12px;background:#fff;cursor:pointer;transition:background .15s}
+.chips input:checked+span{background:var(--grafite);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--sinal);outline-offset:2px}
+.chips span:hover{background:var(--menta-2)}
+.chips input:checked+span:hover{background:var(--grafite-2)}
+.dica{font-size:14px;color:var(--suave);font-weight:400}
+
+.ficha{position:sticky;top:84px;background:var(--grafite);color:#fff;border:3px solid var(--grafite);padding:0;box-shadow:8px 8px 0 var(--sinal)}
+.ficha .cab{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:2px dashed var(--grafite-3);font:800 20px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.ficha .cab small{font:600 13px "Barlow";color:var(--claro);letter-spacing:.06em}
+.ficha pre{margin:0;padding:20px;white-space:pre-wrap;word-break:break-word;font:500 16px/1.55 "Barlow",sans-serif;color:#EAF2EE;min-height:180px}
+.ficha .rodape{padding:0 20px 20px;display:grid;gap:12px}
+.ficha .rodape p{margin:0;font-size:14px;color:var(--claro)}
+@media (max-width:900px){.pedido{grid-template-columns:1fr}.ficha{position:static;order:3;grid-row:auto!important}}
+@media (max-width:520px){form.os{grid-template-columns:1fr;padding:20px}}
+
+/* aparelhos */
+.aparelhos{background:var(--grafite);color:#fff}
+.aparelhos .topo-sec{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.aparelhos p.lead{color:var(--claro);max-width:52ch;margin:14px 0 0}
+.lista{list-style:none;margin:0;padding:0;border-top:2px solid var(--grafite-3)}
+.lista li{border-bottom:2px solid var(--grafite-3)}
+.lista button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:16px;padding:18px 6px;cursor:pointer;transition:background .2s,padding .2s}
+.lista button:hover{background:var(--grafite-2);padding-left:14px}
+.lista button:focus-visible{outline:3px solid var(--sinal);outline-offset:-3px}
+.lista .n{font:800 22px "Barlow Condensed",sans-serif;color:var(--sinal)}
+.lista .nome{font:800 clamp(28px,5vw,46px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.lista .nome small{display:block;font:400 15px/1.4 "Barlow",sans-serif;text-transform:none;color:var(--claro);margin-top:6px}
+.lista .ir{font:700 15px "Barlow";color:var(--sinal);white-space:nowrap}
+@media (max-width:520px){.lista button{grid-template-columns:36px 1fr;gap:10px}.lista .ir{grid-column:2}}
+.nao-tem{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.nao-tem span{border:2px dashed var(--grafite-3);padding:8px 12px;font-size:14px;color:var(--claro)}
+.aparelhos .exemplo{background:#3a3418;color:#FFE98A;border-color:#B49A2A}
+
+/* avaliação */
+.avaliacao{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.selo{width:210px;height:210px;border:3px solid var(--grafite);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--sinal);transform:rotate(-6deg)}
+.selo b{font:800 78px/.9 "Barlow Condensed",sans-serif}
+.selo span{font:700 14px/1.3 "Barlow";letter-spacing:.04em;padding:0 22px}
+blockquote{margin:0;font:700 clamp(26px,3.6vw,40px)/1.15 "Barlow Condensed",sans-serif;text-transform:none;border-left:8px solid var(--grafite);padding-left:22px}
+.fonte{margin:14px 0 0 30px;font-size:15px;color:var(--suave)}
+@media (max-width:700px){.avaliacao{grid-template-columns:1fr}.selo{width:170px;height:170px}.selo b{font-size:62px}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:0;border:3px solid var(--grafite);background:var(--menta-3)}
+.onde > div{padding:30px}
+.onde > div + div{border-left:3px solid var(--grafite)}
+.onde h3{font:800 32px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 12px}
+.onde address{font-style:normal;font-size:18px;margin-bottom:22px}
+.horas{list-style:none;margin:0 0 16px;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 10px;border-bottom:2px solid var(--menta-2);font-size:17px}
+.horas li.hoje{background:var(--grafite);color:#fff;font-weight:700;border-bottom-color:var(--grafite)}
+.horas li.hoje span:first-child::after{content:"  · hoje";font-weight:500;color:var(--sinal)}
+.aviso{border-left:6px solid var(--sinal);background:#fff;padding:10px 14px;font-size:15px}
+@media (max-width:760px){.onde{grid-template-columns:1fr}.onde > div + div{border-left:0;border-top:3px solid var(--grafite)}.onde > div{padding:24px 20px}}
+
+footer{background:var(--grafite);color:var(--claro);padding:34px 0 110px;font-size:15px}
+footer b{display:block;color:#fff;font:800 26px "Barlow Condensed",sans-serif;text-transform:uppercase}
+footer a{color:#fff}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;padding:14px 18px;font-size:18px}
+.zap svg{width:20px;height:20px}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .floco,.luz.on.pisca{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.lista button,nav a,.chips span{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para a RM Refrigeração 7Minas. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="RM Refrigeração 7Minas, início">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1.5" y="1.5" width="35" height="35" fill="#FFD21F" stroke="#1F2427" stroke-width="3"/><g stroke="#1F2427" stroke-width="3" stroke-linecap="round"><path d="M19 8v22M9.5 13.5l19 11M9.5 24.5l19-11"/></g></svg>
+      <span>RM Refrigeração<small>7Minas · Sete Lagoas</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#pedido">Pedir conserto</a></li>
+      <li><a href="#aparelhos">Aparelhos</a></li>
+      <li><a href="#avaliacao">Avaliação</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap">
+      <div class="porta">
+        <div class="adesivo">
+          <span class="etq">Bairro das Graças · Sete Lagoas</span>
+          <h1>RM Refri&shy;geração <em>7Minas</em></h1>
+          <p class="servico">Conserto de refrigeradores</p>
+          <a class="fone" href="https://wa.me/5531984772897?text=Ol%C3%A1%2C%20RM%20Refrigera%C3%A7%C3%A3o!%20Queria%20pedir%20um%20conserto." target="_blank" rel="noopener" aria-label="WhatsApp (31) 98477-2897">(31) 98477-2897</a>
+          <div class="acoes">
+            <a class="btn" href="#pedido">Descrever o defeito</a>
+            <a class="btn btn-linha" href="#onde">Ver horário</a>
+          </div>
+          <span class="macaneta" aria-hidden="true"></span>
+        </div>
+        <div class="lateral">
+          <div class="arte" aria-hidden="true">
+            <svg viewBox="0 0 220 250">
+              <rect x="40" y="14" width="140" height="222" rx="12" fill="#EEF9F2" stroke="#1F2427" stroke-width="5"/>
+              <line x1="40" y1="96" x2="180" y2="96" stroke="#1F2427" stroke-width="5"/>
+              <rect x="58" y="34" width="8" height="42" rx="4" fill="#1F2427"/>
+              <rect x="58" y="114" width="8" height="62" rx="4" fill="#1F2427"/>
+              <rect x="40" y="236" width="18" height="8" fill="#1F2427"/><rect x="162" y="236" width="18" height="8" fill="#1F2427"/>
+              <g class="floco" stroke="#1F2427" stroke-width="5" stroke-linecap="round" transform="translate(-30 0)">
+                <path d="M150 66v52M127.5 79l45 26M127.5 105l45-26"/>
+              </g>
+              <g transform="rotate(-38 150 175)">
+                <rect x="104" y="166" width="96" height="18" rx="9" fill="#FFD21F" stroke="#1F2427" stroke-width="4"/>
+                <path d="M200 160a16 16 0 1 0 0 30v-9h-8v-12h8z" fill="#FFD21F" stroke="#1F2427" stroke-width="4" stroke-linejoin="round"/>
+              </g>
+            </svg>
+          </div>
+          <div class="status escuro" aria-live="polite">
+            <div class="l1"><span class="luz" id="luz"></span><span id="st-l1">Horário</span></div>
+            <b id="st-b">Seg a sex, 8h às 18h</b>
+            <span class="sub" id="st-sub">Sábado, 8h às 12h · domingo fechado</span>
+          </div>
+        </div>
+      </div>
+      <div class="faixa" aria-hidden="true"></div>
+      <p class="nota-linha"><b>5,0</b> no Google, com 178 avaliações (consulta de 03/12/2026) · R. Vista Alegre, 531</p>
+    </div>
+  </div>
+
+  <section id="pedido">
+    <div class="wrap pedido">
+      <div class="intro surge">
+        <span class="rot">Pedido de conserto</span>
+        <h2>Conta o defeito.<br>A mensagem sai pronta.</h2>
+        <p>Marque o aparelho, a marca e o que está acontecendo. Ao lado aparece o texto que vai para o WhatsApp da RM. Você confere e envia; a RM vê e responde por lá.</p>
+      </div>
+      <aside class="ficha surge" aria-label="Mensagem que vai para o WhatsApp" style="grid-row:span 2">
+        <div class="cab">Sua mensagem <small>prévia do texto</small></div>
+        <pre id="previa-txt"></pre>
+        <div class="rodape">
+          <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+          <p>Abre o WhatsApp com esse texto. Nada é enviado antes de você tocar em enviar lá.</p>
+        </div>
+      </aside>
+      <form class="os surge" id="os" onsubmit="return false">
+        <fieldset class="cheio">
+          <legend>Qual aparelho? <span class="dica">(opções de exemplo)</span></legend>
+          <div class="chips" id="c-aparelho">
+            <label><input type="radio" name="ap" value="geladeira" checked><span>Geladeira</span></label>
+            <label><input type="radio" name="ap" value="freezer"><span>Freezer</span></label>
+            <label><input type="radio" name="ap" value="máquina de lavar"><span>Máquina de lavar</span></label>
+            <label><input type="radio" name="ap" value="outro aparelho"><span>Outro</span></label>
+          </div>
+        </fieldset>
+        <label>Marca<input id="f-marca" type="text" placeholder="Ex.: a que está na etiqueta"></label>
+        <label>O que está acontecendo?
+          <select id="f-defeito">
+            <option value="">Escolha (exemplos)</option>
+            <option>não está gelando</option>
+            <option>está gelando pouco</option>
+            <option>está fazendo barulho</option>
+            <option>está vazando água</option>
+            <option>não liga</option>
+            <option>outro defeito</option>
+          </select>
+        </label>
+        <label class="cheio">Quer explicar melhor? <span class="dica">(opcional)</span><textarea id="f-obs" placeholder="Ex.: começou ontem, o motor liga e desliga"></textarea></label>
+        <label>Bairro<input id="f-bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Bairro das Graças"></label>
+        <label>Melhor período
+          <select id="f-periodo">
+            <option value="">Tanto faz</option>
+            <option>de manhã</option>
+            <option>à tarde</option>
+            <option>sábado de manhã</option>
+          </select>
+        </label>
+        <label class="cheio">O aparelho pode ser levado até a RM?
+          <select id="f-local">
+            <option value="">Ainda não sei</option>
+            <option value="casa">Não, queria saber se vocês atendem em casa</option>
+            <option value="levo">Sim, consigo levar até a R. Vista Alegre</option>
+          </select>
+        </label>
+      </form>
+    </div>
+  </section>
+
+  <section id="aparelhos" class="aparelhos escuro">
+    <div class="wrap">
+      <div class="topo-sec surge">
+        <div>
+          <span class="rot" style="color:var(--sinal)">Aparelhos</span>
+          <h2>Pergunte direto<br>pelo seu aparelho.</h2>
+          <p class="lead">Toque no aparelho e o WhatsApp abre com a pergunta feita. Preço, prazo e condições a RM informa na conversa.</p>
+        </div>
+        <span class="exemplo">Lista de exemplo: aqui entram os aparelhos que a RM atende.</span>
+      </div>
+      <ul class="lista surge" id="lista">
+        <li><button type="button" data-a="geladeira"><span class="n">01</span><span class="nome">Geladeira<small>Uma porta, duas portas, frost free</small></span><span class="ir">Perguntar →</span></button></li>
+        <li><button type="button" data-a="freezer"><span class="n">02</span><span class="nome">Freezer<small>Vertical ou horizontal</small></span><span class="ir">Perguntar →</span></button></li>
+        <li><button type="button" data-a="máquina de lavar"><span class="n">03</span><span class="nome">Máquina de lavar<small>Lava e seca, tanquinho</small></span><span class="ir">Perguntar →</span></button></li>
+        <li><button type="button" data-a="outro aparelho"><span class="n">04</span><span class="nome">Outro aparelho<small>Pergunte se a RM atende</small></span><span class="ir">Perguntar →</span></button></li>
+      </ul>
+      <div class="nao-tem surge" aria-label="O que esta prévia não informa">
+        <span>Preço: sob consulta</span><span>Prazo: combinado na conversa</span><span>Garantia e visita: pergunte à RM</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacao">
+    <div class="wrap avaliacao">
+      <div class="selo surge" role="img" aria-label="Nota 5,0 no Google, 178 avaliações, consulta de 03/12/2026">
+        <b>5,0</b><span>178 avaliações no Google<br>(consulta de 03/12/2026)</span>
+      </div>
+      <figure class="surge" style="margin:0">
+        <blockquote>“Atendimento perfeito. Rapaz super atencioso. E o mais importante: tem compromisso. O serviço de ótima qualidade.”</blockquote>
+        <figcaption class="fonte">Avaliação no Google</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="surge" style="margin-bottom:24px"><span class="rot">Onde e quando</span><h2>Bairro das Graças.</h2></div>
+      <div class="onde surge">
+        <div>
+          <h3>Endereço</h3>
+          <address>R. Vista Alegre, 531<br>Bairro das Graças · Sete Lagoas · MG<br>CEP 35700-488</address>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=RM%20Refrigera%C3%A7%C3%A3o%207Minas%20R.%20Vista%20Alegre%20531%20Sete%20Lagoas%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://www.instagram.com/7_minas__refrigeracao/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div>
+          <h3 id="st2">Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <p class="aviso">No sábado o horário vai só até o meio-dia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>RM Refrigeração 7Minas</b>R. Vista Alegre, 531 · Bairro das Graças · Sete Lagoas - MG · (31) 98477-2897 · <a href="https://www.instagram.com/7_minas__refrigeracao/" target="_blank" rel="noopener">Instagram</a></div></footer>
+
+<a class="btn zap" href="https://wa.me/5531984772897?text=Ol%C3%A1%2C%20RM%20Refrigera%C3%A7%C3%A3o!" target="_blank" rel="noopener" aria-label="Falar com a RM Refrigeração no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+(function(){
+  var ZAP='5531984772897';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var fim=(d>=1&&d<=5)?18:(d===6?12:0);
+  var aberto=fim>0&&h>=8&&h<fim;
+  var l1=document.getElementById('st-l1'),b=document.getElementById('st-b'),sub=document.getElementById('st-sub'),luz=document.getElementById('luz');
+  luz.classList.toggle('on',aberto);luz.classList.toggle('pisca',aberto);
+  if(aberto){
+    l1.textContent='Aberto agora';
+    b.textContent='Até as '+fim+'h de hoje';
+    sub.textContent=d===6?'Sábado fecha ao meio-dia':'Sábado, 8h às 12h · domingo fechado';
+  }else{
+    l1.textContent='Fechado agora';
+    var prox;
+    if(d>=1&&d<=5&&h<8) prox='Abre hoje às 8h';
+    else if(d>=1&&d<=4) prox='Abre amanhã às 8h';
+    else if(d===5) prox='Abre sábado às 8h';
+    else if(d===6&&h<8) prox='Abre hoje às 8h';
+    else prox='Abre segunda às 8h';
+    b.textContent=prox;
+    sub.textContent='Dá para deixar a mensagem no WhatsApp';
+  }
+  var sel=d===0?'0':(d===6?'6':'1-5');var li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // pedido de conserto
+  var form=document.getElementById('os'),pv=document.getElementById('previa-txt'),env=document.getElementById('enviar');
+  function v(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var ap=form.querySelector('input[name="ap"]:checked').value;
+    var t='Olá, RM Refrigeração! Queria pedir um conserto.';
+    t+='\nAparelho: '+ap+(v('f-marca')?' ('+v('f-marca')+')':'');
+    if(v('f-defeito')) t+='\nDefeito: '+v('f-defeito');
+    if(v('f-obs')) t+='\nDetalhes: '+v('f-obs');
+    if(v('f-bairro')) t+='\nBairro: '+v('f-bairro');
+    if(v('f-periodo')) t+='\nMelhor período: '+v('f-periodo');
+    var loc=v('f-local');
+    if(loc==='casa') t+='\nVocês atendem em casa?';
+    else if(loc==='levo') t+='\nConsigo levar o aparelho até vocês.';
+    t+='\nPodem me orientar sobre o conserto?';
+    pv.textContent=t;env.href=wa(t);
+  }
+  form.addEventListener('input',monta);form.addEventListener('change',monta);
+  monta();
+
+  // aparelhos
+  document.querySelectorAll('#lista button').forEach(function(bt){
+    bt.addEventListener('click',function(){window.open(wa('Olá, RM Refrigeração! Vocês consertam '+bt.dataset.a+'? Queria saber como funciona.'),'_blank','noopener');});
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  }else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

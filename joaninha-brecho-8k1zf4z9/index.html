@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Joaninha Brechó Infantil · Jardim Cambuí, Sete Lagoas</title>
+<meta name="description" content="Brechó infantil na R. Paulo Frontin, 1219 D, Jardim Cambuí, Sete Lagoas. Pergunte pelo tamanho e peça para separar pelo WhatsApp. Seg a sex 9h às 18h, sáb 9h às 13h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#FAF6EE; --papel-2:#F1EADC; --linha:#E0D6C3;
+  --joaninha:#C8202F; --joaninha-esc:#A3151F; --pinta:#1B1918;
+  --folha:#2E6B34; --folha-clara:#DDEBD6;
+  --texto:#1B1918; --suave:#5C554C; --raio:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--texto);font:400 16px/1.6 "Nunito",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--folha);outline-offset:3px;border-radius:6px}
+.previa{background:var(--pinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.02;margin:0}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:2px dashed var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 21px/1 "Baloo 2",sans-serif;letter-spacing:-.01em}
+.marca small{display:block;font:700 11px/1.2 "Nunito";letter-spacing:.14em;text-transform:uppercase;color:var(--joaninha)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--folha-clara);color:var(--folha)}
+.btn-menu{display:none;border:2px solid var(--pinta);background:#fff;border-radius:999px;padding:7px 16px;font:800 14px "Nunito";color:var(--pinta);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:800px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--papel);border-bottom:2px dashed var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--joaninha);color:#fff;font:800 16px "Nunito";text-decoration:none;padding:14px 22px;border-radius:14px;border:2px solid var(--pinta);cursor:pointer;box-shadow:4px 4px 0 var(--pinta);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--joaninha-esc)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--pinta)}
+.btn-claro{background:#fff;color:var(--pinta)}
+.btn-claro:hover{background:var(--folha-clara)}
+.btn svg{flex:none}
+
+/* etiqueta (tag de preço) */
+.tag{position:relative;display:inline-block;background:#fff;border:2px solid var(--pinta);border-radius:6px 14px 14px 6px;padding:8px 14px 8px 26px;font-weight:800;font-size:14px;line-height:1.2}
+.tag::before{content:"";position:absolute;left:9px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;border:2px solid var(--pinta);background:var(--papel)}
+.tag.verde{background:var(--folha-clara)}
+.tag.vermelha{background:var(--joaninha);color:#fff}
+.tag.vermelha::before{background:#fff}
+
+/* hero */
+.hero{padding:34px 0 20px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(44px,7.4vw,86px);font-weight:800;letter-spacing:-.025em;margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--joaninha);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.12em;background:repeating-linear-gradient(90deg,var(--pinta) 0 10px,transparent 10px 16px);opacity:.85}
+.hero p.lead{font-size:18px;max-width:44ch;margin:0 0 22px;color:#3a352f}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.fatos{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8a8378;margin-right:8px;vertical-align:1px}
+.ponto.on{background:var(--folha);box-shadow:0 0 0 4px rgba(46,107,52,.22)}
+.varal{position:relative}
+.varal svg{display:block;width:100%;height:auto}
+.balanca{transform-origin:top center;animation:balanca 5s ease-in-out infinite}
+.balanca.b2{animation-delay:-1.6s}.balanca.b3{animation-delay:-3.1s}
+@keyframes balanca{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.anda{animation:anda 14s ease-in-out infinite}
+@keyframes anda{0%,100%{transform:translateX(0)}50%{transform:translateX(150px)}}
+.legenda-ex{font-size:12px;color:var(--suave);text-align:right;margin-top:4px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.varal{max-width:520px}}
+
+/* faixa de pintas */
+.pintas{height:26px;background:radial-gradient(circle,var(--pinta) 5px,transparent 6px) 0 0/34px 26px,var(--joaninha);border-block:2px solid var(--pinta)}
+
+section{padding:68px 0}
+.cab{margin-bottom:26px;max-width:640px}
+.cab h2{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.02em;margin:10px 0 8px}
+.cab p{margin:0;color:var(--suave);font-size:17px}
+.exemplo{display:inline-block;font-size:13px;font-weight:700;background:#fff;border:2px dashed var(--joaninha);color:var(--joaninha-esc);padding:6px 12px;border-radius:10px}
+
+/* tem no tamanho */
+.tamanho{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;align-items:start}
+.cartao{background:#fff;border:2px solid var(--pinta);border-radius:var(--raio);padding:26px}
+.lado{background:var(--joaninha);color:#fff;border:2px solid var(--pinta);border-radius:var(--raio);padding:28px;position:relative;overflow:hidden}
+.lado h2{font-size:clamp(34px,5vw,52px);font-weight:800;margin:8px 0 12px}
+.lado p{margin:0 0 12px;color:#ffe9ea}
+.lado .tag{color:var(--pinta)}
+.lado svg.joaninha-g{position:absolute;right:-30px;bottom:-34px;width:170px;opacity:.95}
+.passos{list-style:none;padding:0;margin:16px 0 90px;display:grid;gap:8px;font-weight:700}
+.passos li{display:flex;gap:10px;align-items:baseline}
+.passos b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pinta);color:#fff;font-size:13px;flex:none}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font:800 15px "Nunito";padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:8px 14px;border:2px solid var(--linha);border-radius:999px;font-weight:700;font-size:15px;background:var(--papel);transition:background .15s,border-color .15s,color .15s}
+.chips label:hover span{border-color:var(--pinta)}
+.chips input:checked+span{background:var(--pinta);border-color:var(--pinta);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--folha);outline-offset:2px}
+.campo{display:grid;gap:6px;font-weight:800;font-size:15px;margin-bottom:16px}
+.campo input,.campo select,.campo textarea{font:500 16px "Nunito";padding:12px 14px;border:2px solid var(--linha);border-radius:12px;background:var(--papel);color:var(--texto);width:100%}
+.campo textarea{min-height:76px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--folha);outline:none;box-shadow:0 0 0 3px rgba(46,107,52,.18)}
+.nota-form{font-size:13px;color:var(--suave);margin:4px 0 14px}
+.previa-msg{background:var(--papel-2);border-left:4px solid var(--folha);border-radius:0 12px 12px 0;padding:12px 14px;font-size:14px;white-space:pre-line;margin:0 0 16px;color:#3a352f}
+@media (max-width:860px){.tamanho{grid-template-columns:1fr}.passos{margin-bottom:70px}}
+
+/* vitrine de etiquetas */
+.vitrine{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 16px;padding-top:30px}
+.peca{position:relative;background:#fff;border:2px solid var(--pinta);border-radius:12px 12px 14px 14px;padding:42px 16px 16px;text-align:left;display:flex;flex-direction:column;gap:8px;transition:transform .2s ease}
+.peca:nth-child(odd){transform:rotate(-1.4deg)}
+.peca:nth-child(even){transform:rotate(1.2deg);margin-top:18px}
+.peca:hover{transform:rotate(0) translateY(-4px)}
+.peca::before{content:"";position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--pinta);background:var(--papel)}
+.peca::after{content:"";position:absolute;top:-30px;left:50%;width:2px;height:44px;background:var(--pinta);transform:rotate(14deg);transform-origin:bottom}
+.peca svg{width:76px;height:76px;align-self:center}
+.peca h3{font-size:21px;font-weight:700}
+.peca .meta{font-size:14px;color:var(--suave);margin:0}
+.peca .preco{font:800 24px "Baloo 2";color:var(--joaninha)}
+.peca button{margin-top:auto;font:800 14px "Nunito";background:var(--papel);border:2px solid var(--pinta);border-radius:10px;padding:9px 10px;cursor:pointer;color:var(--pinta);transition:background .15s}
+.peca button:hover{background:var(--folha-clara)}
+.peca button:active{transform:scale(.97)}
+.peca button[aria-pressed="true"]{background:var(--folha);color:#fff;border-color:var(--folha)}
+@media (max-width:900px){.vitrine{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.vitrine{gap:28px 12px}.peca{padding:40px 12px 14px}.peca h3{font-size:18px}}
+
+/* separar */
+.separar{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:40px}
+.separar .cartao h3{font-size:30px;font-weight:800;margin-bottom:6px}
+.sacola{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;min-height:36px}
+.sacola li{font-size:14px}
+.vazia{color:var(--suave);font-size:14px}
+.dias{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.dias label{position:relative;cursor:pointer}
+.dias input{position:absolute;opacity:0;width:1px;height:1px}
+.dias span{display:block;border:2px solid var(--linha);border-radius:12px;padding:10px 12px;font-weight:800;background:var(--papel);line-height:1.25}
+.dias span small{display:block;font-weight:600;color:var(--suave);font-size:13px}
+.dias input:checked+span{border-color:var(--folha);background:var(--folha-clara)}
+.dias input:focus-visible+span{outline:3px solid var(--folha);outline-offset:2px}
+.pergunta{background:var(--pinta);color:#fff;border-radius:var(--raio);padding:28px;display:flex;flex-direction:column;gap:12px}
+.pergunta h3{font-size:30px;font-weight:800}
+.pergunta p{margin:0;color:#e7e1d8}
+.pergunta .btn{align-self:flex-start;background:#fff;color:var(--pinta);border-color:#fff;box-shadow:4px 4px 0 var(--joaninha)}
+.pergunta .btn:hover{background:var(--folha-clara)}
+@media (max-width:860px){.separar{grid-template-columns:1fr}}
+
+/* avaliação */
+.avaliacao{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:#fff;border:2px solid var(--pinta);border-radius:var(--raio);padding:30px;position:relative;overflow:hidden}
+.nota{text-align:center}
+.nota b{display:block;font:800 76px/1 "Baloo 2";color:var(--joaninha);letter-spacing:-.03em}
+.nota small{display:block;font-size:14px;color:var(--suave);max-width:20ch}
+blockquote{margin:0;font:700 clamp(22px,3vw,30px)/1.25 "Baloo 2";letter-spacing:-.005em}
+blockquote footer{font:700 14px "Nunito";color:var(--suave);margin-top:10px;padding:0}
+@media (max-width:640px){.avaliacao{grid-template-columns:1fr;gap:18px}.nota{text-align:left}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.onde h3{font-size:28px;font-weight:800;margin-bottom:8px}
+.status-grande{display:flex;align-items:center;gap:10px;font:800 22px "Baloo 2";margin-bottom:4px}
+.status-sub{color:var(--suave);margin:0 0 14px;font-weight:600}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dotted var(--linha)}
+.horas li.hoje{font-weight:800;color:var(--folha)}
+.horas li.hoje span:first-child::after{content:" · hoje"}
+.sab{margin-top:14px}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+.rodape{padding:40px 0 110px;color:var(--suave);font-size:14px;border-top:2px dashed var(--linha)}
+.rodape b{color:var(--texto);font:800 20px "Baloo 2";display:block}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:800px){.zap{display:inline-flex}}
+
+.surge{opacity:0;translate:0 18px;transition:opacity .6s ease,translate .6s ease}
+.surge.ok{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .balanca,.anda{animation:none}
+  .surge{opacity:1;translate:0 0;transition:none}
+  .btn,.peca,.peca button,.chips span{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="previa" role="note">Prévia de demonstração feita para Joaninha Brechó Infantil 7 Lagoas. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Joaninha Brechó Infantil, início">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="9" r="6" fill="#1B1918"/>
+        <ellipse cx="20" cy="23" rx="15" ry="14" fill="#C8202F" stroke="#1B1918" stroke-width="2"/>
+        <path d="M20 10v27" stroke="#1B1918" stroke-width="2"/>
+        <circle cx="13" cy="19" r="3" fill="#1B1918"/><circle cx="27" cy="19" r="3" fill="#1B1918"/>
+        <circle cx="14" cy="29" r="2.4" fill="#1B1918"/><circle cx="26" cy="29" r="2.4" fill="#1B1918"/>
+      </svg>
+      <span>Joaninha<small>Brechó infantil</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tamanho">Tem no tamanho?</a></li>
+      <li><a href="#vitrine">Separar peça</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag verde">Jardim Cambuí · Sete Lagoas</span>
+        <h1>Achados pra quem <em>cresce rápido.</em></h1>
+        <p class="lead">Brechó infantil na Rua Paulo Frontin. Antes de sair de casa, pergunte pelo tamanho no WhatsApp ou peça para separar uma peça.</p>
+        <div class="acoes">
+          <a class="btn" href="#tamanho">Perguntar pelo tamanho</a>
+          <a class="btn btn-claro" href="#onde">Como chegar</a>
+        </div>
+        <div class="fatos">
+          <span class="tag" id="hero-status"><span class="ponto" id="hero-ponto"></span><span id="hero-txt">Seg a sex 9h–18h</span></span>
+          <span class="tag">Sábado até 13h</span>
+          <span class="tag vermelha">4,6 no Google</span>
+        </div>
+      </div>
+      <div class="varal">
+        <svg viewBox="0 0 520 380" role="img" aria-label="Ilustração: varal com roupinhas infantis e etiquetas de preço, com uma joaninha andando no fio">
+          <path d="M10 60 Q260 110 510 60" fill="none" stroke="#1B1918" stroke-width="3"/>
+          <!-- body -->
+          <g class="balanca" style="transform-origin:95px 74px">
+            <rect x="88" y="62" width="14" height="22" rx="3" fill="#2E6B34"/>
+            <path d="M58 92 l22-12 h30 l22 12 -10 22 -12-6 v70 q-15 10 -30 0 v-70 l-12 6z" fill="#FFFFFF" stroke="#1B1918" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="88" cy="122" r="4" fill="#C8202F"/><circle cx="104" cy="140" r="4" fill="#C8202F"/><circle cx="90" cy="156" r="4" fill="#C8202F"/>
+            <path d="M95 178 v32" stroke="#1B1918" stroke-width="2"/>
+            <rect x="72" y="210" width="50" height="30" rx="6" fill="#FAF6EE" stroke="#1B1918" stroke-width="2"/><circle cx="80" cy="225" r="3" fill="none" stroke="#1B1918" stroke-width="2"/>
+            <text x="102" y="230" font-family="Baloo 2, sans-serif" font-weight="800" font-size="12" text-anchor="middle" fill="#1B1918">R$ 00</text>
+          </g>
+          <!-- vestido -->
+          <g class="balanca b2" style="transform-origin:260px 88px">
+            <rect x="244" y="78" width="14" height="22" rx="3" fill="#2E6B34"/><rect x="266" y="78" width="14" height="22" rx="3" fill="#2E6B34"/>
+            <path d="M238 96 h48 l-6 30 l40 110 h-116 l40-110z" fill="#C8202F" stroke="#1B1918" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="248" cy="160" r="7" fill="#1B1918"/><circle cx="278" cy="188" r="7" fill="#1B1918"/><circle cx="236" cy="210" r="6" fill="#1B1918"/><circle cx="292" cy="218" r="6" fill="#1B1918"/><circle cx="262" cy="132" r="5" fill="#1B1918"/>
+            <path d="M286 126 l44 46" stroke="#1B1918" stroke-width="2"/>
+            <rect x="314" y="170" width="56" height="30" rx="6" fill="#FFFFFF" stroke="#1B1918" stroke-width="2" transform="rotate(10 342 185)"/>
+            <text x="346" y="191" font-family="Baloo 2, sans-serif" font-weight="800" font-size="12" text-anchor="middle" fill="#C8202F" transform="rotate(10 342 185)">R$ 00</text>
+          </g>
+          <!-- calça -->
+          <g class="balanca b3" style="transform-origin:430px 80px">
+            <rect x="404" y="70" width="14" height="22" rx="3" fill="#2E6B34"/><rect x="440" y="70" width="14" height="22" rx="3" fill="#2E6B34"/>
+            <path d="M396 86 h70 l6 150 h-30 l-12-110 l-12 110 h-30z" fill="#DDEBD6" stroke="#1B1918" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M396 100 h70" stroke="#1B1918" stroke-width="2" stroke-dasharray="5 5"/>
+            <circle cx="430" cy="95" r="3" fill="#1B1918"/>
+          </g>
+          <!-- joaninha no fio -->
+          <g class="anda">
+            <g transform="translate(150 70) rotate(8)">
+              <circle cx="0" cy="-12" r="6" fill="#1B1918"/>
+              <ellipse cx="0" cy="0" rx="13" ry="11" fill="#C8202F" stroke="#1B1918" stroke-width="2"/>
+              <path d="M0 -11 v22" stroke="#1B1918" stroke-width="2"/>
+              <circle cx="-6" cy="-2" r="2.6" fill="#1B1918"/><circle cx="6" cy="-2" r="2.6" fill="#1B1918"/><circle cx="-5" cy="6" r="2" fill="#1B1918"/><circle cx="5" cy="6" r="2" fill="#1B1918"/>
+            </g>
+          </g>
+          <!-- pintas soltas -->
+          <circle cx="40" cy="300" r="10" fill="#1B1918"/><circle cx="70" cy="330" r="6" fill="#C8202F"/><circle cx="480" cy="300" r="12" fill="#C8202F"/><circle cx="455" cy="340" r="6" fill="#1B1918"/><circle cx="180" cy="320" r="5" fill="#2E6B34"/>
+        </svg>
+        <p class="legenda-ex">Ilustração; peças e preços reais vêm da loja.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="pintas" aria-hidden="true"></div>
+
+  <section id="tamanho">
+    <div class="wrap tamanho">
+      <div class="lado surge">
+        <span class="tag">Problema 1</span>
+        <h2>Tem no tamanho?</h2>
+        <p>Criança cresce e o tamanho muda. Em vez de ir até a loja para descobrir, mande a pergunta já escrita.</p>
+        <ol class="passos">
+          <li><b>1</b>Escolha idade ou tamanho</li>
+          <li><b>2</b>Diga o tipo de peça</li>
+          <li><b>3</b>O WhatsApp da loja abre com a pergunta pronta</li>
+        </ol>
+        <svg class="joaninha-g" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="20" r="14" fill="#1B1918"/>
+          <ellipse cx="50" cy="58" rx="38" ry="36" fill="#E2434F" stroke="#1B1918" stroke-width="3"/>
+          <path d="M50 24 v70" stroke="#1B1918" stroke-width="3"/>
+          <circle cx="33" cy="48" r="7" fill="#1B1918"/><circle cx="67" cy="48" r="7" fill="#1B1918"/><circle cx="34" cy="74" r="6" fill="#1B1918"/><circle cx="66" cy="74" r="6" fill="#1B1918"/>
+        </svg>
+      </div>
+      <form class="cartao surge" id="f-tam" onsubmit="return false" aria-label="Perguntar se tem no tamanho">
+        <label class="campo">Idade ou tamanho
+          <select id="t-tam">
+            <option>Recém-nascido (RN)</option><option>0 a 3 meses</option><option>3 a 6 meses</option><option>6 a 9 meses</option><option>9 a 12 meses</option>
+            <option selected>1 ano</option><option>2 anos</option><option>3 anos</option><option>4 anos</option><option>6 anos</option><option>8 anos</option><option>10 anos</option><option>12 anos</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Para</legend>
+          <div class="chips" id="t-para">
+            <label><input type="radio" name="para" value="menino"><span>Menino</span></label>
+            <label><input type="radio" name="para" value="menina"><span>Menina</span></label>
+            <label><input type="radio" name="para" value="tanto faz" checked><span>Tanto faz</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Tipo de peça <span style="font-weight:600;color:var(--suave)">(pode marcar mais de uma)</span></legend>
+          <div class="chips" id="t-tipo">
+            <label><input type="checkbox" value="body"><span>Body</span></label>
+            <label><input type="checkbox" value="conjunto"><span>Conjunto</span></label>
+            <label><input type="checkbox" value="vestido"><span>Vestido</span></label>
+            <label><input type="checkbox" value="calça ou short"><span>Calça ou short</span></label>
+            <label><input type="checkbox" value="blusa"><span>Blusa</span></label>
+            <label><input type="checkbox" value="casaco"><span>Casaco</span></label>
+            <label><input type="checkbox" value="pijama"><span>Pijama</span></label>
+            <label><input type="checkbox" value="calçado"><span>Calçado</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">Algum detalhe? <span style="font-weight:600;color:var(--suave)">(opcional)</span>
+          <input id="t-obs" type="text" placeholder="Ex.: para uma festa, cor preferida, calçado número 22">
+        </label>
+        <p class="nota-form">Opções de exemplo para a pergunta. A mensagem que vai:</p>
+        <p class="previa-msg" id="t-previa" aria-live="polite"></p>
+        <a class="btn" id="t-enviar" href="#" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          Perguntar no WhatsApp
+        </a>
+      </form>
+    </div>
+  </section>
+
+  <section id="vitrine" style="padding-top:20px">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="tag verde">Problema 2</span>
+        <h2>Viu, gostou: peça para separar.</h2>
+        <p>Peça de brechó costuma ser única. Marque o que interessa e combine com a loja um dia para buscar.</p>
+        <p style="margin-top:12px"><span class="exemplo">Peças e preços de exemplo: aqui entram as fotos e os valores de vocês.</span></p>
+      </div>
+
+      <div class="vitrine" id="vitrine-lista">
+        <article class="peca surge">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M18 22 l12-8 h20 l12 8 -6 12 -6-3 v34 q-10 6 -20 0 v-34 l-6 3z" fill="#fff" stroke="#1B1918" stroke-width="2.5" stroke-linejoin="round"/><circle cx="34" cy="40" r="3" fill="#C8202F"/><circle cx="46" cy="50" r="3" fill="#C8202F"/></svg>
+          <h3>Body manga curta</h3>
+          <p class="meta">Tamanho de exemplo: 6 a 9 meses</p>
+          <span class="preco">R$ 00,00</span>
+          <button type="button" aria-pressed="false" data-p="Body manga curta (6 a 9 meses)">Quero separar</button>
+        </article>
+        <article class="peca surge">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M30 12 h20 l-3 14 l18 42 h-50 l18-42z" fill="#C8202F" stroke="#1B1918" stroke-width="2.5" stroke-linejoin="round"/><circle cx="34" cy="44" r="4" fill="#1B1918"/><circle cx="48" cy="56" r="4" fill="#1B1918"/></svg>
+          <h3>Vestido estampado</h3>
+          <p class="meta">Tamanho de exemplo: 2 anos</p>
+          <span class="preco">R$ 00,00</span>
+          <button type="button" aria-pressed="false" data-p="Vestido estampado (2 anos)">Quero separar</button>
+        </article>
+        <article class="peca surge">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M22 14 h36 l4 56 h-14 l-8-40 l-8 40 h-14z" fill="#DDEBD6" stroke="#1B1918" stroke-width="2.5" stroke-linejoin="round"/><path d="M22 22 h36" stroke="#1B1918" stroke-width="2" stroke-dasharray="4 4"/></svg>
+          <h3>Calça de moletom</h3>
+          <p class="meta">Tamanho de exemplo: 4 anos</p>
+          <span class="preco">R$ 00,00</span>
+          <button type="button" aria-pressed="false" data-p="Calça de moletom (4 anos)">Quero separar</button>
+        </article>
+        <article class="peca surge">
+          <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 50 q0-14 14-16 l10-14 h8 l2 16 q16 2 18 14 v6 h-52z" fill="#fff" stroke="#1B1918" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 56 h52" stroke="#2E6B34" stroke-width="5"/><circle cx="42" cy="28" r="2.5" fill="#C8202F"/></svg>
+          <h3>Tênis infantil</h3>
+          <p class="meta">Número de exemplo: 24</p>
+          <span class="preco">sob consulta</span>
+          <button type="button" aria-pressed="false" data-p="Tênis infantil (número 24)">Quero separar</button>
+        </article>
+      </div>
+
+      <div class="separar">
+        <form class="cartao surge" id="f-sep" onsubmit="return false" aria-label="Pedir para separar peças">
+          <h3>Sua sacolinha</h3>
+          <ul class="sacola" id="sacola" aria-live="polite"><li class="vazia">Marque "Quero separar" numa peça acima ou descreva abaixo.</li></ul>
+          <label class="campo">Outra peça que você viu <span style="font-weight:600;color:var(--suave)">(opcional)</span>
+            <input id="s-outra" type="text" placeholder="Ex.: o casaco xadrez da foto de ontem">
+          </label>
+          <fieldset>
+            <legend>Quando você passa para buscar?</legend>
+            <div class="dias" id="dias"></div>
+          </fieldset>
+          <label class="campo">Seu nome <span style="font-weight:600;color:var(--suave)">(opcional)</span>
+            <input id="s-nome" type="text" autocomplete="given-name" placeholder="Para a loja saber de quem é">
+          </label>
+          <a class="btn" id="s-enviar" href="#" target="_blank" rel="noopener">Pedir para separar no WhatsApp</a>
+          <p class="nota-form" style="margin-top:12px">A loja vê a mensagem e responde se a peça ainda está disponível.</p>
+        </form>
+        <aside class="pergunta surge">
+          <span class="tag vermelha" style="align-self:flex-start">Uma pergunta</span>
+          <h3>Tem roupinha que já não serve?</h3>
+          <p>Se você quer saber se o brechó olha peças de clientes, é só perguntar. A mensagem vai pronta, e a loja explica como funciona.</p>
+          <a class="btn" id="avalia" href="#" target="_blank" rel="noopener">"Vocês avaliam peças?"</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <figure class="avaliacao surge" style="margin:0">
+        <div class="nota">
+          <b>4,6</b>
+          <small>63 avaliações no Google (consulta de 03/12/2026)</small>
+        </div>
+        <blockquote>
+          “Amei o atendimento e a loja. Organizada, limpa e de muito bom gosto.”
+          <footer>Avaliação no Google</footer>
+        </blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <div class="pintas" aria-hidden="true"></div>
+
+  <section id="onde">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="tag verde">Problema 3</span>
+        <h2>Está aberto agora?</h2>
+        <p>O horário de hoje já aparece aqui, com o sábado mais curto em destaque.</p>
+      </div>
+      <div class="onde">
+        <div class="cartao surge">
+          <div class="status-grande"><span class="ponto" id="ponto"></span><span id="status-b">Horário</span></div>
+          <p class="status-sub" id="status-sub">Seg a sex 9h às 18h · sábado 9h às 13h</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>9h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>9h às 13h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <p class="sab"><span class="tag vermelha">Sábado fecha às 13h</span></p>
+        </div>
+        <div class="cartao surge">
+          <h3>R. Paulo Frontin, 1219 D</h3>
+          <p style="margin:0 0 18px">Jardim Cambuí · Sete Lagoas · MG<br>CEP 35700-818</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Joaninha+Brech%C3%B3+Infantil+R.+Paulo+Frontin+1219+D+Jardim+Camb%C3%BA%C3%AD+Sete+Lagoas+MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-claro" id="caminho" href="#" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><div class="wrap"><b>Joaninha Brechó Infantil 7 Lagoas</b>R. Paulo Frontin, 1219 D · Jardim Cambuí · Sete Lagoas - MG · 35700-818 · WhatsApp (31) 99971-6889</div></footer>
+<a class="btn zap" href="https://wa.me/5531999716889?text=Ol%C3%A1%2C%20Joaninha%20Brech%C3%B3!%20Vim%20pelo%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar com a Joaninha Brechó no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531999716889', NOME='Joaninha Brechó';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){bm.click();bm.focus();}});
+
+  // horário (America/Sao_Paulo)
+  var HOR={0:null,1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18],6:[9,13]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(), h=agora.getHours()+agora.getMinutes()/60, hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  function proxAbertura(){
+    if(hj&&h<hj[0]) return 'Abre hoje às '+hj[0]+'h';
+    for(var i=1;i<8;i++){var dd=(d+i)%7;if(HOR[dd]) return 'Abre '+(i===1?'amanhã':DIAS[dd])+' às '+HOR[dd][0]+'h';}
+  }
+  var sub;
+  if(aberto){
+    var falta=Math.round((hj[1]-h)*60);
+    sub='Fecha hoje às '+hj[1]+'h'+(falta<=60?' (faltam '+falta+' min)':'');
+  } else sub=proxAbertura();
+  $('ponto').classList.toggle('on',aberto); $('hero-ponto').classList.toggle('on',aberto);
+  $('status-b').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('status-sub').textContent=sub;
+  $('hero-txt').textContent=(aberto?'Aberto agora · ':'Fechado · ')+sub.charAt(0).toLowerCase()+sub.slice(1);
+  var sel=d===0?'0':(d===6?'6':'1-5'); var li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // tem no tamanho
+  function tamMsg(){
+    var para=document.querySelector('#t-para input:checked').value;
+    var tipos=[].map.call(document.querySelectorAll('#t-tipo input:checked'),function(i){return i.value;});
+    var obs=$('t-obs').value.trim();
+    var t='Olá, '+NOME+'! Vocês têm peças no tamanho '+$('t-tam').value.toLowerCase().replace('(rn)','(RN)')
+      +(para==='tanto faz'?'':' para '+para)+'?'
+      +(tipos.length?'\nProcuro: '+tipos.join(', ')+'.':'')
+      +(obs?'\nDetalhe: '+obs:'');
+    $('t-previa').textContent=t; $('t-enviar').href=wa(t);
+  }
+  $('f-tam').addEventListener('input',tamMsg); $('f-tam').addEventListener('change',tamMsg); tamMsg();
+
+  // dias para buscar (próximos dias de funcionamento)
+  var box=$('dias'), n=0;
+  for(var i=0;i<10&&n<4;i++){
+    var dt=new Date(agora); dt.setDate(agora.getDate()+i); var wd=dt.getDay(), hr=HOR[wd];
+    if(!hr) continue; if(i===0&&h>=hr[1]-0.5) continue;
+    var rot=i===0?'Hoje':(i===1?'Amanhã':DIAS[wd].charAt(0).toUpperCase()+DIAS[wd].slice(1));
+    var data=('0'+dt.getDate()).slice(-2)+'/'+('0'+(dt.getMonth()+1)).slice(-2);
+    var val=(i<=1?rot.toLowerCase():DIAS[wd])+', '+data;
+    var lab=document.createElement('label');
+    lab.innerHTML='<input type="radio" name="dia"'+(n===0?' checked':'')+'><span></span>';
+    lab.querySelector('input').value=val;
+    lab.querySelector('span').innerHTML=rot+' '+data+'<small>'+hr[0]+'h às '+hr[1]+'h</small>';
+    box.appendChild(lab); n++;
+  }
+  var lab2=document.createElement('label');
+  lab2.innerHTML='<input type="radio" name="dia" value="outro"><span>Outro dia<small>combino com a loja</small></span>';
+  box.appendChild(lab2);
+
+  // sacolinha
+  var sacola=[];
+  function desenhaSacola(){
+    var ul=$('sacola'); ul.innerHTML='';
+    if(!sacola.length){ul.innerHTML='<li class="vazia">Marque "Quero separar" numa peça acima ou descreva abaixo.</li>';return;}
+    sacola.forEach(function(p){var l=document.createElement('li');l.className='tag verde';l.textContent=p;ul.appendChild(l);});
+  }
+  document.querySelectorAll('.peca button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var p=b.dataset.p, on=b.getAttribute('aria-pressed')!=='true';
+      b.setAttribute('aria-pressed',on); b.textContent=on?'Na sacolinha ✓':'Quero separar';
+      if(on) sacola.push(p); else sacola=sacola.filter(function(x){return x!==p;});
+      desenhaSacola(); sepMsg();
+    });
+  });
+  function sepMsg(){
+    var itens=sacola.slice(), outra=$('s-outra').value.trim(); if(outra) itens.push(outra);
+    var dia=(document.querySelector('#dias input:checked')||{}).value||'outro';
+    var nome=$('s-nome').value.trim();
+    var t='Olá, '+NOME+'!'+(nome?' Aqui é '+nome+'.':'')+' Vocês conseguem separar para eu buscar'
+      +(itens.length?':\n- '+itens.join('\n- '):' uma peça? Vou descrever:')
+      +'\n'+(dia==='outro'?'Queria combinar o dia de buscar.':'Passo para buscar '+dia+'.')
+      +'\nPode me confirmar se ainda está disponível e o valor?';
+    $('s-enviar').href=wa(t);
+  }
+  $('f-sep').addEventListener('input',sepMsg); $('f-sep').addEventListener('change',sepMsg); sepMsg();
+
+  $('avalia').href=wa('Olá, '+NOME+'! Tenho algumas roupinhas infantis que já não servem. Vocês avaliam peças? Como funciona?');
+  $('caminho').href=wa('Olá, '+NOME+'! Estou indo até a loja agora. Vocês estão abertos?');
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>
