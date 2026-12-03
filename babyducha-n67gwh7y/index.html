@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BabyDucha — Banho, tosa, hotel e creche pet em Pedro Leopoldo (prévia)</title>
+<meta name="description" content="Banho, tosa, hotel e creche pet na Rua Francisco Bahia, 110, Centro de Pedro Leopoldo/MG. Monte o pedido de agendamento e mande pronto pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800;900&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --agua:#CDEFEA;--agua-2:#A8E3DA;--agua-3:#E6F7F3;
+  --espuma:#FFFDF7;
+  --tinta:#0B2E33;--tinta-2:#123E44;--suave:#3D6469;
+  --patinho:#FFCB2E;--patinho-2:#FFDD6B;
+  --coral:#FF6B4F;--coral-2:#FF8466;--coral-texto:#B5482C;
+  --linha:#9FD3CA;
+  --raio:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Readex Pro',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--tinta);background:var(--agua);overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+h1,h2,h3{font-family:'Grandstander',cursive;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:900}
+h3{font-size:1.35rem;font-weight:800}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+
+.previa{background:var(--tinta);color:var(--espuma);font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+
+/* azulejo de banheiro */
+.azulejo{background-color:var(--agua);background-image:linear-gradient(var(--linha) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--linha) 1.5px,transparent 1.5px);background-size:56px 56px;background-position:-1px -1px}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--espuma);border-bottom:2px solid var(--tinta)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Grandstander',cursive;font-weight:900;font-size:1.45rem;letter-spacing:-.02em}
+.marca svg{width:38px;height:38px}
+.btn-menu{font:600 15px 'Readex Pro',sans-serif;background:var(--patinho);color:var(--tinta);border:2px solid var(--tinta);border-radius:999px;padding:8px 18px;cursor:pointer;transition:transform .15s}
+.btn-menu:active{transform:scale(.95)}
+nav ul{list-style:none;margin:0;padding:0}
+#nav{position:absolute;left:0;right:0;top:100%;background:var(--espuma);border-bottom:2px solid var(--tinta);display:none;padding:8px 20px 18px}
+#nav.aberto{display:block}
+#nav a{display:block;padding:12px 4px;text-decoration:none;font-weight:500;border-bottom:1px dashed var(--linha)}
+#nav a:hover{color:var(--coral-texto)}
+@media (min-width:860px){
+  .btn-menu{display:none}
+  #nav{position:static;display:flex;gap:6px;align-items:center;border:0;padding:0;background:none}
+  #nav a{border:0;padding:8px 14px;border-radius:999px;transition:background .2s}
+  #nav a:hover{background:var(--agua-3);color:var(--tinta)}
+  #nav a.cta-nav{background:var(--coral);border:2px solid var(--tinta);font-weight:600}
+  #nav a.cta-nav:hover{background:var(--coral-2)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 16px/1.2 'Readex Pro',sans-serif;text-decoration:none;color:var(--tinta);background:var(--coral);border:2px solid var(--tinta);border-radius:999px;padding:14px 24px;cursor:pointer;box-shadow:0 4px 0 var(--tinta);transition:transform .15s,box-shadow .15s,background .2s;text-align:center}
+.btn:hover{background:var(--coral-2);transform:translateY(-2px);box-shadow:0 6px 0 var(--tinta)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--tinta)}
+.btn.claro{background:var(--espuma)}
+.btn.claro:hover{background:var(--patinho-2)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:2px solid var(--tinta)}
+.hero .wrap{display:grid;gap:28px;padding:44px 0 56px;position:relative;z-index:1}
+.etiqueta{display:inline-block;background:var(--espuma);border:2px solid var(--tinta);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:500;margin-bottom:18px}
+.hero h1{font-size:clamp(2.6rem,10vw,5.2rem);font-weight:900;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;background:var(--patinho);padding:0 .12em;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero .lead{font-size:1.12rem;max-width:34em;background:var(--espuma);border:2px solid var(--tinta);border-radius:var(--raio);padding:16px 20px}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.nota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:22px;font-size:15px}
+.nota strong{font-family:'Grandstander',cursive;font-size:1.6rem;font-weight:900}
+.estrelas{color:var(--coral-texto);letter-spacing:2px;font-size:1.05rem}
+.banheira{position:relative;max-width:460px;width:100%;justify-self:center}
+.bolha{position:absolute;border-radius:50%;border:2px solid var(--tinta);background:radial-gradient(circle at 32% 30%,#fff 0 18%,rgba(255,255,255,.55) 19% 100%);animation:sobe 7s ease-in infinite;opacity:0}
+@keyframes sobe{0%{transform:translateY(0) scale(.7);opacity:0}12%{opacity:1}100%{transform:translateY(-260px) scale(1.1);opacity:0}}
+.pato-boia{animation:boia 3.6s ease-in-out infinite;transform-origin:50% 80%}
+@keyframes boia{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+@media (min-width:860px){
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;padding:72px 0 84px}
+}
+
+/* régua de serviços (o que o nome já diz) */
+.regua{background:var(--tinta);color:var(--espuma);border-bottom:2px solid var(--tinta)}
+.regua ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.regua li{flex:1 1 50%;padding:22px 20px;border-right:1px solid var(--tinta-2);border-bottom:1px solid var(--tinta-2)}
+.regua li b{display:block;font-family:'Grandstander',cursive;font-size:clamp(1.6rem,5vw,2.4rem);font-weight:900;color:var(--patinho);line-height:1}
+.regua li span{font-size:14px;color:var(--agua)}
+@media (min-width:860px){.regua li{flex-basis:25%}}
+
+section{padding:72px 0}
+.kicker{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-texto);margin-bottom:10px}
+.intro{max-width:40em;color:var(--suave);font-size:1.05rem}
+
+/* formulários */
+.painel{display:grid;gap:28px;margin-top:30px}
+@media (min-width:900px){.painel{grid-template-columns:1.1fr .9fr;align-items:start}}
+form.ficha{background:var(--espuma);border:2px solid var(--tinta);border-radius:var(--raio);padding:24px 20px;display:grid;gap:18px}
+@media (min-width:600px){form.ficha{padding:30px}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,label.rot{display:block;font-weight:600;margin-bottom:8px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-block;border:2px solid var(--tinta);border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;background:var(--espuma);transition:background .15s,transform .1s;user-select:none}
+.chips label:hover{background:var(--agua-3)}
+.chips input:checked+label{background:var(--patinho);font-weight:600}
+.chips input:focus-visible+label{outline:3px solid var(--tinta);outline-offset:3px}
+.chips label:active{transform:scale(.96)}
+input[type=text],input[type=date],textarea{width:100%;font:400 16px 'Readex Pro',sans-serif;color:var(--tinta);background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:11px 14px;min-height:48px}
+textarea{min-height:84px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#5E7E82}
+.duas{display:grid;gap:14px}
+@media (min-width:600px){.duas{grid-template-columns:1fr 1fr}}
+.dica{font-size:14px;color:var(--suave);margin:6px 0 0}
+.exemplo{font-size:13px;font-weight:600;background:var(--agua-3);border:1.5px dashed var(--suave);border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+
+/* prévia da mensagem em balão */
+.balao-area{position:sticky;top:90px}
+.balao{background:#DCF8C6;border:2px solid var(--tinta);border-radius:20px 20px 20px 6px;padding:18px 20px;white-space:pre-wrap;font-size:15.5px;line-height:1.55;overflow-wrap:anywhere;min-height:120px}
+.balao-tit{font-size:14px;font-weight:600;color:var(--suave);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.balao-area .btn{margin-top:18px;width:100%}
+.balao-area .dica{margin-top:12px}
+
+/* hotel e creche */
+#hotel{background:var(--espuma);border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta)}
+#hotel form.ficha{background:var(--agua-3)}
+#hotel .balao-area .balao{background:#DCF8C6}
+.alterna{display:inline-flex;justify-self:start;border:2px solid var(--tinta);border-radius:999px;overflow:hidden;background:#fff}
+.alterna button{font:600 16px 'Readex Pro',sans-serif;border:0;background:transparent;color:var(--tinta);padding:10px 22px;cursor:pointer;transition:background .2s}
+.alterna button[aria-pressed=true]{background:var(--patinho)}
+.alterna button+button{border-left:2px solid var(--tinta)}
+.so-hotel[hidden],.so-creche[hidden]{display:none}
+
+/* avaliação */
+.avaliacao{background:var(--tinta);color:var(--espuma);position:relative;overflow:hidden}
+.avaliacao .wrap{display:grid;gap:30px;position:relative}
+@media (min-width:860px){.avaliacao .wrap{grid-template-columns:.8fr 1.2fr;align-items:center}}
+.placar{font-family:'Grandstander',cursive;font-weight:900;font-size:clamp(5rem,18vw,9rem);line-height:.9;color:var(--patinho)}
+.placar small{display:block;font-family:'Readex Pro',sans-serif;font-weight:400;font-size:15px;color:var(--agua);margin-top:12px;line-height:1.5}
+.avaliacao .estrelas{color:var(--patinho);font-size:1.5rem}
+blockquote{margin:0;font-family:'Grandstander',cursive;font-weight:600;font-size:clamp(1.6rem,4.6vw,2.4rem);line-height:1.2}
+blockquote::before{content:"\201C";display:block;font-size:4rem;line-height:.6;color:var(--coral)}
+.fonte{margin-top:14px;font-size:15px;color:var(--agua)}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.selos span{border:2px solid var(--agua-2);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--espuma)}
+
+/* onde fica */
+.onde{display:grid;gap:22px;margin-top:30px}
+@media (min-width:860px){.onde{grid-template-columns:1.2fr .8fr}}
+.cartao{background:var(--espuma);border:2px solid var(--tinta);border-radius:var(--raio);padding:26px 22px}
+.cartao address{font-style:normal;font-size:1.15rem;margin-bottom:18px}
+.cartao address b{font-family:'Grandstander',cursive;font-size:1.6rem;font-weight:900;display:block;line-height:1.1;margin-bottom:6px}
+.horario{background:var(--patinho);border:2px solid var(--tinta);border-radius:var(--raio);padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.horario h3{font-size:1.5rem}
+.relogio{display:flex;align-items:center;gap:12px;font-weight:600}
+.relogio svg{width:46px;height:46px;flex:none}
+.mini-mapa{margin-top:20px;border:2px solid var(--tinta);border-radius:16px;overflow:hidden;background:var(--agua-3)}
+
+footer{background:var(--tinta);color:var(--agua);padding:40px 0 110px;font-size:15px}
+footer .wrap{display:grid;gap:16px}
+footer b{color:var(--espuma);font-family:'Grandstander',cursive;font-size:1.3rem}
+footer a{color:var(--patinho)}
+@media (min-width:860px){footer{padding-bottom:40px}}
+
+/* botão fixo */
+.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--coral);border:2px solid var(--tinta);box-shadow:0 4px 0 var(--tinta);display:grid;place-items:center;color:var(--tinta);transition:transform .15s}
+.zap-fixo:active{transform:translateY(3px)}
+.zap-fixo svg{width:30px;height:30px}
+@media (min-width:860px){.zap-fixo{display:none}}
+
+/* revelação */
+.surge{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .surge{opacity:1;transform:none}
+  .bolha{display:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — BabyDucha (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Banho, tosa, hotel e creche pet na Rua Francisco Bahia, 110, Centro de Pedro Leopoldo/MG. Monte o pedido de agendamento e mande pronto pelo WhatsApp.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/babyducha-n67gwh7y/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/babyducha-n67gwh7y/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de BabyDucha">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a BabyDucha - Banho, Tosa, Hotel e Creche Pet. Não é o site oficial.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+    <symbol id="i-pato" viewBox="0 0 64 64"><path d="M14 40c0-9 7-15 16-15h2c-3-3-4-6-4-9 0-6 5-11 11-11s11 5 11 11c0 2-.5 4-1.5 5.5L56 22c3 0 4 2 2.5 4-2 2.5-5 3.5-8 3.5 2 2.5 3.5 6 3.5 10 0 10-9 17-20 17h-6C20 56.5 14 49 14 40Z" fill="#FFCB2E" stroke="#0B2E33" stroke-width="3" stroke-linejoin="round"/><circle cx="41" cy="14" r="2.6" fill="#0B2E33"/><path d="M24 40c3 5 10 6 15 2" fill="none" stroke="#0B2E33" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="BabyDucha, início"><svg aria-hidden="true"><use href="#i-pato"/></svg>BabyDucha</a>
+    <nav aria-label="Principal">
+      <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <ul id="nav">
+        <li><a href="#agendar">Banho e tosa</a></li>
+        <li><a href="#hotel">Hotel e creche</a></li>
+        <li><a href="#avaliacao">Avaliação</a></li>
+        <li><a href="#onde">Onde fica</a></li>
+        <li><a class="cta-nav" href="#agendar">Agendar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero azulejo" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="etiqueta">Centro · Pedro Leopoldo/MG</span>
+      <h1>Hora do <em>banho</em> do seu pet em Pedro Leopoldo.</h1>
+      <p class="lead">A BabyDucha faz banho, tosa, hotel e creche pet na Rua Francisco Bahia, 110. Escolha o serviço aqui, informe porte e dia, e a mensagem chega pronta no WhatsApp da equipe.</p>
+      <div class="acoes">
+        <a class="btn" href="#agendar">Agendar banho ou tosa</a>
+        <a class="btn claro" href="#hotel">Hotel e creche</a>
+      </div>
+      <p class="nota"><strong>5,0</strong><span class="estrelas" aria-hidden="true">★★★★★</span><span>23 avaliações no Google (consulta de 03/12/2026)</span></p>
+    </div>
+
+    <div class="banheira" aria-hidden="true">
+      <span class="bolha" style="width:34px;height:34px;left:18%;bottom:44%;animation-delay:0s"></span>
+      <span class="bolha" style="width:20px;height:20px;left:62%;bottom:48%;animation-delay:1.8s"></span>
+      <span class="bolha" style="width:46px;height:46px;left:78%;bottom:40%;animation-delay:3.4s"></span>
+      <span class="bolha" style="width:16px;height:16px;left:38%;bottom:46%;animation-delay:5s"></span>
+      <svg viewBox="0 0 440 380" role="img">
+        <!-- espuma de fundo -->
+        <g fill="#FFFDF7" stroke="#0B2E33" stroke-width="3">
+          <circle cx="92" cy="208" r="34"/><circle cx="140" cy="190" r="40"/><circle cx="300" cy="192" r="38"/><circle cx="350" cy="210" r="30"/><circle cx="220" cy="200" r="30"/>
+        </g>
+        <!-- pato -->
+        <g class="pato-boia">
+          <path d="M120 214c0-38 30-62 70-62h8c-12-12-17-26-17-40 0-30 24-52 54-52s54 22 54 52c0 9-2 17-6 24l38 4c13 1 17 10 9 19-9 10-23 14-37 14 9 11 15 25 15 41 0 44-40 74-90 74h-28c-42 0-70-32-70-74Z" fill="#FFCB2E" stroke="#0B2E33" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M300 136l38 4c13 1 17 10 9 19-9 10-23 14-37 14" fill="#FF6B4F" stroke="#0B2E33" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="262" cy="110" r="11" fill="#0B2E33"/><circle cx="266" cy="106" r="3.5" fill="#fff"/>
+          <path d="M168 230c14 26 52 32 80 12" fill="none" stroke="#0B2E33" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="232" cy="142" rx="14" ry="8" fill="#FF8466" opacity=".55"/>
+        </g>
+        <!-- banheira -->
+        <path d="M30 236h380v26c0 52-42 86-96 86H126c-54 0-96-34-96-86Z" fill="#FFFDF7" stroke="#0B2E33" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M30 236h380" stroke="#0B2E33" stroke-width="5"/>
+        <path d="M44 262c18 8 36 8 54 0s36-8 54 0 36 8 54 0 36-8 54 0 36 8 54 0 36-8 54 0" fill="none" stroke="#A8E3DA" stroke-width="6" stroke-linecap="round"/>
+        <path d="M110 346l-10 26M330 346l10 26" stroke="#0B2E33" stroke-width="6" stroke-linecap="round"/>
+        <!-- bolhas fixas -->
+        <g fill="#FFFDF7" stroke="#0B2E33" stroke-width="3"><circle cx="70" cy="120" r="14"/><circle cx="380" cy="80" r="20"/><circle cx="56" cy="62" r="8"/><circle cx="400" cy="140" r="9"/></g>
+        <g fill="#fff"><circle cx="65" cy="115" r="4"/><circle cx="373" cy="73" r="6"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="regua" aria-label="Serviços citados no nome do negócio">
+  <ul>
+    <li><b>Banho</b><span>agende pelo formulário</span></li>
+    <li><b>Tosa</b><span>escolha o tipo e o porte</span></li>
+    <li><b>Hotel</b><span>pergunte com as datas</span></li>
+    <li><b>Creche</b><span>pergunte os dias</span></li>
+  </ul>
+</div>
+
+<!-- 1. agendar banho ou tosa -->
+<section id="agendar">
+  <div class="wrap">
+    <span class="kicker">Banho e tosa</span>
+    <h2 class="surge">Marque o banho sem ficar no vai e vem de mensagem.</h2>
+    <p class="intro surge">Preencha o que souber. Porte e raça já vão escritos na mensagem, sem precisar repetir depois. Dia e período vão como pergunta: quem confirma o horário livre é a BabyDucha.</p>
+
+    <div class="painel">
+      <form class="ficha surge" id="f-banho" onsubmit="return false">
+        <fieldset>
+          <legend>Serviço</legend>
+          <div class="chips">
+            <input type="radio" name="b-serv" id="bs1" value="banho" checked><label for="bs1">Banho</label>
+            <input type="radio" name="b-serv" id="bs2" value="tosa"><label for="bs2">Tosa</label>
+            <input type="radio" name="b-serv" id="bs3" value="banho e tosa"><label for="bs3">Banho e tosa</label>
+            <input type="radio" name="b-serv" id="bs4" value="tosa higiênica"><label for="bs4">Tosa higiênica <span class="exemplo">exemplo</span></label>
+          </div>
+          <p class="dica">"Tosa higiênica" é um serviço de exemplo: aqui entram os tipos de tosa que vocês fazem.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Porte</legend>
+          <div class="chips">
+            <input type="radio" name="b-porte" id="bp1" value="pequeno" checked><label for="bp1">Pequeno</label>
+            <input type="radio" name="b-porte" id="bp2" value="médio"><label for="bp2">Médio</label>
+            <input type="radio" name="b-porte" id="bp3" value="grande"><label for="bp3">Grande</label>
+            <input type="radio" name="b-porte" id="bp4" value="não sei o porte"><label for="bp4">Não sei</label>
+          </div>
+        </fieldset>
+        <div class="duas">
+          <div><label class="rot" for="b-nome">Nome do pet</label><input type="text" id="b-nome" placeholder="Ex.: Pipoca" autocomplete="off"></div>
+          <div><label class="rot" for="b-raca">Raça</label><input type="text" id="b-raca" placeholder="Ex.: shih-tzu, vira-lata" autocomplete="off"></div>
+        </div>
+        <div class="duas">
+          <div><label class="rot" for="b-dia">Dia que prefere</label><input type="date" id="b-dia"></div>
+          <fieldset>
+            <legend>Período</legend>
+            <div class="chips">
+              <input type="radio" name="b-per" id="bt1" value="de manhã" checked><label for="bt1">Manhã</label>
+              <input type="radio" name="b-per" id="bt2" value="à tarde"><label for="bt2">Tarde</label>
+              <input type="radio" name="b-per" id="bt3" value="em qualquer período"><label for="bt3">Tanto faz</label>
+            </div>
+          </fieldset>
+        </div>
+        <div><label class="rot" for="b-obs">Algo que a equipe deve saber? <span style="font-weight:400">(opcional)</span></label><textarea id="b-obs" placeholder="Ex.: fica agitado com secador"></textarea></div>
+      </form>
+
+      <div class="balao-area surge">
+        <div class="balao-tit"><svg width="18" height="18" aria-hidden="true"><use href="#i-zap"/></svg>Sua mensagem vai assim:</div>
+        <div class="balao" id="b-previa" aria-live="polite"></div>
+        <a class="btn" id="b-enviar" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Enviar pelo WhatsApp</a>
+        <p class="dica">Abre o WhatsApp com o texto pronto. Você ainda pode editar antes de mandar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. hotel e creche -->
+<section id="hotel">
+  <div class="wrap">
+    <span class="kicker">Hotel e creche</span>
+    <h2 class="surge">Vai viajar ou passar o dia fora? Pergunte com as datas na mão.</h2>
+    <p class="intro surge">Escolha hotel ou creche, coloque as datas e marque o que quer saber. A mensagem leva tudo junto, e a equipe vê e responde pelo WhatsApp.</p>
+
+    <div class="painel">
+      <form class="ficha surge" id="f-hotel" onsubmit="return false">
+        <div class="alterna" role="group" aria-label="Tipo de estadia">
+          <button type="button" data-modo="hotel" aria-pressed="true">Hotel</button>
+          <button type="button" data-modo="creche" aria-pressed="false">Creche</button>
+        </div>
+        <div class="duas so-hotel">
+          <div><label class="rot" for="h-entra">Entrada</label><input type="date" id="h-entra"></div>
+          <div><label class="rot" for="h-sai">Saída</label><input type="date" id="h-sai"></div>
+        </div>
+        <div class="so-creche" hidden>
+          <label class="rot" for="c-dias">Quais dias da semana ou datas?</label>
+          <input type="text" id="c-dias" placeholder="Ex.: segundas e quartas, a partir de janeiro" autocomplete="off">
+        </div>
+        <div class="duas">
+          <div><label class="rot" for="h-nome">Nome do pet</label><input type="text" id="h-nome" placeholder="Ex.: Bolinha" autocomplete="off"></div>
+          <div><label class="rot" for="h-raca">Raça e porte</label><input type="text" id="h-raca" placeholder="Ex.: poodle, pequeno" autocomplete="off"></div>
+        </div>
+        <fieldset>
+          <legend>O que você quer saber</legend>
+          <div class="chips">
+            <input type="checkbox" id="q1" value="se tem vaga" checked><label for="q1">Tem vaga?</label>
+            <input type="checkbox" id="q2" value="quanto fica" checked><label for="q2">Quanto fica</label>
+            <input type="checkbox" id="q3" value="como funciona a rotina"><label for="q3">Como é a rotina</label>
+            <input type="checkbox" id="q4" value="o que preciso levar"><label for="q4">O que levar</label>
+            <input type="checkbox" id="q5" value="se precisa de carteira de vacina"><label for="q5">Pede vacina?</label>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="balao-area surge">
+        <div class="balao-tit"><svg width="18" height="18" aria-hidden="true"><use href="#i-zap"/></svg>Sua mensagem vai assim:</div>
+        <div class="balao" id="h-previa" aria-live="polite"></div>
+        <a class="btn" id="h-enviar" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Perguntar pelo WhatsApp</a>
+        <p class="dica">Valores, vagas e regras da estadia quem informa é a BabyDucha.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- avaliação real -->
+<section id="avaliacao" class="avaliacao">
+  <div class="wrap">
+    <div class="surge">
+      <div class="placar">5,0<small><span class="estrelas" aria-hidden="true">★★★★★</span><br>23 avaliações no Google<br>(consulta de 03/12/2026)</small></div>
+    </div>
+    <div class="surge">
+      <blockquote>Gostaria de parabenizar toda a equipe pelo excelente atendimento!</blockquote>
+      <p class="fonte">Avaliação no Google</p>
+      <div class="selos" aria-label="Informações do perfil no Google">
+        <span>Empresa que acolhe a comunidade LGBTQ+</span>
+        <span>Se identifica como uma empresa de empreendedoras</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. onde fica + horário -->
+<section id="onde" class="azulejo">
+  <div class="wrap">
+    <span class="kicker" style="background:var(--espuma);padding:2px 10px;border-radius:8px">Onde fica</span>
+    <h2 class="surge" style="background:var(--espuma);display:inline-block;padding:6px 14px;border-radius:14px;border:2px solid var(--tinta)">No Centro de Pedro Leopoldo.</h2>
+    <div class="onde">
+      <div class="cartao surge">
+        <address><b>Rua Francisco Bahia, 110</b>Centro, Pedro Leopoldo - MG<br>CEP 33253-142</address>
+        <div class="acoes" style="margin-top:0">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=BabyDucha%2C%20R.%20Francisco%20Bahia%2C%20110%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033253-142" target="_blank" rel="noopener">Abrir no mapa</a>
+          <button class="btn claro" type="button" id="copiar">Copiar endereço</button>
+        </div>
+        <p class="dica" id="copiado" aria-live="polite"></p>
+        <div class="mini-mapa" aria-hidden="true">
+          <svg viewBox="0 0 600 180" preserveAspectRatio="xMidYMid slice" style="width:100%;height:150px">
+            <rect width="600" height="180" fill="#E6F7F3"/>
+            <path d="M0 70h600M0 140h600M140 0v180M380 0v180M520 0v180" stroke="#FFFDF7" stroke-width="18"/>
+            <path d="M0 70h600M0 140h600M140 0v180M380 0v180M520 0v180" stroke="#9FD3CA" stroke-width="2" stroke-dasharray="8 8"/>
+            <text x="300" y="62" font-family="Readex Pro, sans-serif" font-size="14" fill="#3D6469">R. Francisco Bahia</text>
+            <g transform="translate(262 40)"><circle r="26" fill="#FF6B4F" stroke="#0B2E33" stroke-width="3"/><use href="#i-pato" x="-17" y="-18" width="34" height="34"/></g>
+          </svg>
+        </div>
+      </div>
+      <div class="horario surge">
+        <div>
+          <h3>Horário: pergunte pelo WhatsApp</h3>
+          <div class="relogio">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFFDF7" stroke="#0B2E33" stroke-width="3"/><path d="M24 12v13l8 5" fill="none" stroke="#0B2E33" stroke-width="3" stroke-linecap="round"/></svg>
+            <span>O perfil no Google não informa o horário de funcionamento. Antes de sair de casa, confirme com a equipe.</span>
+          </div>
+        </div>
+        <a class="btn" id="perg-horario" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Perguntar o horário</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>BabyDucha - Banho, Tosa, Hotel e Creche Pet</b>
+    <span>R. Francisco Bahia, 110, Centro, Pedro Leopoldo - MG, 33253-142</span>
+    <span>WhatsApp: <a href="https://wa.me/5531972391174?text=Ol%C3%A1%2C%20BabyDucha!" target="_blank" rel="noopener">(31) 97239-1174</a></span>
+    <span>Demonstração não oficial. Não é o site oficial do negócio.</span>
+  </div>
+</footer>
+
+<a class="zap-fixo" href="https://wa.me/5531972391174?text=Ol%C3%A1%2C%20BabyDucha!%20Vim%20pelo%20site%20e%20queria%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar com a BabyDucha no WhatsApp"><svg aria-hidden="true"><use href="#i-zap"/></svg></a>
+
+<script>
+(function(){
+  var ZAP='5531972391174';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+  function v(i){return $(i).value.trim();}
+  function rad(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function dataBR(s){if(!s)return '';var p=s.split('-');return p[2]+'/'+p[1]+'/'+p[0];}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // hoje (fuso de Brasília) para mínimo das datas
+  var hoje=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});
+  ['b-dia','h-entra','h-sai'].forEach(function(i){$(i).min=hoje;});
+
+  // 1. banho e tosa
+  function montaBanho(){
+    var nome=v('b-nome'),raca=v('b-raca'),dia=dataBR(v('b-dia')),obs=v('b-obs');
+    var t='Olá, BabyDucha! Queria agendar '+rad('b-serv')+(nome?' para '+nome:' para o meu pet')+'.';
+    t+='\nPorte: '+rad('b-porte');
+    if(raca)t+='\nRaça: '+raca;
+    t+='\nPreferência: '+(dia?'dia '+dia+', ':'')+rad('b-per');
+    if(obs)t+='\nObservação: '+obs;
+    t+='\nTem horário livre?';
+    $('b-previa').textContent=t;$('b-enviar').href=wa(t);
+  }
+  $('f-banho').addEventListener('input',montaBanho);$('f-banho').addEventListener('change',montaBanho);montaBanho();
+
+  // 2. hotel e creche
+  var modo='hotel';
+  document.querySelectorAll('.alterna button').forEach(function(b){
+    b.addEventListener('click',function(){
+      modo=b.dataset.modo;
+      document.querySelectorAll('.alterna button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+      document.querySelector('.so-hotel').hidden=modo!=='hotel';
+      document.querySelector('.so-creche').hidden=modo!=='creche';
+      montaHotel();
+    });
+  });
+  $('h-entra').addEventListener('change',function(){ if(v('h-entra')){$('h-sai').min=v('h-entra');} });
+  function montaHotel(){
+    var nome=v('h-nome'),raca=v('h-raca'),quem=nome?nome:'o meu pet';
+    var t='Olá, BabyDucha! Queria saber sobre '+(modo==='hotel'?'o hotel':'a creche')+' para '+quem+'.';
+    if(raca)t+='\nRaça e porte: '+raca;
+    if(modo==='hotel'){
+      var e=dataBR(v('h-entra')),s=dataBR(v('h-sai'));
+      if(e||s)t+='\nDatas: entrada '+(e||'a definir')+', saída '+(s||'a definir');
+    }else if(v('c-dias')){t+='\nDias: '+v('c-dias');}
+    var qs=[];document.querySelectorAll('#f-hotel input[type=checkbox]:checked').forEach(function(c){qs.push(c.value);});
+    if(qs.length)t+='\nQueria saber: '+qs.join(', ')+'.';
+    $('h-previa').textContent=t;$('h-enviar').href=wa(t);
+  }
+  $('f-hotel').addEventListener('input',montaHotel);$('f-hotel').addEventListener('change',montaHotel);montaHotel();
+
+  // 3. horário e endereço
+  $('perg-horario').href=wa('Olá, BabyDucha! Qual o horário de funcionamento de vocês? Queria passar aí na Rua Francisco Bahia.');
+  $('copiar').addEventListener('click',function(){
+    var end='R. Francisco Bahia, 110, Centro, Pedro Leopoldo - MG, 33253-142';
+    function ok(){$('copiado').textContent='Endereço copiado.';}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(end).then(ok,function(){$('copiado').textContent=end;});}
+    else{$('copiado').textContent=end;}
+  });
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

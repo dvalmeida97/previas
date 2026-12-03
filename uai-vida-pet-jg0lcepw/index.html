@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Uai Vida Pet · Pet shop no Centro de Pedro Leopoldo/MG</title>
+<meta name="description" content="Uai Vida Pet, pet shop na Rua Otoni Alves, 46, loja 6, Centro de Pedro Leopoldo/MG. Monte o pedido, pergunte se tem o item e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800;900&family=Rethink+Sans:ital,wght@0,400;0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --queijo:#FFF4D4;      /* fundo dominante: creme-queijo */
+  --casca:#F6E2A8;       /* superfície: casca do queijo */
+  --bandeira:#0A5C3B;    /* verde-bandeira escuro */
+  --bandeira-2:#0D6D46;
+  --bandeira-3:#084A30;
+  --doce:#E9932F;        /* laranja doce de leite: só ação */
+  --doce-2:#F3A54B;
+  --tinta:#13261C;
+  --suave:#4B5A50;
+  --linha:#E6D3A0;
+  --raio:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--queijo);color:var(--tinta);font:400 16px/1.6 "Rethink Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:6px}
+.escuro :focus-visible{outline-color:var(--doce-2)}
+.previa{background:var(--tinta);color:#FFF4D4;font-size:13px;text-align:center;padding:8px 16px;margin:0}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Gabarito",system-ui,sans-serif;letter-spacing:-.025em;margin:0}
+.rotulo{display:inline-block;font:800 12px/1 "Gabarito",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border:2px solid currentColor;border-radius:4px}
+.exemplo{display:inline-block;font-size:13.5px;background:#FFFBEA;border:1.5px dashed #9A6A1C;color:#5C3F0E;padding:6px 11px;border-radius:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--queijo);border-bottom:2px solid var(--tinta)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 22px/1 "Gabarito",sans-serif;letter-spacing:-.03em}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;align-items:center}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 12px;border-radius:6px;transition:background .2s}
+nav a:hover{background:var(--casca)}
+nav a.nav-zap{background:var(--doce);border:2px solid var(--tinta);font-weight:700;margin-left:6px}
+nav a.nav-zap:hover{background:var(--doce-2)}
+.btn-menu{display:none;border:2px solid var(--tinta);background:var(--casca);border-radius:6px;padding:8px 14px;font:700 15px "Rethink Sans",sans-serif;color:var(--tinta);cursor:pointer}
+.btn-menu:active{transform:translateY(1px)}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;left:0;right:0;top:64px;background:var(--queijo);border-bottom:2px solid var(--tinta);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;align-items:stretch;padding:8px 16px 18px;gap:2px}
+  nav a{padding:13px 12px}
+  nav a.nav-zap{margin:8px 0 0;text-align:center}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--doce);color:var(--tinta);font:700 16px/1.2 "Rethink Sans",sans-serif;text-decoration:none;padding:15px 22px;border-radius:8px;border:2px solid var(--tinta);cursor:pointer;box-shadow:4px 4px 0 var(--tinta);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:var(--doce-2)}
+.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+.btn-linha{background:var(--queijo)}
+.btn-linha:hover{background:#fff}
+.escuro .btn{box-shadow:4px 4px 0 #04281A}
+
+/* hero */
+.hero{padding:34px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:end}
+.hero h1{font-weight:900;font-size:clamp(44px,8.2vw,104px);line-height:.9;letter-spacing:-.045em;margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:var(--bandeira);display:block}
+.hero p.sub{font-size:18px;max-width:44ch;margin:0 0 24px;color:var(--suave)}
+.hero p.sub b{color:var(--tinta)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.arte{position:relative}
+.arte svg{display:block;width:100%;height:auto}
+.rabo{transform-origin:232px 268px;animation:abana 1.4s ease-in-out infinite}
+@keyframes abana{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}.arte{max-width:440px;margin-inline:auto;width:100%}}
+
+/* faixa de fatos */
+.fatos{margin-top:-2px;background:var(--bandeira);color:var(--queijo);border-block:2px solid var(--tinta)}
+.fatos .wrap{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:0}
+.fato{padding:20px 22px;border-left:1.5px solid #2E7A58;display:flex;flex-direction:column;gap:2px;justify-content:center}
+.fato:first-child{border-left:0;padding-left:0}
+.fato small{font-size:13px;color:#CFE6D6}
+.fato b{font:800 22px/1.15 "Gabarito",sans-serif;letter-spacing:-.02em}
+.ponto{display:inline-block;width:11px;height:11px;border-radius:50%;background:#F09C9C;margin-right:8px;vertical-align:1px}
+.ponto.on{background:#8BF0B5;box-shadow:0 0 0 4px rgba(139,240,181,.25)}
+.estrelas{color:var(--doce-2);letter-spacing:2px;font-size:17px}
+@media (max-width:820px){.fatos .wrap{grid-template-columns:1fr}.fato{border-left:0;border-top:1.5px solid #2E7A58;padding:16px 0}.fato:first-child{border-top:0}}
+
+/* ladrilho mineiro (divisor) */
+.ladrilho{height:26px;background-color:var(--queijo);background-image:radial-gradient(circle at 50% 50%,var(--bandeira) 0 4px,transparent 5px),conic-gradient(from 45deg,var(--casca) 0 25%,transparent 0 50%,var(--casca) 0 75%,transparent 0);background-size:26px 26px,26px 26px;border-bottom:2px solid var(--tinta)}
+
+section{padding:72px 0}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 28px;flex-wrap:wrap;margin-bottom:28px}
+.cab h2{font-weight:900;font-size:clamp(34px,5.4vw,60px);line-height:.95;letter-spacing:-.04em;margin-top:12px;max-width:16ch}
+.cab p{max-width:46ch;margin:0;color:var(--suave)}
+
+/* 1. pedido */
+.pedido{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+form.f{background:#FFFDF4;border:2px solid var(--tinta);border-radius:var(--raio);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bottom:8px;padding:0;display:block}
+.cheio{grid-column:1/-1}
+.opcs{display:flex;flex-wrap:wrap;gap:8px}
+.opcs input{position:absolute;opacity:0;width:1px;height:1px}
+.opcs label{border:2px solid var(--tinta);border-radius:999px;padding:8px 14px;font-weight:500;cursor:pointer;background:var(--queijo);transition:background .15s,color .15s;font-size:15px}
+.opcs label:hover{background:var(--casca)}
+.opcs input:checked+label{background:var(--bandeira);color:var(--queijo)}
+.opcs input:focus-visible+label{outline:3px solid var(--tinta);outline-offset:2px}
+.campo{display:grid;gap:7px;font:800 15px "Gabarito",sans-serif}
+.campo input,.campo select{font:400 16px "Rethink Sans",sans-serif;padding:12px 14px;border:2px solid var(--linha);border-radius:10px;background:var(--queijo);color:var(--tinta);width:100%}
+.campo input:focus,.campo select:focus{border-color:var(--bandeira);outline:none;box-shadow:0 0 0 3px rgba(10,92,59,.2)}
+.dicas{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:400 13.5px "Rethink Sans",sans-serif;color:var(--suave)}
+.dicas button{font:500 13.5px "Rethink Sans",sans-serif;border:1.5px dashed #9A6A1C;background:#FFFBEA;color:#5C3F0E;border-radius:6px;padding:4px 9px;cursor:pointer}
+.dicas button:hover{background:var(--casca)}
+.comanda{position:sticky;top:84px;background:var(--bandeira);color:var(--queijo);border:2px solid var(--tinta);border-radius:var(--raio);padding:24px;box-shadow:6px 6px 0 var(--tinta)}
+.comanda h3{font-size:22px;margin-bottom:4px}
+.comanda .sub{font-size:14px;color:#CFE6D6;margin:0 0 14px}
+.comanda pre{white-space:pre-wrap;word-break:break-word;font:500 15px/1.55 "Rethink Sans",sans-serif;background:var(--bandeira-3);border:1.5px dashed #3E8A66;border-radius:10px;padding:14px;margin:0 0 18px;min-height:150px}
+.comanda .btn{width:100%}
+@media (max-width:900px){.pedido{grid-template-columns:1fr}.comanda{position:static}}
+@media (max-width:560px){form.f{grid-template-columns:1fr;padding:20px}}
+
+/* 2. prateleira */
+.loja{background:var(--bandeira);color:var(--queijo);border-block:2px solid var(--tinta)}
+.loja .cab p{color:#CFE6D6}
+.loja .exemplo{background:#FFF4D4}
+.estante{background:var(--bandeira-3);border:2px solid var(--tinta);border-radius:var(--raio);padding:18px 18px 0;overflow:hidden}
+.prat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0 4px 0;position:relative}
+.prat::after{content:"";grid-column:1/-1;height:16px;background:#C97A22;border:2px solid var(--tinta);border-radius:3px;margin:0 -22px 18px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.item{appearance:none;font:inherit;text-align:left;cursor:pointer;background:var(--queijo);color:var(--tinta);border:2px solid var(--tinta);border-radius:10px 10px 4px 4px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;min-height:150px;transition:transform .18s ease,background .18s}
+.item:hover{transform:translateY(-4px)}
+.item svg{width:46px;height:46px}
+.item b{font:800 16px/1.15 "Gabarito",sans-serif}
+.item span{font-size:13px;color:var(--suave);margin-top:auto}
+.item[aria-pressed="true"]{background:var(--doce)}
+.item[aria-pressed="true"] span{color:var(--tinta)}
+.item[aria-pressed="true"] span::before{content:"✓ na lista · "}
+.item:nth-child(4n+2){min-height:170px}
+.item:nth-child(4n+3){min-height:135px}
+.perguntar{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:22px}
+.perguntar p{margin:0;font-size:15px;color:#CFE6D6}
+.perguntar p b{color:var(--queijo)}
+.outras{margin-top:34px;padding-top:24px;border-top:1.5px dashed #3E8A66}
+.outras h3{font-size:22px;margin-bottom:6px}
+.outras p{margin:0 0 14px;color:#CFE6D6;font-size:15px}
+.qs{display:flex;flex-wrap:wrap;gap:10px}
+.qs a{text-decoration:none;border:2px solid var(--queijo);border-radius:999px;padding:10px 16px;font-weight:500;transition:background .15s,color .15s}
+.qs a:hover{background:var(--queijo);color:var(--tinta)}
+@media (max-width:760px){.prat{grid-template-columns:repeat(2,minmax(0,1fr))}.perguntar{grid-template-columns:1fr}}
+
+/* 3. aberto agora + endereço */
+.onde{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px}
+.painel{border:2px solid var(--tinta);border-radius:var(--raio);padding:28px;background:#FFFDF4}
+.placa{background:var(--tinta);color:var(--queijo);position:relative}
+.placa .estado{display:flex;align-items:center;gap:10px;font:900 clamp(38px,6vw,64px)/1 "Gabarito",sans-serif;letter-spacing:-.04em;margin:14px 0 10px}
+.placa .estado .ponto{width:18px;height:18px;flex:none;margin:0}
+.placa #st-prox{font-size:18px;margin:0 0 22px;color:#E9DFC2}
+.semana{list-style:none;margin:0;padding:0;border-top:1.5px solid #3A4A40}
+.semana li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1.5px solid #3A4A40}
+.semana li.hoje{color:var(--doce-2);font-weight:700}
+.semana li.hoje span:first-child::after{content:" · hoje";font-weight:500}
+.sab{margin:16px 0 0;font-size:14.5px;color:#E9DFC2;border-left:3px solid var(--doce);padding-left:12px}
+.end h3{font-size:clamp(28px,3.6vw,38px);line-height:1;margin:14px 0 10px}
+.end address{font-style:normal;font-size:17px;margin-bottom:20px}
+.mapa{display:block;margin:0 0 22px;border:2px solid var(--tinta);border-radius:12px;background:var(--casca);overflow:hidden}
+.mapa svg{display:block;width:100%;height:auto}
+.end .acoes{gap:12px}
+@media (max-width:900px){.onde{grid-template-columns:1fr}}
+
+/* avaliação */
+.voz{padding-top:0}
+.voz .wrap{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;border-top:2px solid var(--tinta);padding-top:56px}
+.nota{font:900 clamp(80px,13vw,150px)/.85 "Gabarito",sans-serif;letter-spacing:-.06em;color:var(--bandeira)}
+.nota small{display:block;font:500 14px/1.4 "Rethink Sans",sans-serif;letter-spacing:0;color:var(--suave);margin-top:12px}
+blockquote{margin:0;font:600 clamp(22px,3vw,32px)/1.25 "Gabarito",sans-serif;letter-spacing:-.015em}
+blockquote::before{content:"“";color:var(--doce);font-size:1.6em;line-height:0;vertical-align:-.35em;margin-right:4px}
+figcaption{margin-top:12px;color:var(--suave);font-size:14.5px}
+.selo{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 14px;border:2px solid var(--tinta);border-radius:10px;background:#FFFDF4;font-size:15px}
+.arco{display:inline-flex;height:14px;width:42px;border-radius:3px;overflow:hidden;flex:none;border:1px solid var(--tinta)}
+.arco i{flex:1}
+@media (max-width:700px){.voz .wrap{grid-template-columns:1fr;gap:18px}}
+
+footer{background:var(--tinta);color:#E9DFC2;padding:40px 0 110px;font-size:14.5px}
+footer b{display:block;font:900 26px "Gabarito",sans-serif;color:var(--queijo);letter-spacing:-.03em;margin-bottom:6px}
+footer a{color:var(--doce-2)}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none}
+@media (max-width:820px){.zap{display:inline-flex}footer{padding-bottom:110px}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rabo{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.item,.opcs label,nav a,.qs a{transition:none}
+  .item:hover{transform:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Uai Vida Pet (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Uai Vida Pet, pet shop na Rua Otoni Alves, 46, loja 6, Centro de Pedro Leopoldo/MG. Monte o pedido, pergunte se tem o item e veja se está aberto…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/uai-vida-pet-jg0lcepw/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/uai-vida-pet-jg0lcepw/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Uai Vida Pet">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para Uai Vida Pet. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Uai Vida Pet, início">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#0A5C3B" stroke="#13261C" stroke-width="2"/><g fill="#FFF4D4"><ellipse cx="18" cy="22" rx="6" ry="5"/><circle cx="11" cy="15" r="2.6"/><circle cx="15.5" cy="11" r="2.6"/><circle cx="20.5" cy="11" r="2.6"/><circle cx="25" cy="15" r="2.6"/></g></svg>
+      Uai Vida Pet
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções">
+      <ul>
+        <li><a href="#pedido">Montar pedido</a></li>
+        <li><a href="#prateleira">Tem isso?</a></li>
+        <li><a href="#onde">Aberto agora</a></li>
+        <li><a class="nav-zap wa" data-t="Olá, Uai Vida Pet! Tudo bem?" href="https://wa.me/5531987890270?text=Ol%C3%A1%2C%20Uai%20Vida%20Pet!%20Tudo%20bem%3F" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="rotulo">Pet shop · Centro · Pedro Leopoldo/MG</span>
+        <h1 id="titulo">Uai, acabou a ração? <em>Pede aqui.</em></h1>
+        <p class="sub"><b>Uai Vida Pet</b>, na Rua Otoni Alves, 46, loja 6, no Centro de Pedro Leopoldo. Monte o pedido em poucos toques e ele chega escrito no WhatsApp da loja.</p>
+        <div class="acoes">
+          <a class="btn" href="#pedido">Montar meu pedido</a>
+          <a class="btn btn-linha" href="#onde">Ver se está aberto</a>
+        </div>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 420 360">
+          <!-- fachada -->
+          <rect x="30" y="70" width="360" height="270" fill="#FFFDF4" stroke="#13261C" stroke-width="3"/>
+          <rect x="30" y="40" width="360" height="34" fill="#0A5C3B" stroke="#13261C" stroke-width="3"/>
+          <text x="210" y="64" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="20" fill="#FFF4D4" letter-spacing="1">UAI VIDA PET · LJ 6</text>
+          <!-- toldo -->
+          <g stroke="#13261C" stroke-width="3">
+            <path d="M30 74h360v34H30z" fill="#FFF4D4"/>
+            <path d="M30 74h40v34H30zM110 74h40v34h-40zM190 74h40v34h-40zM270 74h40v34h-40zM350 74h40v34h-40z" fill="#0A5C3B"/>
+            <path d="M30 108q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0" fill="#F6E2A8"/>
+          </g>
+          <!-- prateleira de fundo -->
+          <rect x="56" y="150" width="150" height="10" fill="#C97A22" stroke="#13261C" stroke-width="2.5"/>
+          <rect x="64" y="122" width="26" height="28" rx="3" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/>
+          <rect x="96" y="114" width="22" height="36" rx="3" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/>
+          <circle cx="140" cy="138" r="12" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/>
+          <rect x="160" y="126" width="36" height="24" rx="3" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/>
+          <!-- chão -->
+          <path d="M30 312h360" stroke="#13261C" stroke-width="3"/>
+          <!-- saco de ração -->
+          <path d="M70 312V214q0-10 10-12l70-6q10 0 12 10l8 106z" fill="#E9932F" stroke="#13261C" stroke-width="3"/>
+          <path d="M78 206q40-14 82-8" fill="none" stroke="#13261C" stroke-width="3"/>
+          <rect x="86" y="236" width="66" height="44" rx="4" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/>
+          <text x="119" y="264" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="15" fill="#13261C">RAÇÃO</text>
+          <!-- cachorro -->
+          <g stroke="#13261C" stroke-width="3" stroke-linejoin="round">
+            <path class="rabo" d="M232 268q30-6 34-40" fill="none" stroke-linecap="round" stroke-width="7"/>
+            <path d="M232 312v-58q0-30 34-34h22q30 4 30 34v58z" fill="#F6E2A8"/>
+            <circle cx="300" cy="196" r="38" fill="#F6E2A8"/>
+            <path d="M268 172q-18 10-14 44q14 2 22-14z" fill="#0A5C3B"/>
+            <path d="M332 172q18 10 14 44q-14 2-22-14z" fill="#0A5C3B"/>
+            <circle cx="288" cy="192" r="4" fill="#13261C" stroke="none"/>
+            <circle cx="312" cy="192" r="4" fill="#13261C" stroke="none"/>
+            <ellipse cx="300" cy="210" rx="7" ry="5" fill="#13261C" stroke="none"/>
+            <path d="M292 220q8 7 16 0" fill="none" stroke-linecap="round"/>
+            <path d="M262 240q38 14 76 0" fill="none" stroke="#E9932F" stroke-width="7" stroke-linecap="round"/>
+          </g>
+          <!-- tigela -->
+          <path d="M340 312l6-20h40l6 20z" fill="#0A5C3B" stroke="#13261C" stroke-width="3"/>
+          <circle cx="356" cy="288" r="4" fill="#C97A22"/><circle cx="366" cy="286" r="4" fill="#C97A22"/><circle cx="376" cy="289" r="4" fill="#C97A22"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="fatos escuro">
+    <div class="wrap">
+      <div class="fato"><small id="f-st"><span class="ponto" id="f-ponto"></span>Horário</small><b id="f-st-b">Seg a sex, 8h às 18h</b></div>
+      <div class="fato"><small>Google · 26 avaliações (consulta de 03/12/2026)</small><b><span class="estrelas" aria-hidden="true">★★★★★</span> 5,0</b></div>
+      <div class="fato"><small>Endereço</small><b>R. Otoni Alves, 46, Lj 6 · Centro</b></div>
+    </div>
+  </div>
+  <div class="ladrilho" aria-hidden="true"></div>
+
+  <!-- 1. pedido -->
+  <section id="pedido" aria-labelledby="t-pedido">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Pedido pelo WhatsApp</span><h2 id="t-pedido">Diga o pet, o porte e o que faltou.</h2></div>
+        <p>Você marca as opções e a mensagem vai se escrevendo ao lado. No fim, um toque abre o WhatsApp da loja com tudo pronto; a Uai Vida Pet vê e responde por lá.</p>
+      </div>
+      <div class="pedido">
+        <form class="f surge" id="f-pedido" onsubmit="return false">
+          <fieldset>
+            <legend>Para quem?</legend>
+            <div class="opcs">
+              <input type="radio" name="pet" id="p1" value="cachorro" checked><label for="p1">Cachorro</label>
+              <input type="radio" name="pet" id="p2" value="gato"><label for="p2">Gato</label>
+              <input type="radio" name="pet" id="p3" value="outro pet"><label for="p3">Outro</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Porte</legend>
+            <div class="opcs">
+              <input type="radio" name="porte" id="o1" value="filhote"><label for="o1">Filhote</label>
+              <input type="radio" name="porte" id="o2" value="pequeno" checked><label for="o2">Pequeno</label>
+              <input type="radio" name="porte" id="o3" value="médio"><label for="o3">Médio</label>
+              <input type="radio" name="porte" id="o4" value="grande"><label for="o4">Grande</label>
+            </div>
+          </fieldset>
+          <div class="cheio campo">
+            <label for="item">O que você precisa</label>
+            <input id="item" type="text" placeholder="Ex.: a ração que ele já come, do mesmo tamanho">
+            <div class="dicas" id="dicas">Exemplos: <button type="button">ração seca</button><button type="button">sachê</button><button type="button">petisco</button><button type="button">areia higiênica</button><button type="button">tapete higiênico</button></div>
+          </div>
+          <fieldset class="cheio">
+            <legend>Como prefere?</legend>
+            <div class="opcs">
+              <input type="radio" name="modo" id="m1" value="buscar" checked><label for="m1">Vou buscar na loja</label>
+              <input type="radio" name="modo" id="m2" value="entrega"><label for="m2">Queria saber se vocês entregam</label>
+            </div>
+          </fieldset>
+          <div class="cheio campo">
+            <label for="bairro">Seu bairro em Pedro Leopoldo</label>
+            <input id="bairro" type="text" autocomplete="address-level3" placeholder="Ex.: Centro">
+          </div>
+        </form>
+        <aside class="comanda surge escuro" aria-labelledby="t-comanda">
+          <h3 id="t-comanda">Sua mensagem</h3>
+          <p class="sub">É isto que vai aparecer no WhatsApp. Dá para editar lá antes de enviar.</p>
+          <pre id="previa-msg" aria-live="polite"></pre>
+          <a class="btn" id="enviar" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. tem isso? -->
+  <section id="prateleira" class="loja escuro" aria-labelledby="t-prat">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Tem isso?</span><h2 id="t-prat">Toque no que você procura.</h2></div>
+        <p>Separe os itens da prateleira e pergunte de uma vez só se a loja tem, sem precisar ir até lá para saber.</p>
+      </div>
+      <p class="surge" style="margin:0 0 18px"><span class="exemplo">Prateleira de exemplo, sem preço: aqui entram os itens de vocês.</span></p>
+      <div class="estante surge">
+        <div class="prat" id="prat">
+          <button type="button" class="item" aria-pressed="false" data-i="ração seca para cachorro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2"/></svg><b>Ração seca · cachorro</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="ração seca para gato"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2"/></svg><b>Ração seca · gato</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="sachê"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 26H11z" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/><path d="M8 14l4-6h24l4 6" fill="none" stroke="#13261C" stroke-width="2.5"/><circle cx="24" cy="27" r="5" fill="#E9932F" stroke="#13261C" stroke-width="2"/></svg><b>Sachê</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="petisco"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20a5 5 0 1 1 6-6l8 8a5 5 0 1 1 6 6 5 5 0 1 1-6 6l-8-8a5 5 0 1 1-6-6z" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/></svg><b>Petisco</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="areia higiênica"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="32" rx="3" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/><path d="M14 32q5-4 10 0t10 0" fill="none" stroke="#0A5C3B" stroke-width="2.5"/><rect x="10" y="10" width="28" height="7" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/></svg><b>Areia higiênica</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="tapete higiênico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/><rect x="14" y="18" width="20" height="12" fill="none" stroke="#E9932F" stroke-width="2.5"/></svg><b>Tapete higiênico</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="coleira e guia"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="26" r="12" fill="none" stroke="#0A5C3B" stroke-width="5"/><circle cx="20" cy="26" r="12" fill="none" stroke="#13261C" stroke-width="1.5"/><path d="M30 18l10-10" stroke="#E9932F" stroke-width="4" stroke-linecap="round"/></svg><b>Coleira e guia</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="comedouro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36l4-14h28l4 14z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><path d="M12 22q12-6 24 0" fill="none" stroke="#13261C" stroke-width="2"/></svg><b>Comedouro</b><span>Sob consulta</span></button>
+        </div>
+      </div>
+      <div class="perguntar surge">
+        <p id="lista-txt">Nenhum item separado ainda. Toque nos que você quer perguntar.</p>
+        <a class="btn" id="perguntar" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Perguntar se tem</a>
+      </div>
+      <div class="outras surge">
+        <h3>Outras perguntas</h3>
+        <p>Não está na prateleira? Toque na pergunta e ela vai pronta para o WhatsApp da loja.</p>
+        <div class="qs">
+          <a class="wa" data-t="Olá, Uai Vida Pet! Vocês fazem banho e tosa?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Vocês fazem banho e tosa?</a>
+          <a class="wa" data-t="Olá, Uai Vida Pet! Vocês têm atendimento veterinário?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Tem atendimento veterinário?</a>
+          <a class="wa" data-t="Olá, Uai Vida Pet! Vocês entregam no meu bairro?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Entregam no meu bairro?</a>
+          <a class="wa" data-t="Olá, Uai Vida Pet! Vocês conseguem encomendar um item que não tem na loja?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Dá pra encomendar um item?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. aberto agora + endereço -->
+  <section id="onde" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Antes de sair de casa</span><h2 id="t-onde">Está aberto agora?</h2></div>
+        <p>O status segue o horário de Brasília. Lembre: no sábado a loja fecha ao meio-dia, e domingo não abre.</p>
+      </div>
+      <div class="onde">
+        <div class="painel placa escuro surge">
+          <span class="rotulo" style="color:var(--doce-2)">Horário da loja</span>
+          <p class="estado"><span class="ponto" id="st-ponto"></span><span id="st-txt">Horário</span></p>
+          <p id="st-prox">Seg a sex, 8h às 18h · sáb, 8h às 12h</p>
+          <ul class="semana" id="semana">
+            <li data-d="1"><span>Segunda</span><span>8h às 18h</span></li>
+            <li data-d="2"><span>Terça</span><span>8h às 18h</span></li>
+            <li data-d="3"><span>Quarta</span><span>8h às 18h</span></li>
+            <li data-d="4"><span>Quinta</span><span>8h às 18h</span></li>
+            <li data-d="5"><span>Sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 12h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+          <p class="sab" id="sab-aviso">Sábado é meio período: se for buscar algo, vá pela manhã.</p>
+        </div>
+        <div class="painel end surge">
+          <span class="rotulo">Onde fica</span>
+          <h3>Rua Otoni Alves, 46 · Loja 6</h3>
+          <address>Centro · Pedro Leopoldo · MG · CEP 33250-048</address>
+          <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Uai%20Vida%20Pet%2C%20R.%20Otoni%20Alves%2C%2046%2C%20Lj%206%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033250-048" target="_blank" rel="noopener" aria-label="Abrir a localização da Uai Vida Pet no mapa">
+            <svg viewBox="0 0 400 150" aria-hidden="true">
+              <rect width="400" height="150" fill="#F6E2A8"/>
+              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#FFFDF4" stroke-width="18"/>
+              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#E6D3A0" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <path d="M30 30h90v44H30zM180 20h90v54h-90zM180 116h60v34h-60zM20 116h110v34H20zM312 116h88v34h-88zM320 20h80v54h-80z" fill="#FFF4D4" stroke="#E6D3A0" stroke-width="1.5"/>
+              <text x="8" y="90" font-family="Rethink Sans,sans-serif" font-size="11" font-weight="700" fill="#4B5A50">R. OTONI ALVES</text>
+              <g transform="translate(212 58)"><path d="M0 34C-14 18-20 10-20 0a20 20 0 0 1 40 0c0 10-6 18-20 34z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><circle cx="0" cy="0" r="7" fill="#0A5C3B"/></g>
+            </svg>
+          </a>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Uai%20Vida%20Pet%2C%20R.%20Otoni%20Alves%2C%2046%2C%20Lj%206%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033250-048" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha wa" data-t="Olá, Uai Vida Pet! Queria passar aí na loja. Vocês estão abertos hoje?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">Avisar que vou passar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- avaliação -->
+  <section class="voz" aria-label="Avaliação no Google">
+    <div class="wrap surge">
+      <p class="nota">5,0<small>26 avaliações no Google<br>(consulta de 03/12/2026)</small></p>
+      <figure style="margin:0">
+        <blockquote>Atendimento excepcional, produtos de qualidade e um cuidado nota 1.000 com os pets.</blockquote>
+        <figcaption>Avaliação no Google</figcaption>
+        <p class="selo"><span class="arco" aria-hidden="true"><i style="background:#E40303"></i><i style="background:#FF8C00"></i><i style="background:#FFED00"></i><i style="background:#008026"></i><i style="background:#004DFF"></i><i style="background:#750787"></i></span>Etiqueta no Google: “Empresa que acolhe a comunidade LGBTQ+”</p>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Uai Vida Pet</b>
+    Pet shop · R. Otoni Alves, 46, Lj 6 · Centro · Pedro Leopoldo/MG · 33250-048<br>
+    Seg a sex 8h às 18h · sáb 8h às 12h · dom fechado · WhatsApp <a class="wa" data-t="Olá, Uai Vida Pet! Tudo bem?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">(31) 98789-0270</a>
+  </div>
+</footer>
+<a class="btn zap wa" data-t="Olá, Uai Vida Pet! Tudo bem?" href="https://wa.me/5531987890270" target="_blank" rel="noopener" aria-label="Falar com a Uai Vida Pet no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531987890270';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  document.querySelectorAll('a.wa').forEach(function(a){a.href=wa(a.dataset.t);});
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo)
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  function fim(dia){return dia===0?0:(dia===6?12:18);}
+  var aberto=d!==0&&h>=8&&h<fim(d);
+  var prox;
+  if(aberto){prox='Fecha hoje às '+fim(d)+'h'+(d===6?' (sábado é só de manhã)':'')+'.';}
+  else if(d!==0&&h<8){prox='Abre hoje às 8h.';}
+  else{var nd=(d+1)%7; if(nd===0) nd=1; prox='Abre '+(nd===(d+1)%7?'amanhã':'segunda')+' às 8h.';}
+  var stt=aberto?'Aberto agora':'Fechado agora';
+  ['st-ponto','f-ponto'].forEach(function(i){document.getElementById(i).classList.toggle('on',aberto);});
+  document.getElementById('st-txt').textContent=stt;
+  document.getElementById('st-prox').textContent=prox;
+  document.getElementById('f-st').lastChild.textContent=stt;
+  document.getElementById('f-st-b').textContent=prox.replace(/\.$/,'').replace(/ \(.*\)/,'');
+  var li=document.querySelector('#semana li[data-d="'+d+'"]'); if(li) li.classList.add('hoje');
+
+  // 1. pedido
+  var form=document.getElementById('f-pedido'),pre=document.getElementById('previa-msg'),env=document.getElementById('enviar');
+  function val(nm){var r=form.querySelector('input[name="'+nm+'"]:checked');return r?r.value:'';}
+  function monta(){
+    var item=document.getElementById('item').value.trim(),bairro=document.getElementById('bairro').value.trim();
+    var t='Olá, Uai Vida Pet! Queria fazer um pedido.\nPet: '+val('pet')+', porte '+val('porte')+'.'
+      +'\nPreciso de: '+(item||'(vou explicar aqui)')
+      +(val('modo')==='buscar'?'\nVou buscar na loja.':'\nVocês entregam?')
+      +(bairro?'\nMeu bairro: '+bairro+'.':'')
+      +'\nTem disponível? Qual o valor?';
+    pre.textContent=t; env.href=wa(t);
+  }
+  form.addEventListener('input',monta); form.addEventListener('change',monta);
+  document.querySelectorAll('#dicas button').forEach(function(b){
+    b.addEventListener('click',function(){var i=document.getElementById('item');i.value=i.value.trim()?i.value.trim()+', '+b.textContent:b.textContent;monta();i.focus();});
+  });
+  monta();
+
+  // 2. prateleira
+  var lista=[],txt=document.getElementById('lista-txt'),perg=document.getElementById('perguntar');
+  function atual(){
+    if(!lista.length){txt.textContent='Nenhum item separado ainda. Toque nos que você quer perguntar.';perg.href=wa('Olá, Uai Vida Pet! Queria saber se vocês têm um item.');return;}
+    txt.innerHTML='Na lista: <b></b>';txt.querySelector('b').textContent=lista.join(', ');
+    perg.href=wa('Olá, Uai Vida Pet! Vocês têm estes itens?\n- '+lista.join('\n- ')+'\nSe tiver, qual o valor?');
+  }
+  document.querySelectorAll('#prat .item').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));
+      var i=b.dataset.i; if(on) lista.push(i); else lista=lista.filter(function(x){return x!==i;});
+      atual();
+    });
+  });
+  atual();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

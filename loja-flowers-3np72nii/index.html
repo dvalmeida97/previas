@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Loja Flowers Moda Feminina · Dom Bosco, Paraopeba/MG</title>
+<meta name="description" content="Loja de moda feminina na R. Alcídes Pereira Cunha, 238, Dom Bosco, Paraopeba/MG. Pergunte o tamanho, peça para separar e veja se está aberta agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --po:#F1DED6;      /* rosa-pó: fundo dominante */
+  --po-2:#E7CBC0;
+  --papel:#FBF4EF;
+  --musgo:#2C3A24;   /* verde-musgo profundo: superfície e texto */
+  --musgo-2:#3B4C30;
+  --musgo-3:#56684A;
+  --papoula:#C4361F; /* destaque: só botões e pontos focais */
+  --papoula-esc:#A12A16;
+  --suave:#5A4F47;
+  --linha:#D9BDB1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--po);color:var(--musgo);font:400 16px/1.65 "Raleway",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--musgo);outline-offset:3px;border-radius:6px}
+.escuro :focus-visible{outline-color:var(--po)}
+.previa{background:var(--musgo);color:var(--po);font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;margin:0;letter-spacing:-.015em}
+.num{font:600 12px/1 "Raleway",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--musgo-3);display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.num::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--po);border-bottom:1px solid var(--linha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.marca b{font:italic 700 26px "Playfair Display",serif;letter-spacing:-.02em}
+.marca small{display:block;font:600 10px "Raleway";letter-spacing:.24em;text-transform:uppercase;margin-top:4px;color:var(--suave)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover{background:var(--po-2)}
+.btn-menu{display:none;border:1.5px solid var(--musgo);background:transparent;border-radius:999px;padding:8px 16px;font:700 14px "Raleway";color:var(--musgo);cursor:pointer}
+.btn-menu:active{transform:scale(.97)}
+@media (max-width:760px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--papel);border-bottom:1px solid var(--linha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 18px 18px;gap:2px}
+  nav a{padding:13px 14px;font-size:17px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--papoula);color:#fff;font:700 16px "Raleway",sans-serif;text-decoration:none;padding:15px 24px;border-radius:999px;border:0;cursor:pointer;transition:background .2s,transform .15s ease}
+.btn:hover{background:var(--papoula-esc)}
+.btn:active{transform:scale(.97)}
+.btn-linha{background:transparent;color:var(--musgo);box-shadow:inset 0 0 0 1.5px var(--musgo)}
+.btn-linha:hover{background:var(--musgo);color:var(--po)}
+.escuro .btn-linha{color:var(--po);box-shadow:inset 0 0 0 1.5px var(--po)}
+.escuro .btn-linha:hover{background:var(--po);color:var(--musgo)}
+.btn svg{flex:none}
+
+/* capa */
+.capa{position:relative;padding:44px 0 40px;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.capa h1{font-size:clamp(42px,7.4vw,92px);line-height:.98;font-weight:800;letter-spacing:-.03em}
+.capa h1 em{font-style:italic;font-weight:500;color:var(--musgo-2)}
+.capa .lead{font-size:18px;max-width:42ch;margin:22px 0 26px;color:var(--suave)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.selo{display:inline-flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--linha);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.ponto{width:9px;height:9px;border-radius:50%;background:#8A7E76;flex:none}
+.ponto.on{background:#2F7A3A;box-shadow:0 0 0 4px rgba(47,122,58,.18)}
+.arte{position:relative;justify-self:center;width:100%;max-width:460px}
+.arte svg{display:block;width:100%;height:auto}
+.balanca{transform-origin:230px 560px;animation:balanca 7s ease-in-out infinite}
+.balanca.b2{animation-duration:9s;animation-delay:-2s}
+@keyframes balanca{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+.etiqueta-v{position:absolute;left:-6px;bottom:18%;background:var(--musgo);color:var(--po);font:italic 500 15px "Playfair Display",serif;padding:10px 16px;border-radius:2px;transform:rotate(-4deg);max-width:210px;line-height:1.3}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr}
+  .arte{max-width:360px;order:-1;margin-bottom:-10px}
+  .etiqueta-v{left:0;bottom:8%;font-size:14px;max-width:180px}
+}
+
+/* faixa de nota */
+.faixa{background:var(--musgo);color:var(--po)}
+.faixa .wrap{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:34px 0}
+.nota{display:flex;align-items:baseline;gap:14px}
+.nota b{font:800 64px/1 "Playfair Display",serif;letter-spacing:-.03em}
+.estrelas{color:#F0B9A8;letter-spacing:3px;font-size:18px}
+.nota small{display:block;font-size:13px;color:#D8C6BC}
+.faixa blockquote{margin:0;font:italic 500 clamp(20px,2.6vw,28px)/1.35 "Playfair Display",serif;border-left:1px solid var(--musgo-3);padding-left:26px}
+.faixa cite{display:block;font:600 12px "Raleway";font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#D8C6BC;margin-top:10px}
+@media (max-width:700px){.faixa .wrap{grid-template-columns:1fr;gap:18px}.faixa blockquote{border-left:0;padding-left:0;border-top:1px solid var(--musgo-3);padding-top:18px}}
+
+section{padding:80px 0}
+.cab{display:grid;grid-template-columns:1fr auto;gap:18px 30px;align-items:end;margin-bottom:34px}
+.cab h2{font-size:clamp(34px,5vw,58px);line-height:1.02}
+.cab h2 em{font-style:italic;font-weight:500}
+.cab p{margin:12px 0 0;max-width:52ch;color:var(--suave)}
+.exemplo{display:inline-block;font-size:13px;font-weight:600;background:var(--papel);border:1px dashed var(--papoula-esc);color:#7A2414;padding:8px 12px;border-radius:4px;max-width:300px}
+@media (max-width:760px){.cab{grid-template-columns:1fr}}
+
+/* 01 tamanho */
+#tamanho{background:var(--papel)}
+.provador{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}
+.pecas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border:0;margin:0;padding:0}
+.pecas legend,.tamanhos legend{font-weight:700;margin-bottom:12px;padding:0}
+.peca{position:relative;cursor:pointer}
+.peca input{position:absolute;opacity:0;pointer-events:none}
+.peca .cartao{display:flex;flex-direction:column;height:100%;background:var(--po);border:1.5px solid transparent;border-radius:3px;padding:14px 14px 16px;transition:border-color .2s,transform .2s ease,background .2s}
+.peca:nth-child(even) .cartao{margin-top:26px}
+.peca svg{width:100%;height:auto;aspect-ratio:3/4;display:block}
+.peca b{font:700 19px "Playfair Display",serif;margin-top:10px}
+.peca span.preco{font-size:14px;color:var(--suave)}
+.peca:hover .cartao{transform:translateY(-3px)}
+.peca input:checked + .cartao{border-color:var(--musgo);background:var(--po-2)}
+.peca input:focus-visible + .cartao{outline:3px solid var(--musgo);outline-offset:3px}
+.peca .marcado{position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:var(--papoula);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;opacity:0;transform:scale(.6);transition:opacity .2s,transform .2s}
+.peca input:checked ~ .marcado{opacity:1;transform:none}
+@media (max-width:980px){.pecas{grid-template-columns:repeat(2,1fr)}.peca:nth-child(even) .cartao{margin-top:0}}
+.painel{background:var(--musgo);color:var(--po);border-radius:3px;padding:28px;position:sticky;top:90px}
+.painel h3{font-size:28px;margin-bottom:6px}
+.painel p{color:#D8C6BC;margin:0 0 18px;font-size:15px}
+.tamanhos{border:0;margin:0 0 18px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;min-width:52px;text-align:center;padding:10px 14px;border:1.5px solid #7D8C70;border-radius:999px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip span:hover{border-color:var(--po)}
+.chip input:checked + span{background:var(--po);color:var(--musgo);border-color:var(--po)}
+.chip input:focus-visible + span{outline:3px solid var(--po);outline-offset:3px}
+.campo{display:grid;gap:6px;font-size:14px;font-weight:600;margin-bottom:14px}
+.campo input,.campo select{font:500 16px "Raleway",sans-serif;padding:12px 14px;border-radius:3px;border:1.5px solid var(--linha);background:var(--papel);color:var(--musgo);width:100%}
+.campo input:focus,.campo select:focus{outline:none;border-color:var(--musgo);box-shadow:0 0 0 3px rgba(44,58,36,.2)}
+.escuro .campo input,.escuro .campo select{border-color:#7D8C70}
+.escuro .campo input:focus,.escuro .campo select:focus{border-color:var(--po);box-shadow:0 0 0 3px rgba(241,222,214,.3)}
+.previa-msg{background:var(--musgo-2);border-radius:3px;padding:12px 14px;font-size:14px;color:#E9DAD2;white-space:pre-line;margin:0 0 16px;border-left:3px solid #F0B9A8}
+.painel .btn{width:100%}
+@media (max-width:980px){.provador{grid-template-columns:1fr}.painel{position:static}}
+
+/* 02 separar */
+#separar{background:var(--musgo);color:var(--po);position:relative;overflow:hidden}
+#separar .num{color:#B9C4AE}
+#separar .cab p{color:#D8C6BC}
+.separar{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:54px 1fr;gap:6px 14px;padding:18px 0;border-top:1px solid var(--musgo-3)}
+.passos li::before{content:counter(p,upper-roman);font:italic 500 30px/1 "Playfair Display",serif;color:#F0B9A8}
+.passos b{display:block;font-size:17px}
+.passos span{color:#D8C6BC;font-size:15px}
+.form-sep{background:var(--po);color:var(--musgo);border-radius:3px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.form-sep .cheio{grid-column:1/-1}
+.form-sep .nota-form{font-size:13px;color:var(--suave);margin:4px 0 16px}
+.form-sep .previa-msg{background:var(--papel);color:var(--musgo);border-left-color:var(--papoula)}
+.ramo{position:absolute;right:-40px;top:-30px;width:240px;opacity:.22;pointer-events:none}
+@media (max-width:860px){.separar{grid-template-columns:1fr}.form-sep{grid-template-columns:1fr;padding:22px}}
+
+/* 03 visite */
+.visite{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--linha);background:var(--papel)}
+.visite > div{padding:34px}
+.visite > div + div{border-left:1px solid var(--linha)}
+.status-grande{font:800 clamp(34px,5vw,52px)/1.02 "Playfair Display",serif;letter-spacing:-.02em;margin:10px 0 6px}
+.status-grande em{font-style:italic;font-weight:500}
+.status-sub{color:var(--suave);margin:0 0 22px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";color:var(--papoula-esc)}
+.end{font:700 26px/1.2 "Playfair Display",serif;margin:8px 0 6px}
+.visite .acoes{margin-top:22px}
+.insta{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:24px;border-top:1px solid var(--linha);text-decoration:none}
+.insta:hover b{text-decoration:underline}
+.insta svg{flex:none}
+.insta small{display:block;color:var(--suave)}
+.empreend{margin-top:26px;font:italic 500 18px/1.4 "Playfair Display",serif;color:var(--musgo-2)}
+@media (max-width:860px){.visite{grid-template-columns:1fr}.visite > div{padding:26px 22px}.visite > div + div{border-left:0;border-top:1px solid var(--linha)}}
+
+footer{background:var(--musgo);color:#D8C6BC;padding:40px 0 110px;font-size:14px}
+footer b{display:block;color:var(--po);font:italic 700 24px "Playfair Display",serif;margin-bottom:6px}
+footer a{color:var(--po)}
+@media (min-width:761px){footer{padding-bottom:40px}}
+
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 22px rgba(44,58,36,.3)}
+@media (min-width:761px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .balanca{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.peca .cartao,.chip span,.peca .marcado,nav a{transition:none}
+  .peca:hover .cartao{transform:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Loja Flowers (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Loja de moda feminina na R. Alcídes Pereira Cunha, 238, Dom Bosco, Paraopeba/MG. Pergunte o tamanho, peça para separar e veja se está aberta agora.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/loja-flowers-3np72nii/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/loja-flowers-3np72nii/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Loja Flowers">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Loja Flowers Moda Feminina. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Loja Flowers Moda Feminina, início">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><g fill="#C4361F"><ellipse cx="15" cy="8" rx="5.5" ry="6.5"/><ellipse cx="22" cy="14" rx="6.5" ry="5.5"/><ellipse cx="15" cy="20" rx="5.5" ry="6"/><ellipse cx="8" cy="14" rx="6.5" ry="5.5"/></g><circle cx="15" cy="14" r="3.4" fill="#2C3A24"/></svg>
+      <span><b>Flowers</b><small>Moda feminina</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tamanho">Tem no meu tamanho?</a></li>
+      <li><a href="#separar">Separar peça</a></li>
+      <li><a href="#visite">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <p class="num">Dom Bosco · Paraopeba/MG</p>
+        <h1 id="t-capa">Moda feminina <em>com flor no nome</em> e loja no Dom Bosco.</h1>
+        <p class="lead">A Loja Flowers fica na R. Alcídes Pereira Cunha, 238, em Paraopeba. Pergunte pelo seu tamanho, peça para separar e confira se a loja está aberta antes de sair.</p>
+        <div class="acoes">
+          <a class="btn" href="#tamanho">Perguntar meu tamanho</a>
+          <a class="btn btn-linha" href="#visite">Ver horário</a>
+        </div>
+        <div class="selos">
+          <span class="selo"><span class="ponto" id="ponto-capa"></span><span id="status-capa">Seg a sex 9h–18h · sáb 9h–14h</span></span>
+          <span class="selo">5,0 no Google · 47 avaliações</span>
+        </div>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <svg viewBox="0 0 460 560" role="presentation">
+          <!-- ramo de fundo -->
+          <g class="balanca b2">
+            <path d="M300 560 C300 430 340 330 380 230" fill="none" stroke="#56684A" stroke-width="3"/>
+            <path d="M322 420 C350 400 372 372 378 336 C348 350 330 380 322 420Z" fill="#56684A"/>
+            <path d="M338 330 C312 316 296 292 294 262 C322 274 336 298 338 330Z" fill="#3B4C30"/>
+            <path d="M360 274 C386 256 404 230 406 200 C380 214 364 240 360 274Z" fill="#56684A"/>
+            <g transform="translate(384 214)">
+              <ellipse cx="0" cy="-16" rx="12" ry="20" fill="#E7CBC0" stroke="#3B4C30" stroke-width="2"/>
+              <path d="M-12 -6 C-6 2 6 2 12 -6" fill="none" stroke="#3B4C30" stroke-width="2"/>
+            </g>
+          </g>
+          <!-- papoula principal -->
+          <g class="balanca">
+            <path d="M230 560 C226 470 214 390 196 300 C188 260 184 236 186 210" fill="none" stroke="#2C3A24" stroke-width="4"/>
+            <path d="M208 470 C172 452 146 420 138 380 C176 392 202 424 208 470Z" fill="#2C3A24"/>
+            <path d="M212 430 C176 436 150 470 120 480" fill="none" stroke="#2C3A24" stroke-width="2"/>
+            <path d="M200 360 C236 340 258 308 262 270 C226 286 204 318 200 360Z" fill="#3B4C30"/>
+            <path d="M172 300 C150 294 134 278 128 256" fill="none" stroke="#56684A" stroke-width="2"/>
+            <g transform="translate(186 170)">
+              <path d="M0 0 C-70 -10 -96 -70 -60 -112 C-34 -140 -6 -120 0 -96Z" fill="#C4361F"/>
+              <path d="M0 0 C70 -10 96 -70 60 -112 C34 -140 6 -120 0 -96Z" fill="#A12A16"/>
+              <path d="M0 0 C-90 6 -110 52 -70 74 C-38 90 -10 60 0 30Z" fill="#A12A16"/>
+              <path d="M0 0 C90 6 110 52 70 74 C38 90 10 60 0 30Z" fill="#C4361F"/>
+              <path d="M-50 -60 C-30 -50 -14 -30 -6 -8 M50 -60 C30 -50 14 -30 6 -8 M-60 40 C-36 30 -18 18 -6 6 M60 40 C36 30 18 18 6 6" fill="none" stroke="#7E1E10" stroke-width="1.4" opacity=".55"/>
+              <circle r="20" fill="#2C3A24"/>
+              <g stroke="#F1DED6" stroke-width="1.6" opacity=".85"><path d="M-12 0H12M0 -12V12M-8 -8L8 8M8 -8L-8 8"/></g>
+              <g fill="#2C3A24"><circle cx="-28" cy="-18" r="3"/><circle cx="30" cy="-14" r="3"/><circle cx="-24" cy="24" r="3"/><circle cx="26" cy="26" r="3"/><circle cx="0" cy="-32" r="3"/><circle cx="2" cy="33" r="3"/></g>
+            </g>
+          </g>
+          <!-- botão de papoula -->
+          <g class="balanca b2">
+            <path d="M120 560 C116 500 100 440 86 400" fill="none" stroke="#3B4C30" stroke-width="3"/>
+            <path d="M86 400 C66 392 60 364 76 346 C96 326 120 346 112 372 C108 386 98 396 86 400Z" fill="#56684A"/>
+            <path d="M84 352 C92 348 102 352 104 362" fill="none" stroke="#C4361F" stroke-width="5" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <p class="etiqueta-v">Uma empresa de empreendedoras</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa">
+    <div class="wrap">
+      <div class="nota">
+        <b>5,0</b>
+        <div><span class="estrelas" aria-label="Cinco estrelas">★★★★★</span><small>47 avaliações no Google<br>(consulta de 03/12/2026)</small></div>
+      </div>
+      <blockquote>“Excelente atendimento, loja linda! Recomendo.”<cite>Avaliação no Google</cite></blockquote>
+    </div>
+  </div>
+
+  <section id="tamanho" aria-labelledby="t-tam">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <p class="num">01 — Provador pelo WhatsApp</p>
+          <h2 id="t-tam">Tem no meu <em>tamanho?</em></h2>
+          <p>Escolha a peça, marque o tamanho e mande. A mensagem sai pronta para o WhatsApp da loja, e a Loja Flowers vê e responde.</p>
+        </div>
+        <span class="exemplo">Peças e preços de exemplo: aqui entram as peças de vocês, com fotos.</span>
+      </div>
+
+      <div class="provador">
+        <fieldset class="pecas surge">
+          <legend>1. Qual peça? <span style="font-weight:500;color:var(--suave)">(exemplos)</span></legend>
+          <label class="peca">
+            <input type="radio" name="peca" value="o vestido" checked>
+            <span class="cartao">
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v10" stroke="#56684A" stroke-width="2"/><path d="M38 20 L60 14 L82 20" fill="none" stroke="#56684A" stroke-width="2"/><path d="M46 22 C50 34 70 34 74 22 L80 52 C78 58 76 62 76 66 L102 150 H18 L44 66 C44 62 42 58 40 52Z" fill="#2C3A24"/><path d="M44 66 H76" stroke="#E7CBC0" stroke-width="2"/><g fill="#E7CBC0"><circle cx="50" cy="96" r="3"/><circle cx="68" cy="110" r="3"/><circle cx="44" cy="128" r="3"/><circle cx="78" cy="134" r="3"/><circle cx="60" cy="82" r="3"/></g></svg>
+              <b>Vestido</b><span class="preco">R$ 00,00 · exemplo</span>
+            </span>
+            <span class="marcado" aria-hidden="true">✓</span>
+          </label>
+          <label class="peca">
+            <input type="radio" name="peca" value="a blusa">
+            <span class="cartao">
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 20 v10" stroke="#56684A" stroke-width="2"/><path d="M36 32 L60 26 L84 32" fill="none" stroke="#56684A" stroke-width="2"/><path d="M44 36 C50 48 70 48 76 36 L104 54 L94 76 L84 70 L86 128 H34 L36 70 L26 76 L16 54Z" fill="#C4361F"/><path d="M44 36 C50 48 70 48 76 36" fill="none" stroke="#7E1E10" stroke-width="2"/><path d="M60 46 V126" stroke="#7E1E10" stroke-width="1.5" stroke-dasharray="2 8"/></svg>
+              <b>Blusa</b><span class="preco">R$ 00,00 · exemplo</span>
+            </span>
+            <span class="marcado" aria-hidden="true">✓</span>
+          </label>
+          <label class="peca">
+            <input type="radio" name="peca" value="a calça">
+            <span class="cartao">
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M34 14 H86" stroke="#56684A" stroke-width="2"/><path d="M36 18 H84 L92 150 H66 L60 64 L54 150 H28Z" fill="#56684A"/><path d="M36 30 H84" stroke="#F1DED6" stroke-width="2"/><path d="M60 30 V62" stroke="#2C3A24" stroke-width="1.5"/></svg>
+              <b>Calça</b><span class="preco">R$ 00,00 · exemplo</span>
+            </span>
+            <span class="marcado" aria-hidden="true">✓</span>
+          </label>
+          <label class="peca">
+            <input type="radio" name="peca" value="o conjunto">
+            <span class="cartao">
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v8" stroke="#56684A" stroke-width="2"/><path d="M40 18 L60 12 L80 18" fill="none" stroke="#56684A" stroke-width="2"/><path d="M42 20 C48 30 72 30 78 20 L94 32 L86 46 L80 42 L80 70 H40 L40 42 L34 46 L26 32Z" fill="#A12A16"/><path d="M38 76 H82 L94 150 H26Z" fill="#A12A16"/><path d="M38 84 H82" stroke="#F1DED6" stroke-width="2"/><g fill="#F1DED6" opacity=".9"><circle cx="50" cy="104" r="4"/><circle cx="72" cy="122" r="4"/><circle cx="46" cy="136" r="4"/><circle cx="60" cy="50" r="4"/></g></svg>
+              <b>Conjunto</b><span class="preco">Sob consulta · exemplo</span>
+            </span>
+            <span class="marcado" aria-hidden="true">✓</span>
+          </label>
+        </fieldset>
+
+        <form class="painel escuro surge" id="f-tam" onsubmit="return false">
+          <h3>Seu tamanho</h3>
+          <p>Viu outra peça no Instagram? Descreva no campo abaixo.</p>
+          <fieldset class="tamanhos">
+            <legend>2. Tamanho</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="tam" value="PP"><span>PP</span></label>
+              <label class="chip"><input type="radio" name="tam" value="P"><span>P</span></label>
+              <label class="chip"><input type="radio" name="tam" value="M" checked><span>M</span></label>
+              <label class="chip"><input type="radio" name="tam" value="G"><span>G</span></label>
+              <label class="chip"><input type="radio" name="tam" value="GG"><span>GG</span></label>
+              <label class="chip"><input type="radio" name="tam" value="outro"><span>Outro</span></label>
+            </div>
+          </fieldset>
+          <label class="campo">3. Cor ou detalhe (opcional)<input id="t-det" type="text" placeholder="Ex.: a estampada que vi no Instagram"></label>
+          <p class="previa-msg" id="t-previa" aria-live="polite"></p>
+          <a class="btn" id="t-enviar" href="https://wa.me/5531999301430" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
+            Perguntar no WhatsApp
+          </a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="separar" class="escuro" aria-labelledby="t-sep">
+    <svg class="ramo" viewBox="0 0 200 300" aria-hidden="true"><path d="M40 300 C60 200 110 120 180 20" fill="none" stroke="#F1DED6" stroke-width="3"/><g fill="#F1DED6"><path d="M70 220 C40 200 34 170 44 146 C68 166 74 194 70 220Z"/><path d="M92 170 C126 160 142 136 144 110 C112 118 96 142 92 170Z"/><path d="M118 124 C90 110 82 84 88 62 C112 78 120 102 118 124Z"/><path d="M146 80 C172 70 184 48 184 26 C158 36 148 58 146 80Z"/></g></svg>
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <p class="num">02 — Separe e passe para buscar</p>
+          <h2 id="t-sep">Gostou? <em>Peça para separar.</em></h2>
+          <p>Diga a peça, o tamanho e o dia em que pretende passar na loja. A mensagem vai pronta, e a loja responde se dá para separar.</p>
+        </div>
+      </div>
+      <div class="separar">
+        <ol class="passos surge">
+          <li><div><b>Conte o que quer</b><span>Peça, cor e tamanho, do jeito que você falaria no balcão.</span></div></li>
+          <li><div><b>Escolha o dia</b><span>A lista mostra só os dias em que a loja abre, com o horário de cada um.</span></div></li>
+          <li><div><b>Mande e aguarde a resposta</b><span>A Loja Flowers vê a mensagem e responde no WhatsApp.</span></div></li>
+        </ol>
+        <form class="form-sep surge" id="f-sep" onsubmit="return false">
+          <label class="campo cheio">Qual peça?<input id="s-peca" type="text" placeholder="Ex.: vestido estampado, a blusa do último post"></label>
+          <label class="campo">Tamanho<select id="s-tam"><option>PP</option><option>P</option><option selected>M</option><option>G</option><option>GG</option><option>Ainda não sei</option></select></label>
+          <label class="campo">Quando passa na loja?<select id="s-dia"></select></label>
+          <label class="campo cheio">Seu nome<input id="s-nome" type="text" autocomplete="given-name" placeholder="Para a loja saber de quem é"></label>
+          <p class="previa-msg cheio" id="s-previa" aria-live="polite"></p>
+          <a class="btn cheio" id="s-enviar" href="https://wa.me/5531999301430" target="_blank" rel="noopener">Pedir para separar no WhatsApp</a>
+          <p class="nota-form cheio">Só abre o WhatsApp com o texto escrito; nada é enviado sem você tocar em enviar.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite" aria-labelledby="t-vis">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <p class="num">03 — Antes de sair de casa</p>
+          <h2 id="t-vis">A loja está <em>aberta agora?</em></h2>
+        </div>
+      </div>
+      <div class="visite surge">
+        <div>
+          <span class="selo"><span class="ponto" id="ponto"></span><span id="status-curto">Horário</span></span>
+          <p class="status-grande" id="status-grande">Seg a sex, <em>9h às 18h</em></p>
+          <p class="status-sub" id="status-sub">Sábado até 14h. Domingo fechado.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>9h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>9h às 14h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div>
+          <p class="num" style="margin-bottom:6px">Endereço</p>
+          <p class="end">R. Alcídes Pereira Cunha, 238</p>
+          <p style="margin:0;color:var(--suave)">Dom Bosco · Paraopeba · MG · 35774-000</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Loja%20Flowers%20Moda%20Feminina%2C%20R.%20Alc%C3%ADdes%20Pereira%20Cunha%2C%20238%2C%20Dom%20Bosco%2C%20Paraopeba%20-%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" id="v-zap" href="https://wa.me/5531999301430?text=Ol%C3%A1%2C%20Loja%20Flowers!%20Estou%20indo%20at%C3%A9%20a%20loja.%20Voc%C3%AAs%20est%C3%A3o%20abertas%20agora%3F" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+          <a class="insta" href="https://www.instagram.com/amoflowersx/" target="_blank" rel="noopener">
+            <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="10" fill="none" stroke="#2C3A24" stroke-width="2.4"/><circle cx="20" cy="20" r="8" fill="none" stroke="#2C3A24" stroke-width="2.4"/><circle cx="29.5" cy="10.5" r="2" fill="#C4361F"/></svg>
+            <span><b>@amoflowersx</b><small>Veja as peças no Instagram da loja</small></span>
+          </a>
+          <p class="empreend">“Se identifica como uma empresa de empreendedoras.” <span style="font:500 13px Raleway;font-style:normal;color:var(--suave)">(perfil no Google)</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Loja Flowers Moda Feminina</b>
+    R. Alcídes Pereira Cunha, 238 · Dom Bosco · Paraopeba/MG · 35774-000<br>
+    Seg a sex 9h–18h · sáb 9h–14h · dom fechado · <a href="https://wa.me/5531999301430?text=Ol%C3%A1%2C%20Loja%20Flowers!" target="_blank" rel="noopener">(31) 99930-1430</a> · <a href="https://www.instagram.com/amoflowersx/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+<a class="btn zap" href="https://wa.me/5531999301430?text=Ol%C3%A1%2C%20Loja%20Flowers!%20Queria%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar com a Loja Flowers no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531999301430';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (fuso de Brasília)
+  var HOR={0:null,1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18],6:[9,14]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60,hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  function proxAbertura(){
+    for(var i=0;i<8;i++){var dd=(d+i)%7,x=HOR[dd];if(!x)continue;if(i===0&&h>=x[0])continue;
+      return (i===0?'hoje':i===1?'amanhã':NOMES[dd])+' às '+x[0]+'h';}
+  }
+  var curto,grande,sub;
+  if(aberto){
+    curto='Aberto agora';grande='Aberta agora, <em>até as '+hj[1]+'h</em>';
+    sub=d===6?'Hoje é sábado: a loja fecha às 14h.':'Sábado o horário é das 9h às 14h.';
+  }else{
+    curto='Fechado agora';grande='Fechada agora. <em>Abre '+proxAbertura()+'.</em>';
+    sub='Seg a sex, 9h às 18h. Sábado, 9h às 14h. Domingo fechado.';
+  }
+  $('ponto').classList.toggle('on',aberto);$('ponto-capa').classList.toggle('on',aberto);
+  $('status-curto').textContent=curto;$('status-grande').innerHTML=grande;$('status-sub').textContent=sub;
+  $('status-capa').textContent=aberto?('Aberto agora · até '+hj[1]+'h'):('Fechado agora · abre '+proxAbertura());
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+  if(!aberto){$('v-zap').textContent='Chamar no WhatsApp';$('v-zap').href=wa('Olá, Loja Flowers! Queria passar na loja. Qual o melhor horário?');}
+
+  // 01 tamanho
+  function marcado(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  function montaTam(){
+    var p=marcado('peca'),t=marcado('tam'),det=$('t-det').value.trim();
+    var txt='Olá, Loja Flowers! Queria saber se tem '+p+(t==='outro'?' no meu tamanho (te passo as medidas)':' no tamanho '+t)+'.'
+      +(det?'\nDetalhe: '+det:'')+'\nPode me mandar as opções e o valor?';
+    $('t-previa').textContent=txt;$('t-enviar').href=wa(txt);
+  }
+  document.querySelectorAll('input[name="peca"],input[name="tam"]').forEach(function(e){e.addEventListener('change',montaTam);});
+  $('t-det').addEventListener('input',montaTam);montaTam();
+
+  // 02 separar: próximos dias de loja aberta
+  var sd=$('s-dia');
+  for(var i=0,n=0;i<10&&n<5;i++){
+    var dt=new Date(agora.getTime());dt.setDate(agora.getDate()+i);
+    var x=HOR[dt.getDay()];if(!x)continue;if(i===0&&h>=x[1]-0.5)continue;
+    var dm=('0'+dt.getDate()).slice(-2)+'/'+('0'+(dt.getMonth()+1)).slice(-2);
+    var rot=(i===0?'Hoje':i===1?'Amanhã':NOMES[dt.getDay()].charAt(0).toUpperCase()+NOMES[dt.getDay()].slice(1))+', '+dm+' (até '+x[1]+'h)';
+    var o=document.createElement('option');o.value=rot.replace(/^./,function(c){return c.toLowerCase();});o.textContent=rot;sd.appendChild(o);n++;
+  }
+  function montaSep(){
+    var pc=$('s-peca').value.trim(),nm=$('s-nome').value.trim();
+    var txt='Olá, Loja Flowers! Vocês conseguem separar uma peça para eu buscar?'
+      +'\nPeça: '+(pc||'(vou descrever aqui)')+'\nTamanho: '+$('s-tam').value
+      +'\nPretendo passar: '+sd.value+(nm?'\nMeu nome: '+nm:'');
+    $('s-previa').textContent=txt;$('s-enviar').href=wa(txt);
+  }
+  ['s-peca','s-tam','s-dia','s-nome'].forEach(function(id){var e=$(id);e.addEventListener('input',montaSep);e.addEventListener('change',montaSep);});
+  // leva a peça escolhida no provador para o formulário de separar
+  document.querySelectorAll('input[name="peca"]').forEach(function(e){e.addEventListener('change',function(){if(!$('s-peca').value)$('s-peca').placeholder='Ex.: '+e.value.replace(/^(o|a) /,'')+' que perguntei';});});
+  montaSep();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  }else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

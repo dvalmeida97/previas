@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Petshop e Hotelzinho Viapet · São Sebastião, Matozinhos</title>
+<meta name="description" content="Pet shop e hotelzinho na Rua Juscelino Kubitschek, 366, São Sebastião, Matozinhos/MG. Peça horário, pergunte pelo hotelzinho e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Mukta:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --asfalto:#24272C; --asfalto-2:#30343A; --asfalto-3:#40454C;
+  --branco:#FFFFFF; --cal:#F1F1EC; --linha:#D9D9D1;
+  --faixa:#FFB81C; --faixa-2:#FFC94D;
+  --placa:#00693E; --placa-2:#005632; --placa-clara:#E1EFE6;
+  --texto:#1D2024; --suave:#555B63; --suave-esc:#C3C8CE;
+  --raio:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cal);color:var(--texto);font:400 17px/1.6 "Mukta",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--faixa);outline-offset:3px;border-radius:6px}
+.claro :focus-visible,.claro:focus-visible{outline-color:var(--placa)}
+h1,h2,h3{font-family:"Righteous",system-ui,sans-serif;font-weight:400;letter-spacing:.005em;margin:0}
+.previa{background:#000;color:#fff;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--asfalto);color:#fff;border-bottom:4px dashed var(--faixa)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.marca{display:flex;align-items:center;text-decoration:none}
+.placa-mini{display:inline-flex;align-items:center;gap:8px;background:var(--placa);border:2px solid #fff;outline:3px solid var(--placa);border-radius:6px;padding:3px 12px 1px;font:400 21px/1.2 "Righteous";letter-spacing:.04em}
+.placa-mini svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:6px;transition:background .2s,color .2s}
+nav a:hover,nav a:focus-visible{background:var(--asfalto-3)}
+.btn-menu{display:none;border:2px solid #fff;background:none;border-radius:6px;padding:6px 14px;font:700 15px "Mukta";color:#fff;cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:820px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:70px 0 auto;background:var(--asfalto);border-bottom:4px dashed var(--faixa);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--faixa);color:var(--asfalto);font:700 17px/1.2 "Mukta";text-decoration:none;padding:14px 22px;border-radius:8px;border:0;cursor:pointer;box-shadow:0 4px 0 #B07A00;transition:transform .12s ease,box-shadow .12s ease,background .2s;text-align:center}
+.btn:hover{background:var(--faixa-2)}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 #B07A00}
+.btn-linha{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-linha:hover{background:var(--asfalto-3)}
+.btn-linha:active{box-shadow:inset 0 0 0 2px #fff}
+.btn-placa{background:var(--placa);color:#fff;box-shadow:0 4px 0 #003D24}
+.btn-placa:hover{background:var(--placa-2)}
+.btn-placa:active{box-shadow:0 0 0 #003D24}
+
+/* capa */
+.capa{background:var(--asfalto);color:#fff;position:relative;overflow:hidden;padding:56px 0 0}
+.capa .grade{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;position:relative;z-index:1}
+.tag{display:inline-block;background:var(--faixa);color:var(--asfalto);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:4px;margin-bottom:16px}
+.capa h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;max-width:13ch;margin-bottom:18px}
+.capa h1 em{font-style:normal;color:var(--faixa)}
+.capa p.sub{color:var(--suave-esc);font-size:19px;max-width:44ch;margin:0 0 26px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.selo{margin-top:22px;display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--asfalto-3);border-radius:6px;padding:6px 12px;font-size:15px;color:#E6E8EB}
+.selo i{width:8px;height:8px;border-radius:50%;background:var(--faixa);display:block}
+.cena{position:relative}
+.cena svg{display:block;width:100%;height:auto}
+.estrada{margin-top:48px;height:64px;background:var(--asfalto-2);position:relative;overflow:hidden;border-top:3px solid #fff}
+.estrada::after{content:"";position:absolute;left:0;right:-120px;top:50%;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,var(--faixa) 0 60px,transparent 60px 120px);animation:anda 3s linear infinite}
+@keyframes anda{to{transform:translateX(-120px)}}
+.balanca{transform-origin:150px 40px;animation:balanca 5s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+@media (max-width:860px){.capa .grade{grid-template-columns:1fr}.cena{max-width:380px}}
+
+/* faixa de status */
+.painel{background:var(--placa);color:#fff}
+.painel .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:18px 28px;align-items:center;padding:20px 0}
+.luz{display:flex;align-items:center;gap:12px;font:400 24px/1.1 "Righteous"}
+.luz span.p{width:16px;height:16px;border-radius:50%;background:#9AA3A0;box-shadow:0 0 0 4px rgba(255,255,255,.18);flex:none}
+.luz span.p.on{background:var(--faixa);box-shadow:0 0 0 5px rgba(255,184,28,.3)}
+.painel .det{color:#DCEDE3;font-size:16px}
+.painel .nota{display:flex;align-items:baseline;gap:8px;font-size:15px;color:#DCEDE3}
+.painel .nota b{font:400 34px/1 "Righteous";color:#fff}
+@media (max-width:760px){.painel .wrap{grid-template-columns:1fr}}
+
+/* seções */
+section{padding:72px 0}
+.saida{display:inline-flex;align-items:stretch;margin-bottom:14px;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;border-radius:5px;overflow:hidden;border:2px solid var(--placa)}
+.saida b{background:var(--faixa);color:var(--asfalto);padding:3px 10px}
+.saida span{background:var(--placa);color:#fff;padding:3px 10px}
+h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
+.lead{font-size:18px;color:var(--suave);max-width:46ch;margin:0 0 8px}
+.exemplo{display:inline-block;font-size:14px;background:#FFF4D6;border:1.5px dashed #A87300;padding:6px 10px;border-radius:6px;color:#5C3F00;margin:10px 0 0}
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+
+/* formulários */
+.form{background:#fff;border:2px solid var(--linha);border-radius:var(--raio);padding:26px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.form label,.form fieldset{display:grid;gap:6px;font-size:15px;font-weight:700;min-width:0}
+.form fieldset{border:0;padding:0;margin:0}
+.form legend{padding:0;margin-bottom:6px}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;padding:11px 13px;border:2px solid var(--linha);border-radius:8px;background:var(--cal);color:var(--texto);width:100%;min-width:0}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--placa);outline:none;box-shadow:0 0 0 3px var(--placa-clara)}
+.form .cheio{grid-column:1/-1}
+.form .dica{font-weight:400;font-size:14px;color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;position:relative;font-weight:500}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:block;padding:8px 16px;border:2px solid var(--linha);border-radius:999px;background:var(--cal);cursor:pointer;transition:background .15s,border-color .15s}
+.chips input:checked+span{background:var(--asfalto);color:#fff;border-color:var(--asfalto)}
+.chips input:focus-visible+span{outline:3px solid var(--placa);outline-offset:2px}
+.chips input:disabled+span{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.alerta{font-size:14px;font-weight:500;color:#7A2E00;background:#FFF0E3;border-left:4px solid #D86A00;padding:8px 12px;border-radius:4px}
+.alerta[hidden]{display:none}
+
+/* banho e tosa */
+.tosa{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:start}
+.resumo{margin-top:22px;background:var(--asfalto);color:#fff;border-radius:var(--raio);padding:20px 22px;font-size:15px}
+.resumo small{display:block;color:var(--faixa);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+.resumo p{margin:0;white-space:pre-line;color:#E6E8EB}
+@media (max-width:860px){.tosa{grid-template-columns:1fr}}
+@media (max-width:560px){.form{grid-template-columns:1fr;padding:20px}}
+
+/* hotelzinho */
+.hotel{background:var(--asfalto);color:#fff}
+.hotel .lead{color:var(--suave-esc)}
+.hotel .grade{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start}
+.hotel .form{background:var(--asfalto-2);border-color:var(--asfalto-3)}
+.hotel .form label,.hotel .form legend{color:#fff}
+.hotel .form .dica{color:var(--suave-esc)}
+.hotel .form input,.hotel .form select,.hotel .form textarea{background:var(--asfalto);border-color:var(--asfalto-3);color:#fff;color-scheme:dark}
+.hotel .form input:focus,.hotel .form select:focus,.hotel .form textarea:focus{border-color:var(--faixa);box-shadow:0 0 0 3px rgba(255,184,28,.25)}
+.hotel .chips span{background:var(--asfalto);border-color:var(--asfalto-3)}
+.hotel .chips input:checked+span{background:var(--faixa);color:var(--asfalto);border-color:var(--faixa)}
+.hotel .chips input:focus-visible+span{outline-color:var(--faixa)}
+.noites{display:flex;align-items:center;gap:14px;border:2px dashed var(--faixa);border-radius:var(--raio);padding:14px 18px;margin-top:22px}
+.noites b{font:400 46px/1 "Righteous";color:var(--faixa)}
+.noites span{color:#E6E8EB;font-size:15px}
+.perguntas{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
+.perguntas li{padding-left:22px;position:relative;color:#E6E8EB;font-size:16px}
+.perguntas li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:6px;background:var(--faixa)}
+.hotel .alerta{background:#3A2A12;color:#FFD98A;border-left-color:var(--faixa)}
+@media (max-width:860px){.hotel .grade{grid-template-columns:1fr}.hotel .grade>form{order:2}}
+
+/* onde e quando */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cartao{background:#fff;border:2px solid var(--linha);border-radius:var(--raio);padding:26px}
+.placa-end{background:var(--placa);color:#fff;border-radius:8px;border:2px solid #fff;outline:3px solid var(--placa);padding:18px 20px;margin:3px 3px 18px}
+.placa-end h3{font-size:clamp(22px,3vw,28px);line-height:1.15}
+.placa-end p{margin:4px 0 0;color:#DCEDE3}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px dashed var(--linha)}
+.horas li.hoje{background:#FFF4D6;font-weight:700;border-radius:6px;border-bottom-color:transparent}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#7A5200;font-weight:500}
+.cartao h3{font-size:26px;margin-bottom:12px}
+.etiqueta{display:inline-flex;align-items:center;gap:8px;background:var(--placa-clara);color:var(--placa-2);font-weight:700;font-size:14px;border-radius:6px;padding:6px 12px;margin-top:16px}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+/* avaliação */
+.aval{padding-top:0}
+.aval .caixa{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border-top:4px solid var(--asfalto);padding-top:36px}
+.aval .num{font:400 88px/1 "Righteous";color:var(--asfalto)}
+.aval .estrelas{color:#A87300;font-size:22px;letter-spacing:3px}
+.aval blockquote{margin:0;font-size:clamp(20px,2.6vw,26px);line-height:1.4;font-weight:500;max-width:40ch}
+.aval cite{display:block;margin-top:10px;font-style:normal;font-size:15px;color:var(--suave)}
+@media (max-width:620px){.aval .caixa{grid-template-columns:1fr;gap:14px}.aval .num{font-size:64px}}
+
+footer{background:var(--asfalto);color:var(--suave-esc);padding:36px 0 110px;font-size:15px;border-top:4px dashed var(--faixa)}
+footer b{color:#fff;font:400 22px "Righteous";display:block;margin-bottom:4px}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:820px){.zap{display:inline-flex}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .estrada::after,.balanca{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,nav a,.chips span{transition:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Viapet (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Pet shop e hotelzinho na Rua Juscelino Kubitschek, 366, São Sebastião, Matozinhos/MG. Peça horário, pergunte pelo hotelzinho e veja se está aberto…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/viapet-o3bppyyt/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/viapet-o3bppyyt/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Viapet">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para o Petshop e Hotelzinho Viapet. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Viapet, início">
+      <span class="placa-mini"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><g fill="#FFB81C"><ellipse cx="10" cy="13.5" rx="4.2" ry="3.6"/><circle cx="4" cy="8" r="2"/><circle cx="8" cy="4.6" r="2"/><circle cx="12.2" cy="4.6" r="2"/><circle cx="16" cy="8" r="2"/></g></svg>VIAPET</span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tosa">Pedir horário</a></li>
+      <li><a href="#hotel">Hotelzinho</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa">
+    <div class="wrap grade">
+      <div>
+        <span class="tag">São Sebastião · Matozinhos/MG</span>
+        <h1>Pet shop e hotelzinho <em>no seu caminho.</em></h1>
+        <p class="sub">Rua Juscelino Kubitschek, 366. Peça um horário para o seu pet, pergunte pelas datas do hotelzinho e veja se a loja está aberta agora, tudo com a mensagem pronta no WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn" href="#tosa">Pedir horário para o pet</a>
+          <a class="btn btn-linha" href="#hotel">Perguntar pelo hotelzinho</a>
+        </div>
+        <span class="selo"><i aria-hidden="true"></i>Se identifica como uma empresa de empreendedoras</span>
+      </div>
+      <div class="cena" aria-hidden="true">
+        <svg viewBox="0 0 300 330" role="img">
+          <rect x="143" y="120" width="14" height="210" fill="#8D949C"/>
+          <g class="balanca">
+            <rect x="20" y="28" width="260" height="128" rx="12" fill="#00693E" stroke="#fff" stroke-width="5"/>
+            <text x="150" y="70" text-anchor="middle" font-family="Righteous, sans-serif" font-size="30" fill="#fff" letter-spacing="2">VIAPET</text>
+            <line x1="44" y1="86" x2="256" y2="86" stroke="#fff" stroke-width="2" opacity=".5"/>
+            <text x="44" y="116" font-family="Mukta, sans-serif" font-weight="700" font-size="17" fill="#fff">Hotelzinho</text>
+            <path d="M224 110h24m-8-8 8 8-8 8" stroke="#FFB81C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="44" y="138" font-family="Mukta, sans-serif" font-weight="700" font-size="17" fill="#fff">Pet shop</text>
+            <path d="M236 148v-18m-7 7 7-7 7 7" stroke="#FFB81C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(150 230) rotate(45)">
+            <rect x="-52" y="-52" width="104" height="104" rx="10" fill="#FFB81C" stroke="#24272C" stroke-width="5"/>
+          </g>
+          <g fill="#24272C" transform="translate(150 234)">
+            <ellipse cx="0" cy="12" rx="17" ry="14"/>
+            <circle cx="-24" cy="-8" r="7.5"/><circle cx="-9" cy="-22" r="7.5"/><circle cx="9" cy="-22" r="7.5"/><circle cx="24" cy="-8" r="7.5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="estrada" aria-hidden="true"></div>
+  </div>
+
+  <div class="painel" aria-live="polite">
+    <div class="wrap">
+      <div class="luz"><span class="p" id="ponto"></span><span id="status">Horário da semana</span></div>
+      <div class="det" id="status-det">Seg a qua 8h às 17h30 · qui 7h às 17h30 · sex 7h às 18h · sáb 7h às 13h30 · dom fechado</div>
+      <div class="nota"><b>5,0</b> 25 avaliações no Google (consulta de 03/12/2026)</div>
+    </div>
+  </div>
+
+  <section id="tosa" class="claro">
+    <div class="wrap tosa">
+      <div class="surge">
+        <span class="saida"><b>Saída 1</b><span>Pedir horário</span></span>
+        <h2>Peça o horário do seu pet com tudo já escrito.</h2>
+        <p class="lead">Escolha o serviço, o porte, o dia e o período. O WhatsApp do Viapet abre com tudo escrito, e a loja vê e responde.</p>
+        <p class="exemplo">Serviços de exemplo: aqui entra a lista real do Viapet.</p>
+        <div class="resumo"><small>Sua mensagem vai assim</small><p id="t-previa"></p></div>
+      </div>
+      <form class="form surge" id="f-tosa" onsubmit="return false">
+        <label class="cheio">Serviço (exemplo)
+          <select id="t-serv">
+            <option>Banho</option>
+            <option>Banho e tosa</option>
+            <option>Tosa higiênica</option>
+            <option>Ainda não sei, quero orientação</option>
+          </select>
+        </label>
+        <label>Nome do pet <span class="dica">(opcional)</span><input id="t-nome" type="text" placeholder="Ex.: Mel" autocomplete="off"></label>
+        <label>É cachorro ou gato?<select id="t-esp"><option>Cachorro</option><option>Gato</option></select></label>
+        <fieldset class="cheio"><legend>Porte</legend>
+          <div class="chips">
+            <label><input type="radio" name="t-porte" value="pequeno" checked><span>Pequeno</span></label>
+            <label><input type="radio" name="t-porte" value="médio"><span>Médio</span></label>
+            <label><input type="radio" name="t-porte" value="grande"><span>Grande</span></label>
+          </div>
+        </fieldset>
+        <label>Dia que prefere<select id="t-dia"></select></label>
+        <fieldset><legend>Período</legend>
+          <div class="chips">
+            <label><input type="radio" name="t-per" value="manhã" checked><span>Manhã</span></label>
+            <label><input type="radio" name="t-per" value="tarde" id="t-tarde"><span>Tarde</span></label>
+          </div>
+        </fieldset>
+        <p class="alerta cheio" id="t-alerta" hidden>Sábado o Viapet fecha às 13h30, então o pedido vai para a manhã.</p>
+        <a class="btn cheio" id="t-enviar" href="#" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section id="hotel" class="hotel">
+    <div class="wrap grade">
+      <form class="form surge" id="f-hotel" onsubmit="return false">
+        <label>Entrada<input id="h-in" type="date"></label>
+        <label>Saída<input id="h-out" type="date"></label>
+        <label>É cachorro ou gato?<select id="h-esp"><option>Cachorro</option><option>Gato</option><option>Outro</option></select></label>
+        <label>Porte<select id="h-porte"><option>Pequeno</option><option>Médio</option><option>Grande</option></select></label>
+        <label class="cheio">Algo que a loja precisa saber? <span class="dica">(opcional)</span><textarea id="h-obs" rows="3" placeholder="Ex.: toma remédio, come ração específica, é a primeira vez fora de casa"></textarea></label>
+        <p class="alerta cheio" id="h-alerta" hidden>A saída precisa ser depois da entrada.</p>
+        <a class="btn cheio" id="h-enviar" href="#" target="_blank" rel="noopener">Perguntar pelas datas no WhatsApp</a>
+      </form>
+      <div class="surge">
+        <span class="saida"><b>Saída 2</b><span>Hotelzinho</span></span>
+        <h2>Vai viajar? Pergunte pelas datas antes de fechar a sua.</h2>
+        <p class="lead">Marque a entrada e a saída. A mensagem vai como pergunta: o Viapet vê e responde.</p>
+        <div class="noites"><b id="h-n">–</b><span id="h-ntxt">Escolha as datas para ver quantas noites são.</span></div>
+        <ul class="perguntas">
+          <li>Tem vaga nessas datas?</li>
+          <li>O que levar junto com o pet?</li>
+          <li>Como ficam a entrada e a saída no horário da loja?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" class="claro">
+    <div class="wrap">
+      <div class="surge">
+        <span class="saida"><b>Saída 3</b><span>Horário e endereço</span></span>
+        <h2>O horário muda ao longo da semana. Confira o de hoje.</h2>
+      </div>
+      <div class="onde">
+        <div class="cartao surge">
+          <div class="placa-end">
+            <h3>R. Juscelino Kubitschek, 366</h3>
+            <p>São Sebastião · Matozinhos · MG · 35720-000</p>
+          </div>
+          <p style="margin:0 0 18px;color:var(--suave)">Toque para traçar a rota até a loja no mapa do celular.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn btn-placa" href="https://www.google.com/maps/search/?api=1&query=Petshop%20e%20Hotelzinho%20Viapet%2C%20R.%20Juscelino%20Kubitschek%2C%20366%2C%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Matozinhos%20-%20MG%2C%2035720-000" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn" id="b-caminho" href="#" target="_blank" rel="noopener">Avisar que estou a caminho</a>
+          </div>
+          <span class="etiqueta">Empresa de empreendedoras, como se identifica no Google</span>
+        </div>
+        <div class="cartao surge">
+          <h3 id="h-hoje">Horário</h3>
+          <ul class="horas" id="horas">
+            <li data-d="1"><span>Segunda</span><span>8h às 17h30</span></li>
+            <li data-d="2"><span>Terça</span><span>8h às 17h30</span></li>
+            <li data-d="3"><span>Quarta</span><span>8h às 17h30</span></li>
+            <li data-d="4"><span>Quinta</span><span>7h às 17h30</span></li>
+            <li data-d="5"><span>Sexta</span><span>7h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>7h às 13h30</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="aval claro">
+    <div class="wrap">
+      <div class="caixa surge">
+        <div><div class="num">5,0</div><div class="estrelas" aria-label="Nota 5,0 de 5">★★★★★</div></div>
+        <div>
+          <blockquote>“Excelente atendimento! Minha cachorrinha é sempre muito bem cuidada e tratada com carinho.”</blockquote>
+          <cite>Avaliação no Google · nota 5,0 em 25 avaliações (consulta de 03/12/2026)</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Petshop e Hotelzinho Viapet</b>
+    R. Juscelino Kubitschek, 366 · São Sebastião · Matozinhos/MG · <a href="https://wa.me/5531995960818?text=Ol%C3%A1%2C%20Viapet!" target="_blank" rel="noopener">WhatsApp (31) 99596-0818</a>
+  </div>
+</footer>
+<a class="btn zap" href="https://wa.me/5531995960818?text=Ol%C3%A1%2C%20Viapet!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar com o Viapet no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531995960818';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){bm.click();bm.focus();}});
+
+  // horário da ficha: [abre, fecha] em horas, por dia (0 = domingo)
+  var H={0:null,1:[8,17.5],2:[8,17.5],3:[8,17.5],4:[7,17.5],5:[7,18],6:[7,13.5]};
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function hh(x){var h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'');}
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(),h=agora.getHours()+agora.getMinutes()/60,hj=H[d];
+  var aberto=!!hj&&h>=hj[0]&&h<hj[1],txt,det;
+  if(aberto){
+    txt='Aberto agora';
+    det='Hoje, '+NOMES[d]+', a loja fecha às '+hh(hj[1])+'.';
+  }else{
+    txt='Fechado agora';
+    var prox;
+    if(hj&&h<hj[0]){prox='hoje às '+hh(hj[0]);}
+    else{for(var k=1;k<=7;k++){var dd=(d+k)%7;if(H[dd]){prox=(k===1?'amanhã ('+NOMES[dd]+')':NOMES[dd])+' às '+hh(H[dd][0]);break;}}}
+    det='Abre '+prox+'. Dá para deixar a mensagem no WhatsApp agora mesmo.';
+  }
+  $('status').textContent=txt; $('status-det').textContent=det; $('ponto').classList.toggle('on',aberto);
+  var li=document.querySelector('#horas li[data-d="'+d+'"]'); if(li) li.classList.add('hoje');
+  $('h-hoje').textContent=aberto?'Horário · aberto agora':'Horário · fechado agora';
+
+  // a caminho
+  $('b-caminho').href=wa('Olá, Viapet! Estou a caminho da loja com o meu pet. Vocês estão por aí?');
+
+  // dias abertos para banho e tosa (próximos 12 dias com loja aberta)
+  var sel=$('t-dia'),base=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()),n=0;
+  for(var i=0;n<12&&i<20;i++){
+    var dt=new Date(base);dt.setDate(base.getDate()+i);var wd=dt.getDay();
+    if(!H[wd]) continue;
+    if(i===0&&h>=H[wd][1]-1) continue;
+    var rot=(i===0?'Hoje, ':i===1?'Amanhã, ':'')+NOMES[wd]+' '+String(dt.getDate()).padStart(2,'0')+'/'+String(dt.getMonth()+1).padStart(2,'0');
+    var op=document.createElement('option');op.value=rot;op.textContent=rot.charAt(0).toUpperCase()+rot.slice(1);op.dataset.wd=wd;sel.appendChild(op);n++;
+  }
+  function radio(nm){var r=document.querySelector('input[name="'+nm+'"]:checked');return r?r.value:'';}
+  function tosa(){
+    var wd=+sel.options[sel.selectedIndex].dataset.wd,tarde=$('t-tarde');
+    var sab=wd===6; tarde.disabled=sab; if(sab&&tarde.checked){document.querySelector('input[name="t-per"][value="manhã"]').checked=true;}
+    $('t-alerta').hidden=!sab;
+    var nome=$('t-nome').value.trim(),esp=$('t-esp').value.toLowerCase();
+    var t='Olá, Viapet! Queria pedir um horário de '+$('t-serv').value.toLowerCase().replace('ainda não sei, quero orientação','banho ou tosa (quero orientação)')+'.'
+      +'\nPet: '+(nome?nome+', ':'')+esp+' de porte '+radio('t-porte')
+      +'\nDia: '+sel.value+', de '+radio('t-per')
+      +'\nTem horário?';
+    $('t-previa').textContent=t; $('t-enviar').href=wa(t);
+  }
+  $('f-tosa').addEventListener('input',tosa); $('f-tosa').addEventListener('change',tosa); tosa();
+
+  // hotelzinho
+  function iso(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');}
+  function br(s){var p=s.split('-');return p[2]+'/'+p[1];}
+  $('h-in').min=iso(base); $('h-out').min=iso(base);
+  function hotel(){
+    var a=$('h-in').value,b=$('h-out').value,noites=null,ruim=false;
+    if(a){$('h-out').min=a;}
+    if(a&&b){noites=Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);ruim=noites<=0;}
+    $('h-alerta').hidden=!ruim;
+    if(noites&&!ruim){$('h-n').textContent=noites;$('h-ntxt').textContent=(noites===1?'noite':'noites')+', de '+br(a)+' a '+br(b)+'. Vai na mensagem como pergunta.';}
+    else{$('h-n').textContent='–';$('h-ntxt').textContent='Escolha as datas para ver quantas noites são.';}
+    var datas=(a&&b&&!ruim)?'de '+br(a)+' a '+br(b)+' ('+noites+(noites===1?' noite':' noites')+')':(a?'a partir de '+br(a)+' (saída ainda a definir)':'(ainda vou definir as datas)');
+    var obs=$('h-obs').value.trim();
+    var t='Olá, Viapet! Queria saber se tem vaga no hotelzinho '+datas+'.'
+      +'\nPet: '+$('h-esp').value.toLowerCase()+' de porte '+$('h-porte').value.toLowerCase()
+      +(obs?'\nObservação: '+obs:'')
+      +'\nComo funciona a estadia?';
+    $('h-enviar').href=wa(t);
+  }
+  $('f-hotel').addEventListener('input',hotel); $('f-hotel').addEventListener('change',hotel); hotel();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}})},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok')});
+})();
+</script>
+</body>
+</html>

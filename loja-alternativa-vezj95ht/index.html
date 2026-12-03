@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Loja Alternativa · Loja de roupas no Centro de Pedro Leopoldo</title>
+<meta name="description" content="Loja de roupas na R. Comendador Antônio Alves, 243, Centro, Pedro Leopoldo/MG. Pergunte se tem no seu tamanho, peça para separar e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --breu:#121211; --breu-2:#1E1E1C; --breu-3:#2E2E2B;
+  --off:#F2EFE8; --off-2:#E5E0D4; --papel:#FBF9F4;
+  --acido:#C9F227; --acido-2:#B4DC12;
+  --suave:#57534B; --suave-esc:#B8B3A8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--off);color:var(--breu);font:400 17px/1.6 "Jost",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--breu);outline-offset:3px}
+.escuro :focus-visible,header :focus-visible,footer :focus-visible{outline-color:var(--acido)}
+.previa{background:var(--breu-3);color:var(--off);font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--breu);color:var(--off)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{text-decoration:none;display:flex;align-items:baseline;gap:10px;line-height:1}
+.marca b{font:italic 400 28px "DM Serif Display",serif;letter-spacing:-.01em}
+.marca small{font:600 11px "Jost";letter-spacing:.18em;text-transform:uppercase;color:var(--suave-esc)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.04em;padding:8px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--acido);color:#fff}
+.btn-menu{display:none;background:none;color:var(--off);border:1.5px solid var(--off);padding:7px 16px;font:600 14px "Jost";letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+@media (max-width:760px){
+  .marca small{display:none}
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--breu);border-top:1px solid var(--breu-3);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 18px}
+  nav a{padding:14px 6px;font-size:18px;border-bottom:1px solid var(--breu-3)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acido);color:var(--breu);font:600 16px "Jost";letter-spacing:.02em;text-decoration:none;padding:14px 22px;border:2px solid var(--breu);cursor:pointer;box-shadow:5px 5px 0 var(--breu);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.btn:hover{background:#D8FA55}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--breu)}
+.escuro .btn{border-color:var(--acido);box-shadow:5px 5px 0 var(--off)}
+.escuro .btn:active{box-shadow:0 0 0 var(--off)}
+.btn-linha{background:transparent;color:inherit;box-shadow:none;border-color:currentColor}
+.btn-linha:hover{background:rgba(127,127,127,.12)}
+.escuro .btn-linha{box-shadow:none;border-color:var(--off)}
+.btn[aria-disabled="true"]{opacity:.55}
+
+.rotulo{display:inline-block;font:600 12px "Jost";letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.exemplo{display:inline-block;font-size:14px;border:1.5px dashed currentColor;padding:6px 12px;line-height:1.4}
+
+/* capa */
+.capa{position:relative;overflow:hidden;padding:44px 0 56px;background:var(--off)}
+.capa .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.capa h1{font:400 clamp(46px,8.4vw,104px)/.92 "DM Serif Display",serif;letter-spacing:-.025em;margin:0 0 22px}
+.capa h1 em{font-style:italic;display:inline-block;background:var(--breu);color:var(--off);padding:0 .14em .06em;transform:rotate(-1.5deg)}
+.capa .lead{font-size:19px;max-width:36ch;margin:0 0 28px;color:#2c2a26}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:16px}
+.capa .local{margin:28px 0 0;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+
+.colagem{position:relative;aspect-ratio:1/1.08;width:100%;max-width:520px;justify-self:end}
+.recorte{position:absolute;background:var(--papel);border:2px solid var(--breu)}
+.recorte svg{width:100%;height:100%}
+.r1{left:6%;top:4%;width:56%;height:58%;background:var(--breu);transform:rotate(-4deg)}
+.r2{right:2%;top:16%;width:44%;height:46%;transform:rotate(5deg);background-image:radial-gradient(var(--breu) 1.1px,transparent 1.4px);background-size:7px 7px;background-color:var(--papel)}
+.r3{left:20%;bottom:3%;width:50%;height:40%;transform:rotate(2.5deg)}
+.fita{position:absolute;width:74px;height:22px;background:rgba(229,224,212,.85);border:1px solid rgba(18,18,17,.15)}
+.r1 .fita{top:-12px;left:30%;transform:rotate(-8deg)}
+.r2 .fita{top:-11px;right:18%;transform:rotate(10deg)}
+.r3 .fita{bottom:-11px;left:12%;transform:rotate(4deg)}
+.selo{position:absolute;display:grid;place-items:center;text-align:center;border-radius:50%;border:2px solid var(--breu);line-height:1.05}
+.selo-nota{right:0;bottom:12%;width:30%;aspect-ratio:1;background:var(--acido);transform:rotate(-10deg)}
+.selo-nota b{font:400 clamp(30px,4vw,44px)/1 "DM Serif Display",serif;display:block}
+.selo-nota span{font-size:clamp(10px,1.2vw,12px);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.etiqueta{position:absolute;left:0;top:58%;background:var(--off);border:2px solid var(--breu);padding:8px 14px;font-weight:600;font-size:14px;transform:rotate(-3deg);display:flex;align-items:center;gap:8px}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8a857b;flex:none}
+.ponto.on{background:#1F8A3B;box-shadow:0 0 0 4px rgba(31,138,59,.22)}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr}
+  .colagem{justify-self:center;max-width:440px}
+}
+
+/* faixa corrida */
+.faixa{background:var(--breu);color:var(--off);overflow:hidden;border-block:2px solid var(--breu);white-space:nowrap}
+.faixa div{display:inline-flex;gap:28px;padding:12px 0;animation:corre 38s linear infinite;font:italic 400 20px "DM Serif Display",serif}
+.faixa span::after{content:"✳";font-style:normal;margin-left:28px;color:var(--acido)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{padding:80px 0}
+h2{font:400 clamp(38px,6vw,72px)/.95 "DM Serif Display",serif;letter-spacing:-.02em;margin:0}
+h2 em{font-style:italic}
+.cab{display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:end;margin-bottom:40px}
+.cab p{margin:14px 0 0;max-width:46ch}
+@media (max-width:760px){.cab{grid-template-columns:1fr}}
+
+/* tamanhos */
+.escuro{background:var(--breu);color:var(--off)}
+.escuro .cab p{color:var(--suave-esc)}
+.pecas{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
+.peca{grid-column:span 4;background:var(--breu-2);border:1.5px solid var(--breu-3);padding:20px;display:flex;flex-direction:column;gap:14px}
+.peca:nth-child(2){margin-top:46px}
+.peca:nth-child(4){grid-column:span 5}
+.peca:nth-child(5){grid-column:span 3;margin-top:30px}
+.peca .arte{background:var(--off);aspect-ratio:4/3;display:grid;place-items:center;padding:14px;position:relative}
+.peca:nth-child(even) .arte{background:var(--off-2)}
+.peca .arte svg{width:62%;height:auto}
+.peca .arte small{position:absolute;left:8px;top:8px;background:var(--breu);color:var(--off);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px}
+.peca h3{font:400 28px/1 "DM Serif Display",serif;margin:0}
+.peca .preco{font-size:14px;color:var(--suave-esc);margin:-8px 0 0}
+.peca fieldset{border:0;padding:0;margin:0}
+.peca legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--suave-esc);margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:block;min-width:44px;text-align:center;padding:9px 10px;border:1.5px solid #6d6a63;font-weight:600;font-size:15px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chips label:hover span{border-color:var(--off)}
+.chips input:checked+span{background:var(--off);color:var(--breu);border-color:var(--off)}
+.chips input:focus-visible+span{outline:3px solid var(--acido);outline-offset:2px}
+.peca .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.peca .acoes .btn{padding:11px 14px;font-size:15px;flex:1 1 auto}
+.dica{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border-top:1.5px solid var(--breu-3);padding-top:24px;color:var(--suave-esc)}
+.dica p{margin:0;max-width:60ch}
+@media (max-width:980px){
+  .peca,.peca:nth-child(4),.peca:nth-child(5){grid-column:span 6;margin-top:0}
+  .peca:nth-child(2){margin-top:0}
+}
+@media (max-width:600px){.peca,.peca:nth-child(4),.peca:nth-child(5){grid-column:span 12}}
+
+/* separar */
+.separar .grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.passos{list-style:none;margin:28px 0 0;padding:0;counter-reset:p}
+.passos li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:12px;padding:16px 0;border-top:1.5px solid var(--breu)}
+.passos li::before{content:counter(p,decimal-leading-zero);font:italic 400 32px/1 "DM Serif Display",serif}
+.sacola{background:var(--papel);border:2px solid var(--breu);padding:28px;position:relative;box-shadow:10px 10px 0 var(--breu)}
+.sacola::before{content:"";position:absolute;top:-13px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(229,224,212,.9);border:1px solid rgba(18,18,17,.15);transform:rotate(-3deg)}
+.sacola h3{font:400 32px/1 "DM Serif Display",serif;margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.sacola h3 span{font:600 14px "Jost";letter-spacing:.1em;text-transform:uppercase}
+.lista{list-style:none;margin:16px 0;padding:0}
+.lista li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed #a9a396}
+.lista button{background:none;border:1.5px solid var(--breu);font:500 13px "Jost";padding:6px 10px;cursor:pointer;color:var(--breu)}
+.lista button:hover{background:var(--off-2)}
+.vazia{color:var(--suave);font-size:15px;padding:12px 0;border-bottom:1px dashed #a9a396;margin:16px 0}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.campos label{display:grid;gap:6px;font-size:14px;font-weight:600;letter-spacing:.02em}
+.campos .cheio{grid-column:1/-1}
+.campos input,.campos select,.campos textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1.5px solid var(--breu);border-radius:0;background:var(--off);color:var(--breu);width:100%}
+.campos textarea{min-height:76px;resize:vertical}
+.campos input:focus,.campos select:focus,.campos textarea:focus{outline:3px solid var(--breu);outline-offset:1px}
+.sacola .btn{width:100%;margin-top:20px}
+.nota-fina{font-size:14px;color:var(--suave);margin:12px 0 0}
+@media (max-width:860px){.separar .grade{grid-template-columns:1fr}.sacola{box-shadow:6px 6px 0 var(--breu)}}
+@media (max-width:460px){.campos{grid-template-columns:1fr}.sacola{padding:22px 18px}}
+
+/* agora */
+.agora .grade{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.relogio{border:2px solid var(--off);padding:30px;position:relative}
+.relogio .estado{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+.relogio .grande{font:400 clamp(44px,7vw,84px)/.95 "DM Serif Display",serif;margin:16px 0 10px;letter-spacing:-.02em}
+.relogio .grande em{color:var(--acido)}
+.relogio p{margin:0;color:var(--suave-esc)}
+.horas{list-style:none;margin:26px 0 0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--breu-3)}
+.horas li.hoje{color:var(--acido);font-weight:600}
+.endereco{display:flex;flex-direction:column;gap:22px}
+.endereco address{font-style:normal;font:400 clamp(28px,3.6vw,40px)/1.08 "DM Serif Display",serif}
+.endereco address small{display:block;font:500 15px/1.5 "Jost";letter-spacing:.12em;text-transform:uppercase;color:var(--suave-esc);margin-top:10px}
+.endereco .acoes{display:flex;flex-wrap:wrap;gap:14px}
+.aval{border-top:1.5px solid var(--breu-3);padding-top:22px;margin:6px 0 0}
+.aval blockquote{margin:0;font:italic 400 24px/1.25 "DM Serif Display",serif}
+.aval figcaption{margin-top:10px;font-size:14px;color:var(--suave-esc)}
+.aval .n{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.aval .n b{font:400 44px/1 "DM Serif Display",serif}
+.aval .n span{color:var(--acido);letter-spacing:.12em}
+@media (max-width:860px){.agora .grade{grid-template-columns:1fr}}
+
+footer{background:var(--breu);color:var(--suave-esc);padding:34px 0 110px;font-size:15px;border-top:1px solid var(--breu-3)}
+footer b{display:block;color:var(--off);font:italic 400 26px "DM Serif Display",serif;margin-bottom:6px}
+footer a{color:var(--off)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media (max-width:760px){.zap{display:inline-flex}}
+.aviso{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:var(--breu);color:var(--off);border:2px solid var(--acido);padding:10px 18px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;max-width:calc(100% - 32px)}
+.aviso.ver{opacity:1;transform:translate(-50%,0)}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+.r1.surge.ok{transform:rotate(-4deg)}.r2.surge.ok{transform:rotate(5deg)}.r3.surge.ok{transform:rotate(2.5deg)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .faixa div{animation:none}
+  .surge{opacity:1;transition:none}
+  .surge:not(.recorte){transform:none}
+  .r1.surge{transform:rotate(-4deg)}.r2.surge{transform:rotate(5deg)}.r3.surge{transform:rotate(2.5deg)}
+  .btn,.chips span,.aviso,nav a{transition:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Loja Alternativa (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Loja de roupas na R. Comendador Antônio Alves, 243, Centro, Pedro Leopoldo/MG. Pergunte se tem no seu tamanho, peça para separar e veja se está…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/loja-alternativa-vezj95ht/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/loja-alternativa-vezj95ht/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Loja Alternativa">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Loja Alternativa (Pedro Leopoldo). Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo"><b>Alternativa</b><small>Pedro Leopoldo</small></a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#tamanho">Tem no meu tamanho?</a></li>
+      <li><a href="#separar">Separar peça</a></li>
+      <li><a href="#agora">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="rotulo">Loja de roupa · Centro</span>
+        <h1 id="t-capa">Moda no Centro de <em>Pedro Leopoldo.</em></h1>
+        <p class="lead">Viu uma peça no Instagram? Pergunte se tem no seu tamanho, peça para separar e passe na R. Comendador Antônio Alves, 243.</p>
+        <div class="acoes">
+          <a class="btn" href="#tamanho">Ver se tem no meu tamanho</a>
+          <a class="btn btn-linha" href="#agora">Está aberto agora?</a>
+        </div>
+        <p class="local">Seg a sex 8h–18h · Sáb 8h–13h</p>
+      </div>
+      <div class="colagem" aria-hidden="true">
+        <div class="recorte r1 surge"><span class="fita"></span>
+          <svg viewBox="0 0 200 210"><path d="M58 40 L86 26 Q100 40 114 26 L142 40 L166 84 L142 94 L142 186 L58 186 L58 94 L34 84 Z" fill="#F2EFE8"/><path d="M86 26 Q100 40 114 26" fill="none" stroke="#121211" stroke-width="3"/><text x="100" y="134" text-anchor="middle" font-family="DM Serif Display,serif" font-style="italic" font-size="30" fill="#121211">alt.</text></svg>
+        </div>
+        <div class="recorte r2 surge"><span class="fita"></span>
+          <svg viewBox="0 0 160 170"><defs><pattern id="lis" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F2EFE8"/><rect width="5" height="10" fill="#121211"/></pattern></defs><path d="M58 18 H102 L104 52 Q110 62 98 70 L136 156 H24 L62 70 Q50 62 56 52 Z" fill="url(#lis)" stroke="#121211" stroke-width="3"/></svg>
+        </div>
+        <div class="recorte r3 surge"><span class="fita"></span>
+          <svg viewBox="0 0 200 150"><path d="M64 14 H136 L144 136 H110 L100 62 L90 136 H56 Z" fill="#121211"/><path d="M64 30 H136" stroke="#F2EFE8" stroke-width="2" stroke-dasharray="4 4"/></svg>
+        </div>
+        <div class="selo selo-nota"><div><b>5,0</b><span>no Google<br>17 avaliações</span></div></div>
+        <div class="etiqueta"><span class="ponto" data-ponto></span><span data-estado-curto>Horário</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><div>
+    <span>R. Comendador Antônio Alves, 243</span><span>Centro</span><span>Pedro Leopoldo</span><span>@alternativapedroleopoldo</span><span>Sábado até 13h</span>
+    <span>R. Comendador Antônio Alves, 243</span><span>Centro</span><span>Pedro Leopoldo</span><span>@alternativapedroleopoldo</span><span>Sábado até 13h</span>
+  </div></div>
+
+  <section class="escuro" id="tamanho" aria-labelledby="t-tam">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">01 · Antes de sair de casa</span>
+          <h2 id="t-tam">Tem no meu <em>tamanho?</em></h2>
+          <p>Escolha a peça e o tamanho. O WhatsApp da loja abre com a pergunta escrita; a loja vê e responde por lá.</p>
+        </div>
+        <span class="exemplo">Peças de exemplo: aqui entram as de vocês, com foto e preço.</span>
+      </div>
+      <div class="pecas" id="pecas"></div>
+      <div class="dica surge">
+        <p>Viu outra peça no Instagram? Mande o print no WhatsApp e diga o tamanho que você usa.</p>
+        <a class="btn" id="zap-print" href="#" target="_blank" rel="noopener">Perguntar sobre outra peça</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="separar" id="separar" aria-labelledby="t-sep">
+    <div class="wrap grade">
+      <div class="surge">
+        <span class="rotulo">02 · Para buscar na loja</span>
+        <h2 id="t-sep">Separa pra <em>mim?</em></h2>
+        <ol class="passos">
+          <li><span>Toque em <b>“Pôr na sacola”</b> nas peças que quer ver de perto, já com o tamanho.</span></li>
+          <li><span>Diga seu nome e quando pretende passar. Os dias aparecem conforme o horário da loja.</span></li>
+          <li><span>Envie pelo WhatsApp. A loja confirma por lá se tem e se consegue separar.</span></li>
+        </ol>
+      </div>
+      <form class="sacola surge" id="f-sacola" onsubmit="return false" aria-labelledby="t-sacola">
+        <h3 id="t-sacola">Sua sacola <span id="contagem" aria-live="polite">0 peças</span></h3>
+        <ul class="lista" id="lista"></ul>
+        <p class="vazia" id="vazia">Nada por aqui ainda. Escolha peças em “Tem no meu tamanho?” ou descreva abaixo o que viu no Instagram.</p>
+        <div class="campos">
+          <label class="cheio">Outra peça (opcional)<textarea id="s-outra" placeholder="Ex.: a peça do último post, tamanho M"></textarea></label>
+          <label>Seu nome<input id="s-nome" type="text" autocomplete="given-name" placeholder="Como te chamar"></label>
+          <label>Quando passa na loja?<select id="s-dia"></select></label>
+        </div>
+        <a class="btn" id="s-enviar" href="#" target="_blank" rel="noopener">Pedir para separar no WhatsApp</a>
+        <p class="nota-fina">A mensagem sai do seu WhatsApp; nada é enviado por este site.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="escuro agora" id="agora" aria-labelledby="t-agora">
+    <div class="wrap">
+      <div class="cab surge">
+        <div>
+          <span class="rotulo">03 · Passar lá</span>
+          <h2 id="t-agora">Aberto <em>agora?</em></h2>
+        </div>
+      </div>
+      <div class="grade">
+        <div class="relogio surge">
+          <span class="estado"><span class="ponto" data-ponto></span><span id="estado">Horário da loja</span></span>
+          <p class="grande" id="grande">Seg a sex, 8h às 18h</p>
+          <p id="detalhe">Sábado, 8h às 13h. Domingo fechado.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 13h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="endereco surge">
+          <address>R. Comendador Antônio Alves, 243<small>Centro · Pedro Leopoldo · MG</small></address>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Loja%20Alternativa%20R.%20Comendador%20Ant%C3%B4nio%20Alves%2C%20243%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://www.instagram.com/alternativapedroleopoldo/" target="_blank" rel="noopener">Ver o Instagram</a>
+          </div>
+          <figure class="aval">
+            <div class="n"><b>5,0</b><span aria-hidden="true">★★★★★</span></div>
+            <blockquote>“Foi um ótimo atendimento e indico a loja, ela é muito boa.”</blockquote>
+            <figcaption>Avaliação no Google · nota 5,0 em 17 avaliações (consulta de 03/12/2026)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Loja Alternativa</b>
+    R. Comendador Antônio Alves, 243 · Centro · Pedro Leopoldo/MG · (31) 98810-6247 ·
+    <a href="https://www.instagram.com/alternativapedroleopoldo/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531988106247?text=Ol%C3%A1%2C%20Loja%20Alternativa!" target="_blank" rel="noopener" aria-label="Falar com a Loja Alternativa no WhatsApp">WhatsApp</a>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var ZAP='5531988106247', NOME='Loja Alternativa';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horário (America/Sao_Paulo)
+  var HOR={0:null,1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,13]};
+  var DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=agora.getDay(), h=agora.getHours()+agora.getMinutes()/60, hj=HOR[d];
+  var aberto=!!(hj&&h>=hj[0]&&h<hj[1]);
+  function prox(){ // próxima abertura
+    for(var i=0;i<8;i++){var dd=(d+i)%7,x=HOR[dd]; if(!x) continue; if(i===0&&h>=x[0]) continue;
+      return (i===0?'hoje':i===1?'amanhã':DIAS[dd])+' às '+x[0]+'h';}
+  }
+  var est=document.getElementById('estado'),gr=document.getElementById('grande'),det=document.getElementById('detalhe');
+  document.querySelectorAll('[data-ponto]').forEach(function(p){p.classList.toggle('on',aberto);});
+  document.querySelectorAll('[data-estado-curto]').forEach(function(s){s.textContent=aberto?'Aberto agora · até '+hj[1]+'h':'Fechado agora';});
+  if(aberto){
+    var falta=Math.round((hj[1]-h)*60), fh=Math.floor(falta/60), fm=falta%60;
+    est.textContent='Aberto agora';
+    gr.innerHTML='Fecha às <em>'+hj[1]+'h</em>';
+    det.textContent='Faltam '+(fh?fh+'h':'')+(fh&&fm?' e ':'')+(fm?fm+' min':'')+(d===6?'. Sábado a loja fecha mais cedo.':'.');
+  }else{
+    est.textContent='Fechado agora';
+    gr.innerHTML='Abre <em>'+prox()+'</em>';
+    det.textContent='Dá para mandar mensagem agora e passar quando abrir.';
+  }
+  var sel=d===0?'0':(d===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]'); if(li) li.classList.add('hoje');
+
+  // dias para buscar: próximos dias com loja aberta
+  var sd=document.getElementById('s-dia');
+  (function(){
+    var n=0;
+    for(var i=0;i<9&&n<5;i++){
+      var dd=(d+i)%7,x=HOR[dd]; if(!x) continue; if(i===0&&h>=x[1]-0.5) continue;
+      var dt=new Date(agora); dt.setDate(agora.getDate()+i);
+      var data=('0'+dt.getDate()).slice(-2)+'/'+('0'+(dt.getMonth()+1)).slice(-2);
+      var nome=i===0?'Hoje':i===1?'Amanhã':DIAS[dd].charAt(0).toUpperCase()+DIAS[dd].slice(1);
+      var o=document.createElement('option'); o.textContent=nome+', '+data+' (até '+x[1]+'h)'; o.value=nome.toLowerCase()+', '+data; sd.appendChild(o); n++;
+    }
+    var o2=document.createElement('option'); o2.textContent='Ainda não sei'; o2.value=''; sd.appendChild(o2);
+  })();
+
+  // peças de exemplo
+  var LETRAS=['PP','P','M','G','GG'], NUM=['36','38','40','42','44','46'];
+  var PECAS=[
+    {id:'camiseta',nome:'Camiseta',art:'a',t:LETRAS,svg:'<svg viewBox="0 0 120 110"><path d="M34 16 L50 8 Q60 18 70 8 L86 16 L104 44 L88 52 L88 102 L32 102 L32 52 L16 44 Z" fill="#121211"/><path d="M50 8 Q60 18 70 8" fill="none" stroke="#F2EFE8" stroke-width="2"/></svg>'},
+    {id:'calca',nome:'Calça jeans',art:'a',t:NUM,svg:'<svg viewBox="0 0 120 120"><path d="M34 6 H86 L94 114 H68 L60 44 L52 114 H26 Z" fill="#2E2E2B"/><path d="M34 16 H86 M60 16 V40" stroke="#F2EFE8" stroke-width="2" stroke-dasharray="4 3" fill="none"/></svg>'},
+    {id:'vestido',nome:'Vestido',art:'o',t:LETRAS,svg:'<svg viewBox="0 0 120 120"><defs><pattern id="pt" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#F2EFE8"/><circle cx="4.5" cy="4.5" r="2" fill="#121211"/></pattern></defs><path d="M46 6 H74 L76 30 Q82 40 72 46 L100 114 H20 L48 46 Q38 40 44 30 Z" fill="url(#pt)" stroke="#121211" stroke-width="3"/></svg>'},
+    {id:'jaqueta',nome:'Jaqueta',art:'a',t:LETRAS,svg:'<svg viewBox="0 0 120 110"><path d="M30 14 L50 6 L60 18 L70 6 L90 14 L110 96 L96 100 L88 52 L88 104 L32 104 L32 52 L24 100 L10 96 Z" fill="#121211"/><path d="M60 18 V104" stroke="#C9F227" stroke-width="3"/><rect x="40" y="62" width="12" height="3" fill="#F2EFE8"/><rect x="68" y="62" width="12" height="3" fill="#F2EFE8"/></svg>'},
+    {id:'bermuda',nome:'Bermuda',art:'a',t:NUM,svg:'<svg viewBox="0 0 120 90"><defs><pattern id="xd" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#F2EFE8"/><path d="M0 0 L8 8" stroke="#121211" stroke-width="2"/></pattern></defs><path d="M30 10 H90 L98 80 H68 L60 40 L52 80 H22 Z" fill="url(#xd)" stroke="#121211" stroke-width="3"/></svg>'},
+    {id:'camisa',nome:'Camisa de botão',art:'a',t:LETRAS,svg:'<svg viewBox="0 0 120 110"><path d="M34 16 L50 8 L60 20 L70 8 L86 16 L104 44 L88 52 L88 102 L32 102 L32 52 L16 44 Z" fill="#F2EFE8" stroke="#121211" stroke-width="3"/><path d="M50 8 L60 26 L70 8 M60 26 V102" stroke="#121211" stroke-width="2.5" fill="none"/><circle cx="64" cy="44" r="2.5" fill="#121211"/><circle cx="64" cy="62" r="2.5" fill="#121211"/><circle cx="64" cy="80" r="2.5" fill="#121211"/></svg>'}
+  ];
+  var box=document.getElementById('pecas');
+  PECAS.forEach(function(p){
+    var chips=p.t.concat(['Não sei']).map(function(t,i){
+      return '<label><input type="radio" name="tam-'+p.id+'" value="'+t+'"'+(i===2?' checked':'')+'><span>'+t+'</span></label>';
+    }).join('');
+    var a=document.createElement('article'); a.className='peca surge';
+    a.innerHTML='<div class="arte" aria-hidden="true"><small>Exemplo</small>'+p.svg+'</div>'
+      +'<h3>'+p.nome+'</h3><p class="preco">R$ 00,00 · preço de exemplo</p>'
+      +'<fieldset><legend>Seu tamanho</legend><div class="chips">'+chips+'</div></fieldset>'
+      +'<div class="acoes"><a class="btn" data-perg href="#" target="_blank" rel="noopener">Tem no meu tamanho?</a>'
+      +'<button type="button" class="btn btn-linha" data-sacola>Pôr na sacola</button></div>';
+    box.appendChild(a);
+    function tam(){return a.querySelector('input:checked').value;}
+    var perg=a.querySelector('[data-perg]');
+    function atual(){
+      var t=tam();
+      perg.href=wa('Olá, '+NOME+'! Vi '+p.art+' '+p.nome.toLowerCase()+' no site. '+(t==='Não sei'?'Não sei bem meu tamanho, vocês me ajudam a escolher? Tem disponível?':'Tem no tamanho '+t+'?'));
+    }
+    a.querySelectorAll('input').forEach(function(i){i.addEventListener('change',atual);});
+    atual();
+    a.querySelector('[data-sacola]').addEventListener('click',function(){
+      sacola.push({nome:p.nome,t:tam()}); desenha(); avisa(p.nome+' ('+tam()+') foi para a sacola');
+    });
+  });
+
+  // sacola
+  var sacola=[], lista=document.getElementById('lista'), vazia=document.getElementById('vazia'), cont=document.getElementById('contagem');
+  var env=document.getElementById('s-enviar');
+  function desenha(){
+    lista.innerHTML='';
+    sacola.forEach(function(it,i){
+      var l=document.createElement('li');
+      l.innerHTML='<span>'+it.nome+' · <b>'+(it.t==='Não sei'?'tamanho a ver':'tam. '+it.t)+'</b></span>';
+      var b=document.createElement('button'); b.type='button'; b.textContent='Tirar'; b.setAttribute('aria-label','Tirar '+it.nome+' da sacola');
+      b.addEventListener('click',function(){sacola.splice(i,1);desenha();});
+      l.appendChild(b); lista.appendChild(l);
+    });
+    vazia.hidden=sacola.length>0;
+    cont.textContent=sacola.length+(sacola.length===1?' peça':' peças');
+    monta();
+  }
+  function v(id){return document.getElementById(id).value.trim();}
+  function monta(){
+    var outra=v('s-outra'), nome=v('s-nome'), dia=v('s-dia');
+    var t='Olá, '+NOME+'! Queria pedir para separar para eu buscar na loja:';
+    sacola.forEach(function(it){t+='\n- '+it.nome+(it.t==='Não sei'?' (não sei meu tamanho)':' (tam. '+it.t+')');});
+    if(outra) t+='\n- '+outra;
+    if(!sacola.length&&!outra) t+='\n- (vou mandar o print da peça)';
+    if(nome) t+='\nNome: '+nome;
+    t+=dia?'\nPretendo passar '+dia+'.':'\nAinda vou ver o dia de passar.';
+    t+='\nVocês conseguem confirmar se tem?';
+    env.href=wa(t);
+  }
+  ['s-outra','s-nome','s-dia'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',monta);e.addEventListener('change',monta);});
+  desenha();
+
+  document.getElementById('zap-print').href=wa('Olá, '+NOME+'! Vi uma peça no Instagram de vocês e queria saber se tem no meu tamanho. Vou mandar o print.');
+
+  var av=document.getElementById('aviso'),tm;
+  function avisa(t){av.textContent=t;av.classList.add('ver');clearTimeout(tm);tm=setTimeout(function(){av.classList.remove('ver');},2200);}
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbearia Santiago · Barbearia no Centro de Pedro Leopoldo</title>
+<meta name="description" content="Barbearia Santiago na Rua Otoni Alves, 273, Centro de Pedro Leopoldo/MG. Peça seu horário pelo WhatsApp e veja se está aberto agora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --areia:#EBDDC7; --areia-2:#E0CDB0; --areia-3:#F5ECDD;
+  --carvao:#1F1C1A; --carvao-2:#2B2724; --carvao-3:#3A3430;
+  --adobe:#B4532F; --adobe-esc:#9A4222; --adobe-claro:#E3895F;
+  --cobalto:#2447C9; --cobalto-esc:#1A379F;
+  --texto:#1F1C1A; --suave:#5B4E44; --linha:#CDB896;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--areia);color:var(--texto);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--cobalto);outline-offset:3px}
+.escuro :focus-visible{outline-color:#9DB2FF}
+.previa{background:var(--adobe-esc);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Oswald",Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.01em;margin:0}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:var(--carvao);color:var(--areia-3);border-bottom:4px solid var(--adobe)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px/1 "Oswald",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.marca small{display:block;font:400 11px/1.2 "Source Sans 3";letter-spacing:.18em;color:var(--adobe-claro)}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font:500 15px "Oswald";text-transform:uppercase;letter-spacing:.08em;padding:8px 14px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--adobe-claro);color:#fff}
+.btn-menu{display:none;background:none;color:var(--areia-3);border:2px solid var(--areia-3);padding:6px 14px;font:500 15px "Oswald";text-transform:uppercase;letter-spacing:.08em;cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:68px 0 auto;background:var(--carvao);border-bottom:4px solid var(--adobe);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:6px 16px 16px}
+  nav a{padding:13px 4px;border-bottom:1px solid var(--carvao-3)}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cobalto);color:#fff;font:500 17px/1.1 "Oswald",sans-serif;text-transform:uppercase;letter-spacing:.07em;text-decoration:none;padding:15px 24px;border:2px solid var(--cobalto);cursor:pointer;transition:background .2s,transform .12s,box-shadow .12s;box-shadow:5px 5px 0 var(--carvao)}
+.btn:hover{background:var(--cobalto-esc);border-color:var(--cobalto-esc)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--carvao)}
+.escuro .btn{box-shadow:5px 5px 0 var(--adobe)}
+.escuro .btn:active{box-shadow:1px 1px 0 var(--adobe)}
+.btn-linha{background:transparent;color:inherit;border-color:currentColor;box-shadow:none}
+.btn-linha:hover{background:rgba(255,255,255,.08);border-color:currentColor}
+.claro .btn-linha:hover{background:var(--areia-2)}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+
+/* capa */
+.capa{background:var(--carvao);color:var(--areia-3);position:relative;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:end;padding:56px 0 0}
+.selo{display:inline-flex;align-items:center;gap:8px;font:500 14px "Oswald";text-transform:uppercase;letter-spacing:.16em;color:var(--adobe-claro);margin-bottom:18px}
+.selo::before{content:"";width:28px;height:3px;background:var(--adobe-claro)}
+.capa h1{font-size:clamp(46px,9.5vw,118px);line-height:.92;font-weight:700;letter-spacing:-.005em}
+.capa h1 em{font-style:normal;color:var(--adobe-claro);display:block}
+.capa p.lead{font-size:19px;color:#DCCFBD;max-width:42ch;margin:22px 0 28px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:14px;padding-bottom:48px}
+.arco{align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.arco svg{width:100%;max-width:340px;height:auto;display:block}
+.listra{animation:desce 3.5s linear infinite}
+@keyframes desce{to{transform:translateY(40px)}}
+.faixa-dados{background:var(--adobe-esc);color:#fff}
+.faixa-dados .wrap{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px;padding:16px 0}
+.faixa-dados div{display:flex;align-items:center;gap:10px;font-size:16px}
+.faixa-dados b{font:600 20px "Oswald";letter-spacing:.03em}
+.ponto{width:11px;height:11px;border-radius:50%;background:#F5ECDD;flex:none}
+.ponto.on{background:#7CF0A4;box-shadow:0 0 0 4px rgba(124,240,164,.25)}
+.faixa-dados a{color:#fff}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr;padding-top:40px}
+  .arco{display:none}
+  .faixa-dados .wrap{grid-template-columns:1fr;gap:8px}
+}
+
+section{padding:76px 0}
+.rotulo{display:inline-block;font:500 13px "Oswald";text-transform:uppercase;letter-spacing:.18em;color:var(--adobe-esc);margin-bottom:10px}
+.escuro .rotulo{color:var(--adobe-claro)}
+h2{font-size:clamp(36px,6vw,64px);line-height:.98}
+.exemplo{display:inline-block;font-size:14px;background:var(--areia-3);border:1.5px dashed var(--adobe-esc);padding:6px 12px;color:var(--adobe-esc)}
+
+/* tabela de serviços */
+.servicos{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.servicos .intro p{color:var(--suave);max-width:38ch}
+.tabela{border-top:3px solid var(--carvao)}
+.linha-serv{display:grid;grid-template-columns:1fr auto auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--linha)}
+.linha-serv h3{font-size:24px;font-weight:500;letter-spacing:.03em}
+.linha-serv span.desc{display:block;font-size:15px;color:var(--suave)}
+.preco{font:500 20px "Oswald";white-space:nowrap}
+.preco.cons{font-size:15px;font-family:"Source Sans 3";font-weight:600;color:var(--adobe-esc)}
+.escolher{background:none;border:2px solid var(--carvao);color:var(--carvao);font:500 14px "Oswald";text-transform:uppercase;letter-spacing:.08em;padding:9px 14px;cursor:pointer;transition:background .2s,color .2s}
+.escolher:hover,.escolher:focus-visible{background:var(--carvao);color:var(--areia-3)}
+.escolher:active{transform:scale(.96)}
+@media (max-width:860px){.servicos{grid-template-columns:1fr;gap:24px}}
+@media (max-width:480px){
+  .linha-serv{grid-template-columns:1fr auto}
+  .linha-serv .escolher{grid-column:1/-1;justify-self:start}
+}
+
+/* pedir horário */
+.horario{background:var(--carvao);color:var(--areia-3)}
+.horario .wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px}
+.horario p.sub{color:#DCCFBD;max-width:36ch}
+.passos{counter-reset:p;display:grid;gap:26px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font:500 19px "Oswald";text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:12px;padding:0}
+legend::before{counter-increment:p;content:counter(p);display:inline-grid;place-items:center;width:30px;height:30px;background:var(--adobe);color:#fff;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--carvao-2);color:var(--areia-3);border:2px solid var(--carvao-3);padding:10px 14px;font:600 16px "Source Sans 3";cursor:pointer;transition:border-color .2s,background .2s;text-align:left;line-height:1.2}
+.chip small{display:block;font-weight:400;font-size:13px;color:#C9BBA7}
+.chip:hover{border-color:var(--adobe-claro)}
+.chip[aria-pressed="true"]{background:var(--areia-3);color:var(--carvao);border-color:var(--areia-3)}
+.chip[aria-pressed="true"] small{color:var(--suave)}
+.chip:disabled{cursor:not-allowed;opacity:.5;text-decoration:line-through}
+.chip:active:not(:disabled){transform:scale(.97)}
+.campo{display:grid;gap:6px;font-size:15px}
+.campo input{font:inherit;padding:12px 14px;background:var(--carvao-2);color:var(--areia-3);border:2px solid var(--carvao-3);width:100%}
+.campo input:focus{border-color:var(--adobe-claro);outline:none}
+.resumo{background:var(--carvao-2);border-left:4px solid var(--adobe);padding:16px 18px;font-size:15px;white-space:pre-line;color:#E8DCCB}
+.aviso{font-size:14px;color:#C9BBA7;margin:10px 0 0}
+@media (max-width:860px){.horario .wrap{grid-template-columns:1fr;gap:28px}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:3px solid var(--carvao)}
+.onde > div{padding:34px}
+.onde .end{background:var(--areia-3)}
+.onde .end h3{font-size:34px;line-height:1.02;margin-bottom:10px}
+.onde .end p{margin:0 0 22px;color:var(--suave)}
+.onde .end .acoes{display:flex;flex-wrap:wrap;gap:14px}
+.onde .tab{background:var(--adobe-esc);color:#fff}
+.onde .tab h3{font-size:26px;margin-bottom:6px}
+#agora{font-size:16px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.horas li.hoje{font-weight:700}
+.horas li.hoje span:first-child::after{content:" · hoje";font-weight:400}
+@media (max-width:860px){.onde{grid-template-columns:1fr}.onde > div{padding:26px}}
+
+/* nota */
+.nota{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;border-top:3px solid var(--carvao);padding-top:36px}
+.nota .num{font:700 clamp(88px,16vw,170px)/.85 "Oswald";color:var(--adobe-esc);letter-spacing:-.02em}
+.nota .num small{display:block;font:400 15px/1.4 "Source Sans 3";color:var(--suave);letter-spacing:0;margin-top:30px}
+blockquote{margin:0;font:500 clamp(24px,3.6vw,38px)/1.18 "Oswald";text-transform:uppercase}
+blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--suave);margin-top:14px;padding:0;letter-spacing:.04em}
+@media (max-width:700px){.nota{grid-template-columns:1fr;gap:18px}}
+
+.rodape{background:var(--carvao);color:#DCCFBD;padding:40px 0 110px;font-size:15px}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.rodape b{display:block;font:600 22px "Oswald";text-transform:uppercase;letter-spacing:.06em;color:var(--areia-3)}
+
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;padding:14px 20px}
+@media (min-width:781px){.zap{display:none}}
+
+.surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .listra{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chip,.escolher,nav a{transition:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Barbearia Santiago (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Barbearia Santiago na Rua Otoni Alves, 273, Centro de Pedro Leopoldo/MG. Peça seu horário pelo WhatsApp e veja se está aberto agora.">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/barbearia-santiago-bsv5k7gx/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/barbearia-santiago-bsv5k7gx/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Barbearia Santiago">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Barbearia Santiago. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo">
+      <svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M3 36V15a12 12 0 0 1 24 0v21z" fill="#B4532F"/><path d="M10 36V17a5 5 0 0 1 10 0v19z" fill="#1F1C1A"/><rect x="13" y="19" width="4" height="13" fill="#F5ECDD"/></svg>
+      <span>Santiago<small>Barbearia · Pedro Leopoldo</small></span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#horario">Pedir horário</a></li>
+      <li><a href="#onde">Onde fica</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="capa escuro">
+    <div class="wrap">
+      <div>
+        <span class="selo">Centro · Pedro Leopoldo · MG</span>
+        <h1>Barbearia Santiago <em>na Otoni Alves.</em></h1>
+        <p class="lead">Rua Otoni Alves, 273, loja 3. Escolha o serviço, o dia e o período, e o pedido de horário chega pronto no WhatsApp da barbearia.</p>
+        <div class="acoes">
+          <a class="btn" href="#horario">Pedir meu horário</a>
+          <a class="btn btn-linha" href="#onde">Ver endereço</a>
+        </div>
+      </div>
+      <div class="arco" aria-hidden="true">
+        <svg viewBox="0 0 300 360">
+          <defs>
+            <clipPath id="porta"><path d="M118 360V150a32 32 0 0 1 64 0v210z"/></clipPath>
+          </defs>
+          <path d="M20 360V140a130 130 0 0 1 260 0v220z" fill="#B4532F"/>
+          <path d="M44 360V146a106 106 0 0 1 212 0v214z" fill="#9A4222"/>
+          <path d="M78 360V152a72 72 0 0 1 144 0v208z" fill="#2B2724"/>
+          <g clip-path="url(#porta)">
+            <rect x="118" y="100" width="64" height="260" fill="#F5ECDD"/>
+            <g class="listra">
+              <path d="M90 60l120-70v28L90 88zM90 100l120-70v28L90 128zM90 140l120-70v28L90 168zM90 180l120-70v28L90 208zM90 220l120-70v28L90 248zM90 260l120-70v28L90 288zM90 300l120-70v28L90 328zM90 340l120-70v28L90 368z" fill="#B4532F"/>
+              <path d="M90 80l120-70v8L90 88zM90 160l120-70v8L90 168zM90 240l120-70v8L90 248zM90 320l120-70v8L90 328z" fill="#2447C9"/>
+            </g>
+          </g>
+          <path d="M118 150a32 32 0 0 1 64 0" fill="none" stroke="#EBDDC7" stroke-width="5"/>
+          <circle cx="150" cy="110" r="9" fill="#EBDDC7"/>
+          <path d="M150 34v18M120 44l6 14M180 44l-6 14" stroke="#E3895F" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="faixa-dados">
+      <div class="wrap">
+        <div><span class="ponto" id="ponto"></span><span><b id="status">Horário</b> <span id="status-sub">seg a sex, 9h às 19h</span></span></div>
+        <div><b>4,8</b><span>no Google · 42 avaliações (consulta de 03/12/2026)</span></div>
+        <div><a href="https://wa.me/5531995287691?text=Ol%C3%A1%2C%20Barbearia%20Santiago!" target="_blank" rel="noopener">(31) 99528-7691 no WhatsApp</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos" class="claro">
+    <div class="wrap servicos">
+      <div class="intro surge">
+        <span class="rotulo">Tabela da casa</span>
+        <h2>Escolha o serviço e ele vai pro pedido.</h2>
+        <p>Toque em “Escolher” e o serviço já entra no pedido de horário logo abaixo.</p>
+        <span class="exemplo">Serviços e preços de exemplo: aqui entram os da Barbearia Santiago.</span>
+      </div>
+      <div class="tabela surge" id="tabela">
+        <div class="linha-serv"><div><h3>Corte</h3><span class="desc">Exemplo de serviço</span></div><span class="preco">R$ 00,00</span><button class="escolher" type="button" data-s="Corte">Escolher</button></div>
+        <div class="linha-serv"><div><h3>Barba</h3><span class="desc">Exemplo de serviço</span></div><span class="preco">R$ 00,00</span><button class="escolher" type="button" data-s="Barba">Escolher</button></div>
+        <div class="linha-serv"><div><h3>Corte + barba</h3><span class="desc">Exemplo de combinação</span></div><span class="preco">R$ 00,00</span><button class="escolher" type="button" data-s="Corte + barba">Escolher</button></div>
+        <div class="linha-serv"><div><h3>Sobrancelha</h3><span class="desc">Exemplo de serviço</span></div><span class="preco">R$ 00,00</span><button class="escolher" type="button" data-s="Sobrancelha">Escolher</button></div>
+        <div class="linha-serv"><div><h3>Química e pigmentação</h3><span class="desc">Exemplo: valor depende do cabelo</span></div><span class="preco cons">sob consulta</span><button class="escolher" type="button" data-s="Química e pigmentação">Escolher</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario" class="horario escuro">
+    <div class="wrap">
+      <div class="surge">
+        <span class="rotulo">Pedido de horário</span>
+        <h2>Três toques e o pedido vai.</h2>
+        <p class="sub">Monte o pedido aqui. O WhatsApp da Barbearia Santiago abre com a mensagem escrita; a barbearia vê e responde com o horário que tiver.</p>
+        <p class="aviso">Domingo aparece riscado: a barbearia fica fechada. No sábado o horário vai das 8h às 17h, então não tem fim de tarde.</p>
+      </div>
+      <form class="passos surge" id="pedido" onsubmit="return false">
+        <fieldset>
+          <legend>Serviço <small style="font:400 13px 'Source Sans 3';text-transform:none;letter-spacing:0;color:#C9BBA7">(exemplos)</small></legend>
+          <div class="chips" id="c-serv" role="group" aria-label="Serviço (exemplos)">
+            <button type="button" class="chip" data-v="Corte">Corte</button>
+            <button type="button" class="chip" data-v="Barba">Barba</button>
+            <button type="button" class="chip" data-v="Corte + barba">Corte + barba</button>
+            <button type="button" class="chip" data-v="Sobrancelha">Sobrancelha</button>
+            <button type="button" class="chip" data-v="Química e pigmentação">Química e pigmentação</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Dia</legend>
+          <div class="chips" id="c-dia" role="group" aria-label="Dia"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Período</legend>
+          <div class="chips" id="c-per" role="group" aria-label="Período"></div>
+        </fieldset>
+        <label class="campo">Seu nome (opcional)<input id="nome" type="text" autocomplete="given-name" placeholder="Para a barbearia saber quem é"></label>
+        <div class="resumo" id="resumo" aria-live="polite"></div>
+        <div><a class="btn" id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Mandar pedido no WhatsApp</a></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="onde" class="claro">
+    <div class="wrap">
+      <div class="onde surge">
+        <div class="end">
+          <span class="rotulo">Onde fica</span>
+          <h3>R. Otoni Alves, 273 · Loja 3</h3>
+          <p>Centro · Pedro Leopoldo · MG · CEP 33250-048</p>
+          <div class="acoes">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Barbearia+Santiago+R.+Otoni+Alves+273+Centro+Pedro+Leopoldo+MG+33250-048" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn-linha" href="https://linktr.ee/barbeariasantiago" target="_blank" rel="noopener">Mais links</a>
+          </div>
+        </div>
+        <div class="tab">
+          <h3>Horário</h3>
+          <p id="agora"><span class="ponto" id="ponto2"></span><span id="agora-txt">Confira abaixo</span></p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>9h às 19h</span></li>
+            <li data-d="6"><span>Sábado</span><span>8h às 17h</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="nota surge" style="margin-top:56px">
+        <div class="num">4,8<small>nota no Google · 42 avaliações<br>(consulta de 03/12/2026)</small></div>
+        <blockquote>“Sempre um ótimo atendimento com a equipe de Pedro Leopoldo!”<footer>Avaliação no Google</footer></blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="rodape">
+  <div class="wrap">
+    <div><b>Barbearia Santiago</b>R. Otoni Alves, 273, Lj 3 · Centro · Pedro Leopoldo/MG</div>
+    <div><a href="https://wa.me/5531995287691?text=Ol%C3%A1%2C%20Barbearia%20Santiago!" target="_blank" rel="noopener">WhatsApp (31) 99528-7691</a> · <a href="https://linktr.ee/barbeariasantiago" target="_blank" rel="noopener">Mais links</a></div>
+  </div>
+</div>
+<a class="btn zap" href="https://wa.me/5531995287691?text=Ol%C3%A1%2C%20Barbearia%20Santiago!%20Queria%20pedir%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar com a Barbearia Santiago no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531995287691';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=document.getElementById('nav');
+  function fecha(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';}
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',String(a));bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',fecha);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){fecha();bm.focus();}});
+
+  // horários da ficha: [abre, fecha] por dia da semana (0 = domingo)
+  var HOR={0:null,1:[9,19],2:[9,19],3:[9,19],4:[9,19],5:[9,19],6:[8,17]};
+  var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var dSem=agora.getDay(), h=agora.getHours()+agora.getMinutes()/60, hj=HOR[dSem];
+  var aberto=!!hj&&h>=hj[0]&&h<hj[1];
+  function prox(){ // próxima abertura
+    for(var i=0;i<8;i++){var dd=(dSem+i)%7,x=HOR[dd];if(!x)continue;if(i===0&&h>=x[0])continue;
+      var nome=i===0?'hoje':(i===1?'amanhã':['domingo','segunda','terça','quarta','quinta','sexta','sábado'][dd]);return 'abre '+nome+' às '+x[0]+'h';}
+    return '';
+  }
+  var tit=aberto?'Aberto agora':'Fechado agora';
+  var sub=aberto?'até as '+hj[1]+'h de hoje':prox();
+  document.getElementById('status').textContent=tit;
+  document.getElementById('status-sub').textContent='· '+sub;
+  document.getElementById('agora-txt').textContent=tit+' · '+sub;
+  ['ponto','ponto2'].forEach(function(id){document.getElementById(id).classList.toggle('on',aberto);});
+  var sel=dSem===0?'0':(dSem===6?'6':'1-5'),li=document.querySelector('#horas li[data-d="'+sel+'"]');if(li)li.classList.add('hoje');
+
+  // pedido de horário
+  var est={serv:'',dia:null,per:''};
+  var cServ=document.getElementById('c-serv'),cDia=document.getElementById('c-dia'),cPer=document.getElementById('c-per');
+  var resumo=document.getElementById('resumo'),enviar=document.getElementById('enviar'),nome=document.getElementById('nome');
+  var SEM=['dom','seg','ter','qua','qui','sex','sáb'],SEMX=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  var PER=[{v:'manhã',de:0,ate:12,txt:function(x){return x[0]+'h às 12h';}},
+           {v:'tarde',de:12,ate:17,txt:function(){return '12h às 17h';}},
+           {v:'fim de tarde',de:17,ate:19,txt:function(){return '17h às 19h';}}];
+  function dois(n){return (n<10?'0':'')+n;}
+  function marca(grupo,btn){grupo.querySelectorAll('.chip').forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});}
+
+  // dias: próximos 8 dias, domingo bloqueado; hoje some se já fechou
+  var dias=[];
+  for(var i=0;i<8;i++){
+    var dt=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate()+i),dw=dt.getDay(),x=HOR[dw];
+    var b=document.createElement('button');b.type='button';b.className='chip';
+    var rot=i===0?'Hoje':(i===1?'Amanhã':SEM[dw]);
+    b.innerHTML=rot+'<small>'+dois(dt.getDate())+'/'+dois(dt.getMonth()+1)+(x?'':' · fechado')+'</small>';
+    if(!x||(i===0&&h>=x[1]-.5)){b.disabled=true;b.setAttribute('aria-label',rot+', '+dois(dt.getDate())+'/'+dois(dt.getMonth()+1)+', indisponível'+(x?' (já encerrou)':' (domingo, fechado)'));}
+    else b.setAttribute('aria-pressed','false');
+    b.dataset.i=i;dias.push({dt:dt,dw:dw,hoje:i===0,rot:rot});cDia.appendChild(b);
+  }
+  function montaPer(){
+    cPer.innerHTML='';
+    var d=est.dia===null?null:dias[est.dia],x=d?HOR[d.dw]:[9,19];
+    PER.forEach(function(p){
+      var ini=Math.max(p.de,x[0]),fim=Math.min(p.ate,x[1]);
+      var b=document.createElement('button');b.type='button';b.className='chip';b.dataset.v=p.v;
+      var ok=fim>ini&&!(d&&d.hoje&&h>=fim-.5);
+      b.innerHTML=p.v.charAt(0).toUpperCase()+p.v.slice(1)+'<small>'+(fim>ini?(ini+'h às '+fim+'h'):'não abre')+'</small>';
+      if(!ok){b.disabled=true;if(est.per===p.v)est.per='';}
+      else b.setAttribute('aria-pressed',est.per===p.v?'true':'false');
+      cPer.appendChild(b);
+    });
+  }
+  function atualiza(){
+    var d=est.dia===null?null:dias[est.dia];
+    var diaTxt=d?(d.hoje?'hoje':(est.dia===1?'amanhã':SEMX[d.dw]))+', '+dois(d.dt.getDate())+'/'+dois(d.dt.getMonth()+1):'';
+    var n=nome.value.trim();
+    var t='Olá, Barbearia Santiago! Queria pedir um horário.'
+      +'\nServiço: '+(est.serv||'—')+'\nDia: '+(diaTxt||'—')+'\nPeríodo: '+(est.per||'—')
+      +(n?'\nNome: '+n:'')+'\nTem horário livre?';
+    resumo.textContent=t;
+    var pronto=est.serv&&d&&est.per;
+    enviar.href=pronto?wa(t):'#';
+    enviar.setAttribute('aria-disabled',pronto?'false':'true');
+    enviar.textContent=pronto?'Mandar pedido no WhatsApp':'Escolha serviço, dia e período';
+  }
+  cServ.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;est.serv=b.dataset.v;marca(cServ,b);atualiza();});
+  cServ.querySelectorAll('.chip').forEach(function(b){b.setAttribute('aria-pressed','false');});
+  cDia.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b||b.disabled)return;est.dia=+b.dataset.i;marca(cDia,b);montaPer();atualiza();});
+  cPer.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b||b.disabled)return;est.per=b.dataset.v;marca(cPer,b);atualiza();});
+  nome.addEventListener('input',atualiza);
+  document.querySelectorAll('.escolher').forEach(function(b){
+    b.addEventListener('click',function(){
+      var alvo=cServ.querySelector('.chip[data-v="'+b.dataset.s+'"]');
+      if(alvo){est.serv=alvo.dataset.v;marca(cServ,alvo);atualiza();}
+      document.getElementById('horario').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+      if(alvo)alvo.focus({preventScroll:true});
+    });
+  });
+  montaPer();atualiza();
+
+  // revelação ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.1});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Luciu's Cell · Assistência técnica de celulares no Centro de Sete Lagoas</title>
+<meta name="description" content="Assistência técnica especializada em celulares na Rua Dr. Pedro Luiz, 537 A, Centro, Sete Lagoas. Peça o orçamento do conserto pelo WhatsApp com marca, modelo e defeito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --placa:#061F1A; --placa-2:#0B2C25; --placa-3:#113A31; --trilha:#1F5244;
+  --cobre:#D08A54; --cobre-2:#E3A577; --ciano:#4DE8F0; --ciano-2:#8AF3F7;
+  --texto:#E7F3EF; --suave:#A3C4BA; --raio:6px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--placa);color:var(--texto);font:400 16px/1.6 "Exo 2",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ciano);outline-offset:3px}
+.previa{background:var(--cobre);color:#1A0F07;font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.mono{font-family:"Michroma",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(6,31,26,.96);border-bottom:1px solid var(--trilha)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 15px "Michroma",sans-serif;letter-spacing:.08em}
+.marca svg{flex:none}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border:1px solid transparent;border-radius:var(--raio);transition:border-color .2s,color .2s}
+nav a:hover,nav a:focus-visible{border-color:var(--cobre);color:var(--cobre-2)}
+.btn-menu{display:none;border:1px solid var(--cobre);background:none;border-radius:var(--raio);padding:7px 14px;font:600 14px "Exo 2";color:var(--texto);cursor:pointer}
+.btn-menu:active{transform:scale(.96)}
+@media (max-width:780px){
+  .btn-menu{display:block}
+  nav{position:absolute;inset:64px 0 auto;background:var(--placa);border-bottom:1px solid var(--trilha);display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:8px 16px 16px;gap:2px}
+  nav a{padding:12px 14px}
+}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ciano);color:#03201D;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:var(--raio);border:0;cursor:pointer;font-size:16px;font-family:"Exo 2",sans-serif;transition:background .2s,transform .12s,box-shadow .2s;box-shadow:0 0 0 0 rgba(77,232,240,.0)}
+.btn:hover{background:var(--ciano-2);box-shadow:0 0 0 4px rgba(77,232,240,.18)}
+.btn:active{transform:translateY(2px)}
+.btn-linha{background:transparent;color:var(--texto);border:1px solid var(--cobre)}
+.btn-linha:hover{background:rgba(208,138,84,.12);box-shadow:none;color:var(--cobre-2)}
+
+/* capa */
+.capa{position:relative;padding:56px 0 40px;overflow:hidden}
+.capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+.etq{display:inline-flex;align-items:center;gap:8px;font:400 11px "Michroma",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cobre-2);border:1px solid var(--trilha);padding:6px 10px;border-radius:var(--raio);margin-bottom:18px}
+.capa h1{font:400 clamp(25px,5.2vw,52px)/1.18 "Michroma",sans-serif;letter-spacing:-.01em;margin:0 0 18px}
+.capa h1 em{font-style:normal;color:var(--cobre)}
+.capa p.lead{font-size:18px;color:var(--suave);max-width:46ch;margin:0 0 26px}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.painel{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border:1px solid var(--trilha);border-radius:var(--raio);max-width:520px}
+.painel>div{flex:1 1 180px;padding:14px 18px}
+.painel>div+div{border-left:1px solid var(--trilha)}
+@media (max-width:420px){.painel>div+div{border-left:0;border-top:1px solid var(--trilha)}}
+.painel small{display:block;color:var(--suave);font-size:13px}
+.painel b{font:400 17px/1.4 "Michroma",sans-serif}
+.nota b{font-size:28px;color:var(--cobre-2)}
+.led{display:inline-block;width:9px;height:9px;border-radius:50%;background:#6C7E79;margin-right:8px;vertical-align:middle}
+.led.on{background:var(--ciano);box-shadow:0 0 0 4px rgba(77,232,240,.2)}
+.placa-svg{width:100%;max-width:400px;justify-self:center}
+.placa-svg .tr{fill:none;stroke:var(--cobre);stroke-width:2;stroke-linecap:round;opacity:.85}
+.placa-svg .tr2{fill:none;stroke:var(--trilha);stroke-width:2}
+.placa-svg .pad{fill:var(--cobre)}
+.placa-svg .pulso{fill:none;stroke:var(--ciano);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:14 220;animation:corre 3.4s linear infinite}
+.placa-svg .pisca{animation:pisca 2.2s ease-in-out infinite}
+@keyframes corre{to{stroke-dashoffset:-234}}
+@keyframes pisca{50%{opacity:.25}}
+@media (max-width:860px){.capa .wrap{grid-template-columns:1fr}.placa-svg{max-width:300px;order:-1}}
+
+section{padding:72px 0}
+.cab{margin-bottom:28px;max-width:720px}
+.cab .num{font:400 12px "Michroma",sans-serif;color:var(--cobre);letter-spacing:.14em}
+h2{font:400 clamp(22px,3.6vw,36px)/1.25 "Michroma",sans-serif;margin:8px 0 12px}
+.cab p{color:var(--suave);margin:0}
+.exemplo{display:inline-block;font-size:14px;color:#F3D6BF;border:1px dashed var(--cobre);padding:6px 12px;border-radius:var(--raio);margin-top:12px}
+
+/* orçamento */
+.orc{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.orc form{background:var(--placa-2);border:1px solid var(--trilha);border-radius:var(--raio);padding:26px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.orc label,.orc fieldset{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--texto)}
+.orc fieldset{border:0;margin:0;padding:0;grid-column:1/-1}
+.orc legend{padding:0;margin-bottom:8px}
+.orc input,.orc select,.orc textarea{font:inherit;font-weight:400;padding:12px 14px;border:1px solid var(--trilha);border-radius:var(--raio);background:var(--placa);color:var(--texto);width:100%}
+.orc input::placeholder,.orc textarea::placeholder{color:#7FA197}
+.orc input:focus,.orc select:focus,.orc textarea:focus{border-color:var(--ciano);outline:none}
+.orc .cheio{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:8px 14px;border:1px solid var(--trilha);border-radius:999px;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.chips label{display:inline;font-weight:500}
+.chips span:hover{border-color:var(--cobre)}
+.chips input:checked+span{background:var(--cobre);border-color:var(--cobre);color:#1A0F07;font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--ciano);outline-offset:2px}
+.tela{background:#03130F;border:1px solid var(--trilha);border-radius:var(--raio);padding:22px;display:flex;flex-direction:column;gap:14px}
+.tela .mono{font-size:11px;color:var(--cobre-2)}
+.balao{background:var(--placa-3);border-left:3px solid var(--ciano);padding:14px 16px;white-space:pre-line;font-size:15px;min-height:150px;border-radius:0 var(--raio) var(--raio) 0}
+.tela small{color:var(--suave);font-size:14px}
+@media (max-width:860px){.orc{grid-template-columns:1fr}}
+@media (max-width:520px){.orc form{grid-template-columns:1fr;padding:20px}}
+
+/* serviços de exemplo */
+.lista{border-top:1px solid var(--trilha)}
+.item{display:grid;grid-template-columns:70px 1fr auto auto;gap:18px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--trilha);transition:background .2s}
+.item:hover{background:var(--placa-2)}
+.item .cod{font:400 12px "Michroma",sans-serif;color:var(--cobre);letter-spacing:.1em}
+.item h3{font:600 19px/1.3 "Exo 2",sans-serif;margin:0}
+.item p{margin:2px 0 0;color:var(--suave);font-size:15px}
+.item .preco{font-weight:600;color:var(--cobre-2);white-space:nowrap}
+.item .btn{padding:10px 16px;font-size:15px}
+@media (max-width:700px){
+  .item{grid-template-columns:1fr auto;gap:8px 14px}
+  .item .cod{grid-column:1/-1}
+  .item .btn{grid-column:1/-1;justify-self:start}
+}
+.ressalva{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ressalva span{font-size:14px;color:var(--suave);border:1px solid var(--trilha);padding:6px 12px;border-radius:var(--raio)}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.onde .bloco{background:var(--placa-2);border:1px solid var(--trilha);border-radius:var(--raio);padding:26px}
+.onde h3{font:400 17px/1.4 "Michroma",sans-serif;margin:0 0 12px}
+.agora{font-size:22px;font-weight:700;margin:0 0 4px}
+.agora+p{color:var(--suave);margin:0 0 16px}
+.horas{list-style:none;margin:0;padding:0}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--trilha)}
+.horas li.hoje{color:var(--ciano);font-weight:700}
+.end{font-size:18px;margin:0 0 6px}
+.onde .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media (max-width:760px){.onde{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--trilha);padding:36px 0 110px;color:var(--suave);font-size:14px}
+footer b{color:var(--texto);font:400 16px "Michroma",sans-serif;display:block;margin-bottom:6px;letter-spacing:.06em}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media (max-width:780px){.zap{display:inline-flex}}
+
+.surge{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .placa-svg .pulso,.placa-svg .pisca{animation:none}
+  .surge{opacity:1;transform:none;transition:none}
+  .btn,.chips span,nav a,.item{transition:none}
+}
+</style>
+
+
+<!-- og:inicio -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia de site — Luciu&#x27;s Cell (demonstração)">
+<meta property="og:description" content="Demonstração não oficial. Assistência técnica especializada em celulares na Rua Dr. Pedro Luiz, 537 A, Centro, Sete Lagoas. Peça o orçamento do conserto pelo WhatsApp com…">
+<meta property="og:url" content="https://dvalmeida97.github.io/previas/lucius-cell-cstcq20j/">
+<meta property="og:image" content="https://dvalmeida97.github.io/previas/lucius-cell-cstcq20j/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da demonstração do site de Luciu&#x27;s Cell">
+<meta name="twitter:card" content="summary_large_image">
+<!-- og:fim -->
+</head>
+<body>
+<div class="previa" role="note">Demonstração não oficial — prévia feita para a Luciu's Cell. Não é o site oficial.</div>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="Luciu's Cell, início">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="8" y="2" width="14" height="26" rx="3" fill="none" stroke="#D08A54" stroke-width="2"/><path d="M15 9v6h4v5" fill="none" stroke="#4DE8F0" stroke-width="1.8" stroke-linecap="round"/><circle cx="15" cy="9" r="1.8" fill="#4DE8F0"/><circle cx="19" cy="20" r="1.8" fill="#4DE8F0"/></svg>
+      LUCIU'S CELL
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Seções"><ul>
+      <li><a href="#orcamento">Orçamento</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#onde">Horário e endereço</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="capa" aria-labelledby="t-capa">
+    <div class="wrap">
+      <div>
+        <span class="etq">Centro · Sete Lagoas</span>
+        <h1 id="t-capa">Assistência técnica <em>especializada em celulares.</em></h1>
+        <p class="lead">Na Rua Dr. Pedro Luiz, 537 A. Diga a marca, o modelo e o defeito do aparelho: o pedido de orçamento chega pronto no WhatsApp da Luciu's Cell.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Pedir orçamento</a>
+          <a class="btn btn-linha" href="#onde">Ver horário</a>
+        </div>
+        <div class="painel">
+          <div><small id="st-rotulo"><span class="led" id="led"></span>Horário</small><b id="st-txt">Seg a sex, 9h às 18h</b></div>
+          <div class="nota"><small>Nota no Google</small><b>4,8</b><small>17 avaliações (consulta de 03/12/2026)</small></div>
+        </div>
+      </div>
+      <svg class="placa-svg" viewBox="0 0 320 400" role="img" aria-label="Desenho de uma placa de celular com trilhas de cobre">
+        <rect x="70" y="20" width="180" height="360" rx="26" fill="#0B2C25" stroke="#1F5244" stroke-width="2"/>
+        <rect x="96" y="52" width="70" height="56" rx="4" fill="#03130F" stroke="#D08A54" stroke-width="1.5"/>
+        <rect x="182" y="52" width="42" height="42" rx="21" fill="none" stroke="#1F5244" stroke-width="2"/>
+        <circle cx="203" cy="73" r="10" fill="#113A31" stroke="#D08A54" stroke-width="1.5"/>
+        <rect x="110" y="150" width="100" height="80" rx="4" fill="#03130F" stroke="#D08A54" stroke-width="1.5"/>
+        <text x="160" y="196" text-anchor="middle" fill="#A3C4BA" font-family="Michroma, sans-serif" font-size="10" letter-spacing="2">CPU</text>
+        <rect x="104" y="270" width="112" height="70" rx="4" fill="#113A31" stroke="#1F5244" stroke-width="1.5"/>
+        <text x="160" y="310" text-anchor="middle" fill="#A3C4BA" font-family="Michroma, sans-serif" font-size="9" letter-spacing="2">BAT</text>
+        <rect x="140" y="360" width="40" height="10" rx="3" fill="#D08A54"/>
+        <path class="tr2" d="M30 120h40M30 250h40M250 140h40M250 300h40"/>
+        <path class="tr" d="M131 108v22h-6v20M203 94v36h-23v20M210 190h22v80M110 190H88v120h16M160 230v40M160 340v20"/>
+        <path class="tr" d="M120 150v-14h-12v-20M200 230v20h18"/>
+        <circle class="pad" cx="131" cy="108" r="3"/><circle class="pad" cx="203" cy="94" r="3"/><circle class="pad" cx="232" cy="270" r="3"/><circle class="pad" cx="88" cy="310" r="3"/><circle class="pad" cx="160" cy="360" r="3"/>
+        <path class="pulso" d="M160 360v-20M160 270v-40M210 190h22v80M110 190H88v120h16"/>
+        <circle class="pisca" cx="232" cy="190" r="4" fill="#4DE8F0"/>
+        <circle class="pisca" cx="88" cy="190" r="4" fill="#4DE8F0" style="animation-delay:1.1s"/>
+      </svg>
+    </div>
+  </section>
+
+  <section id="orcamento" aria-labelledby="t-orc">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">01 / ORÇAMENTO</span>
+        <h2 id="t-orc">Qual é o aparelho e o que ele tem?</h2>
+        <p>Preencha o que souber. A mensagem se monta ao lado e abre no WhatsApp da loja; é só enviar. A Luciu's Cell vê o pedido e responde por lá.</p>
+      </div>
+      <div class="orc">
+        <form class="surge" id="f-orc" onsubmit="return false">
+          <label>Marca
+            <select id="o-marca">
+              <option value="">Escolha</option>
+              <option>Samsung</option><option>Motorola</option><option>Apple (iPhone)</option><option>Xiaomi</option><option>Outra</option>
+            </select>
+          </label>
+          <label>Modelo<input id="o-modelo" type="text" placeholder="Ex.: o que aparece nas configurações"></label>
+          <fieldset>
+            <legend>Defeito (opções de exemplo)</legend>
+            <div class="chips" id="o-defeitos">
+              <label><input type="checkbox" value="tela quebrada ou sem imagem"><span>Tela quebrada</span></label>
+              <label><input type="checkbox" value="não carrega"><span>Não carrega</span></label>
+              <label><input type="checkbox" value="bateria acabando rápido"><span>Bateria</span></label>
+              <label><input type="checkbox" value="caiu na água"><span>Molhou</span></label>
+              <label><input type="checkbox" value="não liga"><span>Não liga</span></label>
+              <label><input type="checkbox" value="som ou microfone com problema"><span>Som / microfone</span></label>
+            </div>
+          </fieldset>
+          <label>O aparelho liga?
+            <select id="o-liga"><option value="">Não sei dizer</option><option>Sim, liga</option><option>Não liga</option></select>
+          </label>
+          <label>Seu nome (opcional)<input id="o-nome" type="text" autocomplete="given-name" placeholder="Como prefere ser chamado"></label>
+          <label class="cheio">Conte mais (opcional)<textarea id="o-obs" rows="2" placeholder="Ex.: caiu ontem e a tela ficou piscando"></textarea></label>
+        </form>
+        <div class="tela surge">
+          <span class="mono">Prévia da mensagem</span>
+          <div class="balao" id="o-previa" aria-live="polite"></div>
+          <a class="btn" id="o-enviar" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+          <small>Valor e prazo do conserto são combinados direto com a loja.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" aria-labelledby="t-serv" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">02 / SERVIÇOS</span>
+        <h2 id="t-serv">O que pode passar pela bancada.</h2>
+        <p>Toque em "Perguntar" para mandar a dúvida já com o serviço escrito.</p>
+        <span class="exemplo">Serviços de exemplo: aqui entram os da Luciu's Cell, com os valores que a loja quiser mostrar.</span>
+      </div>
+      <div class="lista surge" id="lista">
+        <div class="item"><span class="cod">EX-01</span><div><h3>Troca de tela</h3><p>Vidro trincado, manchas ou toque falhando.</p></div><span class="preco">sob consulta</span><button class="btn btn-linha" type="button" data-s="troca de tela">Perguntar</button></div>
+        <div class="item"><span class="cod">EX-02</span><div><h3>Troca de bateria</h3><p>Carga que não dura ou aparelho desligando sozinho.</p></div><span class="preco">sob consulta</span><button class="btn btn-linha" type="button" data-s="troca de bateria">Perguntar</button></div>
+        <div class="item"><span class="cod">EX-03</span><div><h3>Conector de carga</h3><p>Cabo com mau contato ou carregamento intermitente.</p></div><span class="preco">sob consulta</span><button class="btn btn-linha" type="button" data-s="conserto do conector de carga">Perguntar</button></div>
+        <div class="item"><span class="cod">EX-04</span><div><h3>Aparelho que molhou</h3><p>Avaliação da placa depois de contato com líquido.</p></div><span class="preco">sob consulta</span><button class="btn btn-linha" type="button" data-s="avaliação de aparelho que molhou">Perguntar</button></div>
+        <div class="item"><span class="cod">EX-05</span><div><h3>Sistema e configuração</h3><p>Travamentos, atualização ou aparelho reiniciando.</p></div><span class="preco">sob consulta</span><button class="btn btn-linha" type="button" data-s="problema de sistema / travamento">Perguntar</button></div>
+      </div>
+      <div class="ressalva surge">
+        <span>Preço: a loja informa</span><span>Prazo: a loja informa</span><span>Garantia: a loja informa</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde" aria-labelledby="t-onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab surge">
+        <span class="num">03 / HORÁRIO E ENDEREÇO</span>
+        <h2 id="t-onde">Antes de sair de casa, veja se está aberto.</h2>
+      </div>
+      <div class="onde">
+        <div class="bloco surge">
+          <h3>Agora</h3>
+          <p class="agora"><span class="led" id="led2"></span><span id="agora-txt">Segunda a sexta, 9h às 18h</span></p>
+          <p id="agora-sub">Sábado e domingo fechado.</p>
+          <ul class="horas" id="horas">
+            <li data-d="1-5"><span>Segunda a sexta</span><span>09:00 às 18:00</span></li>
+            <li data-d="6"><span>Sábado</span><span>Fechado</span></li>
+            <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+          </ul>
+        </div>
+        <div class="bloco surge">
+          <h3>Endereço</h3>
+          <p class="end">R. Dr. Pedro Luiz, 537 A</p>
+          <p style="margin:0;color:var(--suave)">Centro · Sete Lagoas · MG<br>CEP 35700-004</p>
+          <div class="acoes">
+            <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=LUCIU'S%20CELL%20R.%20Dr.%20Pedro%20Luiz%2C%20537%20A%2C%20Centro%2C%20Sete%20Lagoas%20-%20MG%2C%2035700-004" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn" id="a-zap" href="#" target="_blank" rel="noopener">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>LUCIU'S CELL</b>Assistência técnica especializada em celulares · R. Dr. Pedro Luiz, 537 A · Centro · Sete Lagoas - MG · WhatsApp (31) 99820-1164</div></footer>
+<a class="btn zap" id="zap-fixo" href="https://wa.me/5531998201164?text=Ol%C3%A1%2C%20Luciu's%20Cell!" target="_blank" rel="noopener" aria-label="Falar com a Luciu's Cell no WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  var ZAP='5531998201164';
+  function wa(t){return 'https://wa.me/'+ZAP+'?text='+encodeURIComponent(t);}
+  function $(i){return document.getElementById(i);}
+
+  // menu
+  var bm=document.querySelector('.btn-menu'),nav=$('nav');
+  bm.addEventListener('click',function(){var a=nav.classList.toggle('aberto');bm.setAttribute('aria-expanded',a);bm.textContent=a?'Fechar':'Menu';});
+  nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('aberto');bm.setAttribute('aria-expanded','false');bm.textContent='Menu';});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('aberto')){bm.click();bm.focus();}});
+
+  // aberto agora (America/Sao_Paulo) - seg a sex 9h-18h
+  var n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+  var d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var util=d>=1&&d<=5, aberto=util&&h>=9&&h<18;
+  var prox;
+  if(aberto) prox='Fecha hoje às 18h.';
+  else if(util&&h<9) prox='Abre hoje às 9h.';
+  else if(d===5||d===6||d===0) prox='Abre segunda-feira às 9h. Sábado e domingo fechado.';
+  else prox='Abre amanhã às 9h.';
+  ['led','led2'].forEach(function(i){$(i).classList.toggle('on',aberto);});
+  $('st-rotulo').lastChild.textContent=aberto?'Aberto agora':'Fechado agora';
+  $('st-txt').textContent=prox.split('.')[0];
+  $('agora-txt').textContent=aberto?'Aberto agora':'Fechado agora';
+  $('agora-sub').textContent=prox;
+  var li=document.querySelector('#horas li[data-d="'+(d===0?'0':d===6?'6':'1-5')+'"]'); if(li) li.classList.add('hoje');
+  $('a-zap').href=wa('Olá, Luciu\'s Cell! Estou indo até a loja na Rua Dr. Pedro Luiz com o meu celular. Vocês estão aí agora?');
+
+  // orçamento
+  var env=$('o-enviar'),prev=$('o-previa');
+  function v(i){return $(i).value.trim();}
+  function monta(){
+    var defs=[].map.call(document.querySelectorAll('#o-defeitos input:checked'),function(c){return c.value;});
+    var ap=[v('o-marca'),v('o-modelo')].filter(Boolean).join(' ');
+    var t='Olá, Luciu\'s Cell!'+(v('o-nome')?' Aqui é '+v('o-nome')+'.':'')+' Queria um orçamento de conserto.'
+      +'\nAparelho: '+(ap||'(vou informar)')
+      +'\nDefeito: '+(defs.length?defs.join(', '):'(vou explicar)')
+      +(v('o-liga')?'\nLiga? '+v('o-liga'):'')
+      +(v('o-obs')?'\nDetalhes: '+v('o-obs'):'')
+      +'\nPode me passar o valor e o prazo?';
+    prev.textContent=t; env.href=wa(t);
+  }
+  $('f-orc').addEventListener('input',monta); $('f-orc').addEventListener('change',monta); monta();
+
+  // serviços de exemplo
+  document.querySelectorAll('#lista button').forEach(function(b){
+    b.addEventListener('click',function(){window.open(wa('Olá, Luciu\'s Cell! Vocês fazem '+b.dataset.s+'? Meu celular é um (marca e modelo): '),'_blank','noopener');});
+  });
+
+  // revelar ao rolar
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.surge').forEach(function(el){io.observe(el);});
+  } else document.querySelectorAll('.surge').forEach(function(el){el.classList.add('ok');});
+})();
+</script>
+</body>
+</html>
