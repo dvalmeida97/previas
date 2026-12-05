@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --vitrine:#F3F5F8; --balcao:#FFFFFF; --tinta:#0E1116; --tinta-2:#1B2029;
-  --suave:#4E5665; --linha:#DCE1E8; --eletrico:#1F4DFF; --eletrico-esc:#1438CC; --eletrico-claro:#E6ECFF;
-  --ok:#0F7A3D; --raio:14px;
+  --vitrine:#F3F5F8; --balcao:#FFFFFF; --tinta:#16130E; --tinta-2:#29241B;
+  --suave:#655D4E; --linha:#E8E4DC; --eletrico:#977022; --eletrico-esc:#7E5D1C; --eletrico-claro:#F8F4ED;
+  --ok:#111111; --raio:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -48,7 +48,7 @@ nav a:hover,nav a:focus-visible{background:var(--eletrico-claro);color:var(--ele
 .btn-linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--tinta)}
 .btn-linha:hover{background:var(--tinta);color:#fff}
 .rotulo{display:inline-block;font:600 12px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--eletrico-esc);margin-bottom:12px}
-.exemplo{display:inline-block;font-size:13px;background:#FFF6D6;border:1px dashed #A8800F;color:#5A4406;padding:6px 10px;border-radius:8px}
+.exemplo{display:inline-block;font-size:13px;background:#F4EEE1;border:1px dashed #282828;color:#080808;padding:6px 10px;border-radius:8px}
 
 /* posts do Instagram (exemplo) */
 .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
@@ -72,8 +72,8 @@ nav a:hover,nav a:focus-visible{background:var(--eletrico-claro);color:var(--ele
 .acoes{display:flex;flex-wrap:wrap;gap:10px}
 .fatos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding-top:20px;border-top:1px solid var(--linha);font-size:15px}
 .fatos b{font-family:"Sora";font-weight:700}
-.ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#9AA3B2;margin-right:7px;vertical-align:1px}
-.ponto.on{background:var(--ok);box-shadow:0 0 0 4px rgba(15,122,61,.18)}
+.ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#B2AA9A;margin-right:7px;vertical-align:1px}
+.ponto.on{background:var(--ok);box-shadow:0 0 0 4px rgba(17,17,17,.18)}
 
 .vitrine-art{position:relative;background:var(--balcao);border:1px solid var(--linha);border-radius:22px;padding:26px 20px 0;overflow:hidden;min-height:400px;display:flex;justify-content:center;align-items:flex-end}
 .vitrine-art .prateleira{position:absolute;left:0;right:0;bottom:0;height:18px;background:var(--tinta)}
@@ -95,27 +95,27 @@ h2{font-weight:700;font-size:clamp(30px,4.4vw,50px);line-height:1.02;max-width:1
 /* orçamento */
 .conserto{background:var(--tinta);color:#fff}
 .conserto h2{color:#fff}
-.conserto .cab p{color:#BAC2D0}
-.conserto .rotulo{color:#9DB2FF}
+.conserto .cab p{color:#D0C9BA}
+.conserto .rotulo{color:#E5C990}
 .orc{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
-.orc form{background:var(--tinta-2);border:1px solid #2C3442;border-radius:var(--raio);padding:26px;display:grid;gap:18px;grid-template-columns:1fr 1fr;min-width:0}
-.orc label,.orc fieldset{display:grid;gap:7px;font-size:14px;font-weight:500;color:#DDE3EC;min-width:0}
+.orc form{background:var(--tinta-2);border:1px solid #423B2C;border-radius:var(--raio);padding:26px;display:grid;gap:18px;grid-template-columns:1fr 1fr;min-width:0}
+.orc label,.orc fieldset{display:grid;gap:7px;font-size:14px;font-weight:500;color:#ECE7DD;min-width:0}
 .orc fieldset{border:0;margin:0;padding:0}
 .orc legend{padding:0;margin-bottom:8px;font-weight:500}
 .orc .cheio{grid-column:1/-1}
-.orc input[type=text],.orc select{font:inherit;color:#fff;background:#11151C;border:1.5px solid #3A4456;border-radius:10px;padding:12px 14px;width:100%}
-.orc input[type=text]::placeholder{color:#8C95A5}
-.orc input[type=text]:focus,.orc select:focus{border-color:#7F9BFF;outline:none}
+.orc input[type=text],.orc select{font:inherit;color:#fff;background:#1C1811;border:1.5px solid #564D3A;border-radius:10px;padding:12px 14px;width:100%}
+.orc input[type=text]::placeholder{color:#A59D8C}
+.orc input[type=text]:focus,.orc select:focus{border-color:#E0BD77;outline:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{display:block;color:#fff}
 .chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips span{display:inline-block;padding:9px 14px;border:1.5px solid #3A4456;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s}
+.chips span{display:inline-block;padding:9px 14px;border:1.5px solid #564D3A;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s}
 .chips input:checked+span{background:var(--eletrico);border-color:var(--eletrico)}
-.chips input:focus-visible+span{outline:3px solid #9DB2FF;outline-offset:2px}
-.chips span:hover{border-color:#7F9BFF}
+.chips input:focus-visible+span{outline:3px solid #E5C990;outline-offset:2px}
+.chips span:hover{border-color:#E0BD77}
 .foto{display:flex!important;align-items:flex-start;gap:10px;grid-template-columns:none!important}
 .foto input{width:20px;height:20px;accent-color:var(--eletrico);margin-top:2px;flex:none}
-.orc .nota-ex{font-size:13px;color:#BAC2D0}
+.orc .nota-ex{font-size:13px;color:#D0C9BA}
 .recibo{background:var(--balcao);color:var(--tinta);border-radius:var(--raio);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .recibo h3{font-size:18px;font-weight:700}
 .recibo pre{margin:0;white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Inter Tight";background:var(--vitrine);border-left:3px solid var(--eletrico);padding:14px 16px;border-radius:0 10px 10px 0;flex:1}
@@ -135,7 +135,7 @@ h2{font-weight:700;font-size:clamp(30px,4.4vw,50px);line-height:1.02;max-width:1
 .item .marca-sel{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--tinta);display:grid;place-items:center;font-size:14px;font-weight:700;color:#fff}
 .item[aria-pressed=true] .marca-sel{background:var(--eletrico);border-color:var(--eletrico)}
 .item.largo{grid-column:span 2;background:var(--tinta);color:#fff}
-.item.largo .preco{color:#BAC2D0}
+.item.largo .preco{color:#D0C9BA}
 .item.largo:hover{background:var(--tinta-2)}
 .item.largo[aria-pressed=true]{background:var(--eletrico)}
 .item.largo .marca-sel{border-color:#fff}
@@ -174,7 +174,7 @@ blockquote footer{font-size:14px;color:var(--suave)}
 
 footer.rodape{padding:36px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
 footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bottom:4px}
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(14,17,22,.25);display:none}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(22,19,14,.25);display:none}
 @media (max-width:780px){.zap{display:inline-flex}}
 
 .surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -186,6 +186,11 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
   .surge{opacity:1;transform:none;transition:none}
   .btn,.item,nav a,.chips span{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -205,10 +210,7 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="PROMAXCELL, início">
-      <svg width="26" height="32" viewBox="0 0 26 32" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="29" rx="5" fill="none" stroke="#0E1116" stroke-width="3"/><rect x="6" y="6" width="14" height="17" rx="2" fill="#1F4DFF"/><circle cx="13" cy="26.5" r="1.6" fill="#0E1116"/></svg>
-      <span>PROMAX<i>CELL</i></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="PROMAXCELL, início"><img class="logo-cliente" src="logo.jpg" alt="Logo PROMAXCELL" width="40" height="40"><div class="marca-texto"><span>PROMAX<i>CELL</i></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#conserto">Orçamento de conserto</a></li>
@@ -238,15 +240,15 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
         <span class="etq um">Troca de tela</span>
         <span class="etq dois">Sob consulta</span>
         <svg viewBox="0 0 340 380">
-          <rect x="70" y="20" width="200" height="360" rx="30" fill="#0E1116"/>
-          <rect x="82" y="34" width="176" height="340" rx="20" fill="#1F4DFF"/>
-          <rect x="146" y="44" width="48" height="10" rx="5" fill="#0E1116"/>
+          <rect x="70" y="20" width="200" height="360" rx="30" fill="#16130E"/>
+          <rect x="82" y="34" width="176" height="340" rx="20" fill="#977022"/>
+          <rect x="146" y="44" width="48" height="10" rx="5" fill="#16130E"/>
           <g class="brilho"><path d="M100 70 L150 70 L104 140 Z" fill="#fff" opacity=".18"/><rect x="110" y="250" width="120" height="10" rx="5" fill="#fff" opacity=".35"/><rect x="110" y="270" width="80" height="10" rx="5" fill="#fff" opacity=".25"/></g>
           <path class="trinca" d="M200 92 L176 140 L196 168 L150 222 L170 250 L128 318 M176 140 L222 150 M196 168 L236 200 M150 222 L104 214 M170 250 L214 276" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="20" y="300" width="56" height="80" rx="8" fill="#E6ECFF" stroke="#0E1116" stroke-width="2"/>
-          <rect x="30" y="312" width="36" height="6" rx="3" fill="#0E1116"/>
-          <rect x="264" y="318" width="58" height="62" rx="10" fill="#fff" stroke="#0E1116" stroke-width="2"/>
-          <path d="M293 318 V296 Q293 286 303 286" fill="none" stroke="#0E1116" stroke-width="3" stroke-linecap="round"/>
+          <rect x="20" y="300" width="56" height="80" rx="8" fill="#F8F4ED" stroke="#16130E" stroke-width="2"/>
+          <rect x="30" y="312" width="36" height="6" rx="3" fill="#16130E"/>
+          <rect x="264" y="318" width="58" height="62" rx="10" fill="#fff" stroke="#16130E" stroke-width="2"/>
+          <path d="M293 318 V296 Q293 286 303 286" fill="none" stroke="#16130E" stroke-width="3" stroke-linecap="round"/>
         </svg>
         <span class="prateleira"></span>
       </div>
@@ -312,27 +314,27 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
           <b>Capinha</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item" aria-pressed="false" data-i="película">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="11" y="3" width="22" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 12 L29 26 M15 20 L25 30" stroke="#1F4DFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="11" y="3" width="22" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 12 L29 26 M15 20 L25 30" stroke="#977022" stroke-width="2.5" stroke-linecap="round"/></svg>
           <b>Película</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item" aria-pressed="false" data-i="carregador">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="14" width="24" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M17 14 V6 M27 14 V6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M23 19 L19 26 H25 L21 32" fill="none" stroke="#1F4DFF" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="14" width="24" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M17 14 V6 M27 14 V6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M23 19 L19 26 H25 L21 32" fill="none" stroke="#977022" stroke-width="2.2" stroke-linejoin="round"/></svg>
           <b>Carregador</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item" aria-pressed="false" data-i="cabo USB">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36 Q8 22 22 22 Q36 22 36 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><rect x="31" y="3" width="10" height="9" rx="2" fill="#1F4DFF"/><rect x="3" y="34" width="10" height="8" rx="2" fill="currentColor"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36 Q8 22 22 22 Q36 22 36 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><rect x="31" y="3" width="10" height="9" rx="2" fill="#977022"/><rect x="3" y="34" width="10" height="8" rx="2" fill="currentColor"/></svg>
           <b>Cabo</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item" aria-pressed="false" data-i="fone de ouvido">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 28 V22 A14 14 0 0 1 36 22 V28" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="5" y="26" width="9" height="13" rx="3" fill="#1F4DFF"/><rect x="30" y="26" width="9" height="13" rx="3" fill="#1F4DFF"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 28 V22 A14 14 0 0 1 36 22 V28" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="5" y="26" width="9" height="13" rx="3" fill="#977022"/><rect x="30" y="26" width="9" height="13" rx="3" fill="#977022"/></svg>
           <b>Fone</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item" aria-pressed="false" data-i="suporte veicular">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="14" y="5" width="16" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 12 V24 M34 12 V24 M22 31 V40 M14 40 H30" stroke="#1F4DFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="14" y="5" width="16" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 12 V24 M34 12 V24 M22 31 V40 M14 40 H30" stroke="#977022" stroke-width="2.5" stroke-linecap="round"/></svg>
           <b>Suporte</b><span class="preco">Sob consulta <span class="marca-sel">✓</span></span>
         </button>
         <button type="button" class="item largo" aria-pressed="false" data-i="celular (aparelho)">
-          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="3" width="20" height="38" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="16" y="8" width="12" height="24" rx="2" fill="#7F9BFF"/></svg>
+          <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="12" y="3" width="20" height="38" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="16" y="8" width="12" height="24" rx="2" fill="#E0BD77"/></svg>
           <b>Aparelho celular</b><span class="preco">Modelos e valores sob consulta <span class="marca-sel">✓</span></span>
         </button>
       </div>
@@ -410,7 +412,7 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
           <h3>R. Cel. Randolfo Simões, 608, loja 3</h3>
           <p style="margin:0;color:var(--suave)">Boa Vista · Sete Lagoas · MG · 35700-102</p>
           <div class="mapa-art" aria-hidden="true">
-            <svg viewBox="0 0 400 140"><path d="M0 92 H400" stroke="#DCE1E8" stroke-width="16"/><path d="M150 0 V140" stroke="#DCE1E8" stroke-width="12"/><path d="M300 0 L330 140" stroke="#DCE1E8" stroke-width="10"/><path d="M0 92 H400" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/><circle cx="226" cy="72" r="20" fill="#1F4DFF"/><circle cx="226" cy="72" r="7" fill="#fff"/><path d="M216 88 L226 104 L236 88 Z" fill="#1F4DFF"/></svg>
+            <svg viewBox="0 0 400 140"><path d="M0 92 H400" stroke="#E8E4DC" stroke-width="16"/><path d="M150 0 V140" stroke="#E8E4DC" stroke-width="12"/><path d="M300 0 L330 140" stroke="#E8E4DC" stroke-width="10"/><path d="M0 92 H400" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/><circle cx="226" cy="72" r="20" fill="#977022"/><circle cx="226" cy="72" r="7" fill="#fff"/><path d="M216 88 L226 104 L236 88 Z" fill="#977022"/></svg>
           </div>
           <div class="acoes">
             <a class="btn" href="https://www.google.com/maps/search/?api=1&query=PROMAXCELL%2C%20R.%20Cel.%20Randolfo%20Sim%C3%B5es%2C%20608%2C%20Boa%20Vista%2C%20Sete%20Lagoas%20-%20MG%2C%2035700-102" target="_blank" rel="noopener">Abrir no mapa</a>
@@ -422,7 +424,7 @@ footer.rodape b{color:var(--tinta);font:800 20px "Sora";display:block;margin-bot
   </section>
 </main>
 
-<footer class="rodape"><div class="wrap"><b>PROMAX<span style="color:var(--eletrico)">CELL</span></b>R. Cel. Randolfo Simões, 608, LJ3 · Boa Vista · Sete Lagoas - MG · WhatsApp (31) 99718-0839 · <a href="https://www.instagram.com/promaxcell7l/" target="_blank" rel="noopener">@promaxcell7l</a></div></footer>
+<footer class="rodape"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>PROMAX<span style="color:var(--eletrico)">CELL</span></b>R. Cel. Randolfo Simões, 608, LJ3 · Boa Vista · Sete Lagoas - MG · WhatsApp (31) 99718-0839 · <a href="https://www.instagram.com/promaxcell7l/" target="_blank" rel="noopener">@promaxcell7l</a></div></footer>
 <a class="btn zap" id="zap" href="https://wa.me/5531997180839?text=Ol%C3%A1%2C%20PROMAXCELL!" target="_blank" rel="noopener" aria-label="Falar com a PROMAXCELL no WhatsApp">WhatsApp</a>
 
 <script>

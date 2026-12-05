@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --papel:#F7F6F0; --linha:#DCE1E6; --tinta:#111111; --texto:#1C1C1C; --suave:#4A4A4A;
-  --marca:#FFE81A; --marca-forte:#F5D800; --margem:#E7A3A3;
+  --papel:#F7F6F0; --linha:#DCE6E5; --tinta:#111111; --texto:#1C1C1C; --suave:#4A4A4A;
+  --marca:#43A59A; --marca-forte:#30756E; --margem:#E9B52A;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -52,7 +52,7 @@ nav a:hover{background:var(--marca);border-color:var(--tinta)}
 .btn:hover{background:var(--marca-forte);transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--tinta)}
 .btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--tinta)}
 .btn.branco{background:#fff}
-.btn.branco:hover{background:#fffbe0}
+.btn.branco:hover{background:#E9F6F5}
 .btn.preto{background:var(--tinta);color:#fff;box-shadow:5px 5px 0 var(--marca)}
 .btn.preto:hover{background:#2a2a2a}
 
@@ -79,7 +79,7 @@ nav a:hover{background:var(--marca);border-color:var(--tinta)}
 .fato.status{background:var(--marca)}
 .fato.status small{color:var(--tinta)}
 .ponto{display:inline-block;width:11px;height:11px;border:2px solid var(--tinta);background:#fff;margin-right:8px;vertical-align:1px}
-.ponto.on{background:#0E7A35;border-color:#0E7A35}
+.ponto.on{background:#0F0C02;border-color:#0F0C02}
 @media (max-width:820px){.fatos{grid-template-columns:1fr}.fato{border-right:0;border-bottom:2px solid var(--tinta)}.fato:last-child{border-bottom:0}}
 
 section{padding:80px 0}
@@ -167,6 +167,11 @@ footer b{display:block;color:var(--tinta);font:800 22px "Bricolage Grotesque";le
   .surge{opacity:1;transform:none;transition:none}
   .btn,.seg span,.chips button,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -186,7 +191,7 @@ footer b{display:block;color:var(--tinta);font:800 22px "Bricolage Grotesque";le
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#topo"><i aria-hidden="true">Q</i>Papelaria Quintela</a>
+    <a class="logo com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Papelaria Quintela · Papelaria no Centro de Sete Lagoas" width="40" height="40"><div class="marca-texto">Papelaria Quintela</div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#lista">Mandar a lista</a></li>
@@ -214,12 +219,12 @@ footer b{display:block;color:var(--tinta);font:800 22px "Bricolage Grotesque";le
           <g class="flutua" style="transform-origin:180px 190px">
             <rect x="46" y="30" width="250" height="320" fill="#111" />
             <rect x="36" y="20" width="250" height="320" fill="#fff" stroke="#111" stroke-width="3"/>
-            <g stroke="#DCE1E6" stroke-width="1.5">
+            <g stroke="#DCE6E5" stroke-width="1.5">
               <line x1="38" y1="80" x2="284" y2="80"/><line x1="38" y1="112" x2="284" y2="112"/><line x1="38" y1="144" x2="284" y2="144"/><line x1="38" y1="176" x2="284" y2="176"/><line x1="38" y1="208" x2="284" y2="208"/><line x1="38" y1="240" x2="284" y2="240"/><line x1="38" y1="272" x2="284" y2="272"/><line x1="38" y1="304" x2="284" y2="304"/>
             </g>
-            <line x1="76" y1="22" x2="76" y2="338" stroke="#E7A3A3" stroke-width="2"/>
+            <line x1="76" y1="22" x2="76" y2="338" stroke="#E9B52A" stroke-width="2"/>
             <text x="90" y="62" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#111">LISTA</text>
-            <rect x="88" y="94" width="120" height="14" fill="#FFE81A"/>
+            <rect x="88" y="94" width="120" height="14" fill="#43A59A"/>
             <g font-family="Inter, sans-serif" font-size="14" fill="#111">
               <text x="90" y="106">2 cadernos</text>
               <text x="90" y="138">lápis e borracha</text>
@@ -233,13 +238,13 @@ footer b{display:block;color:var(--tinta);font:800 22px "Bricolage Grotesque";le
             </g>
           </g>
           <g transform="rotate(-28 250 300)">
-            <rect x="150" y="290" width="190" height="26" fill="#FFE81A" stroke="#111" stroke-width="3"/>
+            <rect x="150" y="290" width="190" height="26" fill="#43A59A" stroke="#111" stroke-width="3"/>
             <rect x="300" y="290" width="22" height="26" fill="#111"/>
             <polygon points="150,290 120,303 150,316" fill="#fff" stroke="#111" stroke-width="3"/>
             <polygon points="128,299.5 120,303 128,306.5" fill="#111"/>
           </g>
           <g transform="rotate(8 310 70)">
-            <rect x="262" y="34" width="86" height="80" fill="#FFE81A" stroke="#111" stroke-width="3"/>
+            <rect x="262" y="34" width="86" height="80" fill="#43A59A" stroke="#111" stroke-width="3"/>
             <text x="274" y="70" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="17" fill="#111">retira</text>
             <text x="274" y="92" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="17" fill="#111">na porta</text>
           </g>
@@ -375,7 +380,7 @@ footer b{display:block;color:var(--tinta);font:800 22px "Bricolage Grotesque";le
   </section>
 </main>
 
-<footer><div class="wrap"><b>Papelaria Quintela</b>R. Monsenhor Messías, 321 · Centro · Sete Lagoas - MG · (31) 99788-8233 · <a href="https://www.instagram.com/papelariaquintela/" target="_blank" rel="noopener">Instagram</a></div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Papelaria Quintela</b>R. Monsenhor Messías, 321 · Centro · Sete Lagoas - MG · (31) 99788-8233 · <a href="https://www.instagram.com/papelariaquintela/" target="_blank" rel="noopener">Instagram</a></div></footer>
 <a class="btn zap" id="z-fixo" href="https://wa.me/5531997888233?text=Ol%C3%A1%2C%20Papelaria%20Quintela!" target="_blank" rel="noopener" aria-label="Falar com a Papelaria Quintela no WhatsApp">WhatsApp</a>
 
 <script>

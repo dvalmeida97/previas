@@ -11,11 +11,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --areia:#EBDDC7; --areia-2:#E0CDB0; --areia-3:#F5ECDD;
-  --carvao:#1F1C1A; --carvao-2:#2B2724; --carvao-3:#3A3430;
-  --adobe:#B4532F; --adobe-esc:#9A4222; --adobe-claro:#E3895F;
-  --cobalto:#2447C9; --cobalto-esc:#1A379F;
-  --texto:#1F1C1A; --suave:#5B4E44; --linha:#CDB896;
+  --areia:#EAC8C8; --areia-2:#E0B0B0; --areia-3:#F3DFDF;
+  --carvao:#1F1C1A; --carvao-2:#2B2724; --carvao-3:#3A3030;
+  --adobe:#111111; --adobe-esc:#080808; --adobe-claro:#8B8B8B;
+  --cobalto:#757575; --cobalto-esc:#D3D3D3;
+  --texto:#1F1C1A; --suave:#5B4444; --linha:#CD9696;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -23,7 +23,7 @@ body{margin:0;background:var(--areia);color:var(--texto);font:400 17px/1.6 "Sour
 a{color:inherit}
 img,svg{max-width:100%}
 :focus-visible{outline:3px solid var(--cobalto);outline-offset:3px}
-.escuro :focus-visible{outline-color:#9DB2FF}
+.escuro :focus-visible{outline-color:#F7F7F7}
 .previa{background:var(--adobe-esc);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 h1,h2,h3{font-family:"Oswald",Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.01em;margin:0}
@@ -64,7 +64,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--adobe-claro);color:#fff}
 .selo::before{content:"";width:28px;height:3px;background:var(--adobe-claro)}
 .capa h1{font-size:clamp(46px,9.5vw,118px);line-height:.92;font-weight:700;letter-spacing:-.005em}
 .capa h1 em{font-style:normal;color:var(--adobe-claro);display:block}
-.capa p.lead{font-size:19px;color:#DCCFBD;max-width:42ch;margin:22px 0 28px}
+.capa p.lead{font-size:19px;color:#DCBDBD;max-width:42ch;margin:22px 0 28px}
 .capa .acoes{display:flex;flex-wrap:wrap;gap:14px;padding-bottom:48px}
 .arco{align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
 .arco svg{width:100%;max-width:340px;height:auto;display:block}
@@ -74,8 +74,8 @@ nav a:hover,nav a:focus-visible{border-color:var(--adobe-claro);color:#fff}
 .faixa-dados .wrap{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px;padding:16px 0}
 .faixa-dados div{display:flex;align-items:center;gap:10px;font-size:16px}
 .faixa-dados b{font:600 20px "Oswald";letter-spacing:.03em}
-.ponto{width:11px;height:11px;border-radius:50%;background:#F5ECDD;flex:none}
-.ponto.on{background:#7CF0A4;box-shadow:0 0 0 4px rgba(124,240,164,.25)}
+.ponto{width:11px;height:11px;border-radius:50%;background:#F3DFDF;flex:none}
+.ponto.on{background:#F7F7F7;box-shadow:0 0 0 4px rgba(247,247,247,.25)}
 .faixa-dados a{color:#fff}
 @media (max-width:860px){
   .capa .wrap{grid-template-columns:1fr;padding-top:40px}
@@ -110,14 +110,14 @@ h2{font-size:clamp(36px,6vw,64px);line-height:.98}
 /* pedir horário */
 .horario{background:var(--carvao);color:var(--areia-3)}
 .horario .wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px}
-.horario p.sub{color:#DCCFBD;max-width:36ch}
+.horario p.sub{color:#DCBDBD;max-width:36ch}
 .passos{counter-reset:p;display:grid;gap:26px}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 legend{font:500 19px "Oswald";text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:12px;padding:0}
 legend::before{counter-increment:p;content:counter(p);display:inline-grid;place-items:center;width:30px;height:30px;background:var(--adobe);color:#fff;font-size:16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:var(--carvao-2);color:var(--areia-3);border:2px solid var(--carvao-3);padding:10px 14px;font:600 16px "Source Sans 3";cursor:pointer;transition:border-color .2s,background .2s;text-align:left;line-height:1.2}
-.chip small{display:block;font-weight:400;font-size:13px;color:#C9BBA7}
+.chip small{display:block;font-weight:400;font-size:13px;color:#C9A7A7}
 .chip:hover{border-color:var(--adobe-claro)}
 .chip[aria-pressed="true"]{background:var(--areia-3);color:var(--carvao);border-color:var(--areia-3)}
 .chip[aria-pressed="true"] small{color:var(--suave)}
@@ -126,8 +126,8 @@ legend::before{counter-increment:p;content:counter(p);display:inline-grid;place-
 .campo{display:grid;gap:6px;font-size:15px}
 .campo input{font:inherit;padding:12px 14px;background:var(--carvao-2);color:var(--areia-3);border:2px solid var(--carvao-3);width:100%}
 .campo input:focus{border-color:var(--adobe-claro);outline:none}
-.resumo{background:var(--carvao-2);border-left:4px solid var(--adobe);padding:16px 18px;font-size:15px;white-space:pre-line;color:#E8DCCB}
-.aviso{font-size:14px;color:#C9BBA7;margin:10px 0 0}
+.resumo{background:var(--carvao-2);border-left:4px solid var(--adobe);padding:16px 18px;font-size:15px;white-space:pre-line;color:#E8CBCB}
+.aviso{font-size:14px;color:#C9A7A7;margin:10px 0 0}
 @media (max-width:860px){.horario .wrap{grid-template-columns:1fr;gap:28px}}
 
 /* onde */
@@ -154,7 +154,7 @@ blockquote{margin:0;font:500 clamp(24px,3.6vw,38px)/1.18 "Oswald";text-transform
 blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--suave);margin-top:14px;padding:0;letter-spacing:.04em}
 @media (max-width:700px){.nota{grid-template-columns:1fr;gap:18px}}
 
-.rodape{background:var(--carvao);color:#DCCFBD;padding:40px 0 110px;font-size:15px}
+.rodape{background:var(--carvao);color:#DCBDBD;padding:40px 0 110px;font-size:15px}
 .rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
 .rodape b{display:block;font:600 22px "Oswald";text-transform:uppercase;letter-spacing:.06em;color:var(--areia-3)}
 
@@ -169,6 +169,11 @@ blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chip,.escolher,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -188,10 +193,7 @@ blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M3 36V15a12 12 0 0 1 24 0v21z" fill="#B4532F"/><path d="M10 36V17a5 5 0 0 1 10 0v19z" fill="#1F1C1A"/><rect x="13" y="19" width="4" height="13" fill="#F5ECDD"/></svg>
-      <span>Santiago<small>Barbearia · Pedro Leopoldo</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Barbearia Santiago · Barbearia no Centro de Pedro Leopoldo" width="40" height="40"><div class="marca-texto"><span>Santiago<small>Barbearia · Pedro Leopoldo</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#servicos">Serviços</a></li>
@@ -219,19 +221,19 @@ blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--
           <defs>
             <clipPath id="porta"><path d="M118 360V150a32 32 0 0 1 64 0v210z"/></clipPath>
           </defs>
-          <path d="M20 360V140a130 130 0 0 1 260 0v220z" fill="#B4532F"/>
-          <path d="M44 360V146a106 106 0 0 1 212 0v214z" fill="#9A4222"/>
+          <path d="M20 360V140a130 130 0 0 1 260 0v220z" fill="#111111"/>
+          <path d="M44 360V146a106 106 0 0 1 212 0v214z" fill="#080808"/>
           <path d="M78 360V152a72 72 0 0 1 144 0v208z" fill="#2B2724"/>
           <g clip-path="url(#porta)">
-            <rect x="118" y="100" width="64" height="260" fill="#F5ECDD"/>
+            <rect x="118" y="100" width="64" height="260" fill="#F3DFDF"/>
             <g class="listra">
-              <path d="M90 60l120-70v28L90 88zM90 100l120-70v28L90 128zM90 140l120-70v28L90 168zM90 180l120-70v28L90 208zM90 220l120-70v28L90 248zM90 260l120-70v28L90 288zM90 300l120-70v28L90 328zM90 340l120-70v28L90 368z" fill="#B4532F"/>
-              <path d="M90 80l120-70v8L90 88zM90 160l120-70v8L90 168zM90 240l120-70v8L90 248zM90 320l120-70v8L90 328z" fill="#2447C9"/>
+              <path d="M90 60l120-70v28L90 88zM90 100l120-70v28L90 128zM90 140l120-70v28L90 168zM90 180l120-70v28L90 208zM90 220l120-70v28L90 248zM90 260l120-70v28L90 288zM90 300l120-70v28L90 328zM90 340l120-70v28L90 368z" fill="#111111"/>
+              <path d="M90 80l120-70v8L90 88zM90 160l120-70v8L90 168zM90 240l120-70v8L90 248zM90 320l120-70v8L90 328z" fill="#757575"/>
             </g>
           </g>
-          <path d="M118 150a32 32 0 0 1 64 0" fill="none" stroke="#EBDDC7" stroke-width="5"/>
-          <circle cx="150" cy="110" r="9" fill="#EBDDC7"/>
-          <path d="M150 34v18M120 44l6 14M180 44l-6 14" stroke="#E3895F" stroke-width="4" stroke-linecap="round"/>
+          <path d="M118 150a32 32 0 0 1 64 0" fill="none" stroke="#EAC8C8" stroke-width="5"/>
+          <circle cx="150" cy="110" r="9" fill="#EAC8C8"/>
+          <path d="M150 34v18M120 44l6 14M180 44l-6 14" stroke="#8B8B8B" stroke-width="4" stroke-linecap="round"/>
         </svg>
       </div>
     </div>
@@ -272,7 +274,7 @@ blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--
       </div>
       <form class="passos surge" id="pedido" onsubmit="return false">
         <fieldset>
-          <legend>Serviço <small style="font:400 13px 'Source Sans 3';text-transform:none;letter-spacing:0;color:#C9BBA7">(exemplos)</small></legend>
+          <legend>Serviço <small style="font:400 13px 'Source Sans 3';text-transform:none;letter-spacing:0;color:#C9A7A7">(exemplos)</small></legend>
           <div class="chips" id="c-serv" role="group" aria-label="Serviço (exemplos)">
             <button type="button" class="chip" data-v="Corte">Corte</button>
             <button type="button" class="chip" data-v="Barba">Barba</button>
@@ -322,7 +324,7 @@ blockquote footer{font:600 14px "Source Sans 3";text-transform:none;color:var(--
 
       <div class="nota surge" style="margin-top:56px">
         <div class="num">4,8<small>nota no Google · 42 avaliações<br>(consulta de 03/12/2026)</small></div>
-        <blockquote>“Sempre um ótimo atendimento com a equipe de Pedro Leopoldo!”<footer>Avaliação no Google</footer></blockquote>
+        <blockquote>“Sempre um ótimo atendimento com a equipe de Pedro Leopoldo!”<footer><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy">Avaliação no Google</footer></blockquote>
       </div>
     </div>
   </section>

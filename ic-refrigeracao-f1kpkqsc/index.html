@@ -11,19 +11,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --gelo:#EEF4F8; --gelo-2:#DDE8EF; --branco:#FBFDFE;
-  --petroleo:#0B2C3D; --petroleo-2:#123A4F; --petroleo-3:#1D4D66;
-  --termo:#C62828; --termo-esc:#A51F1F;
-  --texto:#0B2C3D; --suave:#47606E; --linha:#C9D8E2; --geada:#9CC4DA;
+  --gelo:#EEF2F8; --gelo-2:#DDE5EF; --branco:#FBFDFE;
+  --petroleo:#142234; --petroleo-2:#0E0701; --petroleo-3:#110902;
+  --termo:#0054BF; --termo-esc:#004195;
+  --texto:#142234; --suave:#47586E; --linha:#C9D4E2; --geada:#E87A1E;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--gelo);color:var(--texto);font:400 16px/1.6 "Nunito Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 h1,h2,h3{font-family:"Lexend",system-ui,sans-serif}
-:focus-visible{outline:3px solid #0E6A9A;outline-offset:3px;border-radius:6px}
-.escuro :focus-visible{outline-color:#9CD7F5}
-.previa{background:#081F2C;color:#E3EEF4;font-size:13px;text-align:center;padding:8px 16px}
+:focus-visible{outline:3px solid #331A05;outline-offset:3px;border-radius:6px}
+.escuro :focus-visible{outline-color:#EB8836}
+.previa{background:#0E1926;color:#E3EAF4;font-size:13px;text-align:center;padding:8px 16px}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 
 /* cabeçalho */
@@ -50,21 +50,21 @@ nav a:hover{background:var(--gelo-2)}
 .btn:active{transform:translateY(2px)}
 .btn svg{flex:none}
 .btn-linha{display:inline-flex;align-items:center;gap:8px;font:600 15px "Lexend";text-decoration:none;padding:13px 18px;border-radius:8px;border:1.5px solid currentColor;transition:background .2s}
-.btn-linha:hover{background:rgba(156,196,218,.18)}
+.btn-linha:hover{background:rgba(232,122,30,.18)}
 .btn-linha:active{transform:translateY(2px)}
 
 .etq{display:inline-block;font:600 12px "Lexend";letter-spacing:.14em;text-transform:uppercase;color:var(--suave);margin-bottom:12px}
 .escuro .etq{color:var(--geada)}
-.exemplo{display:inline-block;font-size:13px;background:#FFF;border:1.5px dashed #7A93A3;padding:6px 10px;border-radius:6px;color:#33495A}
+.exemplo{display:inline-block;font-size:13px;background:#FFF;border:1.5px dashed #7A8CA3;padding:6px 10px;border-radius:6px;color:#33445A}
 
 /* capa */
-.capa{background:var(--petroleo);color:#E8F1F6;position:relative;overflow:hidden}
+.capa{background:var(--petroleo);color:#E8EEF6;position:relative;overflow:hidden}
 .capa .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:56px 0 64px;position:relative}
 .capa h1{font-weight:700;font-size:clamp(34px,5.6vw,64px);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;color:#fff;max-width:15ch}
 .capa h1 em{font-style:normal;color:var(--geada)}
-.capa p.lead{margin:0 0 26px;max-width:44ch;font-size:18px;color:#C9DCE7}
+.capa p.lead{margin:0 0 26px;max-width:44ch;font-size:18px;color:#C9D6E7}
 .capa .acoes{display:flex;flex-wrap:wrap;gap:12px}
-.capa .acoes .btn-linha{color:#E8F1F6}
+.capa .acoes .btn-linha{color:#E8EEF6}
 .geada{position:absolute;inset:0;pointer-events:none;opacity:.35}
 .arte{position:relative;justify-self:center;width:100%;max-width:360px}
 .arte svg{width:100%;height:auto;display:block}
@@ -86,8 +86,8 @@ nav a:hover{background:var(--gelo-2)}
 .dado b{display:block;font:700 22px/1.2 "Lexend";letter-spacing:-.02em;margin:4px 0 2px}
 .dado .nota{font-size:36px;letter-spacing:-.04em}
 .estrelas{color:var(--petroleo-3);letter-spacing:2px;font-size:15px}
-.luz{display:inline-block;width:10px;height:10px;border-radius:50%;background:#7A8A94;margin-right:8px;vertical-align:middle}
-.luz.on{background:#1E7A46;box-shadow:0 0 0 4px rgba(30,122,70,.18)}
+.luz{display:inline-block;width:10px;height:10px;border-radius:50%;background:#7A8594;margin-right:8px;vertical-align:middle}
+.luz.on{background:#002E69;box-shadow:0 0 0 4px rgba(0,46,105,.18)}
 @media (max-width:760px){
   .dados{grid-template-columns:1fr}
   .dado{border-right:0;border-bottom:1px solid var(--linha)}
@@ -106,7 +106,7 @@ h2{font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.05;letter-spac
 .os legend{padding:0;margin-bottom:8px;font-weight:600}
 .os input,.os select,.os textarea{font:inherit;font-weight:400;padding:12px 13px;border:1.5px solid var(--linha);border-radius:8px;background:var(--gelo);color:var(--texto);width:100%}
 .os textarea{min-height:92px;resize:vertical}
-.os input:focus,.os select:focus,.os textarea:focus{border-color:#0E6A9A;outline:2px solid rgba(14,106,154,.25);outline-offset:0}
+.os input:focus,.os select:focus,.os textarea:focus{border-color:#331A05;outline:2px solid rgba(51,26,5,.25);outline-offset:0}
 .cheio{grid-column:1/-1}
 .dica{font-weight:400;color:var(--suave);font-size:13px}
 .sintomas{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
@@ -117,14 +117,14 @@ h2{font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.05;letter-spac
 .opc label{display:flex;align-items:center;gap:10px;font-weight:600;padding:11px 13px;border:1.5px solid var(--linha);border-radius:8px;background:var(--gelo);cursor:pointer;transition:border-color .2s}
 .opc label:hover{border-color:var(--petroleo-3)}
 .opc input{width:18px;height:18px;margin:0;accent-color:var(--petroleo);flex:none}
-.opc label:has(input:checked){border-color:var(--petroleo);background:#E3EEF5}
+.opc label:has(input:checked){border-color:var(--petroleo);background:#E3EBF5}
 
-.ficha{background:var(--petroleo);color:#E8F1F6;border-radius:12px;padding:24px;position:sticky;top:84px}
+.ficha{background:var(--petroleo);color:#E8EEF6;border-radius:12px;padding:24px;position:sticky;top:84px}
 .ficha h3{margin:0 0 4px;font-size:20px;color:#fff}
-.ficha .sub{font-size:14px;color:#B6CEDB;margin:0 0 16px}
-.ficha pre{margin:0 0 18px;white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Nunito Sans",sans-serif;background:var(--petroleo-2);border:1px dashed var(--petroleo-3);border-radius:8px;padding:16px;color:#F2F7FA;min-height:170px}
+.ficha .sub{font-size:14px;color:#B6C6DB;margin:0 0 16px}
+.ficha pre{margin:0 0 18px;white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Nunito Sans",sans-serif;background:var(--petroleo-2);border:1px dashed var(--petroleo-3);border-radius:8px;padding:16px;color:#F2F6FA;min-height:170px}
 .ficha .btn{width:100%}
-.ficha .nota-rodape{font-size:13px;color:#B6CEDB;margin:12px 0 0}
+.ficha .nota-rodape{font-size:13px;color:#B6C6DB;margin:12px 0 0}
 @media (max-width:900px){.os{grid-template-columns:1fr}.ficha{position:static}}
 @media (max-width:560px){.os form{grid-template-columns:1fr;padding:20px}}
 
@@ -151,10 +151,10 @@ h2{font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.05;letter-spac
 /* onde e quando */
 .onde{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .painel{border-radius:12px;padding:28px}
-.painel.escuro{background:var(--petroleo);color:#E8F1F6}
+.painel.escuro{background:var(--petroleo);color:#E8EEF6}
 .painel.claro{background:var(--branco);border:1px solid var(--linha)}
 .agora{font:700 clamp(28px,4vw,40px)/1.1 "Lexend";letter-spacing:-.03em;color:#fff;margin:0 0 6px}
-.agora-sub{color:#B6CEDB;margin:0 0 20px}
+.agora-sub{color:#B6C6DB;margin:0 0 20px}
 .semana{list-style:none;margin:0;padding:0}
 .semana li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--petroleo-3)}
 .semana li.hoje{font-weight:800;color:#fff}
@@ -172,10 +172,10 @@ h2{font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.05;letter-spac
 .avaliacao figcaption{margin-top:10px;font-size:14px;color:var(--suave)}
 @media (max-width:640px){.avaliacao{grid-template-columns:1fr;gap:12px;padding-left:18px}}
 
-footer{background:var(--petroleo);color:#C9DCE7;padding:36px 0 110px;font-size:14px}
+footer{background:var(--petroleo);color:#C9D6E7;padding:36px 0 110px;font-size:14px}
 footer b{display:block;color:#fff;font:700 20px "Lexend";margin-bottom:6px}
 footer a{color:#fff}
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(11,44,61,.28)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(20,34,52,.28)}
 
 .surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .surge.ok{opacity:1;transform:none}
@@ -185,6 +185,11 @@ footer a{color:#fff}
   .surge{opacity:1;transform:none;transition:none}
   .btn,.btn-linha,.lista li,.lista button,.sintomas button{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -204,10 +209,7 @@ footer a{color:#fff}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="7" fill="#0B2C3D"/><g stroke="#9CC4DA" stroke-width="2" stroke-linecap="round"><path d="M17 7v20M8.3 12l17.4 10M8.3 22l17.4-10"/><path d="M14 8.5l3 2.5 3-2.5M14 25.5l3-2.5 3 2.5"/></g></svg>
-      <span>I&amp;C Refrigeração<small>Sete Lagoas · Centro</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo I&amp;C Refrigeração · Conserto de eletrodomésticos no Centro de Sete Lagoas" width="40" height="40"><div class="marca-texto"><span>I&amp;C Refrigeração<small>Sete Lagoas · Centro</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#conserto">Pedir conserto</a></li>
@@ -220,7 +222,7 @@ footer a{color:#fff}
 <main id="topo">
   <div class="capa escuro">
     <svg class="geada" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <g fill="none" stroke="#3E6B84" stroke-width="1">
+      <g fill="none" stroke="#4A2608" stroke-width="1">
         <path d="M0 420 L180 300 L260 360 L420 240"/><path d="M180 300 L170 200"/><path d="M260 360 L330 430"/>
         <path d="M1200 60 L1020 170 L940 120 L800 230"/><path d="M1020 170 L1040 280"/><path d="M940 120 L900 40"/>
       </g>
@@ -237,18 +239,18 @@ footer a{color:#fff}
       </div>
       <div class="arte" aria-hidden="true">
         <svg viewBox="0 0 360 400">
-          <rect x="70" y="20" width="220" height="360" rx="22" fill="#123A4F" stroke="#9CC4DA" stroke-width="3"/>
-          <line x1="70" y1="150" x2="290" y2="150" stroke="#9CC4DA" stroke-width="3"/>
-          <rect x="94" y="52" width="10" height="70" rx="5" fill="#9CC4DA"/>
-          <rect x="94" y="176" width="10" height="90" rx="5" fill="#9CC4DA"/>
-          <circle cx="180" cy="238" r="62" fill="#0B2C3D" stroke="#9CC4DA" stroke-width="3"/>
-          <g stroke="#9CC4DA" stroke-width="3" stroke-linecap="round">
+          <rect x="70" y="20" width="220" height="360" rx="22" fill="#0E0701" stroke="#E87A1E" stroke-width="3"/>
+          <line x1="70" y1="150" x2="290" y2="150" stroke="#E87A1E" stroke-width="3"/>
+          <rect x="94" y="52" width="10" height="70" rx="5" fill="#E87A1E"/>
+          <rect x="94" y="176" width="10" height="90" rx="5" fill="#E87A1E"/>
+          <circle cx="180" cy="238" r="62" fill="#142234" stroke="#E87A1E" stroke-width="3"/>
+          <g stroke="#E87A1E" stroke-width="3" stroke-linecap="round">
             <path d="M136 238h10M214 238h10M180 194v10M149 207l7 7M211 207l-7 7"/>
           </g>
-          <g class="ponteiro"><line x1="180" y1="238" x2="180" y2="190" stroke="#EAF4FA" stroke-width="4" stroke-linecap="round"/></g>
-          <circle cx="180" cy="238" r="7" fill="#EAF4FA"/>
-          <text x="180" y="285" text-anchor="middle" fill="#9CC4DA" font-family="Lexend, sans-serif" font-size="13" letter-spacing="3">TEMP</text>
-          <g stroke="#EAF4FA" stroke-width="2.5" stroke-linecap="round">
+          <g class="ponteiro"><line x1="180" y1="238" x2="180" y2="190" stroke="#ECF1F8" stroke-width="4" stroke-linecap="round"/></g>
+          <circle cx="180" cy="238" r="7" fill="#ECF1F8"/>
+          <text x="180" y="285" text-anchor="middle" fill="#E87A1E" font-family="Lexend, sans-serif" font-size="13" letter-spacing="3">TEMP</text>
+          <g stroke="#ECF1F8" stroke-width="2.5" stroke-linecap="round">
             <g class="cristal" transform="translate(230 70)"><path d="M0-14v28M-12-7l24 14M-12 7l24-14"/></g>
             <g class="cristal c2" transform="translate(160 98) scale(.7)"><path d="M0-14v28M-12-7l24 14M-12 7l24-14"/></g>
             <g class="cristal c3" transform="translate(250 330) scale(.6)"><path d="M0-14v28M-12-7l24 14M-12 7l24-14"/></g>
@@ -337,27 +339,27 @@ footer a{color:#fff}
       </div>
       <ul class="lista">
         <li class="surge">
-          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#0B2C3D" stroke-width="2"><rect x="6" y="2" width="16" height="24" rx="3"/><path d="M6 11h16M10 6v2M10 15v4"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#142234" stroke-width="2"><rect x="6" y="2" width="16" height="24" rx="3"/><path d="M6 11h16M10 6v2M10 15v4"/></svg></span>
           <div><h3>Geladeira</h3><p>Uma ou duas portas, frost free ou degelo manual.</p></div>
           <button type="button" data-ap="Geladeira">Perguntar sobre esta</button>
         </li>
         <li class="surge">
-          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#0B2C3D" stroke-width="2"><rect x="2" y="8" width="24" height="16" rx="3"/><path d="M2 12h24M11 10h6"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#142234" stroke-width="2"><rect x="2" y="8" width="24" height="16" rx="3"/><path d="M2 12h24M11 10h6"/></svg></span>
           <div><h3>Freezer</h3><p>Horizontal ou vertical.</p></div>
           <button type="button" data-ap="Freezer">Perguntar sobre este</button>
         </li>
         <li class="surge">
-          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#0B2C3D" stroke-width="2"><rect x="4" y="2" width="20" height="24" rx="3"/><circle cx="14" cy="16" r="6"/><path d="M8 6h4"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#142234" stroke-width="2"><rect x="4" y="2" width="20" height="24" rx="3"/><circle cx="14" cy="16" r="6"/><path d="M8 6h4"/></svg></span>
           <div><h3>Máquina de lavar</h3><p>Abertura em cima ou na frente.</p></div>
           <button type="button" data-ap="Máquina de lavar">Perguntar sobre esta</button>
         </li>
         <li class="surge">
-          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#0B2C3D" stroke-width="2"><rect x="2" y="6" width="24" height="16" rx="2"/><rect x="5" y="9" width="13" height="10" rx="1"/><path d="M22 10v1M22 14v1"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#142234" stroke-width="2"><rect x="2" y="6" width="24" height="16" rx="2"/><rect x="5" y="9" width="13" height="10" rx="1"/><path d="M22 10v1M22 14v1"/></svg></span>
           <div><h3>Micro-ondas</h3><p>De bancada ou de embutir.</p></div>
           <button type="button" data-ap="Micro-ondas">Perguntar sobre este</button>
         </li>
         <li class="surge">
-          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#0B2C3D" stroke-width="2"><circle cx="14" cy="14" r="11"/><path d="M11 11a3 3 0 1 1 4 2.8c-.7.3-1 .8-1 1.5V16M14 20v.5"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#142234" stroke-width="2"><circle cx="14" cy="14" r="11"/><path d="M11 11a3 3 0 1 1 4 2.8c-.7.3-1 .8-1 1.5V16M14 20v.5"/></svg></span>
           <div><h3>Outro aparelho</h3><p>Não está na lista? Pergunte mesmo assim.</p></div>
           <button type="button" data-ap="Outro aparelho">Perguntar</button>
         </li>
@@ -412,7 +414,7 @@ footer a{color:#fff}
   </section>
 </main>
 
-<footer><div class="wrap"><b>I&amp;C Refrigeração</b>Manutenção e conserto de eletrodomésticos · Av. Antônio Olinto, 1250, Loja 03, Centro, Sete Lagoas - MG, 35700-002 · Seg a sex, 8h às 18h · <a href="https://www.instagram.com/icrefrigeracaod/" target="_blank" rel="noopener">Instagram</a></div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>I&amp;C Refrigeração</b>Manutenção e conserto de eletrodomésticos · Av. Antônio Olinto, 1250, Loja 03, Centro, Sete Lagoas - MG, 35700-002 · Seg a sex, 8h às 18h · <a href="https://www.instagram.com/icrefrigeracaod/" target="_blank" rel="noopener">Instagram</a></div></footer>
 <a class="btn zap" id="zap-fixo" href="#" target="_blank" rel="noopener" aria-label="Falar com a I&amp;C Refrigeração no WhatsApp">
   <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
   WhatsApp

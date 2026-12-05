@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --lilas:#ECE4FB; --lilas-2:#DED1F6; --lilas-3:#F6F2FD;
-  --limao:#E2F3A4; --limao-2:#D2EA7E;
-  --uva:#2E1240; --uva-2:#4A2A60; --suave:#5B4470;
-  --cenoura:#F2701D; --cenoura-2:#FF8A3D;
+  --lilas:#E9F5F6; --lilas-2:#D7EDF0; --lilas-3:#F4FAFB;
+  --limao:#D86060; --limao-2:#CF3A3A;
+  --uva:#060E0F; --uva-2:#060D0E; --suave:#446C70;
+  --cenoura:#00ACBF; --cenoura-2:#00B9CD;
   --raio:26px;
 }
 *{box-sizing:border-box}
@@ -68,7 +68,7 @@ nav a:hover,nav a:focus-visible{background:var(--limao)}
 .ad-status{left:-4px;bottom:6%;transform:rotate(-4deg)}
 .ad-nota{right:-4px;top:4%;transform:rotate(5deg);background:var(--limao)}
 .ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--suave);margin-right:6px;vertical-align:middle}
-.ponto.on{background:#1F7A3A;box-shadow:0 0 0 4px rgba(31,122,58,.22)}
+.ponto.on{background:#00262A;box-shadow:0 0 0 4px rgba(0,38,42,.22)}
 .rabo{transform-origin:330px 330px;animation:abana 1.6s ease-in-out infinite}
 .orelha{transform-origin:150px 150px;animation:mexe 3.2s ease-in-out infinite}
 @keyframes abana{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
@@ -114,7 +114,7 @@ legend{font-weight:800;font-size:15px;margin-bottom:10px;padding:0}
 .banho{background:var(--uva);color:#fff;border-radius:34px;padding:42px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;position:relative;overflow:hidden}
 .banho h2{color:#fff}
 .banho h2 span{color:var(--limao)}
-.banho .intro{color:#E3D8F2}
+.banho .intro{color:#D9EEF1}
 .bolhas{position:absolute;right:-40px;top:-40px;width:200px;opacity:.9;pointer-events:none}
 .bolhas circle{fill:none;stroke:var(--limao);stroke-width:3}
 .sobe{animation:sobe 5s ease-in-out infinite}
@@ -138,7 +138,7 @@ blockquote footer{font:700 14px "Be Vietnam Pro";color:var(--suave);padding:0}
 .placa{border:2px solid var(--uva);border-radius:var(--raio);padding:28px;background:#fff}
 .placa.agora{background:var(--lilas-3)}
 .estado{font:400 clamp(34px,5vw,48px)/1 "Cherry Bomb One";margin:10px 0 8px}
-.estado.on{color:#1F6B34}
+.estado.on{color:#00181B}
 .prox{margin:0 0 18px;color:var(--uva-2);font-weight:500}
 .horas{list-style:none;margin:0;padding:0}
 .horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:2px dotted var(--lilas-2);border-radius:10px}
@@ -161,6 +161,11 @@ footer.rodape b{display:block;font:400 24px "Cherry Bomb One";color:var(--uva)}
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chip span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -180,10 +185,7 @@ footer.rodape b{display:block;font:400 24px "Cherry Bomb One";color:var(--uva)}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Lele Pet Matozinhos, início">
-      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#E2F3A4" stroke="#2E1240" stroke-width="2.5"/><ellipse cx="20" cy="24" rx="6.5" ry="5.5" fill="#2E1240"/><circle cx="12.5" cy="16" r="3" fill="#2E1240"/><circle cx="17.5" cy="11.5" r="3" fill="#2E1240"/><circle cx="22.5" cy="11.5" r="3" fill="#2E1240"/><circle cx="27.5" cy="16" r="3" fill="#2E1240"/></svg>
-      <span>Lele Pet<small>Matozinhos</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Lele Pet Matozinhos, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Lele Pet Matozinhos" width="40" height="40"><div class="marca-texto"><span>Lele Pet<small>Matozinhos</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#pedido">Montar pedido</a></li>
@@ -206,29 +208,29 @@ footer.rodape b{display:block;font:400 24px "Cherry Bomb One";color:var(--uva)}
     </div>
     <div class="arte" aria-hidden="true">
       <svg viewBox="0 0 440 440">
-        <path d="M220 28c96 0 186 58 192 172 6 120-80 214-196 212C102 410 26 330 30 214 34 104 124 28 220 28z" fill="#DED1F6" stroke="#2E1240" stroke-width="3"/>
+        <path d="M220 28c96 0 186 58 192 172 6 120-80 214-196 212C102 410 26 330 30 214 34 104 124 28 220 28z" fill="#D7EDF0" stroke="#060E0F" stroke-width="3"/>
         <!-- cachorro -->
-        <g class="rabo"><path d="M330 330c30-10 48-40 46-72" fill="none" stroke="#2E1240" stroke-width="14" stroke-linecap="round"/></g>
-        <path d="M120 360c0-60 40-100 110-100s110 40 110 100z" fill="#F6F2FD" stroke="#2E1240" stroke-width="3"/>
-        <g class="orelha"><path d="M150 150c-40-6-62 40-50 96 22 4 40-20 46-46z" fill="#2E1240"/></g>
-        <path d="M290 150c40-6 62 40 50 96-22 4-40-20-46-46z" fill="#2E1240"/>
-        <ellipse cx="220" cy="200" rx="86" ry="80" fill="#F6F2FD" stroke="#2E1240" stroke-width="3"/>
-        <ellipse cx="250" cy="176" rx="30" ry="24" fill="#E2F3A4"/>
-        <circle cx="190" cy="186" r="8" fill="#2E1240"/><circle cx="250" cy="186" r="8" fill="#2E1240"/>
+        <g class="rabo"><path d="M330 330c30-10 48-40 46-72" fill="none" stroke="#060E0F" stroke-width="14" stroke-linecap="round"/></g>
+        <path d="M120 360c0-60 40-100 110-100s110 40 110 100z" fill="#F4FAFB" stroke="#060E0F" stroke-width="3"/>
+        <g class="orelha"><path d="M150 150c-40-6-62 40-50 96 22 4 40-20 46-46z" fill="#060E0F"/></g>
+        <path d="M290 150c40-6 62 40 50 96-22 4-40-20-46-46z" fill="#060E0F"/>
+        <ellipse cx="220" cy="200" rx="86" ry="80" fill="#F4FAFB" stroke="#060E0F" stroke-width="3"/>
+        <ellipse cx="250" cy="176" rx="30" ry="24" fill="#D86060"/>
+        <circle cx="190" cy="186" r="8" fill="#060E0F"/><circle cx="250" cy="186" r="8" fill="#060E0F"/>
         <circle cx="193" cy="183" r="2.5" fill="#fff"/><circle cx="253" cy="183" r="2.5" fill="#fff"/>
-        <ellipse cx="220" cy="220" rx="14" ry="10" fill="#2E1240"/>
-        <path d="M206 238c6 10 22 10 28 0" fill="none" stroke="#2E1240" stroke-width="3" stroke-linecap="round"/>
-        <path d="M214 244c0 14 12 14 12 0" fill="#F2701D" stroke="#2E1240" stroke-width="2.5"/>
+        <ellipse cx="220" cy="220" rx="14" ry="10" fill="#060E0F"/>
+        <path d="M206 238c6 10 22 10 28 0" fill="none" stroke="#060E0F" stroke-width="3" stroke-linecap="round"/>
+        <path d="M214 244c0 14 12 14 12 0" fill="#00ACBF" stroke="#060E0F" stroke-width="2.5"/>
         <!-- coleira e plaquinha -->
-        <path d="M150 268c40 16 100 16 140 0" fill="none" stroke="#F2701D" stroke-width="12" stroke-linecap="round"/>
-        <circle cx="220" cy="300" r="22" fill="#E2F3A4" stroke="#2E1240" stroke-width="3"/>
-        <text x="220" y="306" text-anchor="middle" font-family="Cherry Bomb One, sans-serif" font-size="16" fill="#2E1240">Lele</text>
+        <path d="M150 268c40 16 100 16 140 0" fill="none" stroke="#00ACBF" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="220" cy="300" r="22" fill="#D86060" stroke="#060E0F" stroke-width="3"/>
+        <text x="220" y="306" text-anchor="middle" font-family="Cherry Bomb One, sans-serif" font-size="16" fill="#060E0F">Lele</text>
         <!-- gato espiando -->
-        <path d="M58 300l10-34 18 22z M108 288l14-30 6 32z" fill="#2E1240"/>
-        <path d="M54 330c0-30 24-48 52-48s50 18 50 48z" fill="#E2F3A4" stroke="#2E1240" stroke-width="3"/>
-        <circle cx="90" cy="312" r="4.5" fill="#2E1240"/><circle cx="118" cy="312" r="4.5" fill="#2E1240"/>
+        <path d="M58 300l10-34 18 22z M108 288l14-30 6 32z" fill="#060E0F"/>
+        <path d="M54 330c0-30 24-48 52-48s50 18 50 48z" fill="#D86060" stroke="#060E0F" stroke-width="3"/>
+        <circle cx="90" cy="312" r="4.5" fill="#060E0F"/><circle cx="118" cy="312" r="4.5" fill="#060E0F"/>
         <!-- osso -->
-        <g transform="rotate(-18 360 100)"><rect x="330" y="92" width="60" height="16" rx="8" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="330" cy="92" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="330" cy="108" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="390" cy="92" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><circle cx="390" cy="108" r="10" fill="#fff" stroke="#2E1240" stroke-width="3"/><rect x="332" y="94" width="56" height="12" fill="#fff"/></g>
+        <g transform="rotate(-18 360 100)"><rect x="330" y="92" width="60" height="16" rx="8" fill="#fff" stroke="#060E0F" stroke-width="3"/><circle cx="330" cy="92" r="10" fill="#fff" stroke="#060E0F" stroke-width="3"/><circle cx="330" cy="108" r="10" fill="#fff" stroke="#060E0F" stroke-width="3"/><circle cx="390" cy="92" r="10" fill="#fff" stroke="#060E0F" stroke-width="3"/><circle cx="390" cy="108" r="10" fill="#fff" stroke="#060E0F" stroke-width="3"/><rect x="332" y="94" width="56" height="12" fill="#fff"/></g>
       </svg>
       <div class="adesivo ad-nota"><b>4,9</b>42 avaliações no Google</div>
       <div class="adesivo ad-status"><span class="ponto" id="ponto-capa"></span><span id="status-capa">Horário</span><br><small id="prox-capa">Seg a sex, 8h30 às 17h30</small></div>
@@ -387,7 +389,7 @@ footer.rodape b{display:block;font:400 24px "Cherry Bomb One";color:var(--uva)}
   </section>
 </main>
 
-<footer class="rodape"><div class="wrap"><b>Lele Pet Matozinhos</b>Pet shop · Av. Bento Gonçalves, 410 · Centro · Matozinhos/MG · <a href="https://wa.me/5531998733120?text=Ol%C3%A1%2C%20Lele%20Pet%20Matozinhos!" target="_blank" rel="noopener">WhatsApp (31) 99873-3120</a></div></footer>
+<footer class="rodape"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Lele Pet Matozinhos</b>Pet shop · Av. Bento Gonçalves, 410 · Centro · Matozinhos/MG · <a href="https://wa.me/5531998733120?text=Ol%C3%A1%2C%20Lele%20Pet%20Matozinhos!" target="_blank" rel="noopener">WhatsApp (31) 99873-3120</a></div></footer>
 <a class="btn zap" href="https://wa.me/5531998733120?text=Ol%C3%A1%2C%20Lele%20Pet%20Matozinhos!" target="_blank" rel="noopener" aria-label="Falar com a Lele Pet Matozinhos no WhatsApp">WhatsApp</a>
 
 <script>

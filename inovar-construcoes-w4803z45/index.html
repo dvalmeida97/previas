@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;800;900&family=Commissioner:wght@400;500;600;700&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cimento:#E3E0D8; --cimento-2:#D4D0C6; --peca:#F6F4EF;
-  --ardosia:#22312E; --ardosia-2:#2E403C; --ardosia-3:#3D524D;
-  --ceramica:#EE7B3F; --ceramica-2:#F49363;
-  --texto:#171A19; --suave:#4B524F; --rejunte:#BDB8AC;
+  --cimento:#D8DAE3; --cimento-2:#C6C8D4; --peca:#F6F4EF;
+  --ardosia:#565D79; --ardosia-2:#2E3140; --ardosia-3:#3D4152;
+  --ceramica:#EB4E53; --ceramica-2:#E93D42;
+  --texto:#171A19; --suave:#4B524F; --rejunte:#ACAFBD;
   --mono:"Martian Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box}
@@ -77,8 +77,8 @@ nav a:hover,nav a:focus-visible{border-color:var(--texto);background:var(--peca)
 .fichas>div+div{border-left:2px solid var(--texto)}
 .fichas b{display:block;font:800 26px/1.1 "Epilogue";letter-spacing:-.03em;margin:4px 0 2px}
 .fichas small{color:var(--suave);font-size:13px;line-height:1.4;display:block}
-.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#8E2B12;margin-right:6px;vertical-align:1px}
-.ponto.on{background:#13703A;box-shadow:0 0 0 4px rgba(19,112,58,.2)}
+.ponto{display:inline-block;width:10px;height:10px;border-radius:50%;background:#640B0E;margin-right:6px;vertical-align:1px}
+.ponto.on{background:#162987;box-shadow:0 0 0 4px rgba(22,41,135,.2)}
 @media (max-width:420px){.fichas{grid-template-columns:1fr}.fichas>div+div{border-left:0;border-top:2px solid var(--texto)}}
 
 .arte{position:relative}
@@ -101,9 +101,9 @@ section{padding:72px 0}
 .escuro .cab .num{-webkit-text-stroke-color:var(--ceramica)}
 h2{font:800 clamp(30px,4.6vw,52px)/1 "Epilogue",sans-serif;letter-spacing:-.04em;margin:0;text-wrap:balance}
 .cab p{margin:0;color:var(--suave);max-width:60ch}
-.escuro .cab p{color:#C9D3D0}
-.exemplo{display:inline-block;font-size:13px;line-height:1.4;background:#FFF0D9;border:2px dashed #9A4A16;padding:6px 10px;color:#5A2A08}
-.escuro .exemplo{background:transparent;border-color:var(--ceramica-2);color:#FFD9C2}
+.escuro .cab p{color:#DADBE1}
+.exemplo{display:inline-block;font-size:13px;line-height:1.4;background:#E3E6F5;border:2px dashed #720D10;padding:6px 10px;color:#2C0506}
+.escuro .exemplo{background:transparent;border-color:var(--ceramica-2);color:#FAD4D5}
 label{display:grid;gap:6px;font-size:14px;font-weight:600}
 input,select{font:inherit;font-weight:400;padding:12px 12px;border:2px solid var(--texto);background:var(--peca);color:var(--texto);border-radius:0;min-width:0;width:100%}
 input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
@@ -122,8 +122,8 @@ input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
 .itens li{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--rejunte)}
 .itens .n{font:600 11px var(--mono);color:var(--suave)}
 .itens .q{font:600 13px var(--mono);white-space:nowrap}
-.itens button{background:none;border:2px solid transparent;font:700 13px "Commissioner";color:#8E2B12;cursor:pointer;padding:4px 6px}
-.itens button:hover,.itens button:focus-visible{border-color:#8E2B12}
+.itens button{background:none;border:2px solid transparent;font:700 13px "Commissioner";color:#640B0E;cursor:pointer;padding:4px 6px}
+.itens button:hover,.itens button:focus-visible{border-color:#640B0E}
 .vazio{color:var(--suave);font-size:15px;padding:14px 0;border-bottom:1px dashed var(--rejunte)}
 .modo{display:grid;gap:8px;margin:0 0 18px;padding:0;border:0}
 .modo legend{font-size:14px;font-weight:600;margin-bottom:6px;padding:0}
@@ -150,7 +150,7 @@ input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
 .rev label{color:#F6F4EF}
 .area{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:2px dashed var(--ardosia-3);padding-top:12px}
 .area b{font:800 30px "Epilogue";letter-spacing:-.03em;color:var(--ceramica-2)}
-.area small{color:#C9D3D0;font-size:13px;max-width:34ch}
+.area small{color:#DADBE1;font-size:13px;max-width:34ch}
 .check{display:flex;gap:10px;align-items:flex-start;font-weight:500}
 .check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--ceramica)}
 @media (max-width:900px){.rev{grid-template-columns:1fr}.mostruario{grid-template-columns:repeat(3,1fr)}}
@@ -161,14 +161,14 @@ input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
 .agora>div{padding:28px;min-width:0}
 .painel{background:var(--peca)}
 .painel .estado{font:900 clamp(40px,7vw,72px)/.95 "Epilogue";letter-spacing:-.05em;margin:12px 0 10px}
-.painel .estado.on{color:#13703A}
-.painel .estado.off{color:#8E2B12}
+.painel .estado.on{color:#162987}
+.painel .estado.off{color:#640B0E}
 .painel p{margin:0 0 20px;font-size:17px}
 .horas{list-style:none;margin:0;padding:0;border-top:2px solid var(--texto)}
 .horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--rejunte)}
 .horas li span:last-child{font:600 13px var(--mono)}
 .horas li.hoje{font-weight:700}
-.horas li.hoje span:first-child::after{content:" · hoje";color:#9A4A16;font-weight:600}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#720D10;font-weight:600}
 .endereco{background:#fff;border-left:2px solid var(--texto);display:flex;flex-direction:column;gap:14px}
 .endereco h3{font:800 clamp(26px,3.4vw,36px)/1.05 "Epilogue";letter-spacing:-.03em;margin:0}
 .endereco p{margin:0;color:var(--suave)}
@@ -179,7 +179,7 @@ input:focus,select:focus{outline:3px solid var(--ceramica);outline-offset:0}
 @media (max-width:860px){.agora{grid-template-columns:1fr}.endereco{border-left:0;border-top:2px solid var(--texto)}}
 @media (max-width:480px){.agora>div{padding:20px 16px}}
 
-footer{background:var(--texto);color:#D9D6CE;padding:36px 0 110px;font-size:14px}
+footer{background:var(--texto);color:#CED0D9;padding:36px 0 110px;font-size:14px}
 footer b{color:#fff;font:900 20px "Epilogue";display:block;letter-spacing:-.02em;margin-bottom:6px}
 footer a{color:#fff}
 .zap{position:fixed;right:16px;bottom:16px;z-index:30;padding:13px 18px}
@@ -194,6 +194,11 @@ footer a{color:#fff}
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chips button,.amostra svg{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(1110,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -216,37 +221,37 @@ footer a{color:#fff}
   <defs>
     <pattern id="p-marmore" width="120" height="120" patternUnits="userSpaceOnUse">
       <rect width="120" height="120" fill="#F1EFEA"/>
-      <path d="M-10 30 C20 20 35 55 60 48 S100 20 130 36" fill="none" stroke="#A9A49A" stroke-width="1.4"/>
-      <path d="M-10 90 C25 70 50 105 80 86 S115 70 130 80" fill="none" stroke="#C2BDB2" stroke-width="1"/>
-      <path d="M40 0 C46 30 30 60 52 120" fill="none" stroke="#D3CFC6" stroke-width=".8"/>
+      <path d="M-10 30 C20 20 35 55 60 48 S100 20 130 36" fill="none" stroke="#9A9DA9" stroke-width="1.4"/>
+      <path d="M-10 90 C25 70 50 105 80 86 S115 70 130 80" fill="none" stroke="#B2B5C2" stroke-width="1"/>
+      <path d="M40 0 C46 30 30 60 52 120" fill="none" stroke="#C6C8D3" stroke-width=".8"/>
     </pattern>
     <pattern id="p-madeira" width="60" height="120" patternUnits="userSpaceOnUse">
-      <rect width="60" height="120" fill="#A8774C"/>
-      <rect x="0" width="20" height="120" fill="#B3835A"/>
-      <rect x="40" width="20" height="120" fill="#9A6A42"/>
-      <path d="M5 0 C8 40 3 80 6 120M14 0 C11 50 16 70 13 120M27 0 C30 40 25 90 28 120M47 0 C44 30 50 80 46 120" stroke="#7E5434" stroke-width=".8" fill="none" opacity=".7"/>
-      <path d="M20 0V120M40 0V120M0 70H20M20 30H40M40 95H60" stroke="#6B4529" stroke-width="1"/>
+      <rect width="60" height="120" fill="#843F40"/>
+      <rect x="0" width="20" height="120" fill="#954749"/>
+      <rect x="40" width="20" height="120" fill="#763537"/>
+      <path d="M5 0 C8 40 3 80 6 120M14 0 C11 50 16 70 13 120M27 0 C30 40 25 90 28 120M47 0 C44 30 50 80 46 120" stroke="#5A2728" stroke-width=".8" fill="none" opacity=".7"/>
+      <path d="M20 0V120M40 0V120M0 70H20M20 30H40M40 95H60" stroke="#461D1E" stroke-width="1"/>
     </pattern>
     <pattern id="p-hidraulico" width="60" height="60" patternUnits="userSpaceOnUse">
-      <rect width="60" height="60" fill="#F1EADB"/>
-      <path d="M30 6 L38 22 L54 30 L38 38 L30 54 L22 38 L6 30 L22 22Z" fill="#22312E"/>
-      <circle cx="30" cy="30" r="6" fill="#EE7B3F"/>
-      <path d="M0 0h10L0 10ZM60 0H50L60 10ZM0 60h10L0 50ZM60 60H50L60 50Z" fill="#EE7B3F"/>
+      <rect width="60" height="60" fill="#DBDFF1"/>
+      <path d="M30 6 L38 22 L54 30 L38 38 L30 54 L22 38 L6 30 L22 22Z" fill="#565D79"/>
+      <circle cx="30" cy="30" r="6" fill="#EB4E53"/>
+      <path d="M0 0h10L0 10ZM60 0H50L60 10ZM0 60h10L0 50ZM60 60H50L60 50Z" fill="#EB4E53"/>
     </pattern>
     <pattern id="p-metro" width="40" height="20" patternUnits="userSpaceOnUse">
-      <rect width="40" height="20" fill="#C9C4B8"/>
+      <rect width="40" height="20" fill="#B8BBC9"/>
       <rect x="1" y="1" width="38" height="8" fill="#FAFAF7"/>
       <rect x="-19" y="11" width="38" height="8" fill="#F3F2EE"/>
       <rect x="21" y="11" width="38" height="8" fill="#F3F2EE"/>
     </pattern>
     <pattern id="p-pastilha" width="14" height="14" patternUnits="userSpaceOnUse">
-      <rect width="14" height="14" fill="#E7E5DF"/>
-      <rect x="1" y="1" width="12" height="12" fill="#3F7C74"/>
+      <rect width="14" height="14" fill="#DFE0E7"/>
+      <rect x="1" y="1" width="12" height="12" fill="#47538E"/>
     </pattern>
     <pattern id="p-pastilha-b" width="28" height="28" patternUnits="userSpaceOnUse">
       <rect width="28" height="28" fill="url(#p-pastilha)"/>
       <rect x="15" y="1" width="12" height="12" fill="#5D9A90"/>
-      <rect x="1" y="15" width="12" height="12" fill="#2F635C"/>
+      <rect x="1" y="15" width="12" height="12" fill="#2F3863"/>
     </pattern>
     <pattern id="p-cimenticio" width="40" height="40" patternUnits="userSpaceOnUse">
       <rect width="40" height="40" fill="#9C9A94"/>
@@ -259,10 +264,7 @@ footer a{color:#fff}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Inovar Construções e Acabamentos, início">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="#22312E"/><rect x="19" y="1" width="16" height="16" fill="#EE7B3F"/><rect x="1" y="19" width="16" height="16" fill="#EE7B3F"/><rect x="19" y="19" width="16" height="16" fill="#22312E"/></svg>
-      <span>Inovar<small>Construções e Acabamentos</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Inovar Construções e Acabamentos, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Inovar Construções e Acabamentos" width="40" height="40"><div class="marca-texto"><span>Inovar<small>Construções e Acabamentos</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#lista">Lista de material</a></li>
@@ -298,7 +300,7 @@ footer a{color:#fff}
       </div>
 
       <div class="arte" aria-hidden="true">
-        <svg class="prumo" viewBox="0 0 24 150"><line x1="12" y1="0" x2="12" y2="118" stroke="#171A19" stroke-width="1.5"/><path d="M5 118h14l-7 30z" fill="#EE7B3F" stroke="#171A19" stroke-width="1.5"/></svg>
+        <svg class="prumo" viewBox="0 0 24 150"><line x1="12" y1="0" x2="12" y2="118" stroke="#171A19" stroke-width="1.5"/><path d="M5 118h14l-7 30z" fill="#EB4E53" stroke="#171A19" stroke-width="1.5"/></svg>
         <svg class="pagina" viewBox="0 0 484 364">
           <!-- paginação: peças de 76 x 76 com junta de 4 -->
           <g id="g-pecas"></g>
@@ -415,11 +417,11 @@ footer a{color:#fff}
           <p>Centro · Paraopeba · MG · 35774-000</p>
           <svg class="planta" viewBox="0 0 320 120" aria-hidden="true">
             <rect x="0" y="52" width="320" height="18" fill="#F6F4EF" stroke="#171A19" stroke-width="2"/>
-            <path d="M0 61H320" stroke="#BDB8AC" stroke-width="2" stroke-dasharray="10 8"/>
-            <rect x="196" y="14" width="40" height="34" fill="#EE7B3F" stroke="#171A19" stroke-width="2"/>
+            <path d="M0 61H320" stroke="#ACAFBD" stroke-width="2" stroke-dasharray="10 8"/>
+            <rect x="196" y="14" width="40" height="34" fill="#EB4E53" stroke="#171A19" stroke-width="2"/>
             <text x="216" y="36" text-anchor="middle" font-family="Martian Mono, monospace" font-size="11" font-weight="600" fill="#171A19">178</text>
-            <rect x="40" y="18" width="46" height="30" fill="#D4D0C6"/><rect x="100" y="18" width="80" height="30" fill="#D4D0C6"/><rect x="250" y="18" width="60" height="30" fill="#D4D0C6"/>
-            <rect x="30" y="76" width="70" height="30" fill="#D4D0C6"/><rect x="120" y="76" width="54" height="30" fill="#D4D0C6"/><rect x="196" y="76" width="96" height="30" fill="#D4D0C6"/>
+            <rect x="40" y="18" width="46" height="30" fill="#C6C8D4"/><rect x="100" y="18" width="80" height="30" fill="#C6C8D4"/><rect x="250" y="18" width="60" height="30" fill="#C6C8D4"/>
+            <rect x="30" y="76" width="70" height="30" fill="#C6C8D4"/><rect x="120" y="76" width="54" height="30" fill="#C6C8D4"/><rect x="196" y="76" width="96" height="30" fill="#C6C8D4"/>
             <text x="12" y="116" font-family="Martian Mono, monospace" font-size="9" fill="#4B524F">AV. GETÚLIO VARGAS · ESQUEMA SEM ESCALA</text>
           </svg>
           <div class="acoes">
@@ -440,7 +442,7 @@ footer a{color:#fff}
   </section>
 </main>
 
-<footer><div class="wrap"><b>Inovar Construções e Acabamentos</b>Loja de materiais de construção · Av. Getúlio Vargas, 178 · Centro · Paraopeba · MG · WhatsApp (31) 99951-9571<br>Seg a sex 07:00–18:00 · sáb 07:00–12:00 · dom fechado</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Inovar Construções e Acabamentos</b>Loja de materiais de construção · Av. Getúlio Vargas, 178 · Centro · Paraopeba · MG · WhatsApp (31) 99951-9571<br>Seg a sex 07:00–18:00 · sáb 07:00–12:00 · dom fechado</div></footer>
 <a class="btn zap" id="zap" href="https://wa.me/5531999519571?text=Ol%C3%A1%2C%20Inovar%20Constru%C3%A7%C3%B5es%20e%20Acabamentos!" target="_blank" rel="noopener" aria-label="Falar com a Inovar Construções e Acabamentos no WhatsApp">WhatsApp</a>
 
 <script>

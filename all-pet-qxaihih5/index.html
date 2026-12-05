@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;700;800&family=Geologica:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --soro:#E6F1F5; --soro-2:#D3E6EE; --papel:#FAFDFE; --linha:#BFD6E0;
-  --folha:#2D6A3E; --folha-2:#245632; --folha-clara:#DCEBD9;
-  --coral:#FFA58C; --coral-2:#FF9174;
-  --tinta:#12303A; --suave:#46606B;
+  --soro:#E6EEF5; --soro-2:#D3E1EE; --papel:#FAFDFE; --linha:#BFD0E0;
+  --folha:#14599B; --folha-2:#243E56; --folha-clara:#EDF1F6;
+  --coral:#F853A9; --coral-2:#F61F8E;
+  --tinta:#0D1721; --suave:#46596B;
   --tit:"Funnel Display",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
@@ -46,12 +46,12 @@ nav a:hover,nav a:focus-visible{background:var(--soro-2)}
 .btn:hover{background:var(--coral-2)}
 .btn:active{transform:translateY(2px) scale(.99)}
 .btn-linha{background:transparent;border:1.5px solid currentColor}
-.btn-linha:hover{background:rgba(18,48,58,.07)}
+.btn-linha:hover{background:rgba(13,23,33,.07)}
 
 /* rótulo de prontuário */
 .rot{display:inline-flex;align-items:center;gap:8px;font:600 12px "Geologica";letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
 .rot b{font:800 13px var(--tit);letter-spacing:0;color:var(--folha);background:var(--folha-clara);border-radius:6px;padding:2px 8px}
-.exemplo{display:inline-block;font-size:13px;background:#FFF1EC;border:1px dashed #C9654A;padding:5px 10px;border-radius:8px;color:#6E2E1D}
+.exemplo{display:inline-block;font-size:13px;background:#F1F6FA;border:1px dashed #882D5C;padding:5px 10px;border-radius:8px;color:#230A17}
 
 /* capa */
 .capa{padding:40px 0 28px}
@@ -64,7 +64,7 @@ nav a:hover,nav a:focus-visible{background:var(--soro-2)}
 .etiqueta i{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--folha);position:relative}
 .etiqueta i::after{content:"";position:absolute;left:7px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .quadro{background:var(--papel);border:1px solid var(--linha);border-radius:18px;position:relative;overflow:hidden;
-  background-image:repeating-linear-gradient(to bottom,transparent 0 31px,#E3EEF3 31px 32px)}
+  background-image:repeating-linear-gradient(to bottom,transparent 0 31px,#E3EBF3 31px 32px)}
 .quadro svg{display:block;width:100%;height:auto}
 .quadro .ficha{position:absolute;left:16px;top:14px;font:600 11px "Geologica";letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
 .anda{animation:respira 4.5s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
@@ -81,8 +81,8 @@ nav a:hover,nav a:focus-visible{background:var(--soro-2)}
 .dados blockquote{margin:0;font:500 20px/1.3 var(--tit);letter-spacing:-.01em}
 .dados cite{display:block;font:400 13px "Geologica";color:var(--suave);font-style:normal;margin-top:6px}
 .st{display:flex;align-items:center;gap:8px;font-weight:600}
-.ponto{width:10px;height:10px;border-radius:50%;background:#9AAAB1;flex:none}
-.ponto.on{background:var(--folha);box-shadow:0 0 0 4px rgba(45,106,62,.2)}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9AA6B1;flex:none}
+.ponto.on{background:var(--folha);box-shadow:0 0 0 4px rgba(20,89,155,.2)}
 @media (max-width:760px){.dados{grid-template-columns:1fr 1fr}.dados>div:last-child{grid-column:1/-1;border-top:1px solid var(--linha)}.dados>div:nth-child(2){border-right:0}}
 @media (max-width:420px){.dados>div{padding:16px 12px}.dados .n{font-size:38px}}
 
@@ -119,9 +119,9 @@ input[type=text]:focus,select:focus{border-color:var(--folha);outline:2px solid 
 
 /* 02 urgência */
 .urg{background:var(--folha);color:#fff;border-radius:22px;padding:40px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
-.urg .rot{color:#CFE3D3}.urg .rot b{background:#fff;color:var(--folha)}
+.urg .rot{color:#E2E8EE}.urg .rot b{background:#fff;color:var(--folha)}
 .urg h2{color:#fff}
-.urg p{color:#E3F0E5;max-width:56ch;margin:0 0 20px}
+.urg p{color:#E3EAF0;max-width:56ch;margin:0 0 20px}
 .urg .acoes{display:flex;flex-wrap:wrap;gap:10px}
 .urg .btn-linha{color:#fff}.urg .btn-linha:hover{background:rgba(255,255,255,.1)}
 .urg :focus-visible{outline-color:#fff}
@@ -144,7 +144,7 @@ input[type=text]:focus,select:focus{border-color:var(--folha);outline:2px solid 
 
 footer{padding:36px 0 110px;color:var(--suave);font-size:14px;border-top:1px solid var(--linha)}
 footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(18,48,58,.22)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 18px rgba(13,23,33,.22)}
 @media (min-width:781px){.zap{display:none}}
 
 .surge{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
@@ -155,6 +155,11 @@ footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chips span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -174,10 +179,7 @@ footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2D6A3E"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#FFA58C"/></svg>
-      All Pet
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo All Pet · Clínica veterinária no São Pedro, Sete Lagoas" width="40" height="40"><div class="marca-texto">All Pet</div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#marcar">Marcar horário</a></li>
@@ -202,42 +204,42 @@ footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
       <div class="quadro surge">
         <span class="ficha" aria-hidden="true">Ficha · cão · gato · ave</span>
         <svg viewBox="0 0 480 320" role="img" aria-label="Ilustração: silhuetas de um cão, um gato e um periquito num galho">
-          <line x1="20" y1="282" x2="330" y2="282" stroke="#BFD6E0" stroke-width="2"/>
+          <line x1="20" y1="282" x2="330" y2="282" stroke="#BFD0E0" stroke-width="2"/>
           <!-- cão -->
-          <g class="anda" fill="#2D6A3E">
+          <g class="anda" fill="#14599B">
             <path d="M58 282c-6-46 18-86 62-108l30-12c16 32 12 80 2 120z"/>
             <circle cx="86" cy="250" r="34"/>
             <circle cx="152" cy="140" r="29"/>
             <rect x="160" y="136" width="40" height="22" rx="11"/>
             <rect x="134" y="200" width="17" height="82" rx="8"/>
-            <path d="M58 268c-30 0-42-26-32-50" fill="none" stroke="#2D6A3E" stroke-width="11" stroke-linecap="round"/>
-            <path d="M134 120c-14 6-18 36-8 54 12-6 18-28 16-50z" fill="#245632"/>
+            <path d="M58 268c-30 0-42-26-32-50" fill="none" stroke="#14599B" stroke-width="11" stroke-linecap="round"/>
+            <path d="M134 120c-14 6-18 36-8 54 12-6 18-28 16-50z" fill="#243E56"/>
             <circle cx="163" cy="134" r="3.4" fill="#FAFDFE"/>
-            <circle cx="197" cy="144" r="5" fill="#12303A"/>
+            <circle cx="197" cy="144" r="5" fill="#0D1721"/>
           </g>
           <!-- gato -->
-          <g class="anda b" fill="#12303A">
+          <g class="anda b" fill="#0D1721">
             <path d="M238 282c-8-44 6-82 34-92 28 10 40 50 32 92z"/>
             <circle cx="272" cy="170" r="25"/>
             <path d="M251 160l2-30 15 18zM293 160l-2-30-15 18z"/>
-            <path d="M302 276c38-2 42-36 26-52" fill="none" stroke="#12303A" stroke-width="9" stroke-linecap="round"/>
-            <ellipse cx="263" cy="168" rx="3" ry="4.5" fill="#FFA58C"/>
-            <ellipse cx="281" cy="168" rx="3" ry="4.5" fill="#FFA58C"/>
+            <path d="M302 276c38-2 42-36 26-52" fill="none" stroke="#0D1721" stroke-width="9" stroke-linecap="round"/>
+            <ellipse cx="263" cy="168" rx="3" ry="4.5" fill="#F853A9"/>
+            <ellipse cx="281" cy="168" rx="3" ry="4.5" fill="#F853A9"/>
           </g>
           <!-- galho e periquito -->
-          <path d="M340 214c40-4 80-6 126-16" fill="none" stroke="#245632" stroke-width="6" stroke-linecap="round"/>
-          <path d="M444 202c10-20 26-24 30-22-2 14-14 24-30 22z" fill="#2D6A3E"/>
-          <path d="M360 214c-6-16 2-28 12-30 2 12-4 24-12 30z" fill="#2D6A3E"/>
-          <g class="anda c" fill="#E9785B">
+          <path d="M340 214c40-4 80-6 126-16" fill="none" stroke="#243E56" stroke-width="6" stroke-linecap="round"/>
+          <path d="M444 202c10-20 26-24 30-22-2 14-14 24-30 22z" fill="#14599B"/>
+          <path d="M360 214c-6-16 2-28 12-30 2 12-4 24-12 30z" fill="#14599B"/>
+          <g class="anda c" fill="#DD0977">
             <ellipse cx="404" cy="180" rx="19" ry="28" transform="rotate(-14 404 180)"/>
             <circle cx="412" cy="148" r="15"/>
-            <path d="M424 146c8 0 11 6 7 12-3-4-6-5-9-5z" fill="#12303A"/>
+            <path d="M424 146c8 0 11 6 7 12-3-4-6-5-9-5z" fill="#0D1721"/>
             <path d="M394 202l-26 66 8 2 30-62z"/>
-            <circle cx="416" cy="145" r="2.6" fill="#12303A"/>
+            <circle cx="416" cy="145" r="2.6" fill="#0D1721"/>
             <path d="M398 186c-2-14 6-26 14-28" fill="none" stroke="#FAFDFE" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
           </g>
-          <rect x="398" y="208" width="4" height="8" rx="2" fill="#12303A"/>
-          <rect x="408" y="207" width="4" height="8" rx="2" fill="#12303A"/>
+          <rect x="398" y="208" width="4" height="8" rx="2" fill="#0D1721"/>
+          <rect x="408" y="207" width="4" height="8" rx="2" fill="#0D1721"/>
         </svg>
       </div>
     </div>
@@ -315,7 +317,7 @@ footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
 
   <section id="urgencia" style="padding-top:0">
     <div class="wrap urg surge">
-      <svg class="sinal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#245632"/><path d="M48 24h24v24h24v24H72v24H48V72H24V48h24z" fill="#FFA58C"/></svg>
+      <svg class="sinal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#243E56"/><path d="M48 24h24v24h24v24H72v24H48V72H24V48h24z" fill="#F853A9"/></svg>
       <div>
         <span class="rot"><b>02</b>Urgência</span>
         <h2>É urgente? Ligue antes de sair.</h2>
@@ -360,7 +362,7 @@ footer b{color:var(--tinta);font:800 20px var(--tit);display:block}
   </section>
 </main>
 
-<footer><div class="wrap"><b>All Pet</b>Clínica veterinária · Av. José Sérvulo Soalheiro, 253 · São Pedro · Sete Lagoas · MG · WhatsApp (31) 98500-9259</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>All Pet</b>Clínica veterinária · Av. José Sérvulo Soalheiro, 253 · São Pedro · Sete Lagoas · MG · WhatsApp (31) 98500-9259</div></footer>
 <a class="btn zap" id="zap-fixo" href="https://wa.me/5531985009259?text=Ol%C3%A1%2C%20All%20Pet!" target="_blank" rel="noopener" aria-label="Falar com a All Pet no WhatsApp">WhatsApp</a>
 
 <script>

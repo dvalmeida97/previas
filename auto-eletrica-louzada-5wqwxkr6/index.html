@@ -11,13 +11,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --noite:#0A1420;      /* fundo dominante: azul-noite */
-  --painel:#132335;     /* superfície */
-  --painel-2:#1A2F46;
-  --trilha:#2A4560;     /* linhas de circuito */
-  --faisca:#B8F34A;     /* destaque: verde-elétrico, só em ação e foco */
-  --faisca-2:#CFFF73;
-  --texto:#E9EFF5; --suave:#A3B4C6; --tinta:#0A1420;
+  --noite:#0F0F0F;      /* fundo dominante: azul-noite */
+  --painel:#1B1B1B;     /* superfície */
+  --painel-2:#262626;
+  --trilha:#3A3A3A;     /* linhas de circuito */
+  --faisca:#E6E6E6;     /* destaque: verde-elétrico, só em ação e foco */
+  --faisca-2:#F7F7F7;
+  --texto:#F2F2F2; --suave:#B3B3B3; --tinta:#0F0F0F;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -66,8 +66,8 @@ nav a:hover{border-color:var(--trilha);color:var(--faisca)}
 .leituras{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .leitura{border:1px solid var(--trilha);background:var(--painel);padding:10px 14px;border-radius:4px;display:flex;align-items:center;gap:10px;font-size:14px}
 .leitura b{font:700 20px "Chakra Petch";color:var(--texto)}
-.led{width:10px;height:10px;border-radius:50%;background:#55697d;flex:none}
-.led.on{background:var(--faisca);box-shadow:0 0 0 4px rgba(184,243,74,.18)}
+.led{width:10px;height:10px;border-radius:50%;background:#666666;flex:none}
+.led.on{background:var(--faisca);box-shadow:0 0 0 4px rgba(230,230,230,.18)}
 .circuito{width:100%;height:auto;display:block}
 .circuito .fio{fill:none;stroke:var(--trilha);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .circuito .corrente{fill:none;stroke:var(--faisca);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28 520;animation:corre 3.6s linear infinite}
@@ -108,8 +108,8 @@ legend .mono{margin-right:8px;color:var(--faisca)}
 .campo{display:grid;gap:6px;font-weight:600;font-size:15px}
 .campo input,.campo select,.campo textarea{font:400 16px "IBM Plex Sans";color:var(--texto);background:var(--noite);border:1px solid var(--trilha);border-radius:4px;padding:12px 14px;width:100%}
 .campo textarea{resize:vertical;min-height:74px}
-.campo input::placeholder,.campo textarea::placeholder{color:#7f92a6}
-.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--faisca);outline:none;box-shadow:0 0 0 3px rgba(184,243,74,.2)}
+.campo input::placeholder,.campo textarea::placeholder{color:#929292}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--faisca);outline:none;box-shadow:0 0 0 3px rgba(230,230,230,.2)}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:560px){.duas{grid-template-columns:1fr}.ficha form{padding:22px 18px}}
 .saida{background:var(--noite);padding:28px;display:flex;flex-direction:column;gap:16px;border-left:1px dashed var(--trilha)}
@@ -121,7 +121,7 @@ legend .mono{margin-right:8px;color:var(--faisca)}
 /* quadro de fusíveis */
 .quadro{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:var(--painel);border:1px solid var(--trilha);border-radius:6px;padding:16px}
 .fusivel{display:flex;flex-direction:column;gap:10px;text-align:left;background:var(--noite);color:var(--texto);border:1px solid var(--trilha);border-radius:4px;padding:16px;font:inherit;cursor:pointer;transition:border-color .2s,transform .12s,background .2s;min-height:150px}
-.fusivel:hover{border-color:var(--faisca);background:#0d1a29}
+.fusivel:hover{border-color:var(--faisca);background:#141414}
 .fusivel:active{transform:scale(.98)}
 .fusivel .topo{display:flex;justify-content:space-between;align-items:center}
 .fusivel .topo .mono{color:var(--faisca)}
@@ -177,6 +177,11 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
   .surge{opacity:1;transform:none;transition:none}
   .btn,.fusivel,.chips span,.seg span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -196,10 +201,7 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="#132335" stroke="#2A4560" stroke-width="2"/><path d="M19 5 10 19h6l-2 10 10-15h-6z" fill="#B8F34A"/></svg>
-      <span>Auto Elétrica Louzada<small>São Vicente · Sete Lagoas</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Auto Elétrica Louzada · Autoelétrica no São Vicente, Sete Lagoas" width="40" height="40"><div class="marca-texto"><span>Auto Elétrica Louzada<small>São Vicente · Sete Lagoas</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#defeito">Contar o defeito</a></li>
@@ -237,26 +239,26 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
           <path class="corrente c2" d="M40 320H140V230H260V320H380"/>
           <!-- bateria -->
           <rect class="comp" x="16" y="34" width="48" height="52" rx="4"/>
-          <path d="M28 46h8M32 42v8M44 46h8" stroke="#B8F34A" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M28 46h8M32 42v8M44 46h8" stroke="#E6E6E6" stroke-width="2.5" stroke-linecap="round"/>
           <text x="16" y="104">BAT</text>
           <!-- fusível -->
           <rect class="comp" x="212" y="136" width="56" height="28" rx="14"/>
-          <path d="M224 150h32" stroke="#A3B4C6" stroke-width="2" stroke-dasharray="4 4"/>
+          <path d="M224 150h32" stroke="#B3B3B3" stroke-width="2" stroke-dasharray="4 4"/>
           <text x="222" y="186">F07</text>
           <!-- farol -->
           <circle class="comp" cx="380" cy="60" r="24"/>
-          <path d="M370 52l20 16M370 68l20-16" stroke="#A3B4C6" stroke-width="2"/>
+          <path d="M370 52l20 16M370 68l20-16" stroke="#B3B3B3" stroke-width="2"/>
           <text x="352" y="104">FAROL</text>
           <!-- motor de partida -->
           <rect class="comp" x="352" y="292" width="56" height="56" rx="6"/>
-          <circle cx="380" cy="320" r="14" fill="none" stroke="#B8F34A" stroke-width="2.5"/>
+          <circle cx="380" cy="320" r="14" fill="none" stroke="#E6E6E6" stroke-width="2.5"/>
           <text x="352" y="368">PARTIDA</text>
           <!-- relé -->
           <rect class="comp" x="150" y="206" width="56" height="48" rx="4"/>
-          <path d="M162 238q8-14 16 0t16 0" fill="none" stroke="#A3B4C6" stroke-width="2"/>
+          <path d="M162 238q8-14 16 0t16 0" fill="none" stroke="#B3B3B3" stroke-width="2"/>
           <text x="156" y="274">RELÉ</text>
           <!-- terra -->
-          <path d="M40 320v18M28 338h24M33 345h14M38 352h4" stroke="#A3B4C6" stroke-width="2" stroke-linecap="round"/>
+          <path d="M40 320v18M28 338h24M33 345h14M38 352h4" stroke="#B3B3B3" stroke-width="2" stroke-linecap="round"/>
           <circle class="no" cx="180" cy="150" r="5"/><circle class="no" cx="300" cy="150" r="5"/><circle class="no" cx="260" cy="230" r="5"/><circle class="no" cx="140" cy="320" r="5"/>
         </svg>
       </div>
@@ -379,7 +381,7 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
       </div>
       <div class="quem">
         <div class="bloco selo surge">
-          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="#2A4560" stroke-width="2"/><path d="M14 28h8l4-10 6 20 4-10h6" fill="none" stroke="#B8F34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="none" stroke="#3A3A3A" stroke-width="2"/><path d="M14 28h8l4-10 6 20 4-10h6" fill="none" stroke="#E6E6E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h2>Uma autoelétrica de empreendedoras.</h2>
           <p>A Auto Elétrica Louzada se apresenta como empresa de empreendedoras e como um lugar que acolhe a comunidade LGBTQ+.</p>
           <p>Aqui você explica o problema do seu jeito.</p>
@@ -414,13 +416,13 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
         </div>
         <div class="bloco surge">
           <svg class="mapa-svg" viewBox="0 0 400 150" aria-hidden="true">
-            <path d="M0 96H400" stroke="#2A4560" stroke-width="16"/>
-            <path d="M0 96H400" stroke="#0A1420" stroke-width="2" stroke-dasharray="12 10"/>
-            <path d="M120 0V150M290 0V150" stroke="#1A2F46" stroke-width="10"/>
-            <text x="14" y="128" font-family="IBM Plex Mono,monospace" font-size="11" fill="#A3B4C6" letter-spacing="1">AV. SABARÁ</text>
-            <path d="M205 82c0-14 22-14 22 0 0 10-11 20-11 20s-11-10-11-20z" fill="#B8F34A"/>
-            <circle cx="216" cy="82" r="4" fill="#0A1420"/>
-            <text x="234" y="72" font-family="IBM Plex Mono,monospace" font-size="11" fill="#E9EFF5" letter-spacing="1">Nº 145</text>
+            <path d="M0 96H400" stroke="#3A3A3A" stroke-width="16"/>
+            <path d="M0 96H400" stroke="#0F0F0F" stroke-width="2" stroke-dasharray="12 10"/>
+            <path d="M120 0V150M290 0V150" stroke="#262626" stroke-width="10"/>
+            <text x="14" y="128" font-family="IBM Plex Mono,monospace" font-size="11" fill="#B3B3B3" letter-spacing="1">AV. SABARÁ</text>
+            <path d="M205 82c0-14 22-14 22 0 0 10-11 20-11 20s-11-10-11-20z" fill="#E6E6E6"/>
+            <circle cx="216" cy="82" r="4" fill="#0F0F0F"/>
+            <text x="234" y="72" font-family="IBM Plex Mono,monospace" font-size="11" fill="#F2F2F2" letter-spacing="1">Nº 145</text>
           </svg>
           <span class="mono">Endereço</span>
           <h3>Av. Sabará, 145</h3>
@@ -435,7 +437,7 @@ blockquote footer{margin-top:12px;font:400 13px "IBM Plex Sans";color:var(--suav
   </section>
 </main>
 
-<footer class="rodape"><div class="wrap"><b>Auto Elétrica Louzada</b>Av. Sabará, 145 · São Vicente · Sete Lagoas - MG · WhatsApp (31) 99527-6746</div></footer>
+<footer class="rodape"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Auto Elétrica Louzada</b>Av. Sabará, 145 · São Vicente · Sete Lagoas - MG · WhatsApp (31) 99527-6746</div></footer>
 <a class="btn zap" id="zap-fixo" href="#" target="_blank" rel="noopener" aria-label="Falar com a Auto Elétrica Louzada no WhatsApp">WhatsApp</a>
 
 <script>

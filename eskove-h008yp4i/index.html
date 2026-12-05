@@ -12,7 +12,7 @@
 <style>
 :root{
   --noite:#141112; --noite-2:#231D1F; --rose:#F3E6E1; --rose-2:#E7D3CC;
-  --coral:#FF6B4A; --coral-escuro:#E2512F; --cinza:#B9ADA9; --texto:#2A2224;
+  --coral:#E75929; --coral-escuro:#C24116; --cinza:#B9ADA9; --texto:#2A2422;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -22,7 +22,7 @@ a{color:inherit}
 .previa{background:var(--rose);color:var(--texto);font-size:13px;text-align:center;padding:8px 16px}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 
-header{position:sticky;top:0;z-index:20;background:rgba(20,17,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2f2729}
+header{position:sticky;top:0;z-index:20;background:rgba(20,17,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2F2927}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .marca{font:700 26px/1 "Bodoni Moda",serif;letter-spacing:.02em;text-decoration:none}
 .marca span{font:500 10px/1 Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--cinza);margin-left:10px;vertical-align:middle}
@@ -32,14 +32,14 @@ nav a:hover,nav a:focus-visible{opacity:1}
 .btn-menu{display:none;background:none;border:1px solid var(--rose);color:var(--rose);padding:8px 14px;font:500 13px Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 @media (max-width:760px){
   .btn-menu{display:block}
-  nav{position:absolute;inset:64px 0 auto;background:var(--noite);border-bottom:1px solid #2f2729;display:none}
+  nav{position:absolute;inset:64px 0 auto;background:var(--noite);border-bottom:1px solid #2F2927;display:none}
   nav.aberto{display:block}
   nav ul{flex-direction:column;gap:0;padding:6px 20px 14px}
-  nav a{display:block;padding:14px 0;border-bottom:1px solid #2f2729;opacity:1}
+  nav a{display:block;padding:14px 0;border-bottom:1px solid #2F2927;opacity:1}
 }
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coral);color:#1a0f0c;font-weight:600;text-decoration:none;padding:16px 26px;border:0;cursor:pointer;font-size:15px;letter-spacing:.02em;transition:background .2s,transform .15s}
-.btn:hover{background:#ff8466}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coral);color:#1A100C;font-weight:600;text-decoration:none;padding:16px 26px;border:0;cursor:pointer;font-size:15px;letter-spacing:.02em;transition:background .2s,transform .15s}
+.btn:hover{background:#EA6D42}
 .btn:active{transform:translateY(1px)}
 .btn-fio{background:transparent;color:var(--rose);border:1px solid var(--rose)}
 .btn-fio:hover{background:var(--rose);color:var(--noite)}
@@ -50,9 +50,9 @@ nav a:hover,nav a:focus-visible{opacity:1}
 .capa .num{grid-column:1/3;font:500 12px Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--cinza);align-self:start;writing-mode:vertical-rl;transform:rotate(180deg)}
 .capa h1{grid-column:3/11;font:500 clamp(54px,11vw,148px)/.88 "Bodoni Moda",serif;letter-spacing:-.03em;margin:0}
 .capa h1 i{color:var(--coral)}
-.capa .lado{grid-column:3/9;font-size:18px;color:#d8cbc6;margin:28px 0 0;max-width:38ch}
+.capa .lado{grid-column:3/9;font-size:18px;color:#D8CBC6;margin:28px 0 0;max-width:38ch}
 .capa .acoes{grid-column:3/12;display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.capa .nota{grid-column:9/13;justify-self:end;text-align:right;border-top:1px solid #3a3133;padding-top:14px;font-size:14px;color:var(--cinza)}
+.capa .nota{grid-column:9/13;justify-self:end;text-align:right;border-top:1px solid #3A3331;padding-top:14px;font-size:14px;color:var(--cinza)}
 .capa .nota b{display:block;font:500 44px/1 "Bodoni Moda",serif;color:var(--rose)}
 @media (max-width:760px){
   .capa .wrap{grid-template-columns:1fr}
@@ -68,38 +68,38 @@ section{padding:84px 0}
 .rotulo{font:600 12px Inter;letter-spacing:.3em;text-transform:uppercase;color:var(--coral)}
 h2{font:500 clamp(36px,6vw,68px)/1 "Bodoni Moda",serif;letter-spacing:-.02em;margin:10px 0 0}
 .claro{background:var(--rose);color:var(--texto)}
-.claro .rotulo{color:#B23A1E}
+.claro .rotulo{color:#882E0F}
 .servicos{margin-top:40px;border-top:1px solid var(--texto)}
 .serv{display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rose-2);cursor:pointer;transition:padding .25s ease,background .25s ease}
-.serv:hover,.serv:focus-within{padding-left:10px;background:#efdcd5}
-.serv .n{font:500 14px Inter;color:#8a6e66}
+.serv:hover,.serv:focus-within{padding-left:10px;background:#EFDCD5}
+.serv .n{font:500 14px Inter;color:#786159}
 .serv h3{font:500 clamp(24px,3.4vw,36px)/1.1 "Bodoni Moda",serif;margin:0}
-.serv p{margin:6px 0 0;color:#5b4a46;font-size:15px}
+.serv p{margin:6px 0 0;color:#5B4B46;font-size:15px}
 .serv button{background:none;border:1px solid var(--texto);color:var(--texto);padding:10px 16px;font:500 13px Inter;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
 .serv button:hover,.serv button:focus-visible{background:var(--texto);color:var(--rose)}
-.obs{margin-top:18px;font-size:14px;color:#5b4a46}
+.obs{margin-top:18px;font-size:14px;color:#5B4B46}
 @media (max-width:640px){.serv{grid-template-columns:1fr auto}.serv .n{display:none}}
 
 /* agendamento */
 .agenda{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
-.agenda p.sub{color:#d8cbc6;font-size:17px;max-width:36ch}
-form.marcar{background:var(--noite-2);border:1px solid #3a3133;padding:28px}
+.agenda p.sub{color:#D8CBC6;font-size:17px;max-width:36ch}
+form.marcar{background:var(--noite-2);border:1px solid #3A3331;padding:28px}
 fieldset{border:0;margin:0 0 22px;padding:0}
 legend{font:600 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips input{position:absolute;opacity:0;pointer-events:none}
-.chips label{border:1px solid #4a3f41;padding:10px 14px;cursor:pointer;font-size:14px;transition:border-color .2s,background .2s}
+.chips label{border:1px solid #4A423F;padding:10px 14px;cursor:pointer;font-size:14px;transition:border-color .2s,background .2s}
 .chips label:hover{border-color:var(--rose)}
 .chips input:checked + label{background:var(--rose);color:var(--noite);border-color:var(--rose)}
 .chips input:focus-visible + label{outline:3px solid var(--coral);outline-offset:2px}
-form.marcar input[type=date]{background:var(--noite);color:var(--rose);border:1px solid #4a3f41;padding:12px;font:inherit;width:100%;color-scheme:dark}
+form.marcar input[type=date]{background:var(--noite);color:var(--rose);border:1px solid #4A423F;padding:12px;font:inherit;width:100%;color-scheme:dark}
 form.marcar .btn{width:100%;margin-top:6px}
 .dica{font-size:13px;color:var(--cinza);margin-top:12px}
 @media (max-width:860px){.agenda{grid-template-columns:1fr;gap:28px}}
 
 /* vozes reais */
 .vozes{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;margin-top:40px}
-.voz{margin:0;border-top:1px solid #3a3133;padding-top:22px}
+.voz{margin:0;border-top:1px solid #3A3331;padding-top:22px}
 .voz blockquote{margin:0;font:500 italic clamp(22px,2.8vw,30px)/1.3 "Bodoni Moda",serif}
 .voz:nth-child(2) blockquote{font-size:20px}
 .voz figcaption{margin-top:12px;font-size:13px;color:var(--cinza)}
@@ -111,7 +111,7 @@ form.marcar .btn{width:100%;margin-top:6px}
 .visita > div + div{border-left:1px solid var(--texto)}
 .horas{list-style:none;padding:0;margin:14px 0 0}
 .horas li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--rose-2)}
-.horas li.hoje{font-weight:600;color:#B23A1E}
+.horas li.hoje{font-weight:600;color:#882E0F}
 @media (max-width:760px){.visita{grid-template-columns:1fr}.visita > div + div{border-left:0;border-top:1px solid var(--texto)}}
 .visita h3{font:500 30px "Bodoni Moda",serif;margin:0}
 .visita .btn-fio{color:var(--texto);border-color:var(--texto);margin-top:18px}
@@ -132,6 +132,11 @@ footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
 }
 .mecha path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:traco 3.2s ease forwards}
 @keyframes traco{to{stroke-dashoffset:0}}
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -151,7 +156,7 @@ footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">Eskove<span>Salão de beleza</span></a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Eskove Salão de Beleza · Centro de Sete Lagoas" width="40" height="40"><div class="marca-texto">Eskove<span>Salão de beleza</span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções">
       <ul>
@@ -176,7 +181,7 @@ footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
       <p class="nota"><b>4,8</b>130 avaliações no Google<br>(consulta de 03/12/2026)</p>
     </div>
     <div class="mecha" aria-hidden="true">
-      <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 70 C150 10 260 120 420 60 S700 0 860 64 1100 120 1200 40" fill="none" stroke="#FF6B4A" stroke-width="2"/><path d="M0 90 C180 40 300 130 460 80 S760 30 900 86 1120 120 1200 70" fill="none" stroke="#F3E6E1" stroke-width="1" opacity=".5"/></svg>
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 70 C150 10 260 120 420 60 S700 0 860 64 1100 120 1200 40" fill="none" stroke="#E75929" stroke-width="2"/><path d="M0 90 C180 40 300 130 460 80 S760 30 900 86 1120 120 1200 70" fill="none" stroke="#F3E6E1" stroke-width="1" opacity=".5"/></svg>
     </div>
   </section>
 
@@ -241,7 +246,7 @@ footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
         <div>
           <h3>Endereço</h3>
           <p>Rua Margarida Cortona, 189<br>Centro · Sete Lagoas · MG</p>
-          <p style="font-size:14px;color:#5b4a46">Acesso para cadeira de rodas. Cartão de crédito, débito e aproximação.</p>
+          <p style="font-size:14px;color:#5B4B46">Acesso para cadeira de rodas. Cartão de crédito, débito e aproximação.</p>
           <a class="btn btn-fio" href="https://www.google.com/maps/search/?api=1&query=Eskove+Sal%C3%A3o+de+Beleza+Rua+Margarida+Cortona+189+Sete+Lagoas" target="_blank" rel="noopener">Abrir no mapa</a>
         </div>
         <div>
@@ -258,7 +263,7 @@ footer b{font:500 28px "Bodoni Moda",serif;color:var(--rose);display:block}
 </main>
 
 <footer>
-  <div class="wrap"><b>Eskove</b>Rua Margarida Cortona, 189 · Centro · Sete Lagoas · WhatsApp (31) 99667-0038 · <a href="https://www.instagram.com/eskovesalaodebeleza/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Eskove</b>Rua Margarida Cortona, 189 · Centro · Sete Lagoas · WhatsApp (31) 99667-0038 · <a href="https://www.instagram.com/eskovesalaodebeleza/" target="_blank" rel="noopener">Instagram</a></div>
 </footer>
 <a class="btn fixo" href="#marcar">Marcar meu horário</a>
 

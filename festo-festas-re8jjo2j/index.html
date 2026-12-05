@@ -11,14 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Wix+Madefor+Text:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --papel:#FFFCF5;      /* fundo dominante */
-  --papel-2:#FFF1DC;
-  --uva:#2B1055;        /* superfície / contraste */
-  --uva-2:#3D1C70;
-  --suave:#5A4A70;
-  --melancia:#E0004D;   /* destaque: ações */
-  --melancia-esc:#B8003F;
-  --c-sol:#FFC21A; --c-mar:#00A6A6; --c-rosa:#FF7AA8; --c-lima:#9BD43A; /* só nos confetes e balões */
+  --papel:#FCF8F9;      /* fundo dominante */
+  --papel-2:#F9F0F3;
+  --uva:#490E32;        /* superfície / contraste */
+  --uva-2:#84195A;
+  --suave:#704A58;
+  --melancia:#BC436F;   /* destaque: ações */
+  --melancia-esc:#9E395E;
+  --c-sol:#E267B2; --c-mar:#9A1D69; --c-rosa:#ECCBD7; --c-lima:#DB44A1; /* só nos confetes e balões */
   --raio:14px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -36,7 +36,7 @@ h3{font-size:19px;font-weight:800;letter-spacing:-.2px}
 .ex{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.4px;background:var(--papel-2);border:1.5px dashed var(--suave);color:var(--suave);padding:3px 10px;border-radius:999px}
 
 /* topo */
-header.topo{position:sticky;top:0;z-index:30;background:rgba(255,252,245,.96);border-bottom:2px solid var(--uva)}
+header.topo{position:sticky;top:0;z-index:30;background:rgba(252,248,249,.96);border-bottom:2px solid var(--uva)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
 .marca{font-size:26px;text-decoration:none;color:var(--uva)}
 .marca span{color:var(--melancia)}
@@ -44,7 +44,7 @@ header.topo{position:sticky;top:0;z-index:30;background:rgba(255,252,245,.96);bo
 .btn-menu:active{transform:scale(.96)}
 nav#nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:2px solid var(--uva);padding:8px 20px 18px}
 nav#nav.aberto{display:block}
-nav#nav a{display:block;padding:13px 4px;font-weight:700;text-decoration:none;border-bottom:1px solid #E9DDCB}
+nav#nav a{display:block;padding:13px 4px;font-weight:700;text-decoration:none;border-bottom:1px solid #E9CBD6}
 nav#nav a:hover{color:var(--melancia-esc)}
 @media(min-width:860px){
   .btn-menu{display:none}
@@ -74,8 +74,8 @@ nav#nav a:hover{color:var(--melancia-esc)}
 .hero p.lead{font-size:clamp(17px,2.4vw,20px);max-width:34ch;color:var(--suave);margin-top:16px}
 .hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .selo{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--uva);border-radius:999px;padding:7px 14px 7px 10px;font-weight:700;font-size:14.5px}
-.ponto{width:12px;height:12px;border-radius:50%;background:#9A8FA8;flex:none}
-.ponto.on{background:#14A34A;box-shadow:0 0 0 4px rgba(20,163,74,.2)}
+.ponto{width:12px;height:12px;border-radius:50%;background:#A88F98;flex:none}
+.ponto.on{background:#A82073;box-shadow:0 0 0 4px rgba(168,32,115,.2)}
 .info-hero{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .nota{font-size:14.5px;font-weight:700;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--papel-2)}
 .nota b{font-family:'Shrikhand',serif;font-weight:400;font-size:19px;color:var(--melancia-esc)}
@@ -104,9 +104,9 @@ form.lista{background:#fff;border:2px solid var(--uva);border-radius:var(--raio)
 .campo.largo{grid-column:1/-1}
 label,.rot{font-weight:800;font-size:15px}
 .dica{font-size:13.5px;color:var(--suave);font-weight:500}
-input[type=text],input[type=date],select,textarea{width:100%;font:500 16px 'Wix Madefor Text',sans-serif;color:var(--uva);background:var(--papel);border:2px solid #CFC3DD;border-radius:10px;padding:12px 12px;min-height:48px}
+input[type=text],input[type=date],select,textarea{width:100%;font:500 16px 'Wix Madefor Text',sans-serif;color:var(--uva);background:var(--papel);border:2px solid #DDC3CC;border-radius:10px;padding:12px 12px;min-height:48px}
 textarea{min-height:84px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--uva);outline:none;box-shadow:0 0 0 3px rgba(224,0,77,.25)}
+input:focus,select:focus,textarea:focus{border-color:var(--uva);outline:none;box-shadow:0 0 0 3px rgba(188,67,111,.25)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;border:0}
 .chips legend{margin-bottom:8px}
 .chip{position:relative}
@@ -120,24 +120,24 @@ input:focus,select:focus,textarea:focus{border-color:var(--uva);outline:none;box
 @media(min-width:900px){.bilhete{position:sticky;top:90px}}
 .bilhete::before{content:"";position:absolute;left:18px;right:18px;top:-9px;height:18px;background:radial-gradient(circle at 9px 9px,var(--papel) 6px,transparent 6.5px) 0 0/22px 18px repeat-x}
 .bilhete h3{font-family:'Shrikhand',serif;font-weight:400;font-size:26px;color:var(--c-sol)}
-.bilhete pre{white-space:pre-wrap;word-break:break-word;font:500 15.5px/1.6 'Wix Madefor Text',sans-serif;background:var(--uva-2);border-radius:10px;padding:16px;margin:14px 0 18px;min-height:140px;color:#F6F0FF}
+.bilhete pre{white-space:pre-wrap;word-break:break-word;font:500 15.5px/1.6 'Wix Madefor Text',sans-serif;background:var(--uva-2);border-radius:10px;padding:16px;margin:14px 0 18px;min-height:140px;color:#FBF4F7}
 .bilhete .btn{width:100%;box-shadow:4px 4px 0 var(--c-sol)}
 .bilhete .btn:hover{box-shadow:6px 6px 0 var(--c-sol)}
-.bilhete small{display:block;margin-top:14px;color:#D8CCEB;font-size:13.5px}
+.bilhete small{display:block;margin-top:14px;color:#EBCCD7;font-size:13.5px}
 
 /* temas */
 .temas{background:var(--uva);color:#fff;overflow:hidden}
 .temas .olho{color:var(--c-sol)}
-.temas .cab p{color:#DCD2EA}
-.temas .ex{background:transparent;color:#F2EAFB;border-color:#B7A6CF}
+.temas .cab p{color:#EAD2DB}
+.temas .ex{background:transparent;color:#F8EDF1;border-color:#CFA6B5}
 .tema-grid{display:grid;gap:26px}
 @media(min-width:900px){.tema-grid{grid-template-columns:1.3fr .7fr}}
 .mural{display:flex;flex-wrap:wrap;gap:12px}
 .mural button{font:800 16px 'Wix Madefor Text',sans-serif;border:0;cursor:pointer;padding:14px 18px;border-radius:12px;color:var(--uva);transition:transform .18s ease;min-height:48px}
 .mural button:nth-child(4n+1){background:var(--c-sol);transform:rotate(-2deg)}
-.mural button:nth-child(4n+2){background:#7EE0DA;transform:rotate(1.5deg)}
-.mural button:nth-child(4n+3){background:#FFB3CC;transform:rotate(-1deg)}
-.mural button:nth-child(4n+4){background:#C9EE8F;transform:rotate(2deg)}
+.mural button:nth-child(4n+2){background:#E887C2;transform:rotate(1.5deg)}
+.mural button:nth-child(4n+3){background:#FBF4F6;transform:rotate(-1deg)}
+.mural button:nth-child(4n+4){background:#EDA1D0;transform:rotate(2deg)}
 .mural button:hover{transform:rotate(0) scale(1.06)}
 .mural button:active{transform:scale(.96)}
 .mural button:focus-visible{outline-color:#fff}
@@ -158,8 +158,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--uva);outline:none;box
 .status-grande{display:flex;align-items:center;gap:12px;font-family:'Shrikhand',serif;font-size:28px;line-height:1.15}
 .status-grande .ponto{width:16px;height:16px}
 #prox{color:var(--suave);margin-top:6px;font-weight:600}
-#horas{list-style:none;margin-top:18px;border-top:2px dashed #D9CDE6}
-#horas li{display:flex;justify-content:space-between;gap:10px;padding:11px 8px;border-bottom:2px dashed #D9CDE6;font-weight:600}
+#horas{list-style:none;margin-top:18px;border-top:2px dashed #E6CDD6}
+#horas li{display:flex;justify-content:space-between;gap:10px;padding:11px 8px;border-bottom:2px dashed #E6CDD6;font-weight:600}
 #horas li.fechado span:last-child{color:var(--suave)}
 #horas li.hoje{background:var(--papel-2);font-weight:800;border-radius:8px}
 #horas li.hoje span:first-child::after{content:" · hoje";color:var(--melancia-esc)}
@@ -177,7 +177,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--uva);outline:none;box
 .voz blockquote p::after{content:"”";color:var(--melancia)}
 .voz footer{margin-top:16px;font-weight:700;color:var(--suave)}
 
-footer.rodape{background:var(--uva);color:#E7DDF4;padding:40px 0 100px;font-size:15px}
+footer.rodape{background:var(--uva);color:#F3DEE6;padding:40px 0 100px;font-size:15px}
 footer.rodape .marca{color:#fff;font-size:28px}
 footer.rodape .marca span{color:var(--c-sol)}
 footer.rodape p{margin-top:10px}
@@ -196,6 +196,11 @@ footer.rodape a{color:#fff;font-weight:700}
   .surge{opacity:1;transform:none}
 }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -215,7 +220,7 @@ footer.rodape a{color:#fff;font-weight:700}
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Festô Festas, início">Festô <span>Festas</span></a>
+    <a class="marca com-logo" href="#inicio" aria-label="Festô Festas, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Festô Festas" width="40" height="40"><div class="marca-texto">Festô <span>Festas</span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções">
       <a href="#lista">Lista da festa</a>
@@ -229,33 +234,33 @@ footer.rodape a{color:#fff;font-weight:700}
 <main id="inicio">
 <section class="hero" aria-labelledby="t-hero" style="padding-top:0">
   <svg class="bandeirolas" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 6 Q300 46 600 10 T1200 8" fill="none" stroke="#2B1055" stroke-width="2.5"/>
+    <path d="M0 6 Q300 46 600 10 T1200 8" fill="none" stroke="#490E32" stroke-width="2.5"/>
     <g>
-      <polygon points="30,12 70,17 46,56" fill="#E0004D"/>
-      <polygon points="110,22 150,26 128,64" fill="#FFC21A"/>
-      <polygon points="190,30 230,32 208,68" fill="#00A6A6"/>
-      <polygon points="270,33 310,33 290,69" fill="#FF7AA8"/>
-      <polygon points="350,32 390,30 368,67" fill="#9BD43A"/>
-      <polygon points="430,26 470,23 449,62" fill="#E0004D"/>
-      <polygon points="510,18 550,14 531,54" fill="#FFC21A"/>
-      <polygon points="590,10 630,8 612,47" fill="#00A6A6"/>
-      <polygon points="670,6 710,6 692,44" fill="#FF7AA8"/>
-      <polygon points="750,6 790,8 769,45" fill="#9BD43A"/>
-      <polygon points="830,9 870,11 849,49" fill="#E0004D"/>
-      <polygon points="910,13 950,14 929,52" fill="#FFC21A"/>
-      <polygon points="990,15 1030,14 1010,52" fill="#00A6A6"/>
-      <polygon points="1070,12 1110,11 1090,49" fill="#FF7AA8"/>
-      <polygon points="1150,9 1190,8 1170,46" fill="#9BD43A"/>
+      <polygon points="30,12 70,17 46,56" fill="#BC436F"/>
+      <polygon points="110,22 150,26 128,64" fill="#E267B2"/>
+      <polygon points="190,30 230,32 208,68" fill="#9A1D69"/>
+      <polygon points="270,33 310,33 290,69" fill="#ECCBD7"/>
+      <polygon points="350,32 390,30 368,67" fill="#DB44A1"/>
+      <polygon points="430,26 470,23 449,62" fill="#BC436F"/>
+      <polygon points="510,18 550,14 531,54" fill="#E267B2"/>
+      <polygon points="590,10 630,8 612,47" fill="#9A1D69"/>
+      <polygon points="670,6 710,6 692,44" fill="#ECCBD7"/>
+      <polygon points="750,6 790,8 769,45" fill="#DB44A1"/>
+      <polygon points="830,9 870,11 849,49" fill="#BC436F"/>
+      <polygon points="910,13 950,14 929,52" fill="#E267B2"/>
+      <polygon points="990,15 1030,14 1010,52" fill="#9A1D69"/>
+      <polygon points="1070,12 1110,11 1090,49" fill="#ECCBD7"/>
+      <polygon points="1150,9 1190,8 1170,46" fill="#DB44A1"/>
     </g>
   </svg>
   <svg class="confete" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <rect x="360" y="250" width="9" height="16" rx="2" fill="#FFC21A" transform="rotate(25 364 258)"/>
-    <circle cx="370" cy="90" r="5" fill="#00A6A6"/>
-    <rect x="345" y="420" width="8" height="15" rx="2" fill="#FF7AA8" transform="rotate(-30 349 427)"/>
-    <circle cx="40" cy="470" r="4" fill="#E0004D"/>
-    <rect x="190" y="560" width="9" height="14" rx="2" fill="#9BD43A" transform="rotate(40 194 567)"/>
-    <circle cx="210" cy="95" r="3.5" fill="#FF7AA8"/>
-    <path d="M300 540 q10 -14 20 0 t20 0" fill="none" stroke="#00A6A6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="360" y="250" width="9" height="16" rx="2" fill="#E267B2" transform="rotate(25 364 258)"/>
+    <circle cx="370" cy="90" r="5" fill="#9A1D69"/>
+    <rect x="345" y="420" width="8" height="15" rx="2" fill="#ECCBD7" transform="rotate(-30 349 427)"/>
+    <circle cx="40" cy="470" r="4" fill="#BC436F"/>
+    <rect x="190" y="560" width="9" height="14" rx="2" fill="#DB44A1" transform="rotate(40 194 567)"/>
+    <circle cx="210" cy="95" r="3.5" fill="#ECCBD7"/>
+    <path d="M300 540 q10 -14 20 0 t20 0" fill="none" stroke="#9A1D69" stroke-width="3" stroke-linecap="round"/>
   </svg>
   <div class="wrap">
     <div>
@@ -272,19 +277,19 @@ footer.rodape a{color:#fff;font-weight:700}
       </div>
     </div>
     <svg class="baloes" viewBox="0 0 320 340" role="img" aria-label="Ilustração de três balões coloridos amarrados">
-      <path d="M95 205 C 110 260, 140 270, 158 330" fill="none" stroke="#2B1055" stroke-width="2"/>
-      <path d="M170 170 C 165 240, 172 280, 160 330" fill="none" stroke="#2B1055" stroke-width="2"/>
-      <path d="M240 200 C 220 260, 180 280, 162 330" fill="none" stroke="#2B1055" stroke-width="2"/>
-      <g class="b b1"><ellipse cx="92" cy="140" rx="56" ry="66" fill="#E0004D"/><path d="M86 204 l6 8 l6 -8z" fill="#B8003F"/><ellipse cx="72" cy="112" rx="12" ry="20" fill="#fff" opacity=".35" transform="rotate(-20 72 112)"/></g>
-      <g class="b b3"><ellipse cx="240" cy="134" rx="54" ry="64" fill="#00A6A6"/><path d="M234 196 l6 8 l6 -8z" fill="#008585"/><ellipse cx="220" cy="106" rx="11" ry="19" fill="#fff" opacity=".35" transform="rotate(-20 220 106)"/></g>
-      <g class="b b2"><ellipse cx="168" cy="96" rx="62" ry="72" fill="#FFC21A"/><path d="M162 166 l6 8 l6 -8z" fill="#E0A300"/><ellipse cx="146" cy="64" rx="13" ry="22" fill="#fff" opacity=".4" transform="rotate(-20 146 64)"/>
-        <text x="168" y="108" text-anchor="middle" font-family="Shrikhand, serif" font-size="34" fill="#2B1055">Festô</text></g>
-      <path d="M150 326 q8 -10 16 0" fill="none" stroke="#2B1055" stroke-width="3" stroke-linecap="round"/>
+      <path d="M95 205 C 110 260, 140 270, 158 330" fill="none" stroke="#490E32" stroke-width="2"/>
+      <path d="M170 170 C 165 240, 172 280, 160 330" fill="none" stroke="#490E32" stroke-width="2"/>
+      <path d="M240 200 C 220 260, 180 280, 162 330" fill="none" stroke="#490E32" stroke-width="2"/>
+      <g class="b b1"><ellipse cx="92" cy="140" rx="56" ry="66" fill="#BC436F"/><path d="M86 204 l6 8 l6 -8z" fill="#9E395E"/><ellipse cx="72" cy="112" rx="12" ry="20" fill="#fff" opacity=".35" transform="rotate(-20 72 112)"/></g>
+      <g class="b b3"><ellipse cx="240" cy="134" rx="54" ry="64" fill="#9A1D69"/><path d="M234 196 l6 8 l6 -8z" fill="#7E1856"/><ellipse cx="220" cy="106" rx="11" ry="19" fill="#fff" opacity=".35" transform="rotate(-20 220 106)"/></g>
+      <g class="b b2"><ellipse cx="168" cy="96" rx="62" ry="72" fill="#E267B2"/><path d="M162 166 l6 8 l6 -8z" fill="#CA278B"/><ellipse cx="146" cy="64" rx="13" ry="22" fill="#fff" opacity=".4" transform="rotate(-20 146 64)"/>
+        <text x="168" y="108" text-anchor="middle" font-family="Shrikhand, serif" font-size="34" fill="#490E32">Festô</text></g>
+      <path d="M150 326 q8 -10 16 0" fill="none" stroke="#490E32" stroke-width="3" stroke-linecap="round"/>
     </svg>
   </div>
 </section>
 
-<svg class="serpentina" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 50 0, 100 40, 150 20 S 250 0, 300 20 S 400 40, 450 20 S 550 0, 600 20 S 700 40, 750 20 S 850 0, 900 20 S 1000 40, 1050 20 S 1150 0, 1200 20" fill="none" stroke="#E0004D" stroke-width="4" stroke-linecap="round"/></svg>
+<svg class="serpentina" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C 50 0, 100 40, 150 20 S 250 0, 300 20 S 400 40, 450 20 S 550 0, 600 20 S 700 40, 750 20 S 850 0, 900 20 S 1000 40, 1050 20 S 1150 0, 1200 20" fill="none" stroke="#BC436F" stroke-width="4" stroke-linecap="round"/></svg>
 
 <!-- 1. lista da festa -->
 <section id="lista" aria-labelledby="t-lista">
@@ -430,16 +435,16 @@ footer.rodape a{color:#fff;font-weight:700}
           <a class="btn btn-s" href="https://www.instagram.com/festofestasmg" target="_blank" rel="noopener">Instagram @festofestasmg</a>
         </div>
         <svg class="mini-mapa" viewBox="0 0 600 220" role="img" aria-label="Desenho ilustrativo de mapa com um balão marcando a R. Santa Juliana, bairro Emília">
-          <rect width="600" height="220" fill="#FFF1DC"/>
+          <rect width="600" height="220" fill="#F9F0F3"/>
           <path d="M-10 150 L610 110" stroke="#fff" stroke-width="26"/>
           <path d="M200 -10 L240 230" stroke="#fff" stroke-width="18"/>
           <path d="M430 -10 L400 230" stroke="#fff" stroke-width="14"/>
-          <text x="40" y="134" font-family="Wix Madefor Text, sans-serif" font-size="15" font-weight="800" fill="#5A4A70" transform="rotate(-3.7 40 134)">R. Santa Juliana</text>
-          <text x="470" y="40" font-family="Wix Madefor Text, sans-serif" font-size="13" font-weight="700" fill="#5A4A70">Emília</text>
-          <path d="M318 128 L318 82" stroke="#2B1055" stroke-width="2"/>
-          <ellipse cx="318" cy="56" rx="22" ry="27" fill="#E0004D"/>
-          <path d="M313 82 l5 6 l5 -6z" fill="#B8003F"/>
-          <circle cx="318" cy="128" r="5" fill="#2B1055"/>
+          <text x="40" y="134" font-family="Wix Madefor Text, sans-serif" font-size="15" font-weight="800" fill="#704A58" transform="rotate(-3.7 40 134)">R. Santa Juliana</text>
+          <text x="470" y="40" font-family="Wix Madefor Text, sans-serif" font-size="13" font-weight="700" fill="#704A58">Emília</text>
+          <path d="M318 128 L318 82" stroke="#490E32" stroke-width="2"/>
+          <ellipse cx="318" cy="56" rx="22" ry="27" fill="#BC436F"/>
+          <path d="M313 82 l5 6 l5 -6z" fill="#9E395E"/>
+          <circle cx="318" cy="128" r="5" fill="#490E32"/>
         </svg>
         <p class="etiqueta">O cadastro da loja no Google traz a etiqueta “Empresa que acolhe a comunidade LGBTQ+”.</p>
       </div>
@@ -459,7 +464,7 @@ footer.rodape a{color:#fff;font-weight:700}
 
 <footer class="rodape">
   <div class="wrap">
-    <p class="marca">Festô <span>Festas</span></p>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><p class="marca">Festô <span>Festas</span></p>
     <p>Loja de artigos para festas · R. Santa Juliana, bairro Emília, Sete Lagoas – MG, 35701-004</p>
     <p>Terça a sexta, 08:00–18:00 · sábado, 08:00–13:00 · segunda e domingo, fechado</p>
     <p><a href="https://www.instagram.com/festofestasmg" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/5531992227890" data-zap="Olá, Festô Festas! Vim pelo site e queria tirar uma dúvida." target="_blank" rel="noopener">WhatsApp (31) 99222-7890</a></p>

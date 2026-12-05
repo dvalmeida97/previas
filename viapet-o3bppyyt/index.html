@@ -11,11 +11,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Mukta:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --asfalto:#24272C; --asfalto-2:#30343A; --asfalto-3:#40454C;
-  --branco:#FFFFFF; --cal:#F1F1EC; --linha:#D9D9D1;
-  --faixa:#FFB81C; --faixa-2:#FFC94D;
-  --placa:#00693E; --placa-2:#005632; --placa-clara:#E1EFE6;
-  --texto:#1D2024; --suave:#555B63; --suave-esc:#C3C8CE;
+  --asfalto:#1B161B; --asfalto-2:#3A3039; --asfalto-3:#4C404B;
+  --branco:#FFFFFF; --cal:#F1F1EC; --linha:#D9D1D8;
+  --faixa:#E65EC0; --faixa-2:#E96EC7;
+  --placa:#5C0256; --placa-2:#490245; --placa-clara:#EFE1EE;
+  --texto:#1D2024; --suave:#555B63; --suave-esc:#CEC3CD;
   --raio:10px;
 }
 *{box-sizing:border-box}
@@ -49,15 +49,15 @@ nav a:hover,nav a:focus-visible{background:var(--asfalto-3)}
 }
 
 /* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--faixa);color:var(--asfalto);font:700 17px/1.2 "Mukta";text-decoration:none;padding:14px 22px;border-radius:8px;border:0;cursor:pointer;box-shadow:0 4px 0 #B07A00;transition:transform .12s ease,box-shadow .12s ease,background .2s;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--faixa);color:var(--asfalto);font:700 17px/1.2 "Mukta";text-decoration:none;padding:14px 22px;border-radius:8px;border:0;cursor:pointer;box-shadow:0 4px 0 #A2197C;transition:transform .12s ease,box-shadow .12s ease,background .2s;text-align:center}
 .btn:hover{background:var(--faixa-2)}
-.btn:active{transform:translateY(4px);box-shadow:0 0 0 #B07A00}
+.btn:active{transform:translateY(4px);box-shadow:0 0 0 #A2197C}
 .btn-linha{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .btn-linha:hover{background:var(--asfalto-3)}
 .btn-linha:active{box-shadow:inset 0 0 0 2px #fff}
-.btn-placa{background:var(--placa);color:#fff;box-shadow:0 4px 0 #003D24}
+.btn-placa{background:var(--placa);color:#fff;box-shadow:0 4px 0 #31012E}
 .btn-placa:hover{background:var(--placa-2)}
-.btn-placa:active{box-shadow:0 0 0 #003D24}
+.btn-placa:active{box-shadow:0 0 0 #31012E}
 
 /* capa */
 .capa{background:var(--asfalto);color:#fff;position:relative;overflow:hidden;padding:56px 0 0}
@@ -83,9 +83,9 @@ nav a:hover,nav a:focus-visible{background:var(--asfalto-3)}
 .painel .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:18px 28px;align-items:center;padding:20px 0}
 .luz{display:flex;align-items:center;gap:12px;font:400 24px/1.1 "Righteous"}
 .luz span.p{width:16px;height:16px;border-radius:50%;background:#9AA3A0;box-shadow:0 0 0 4px rgba(255,255,255,.18);flex:none}
-.luz span.p.on{background:var(--faixa);box-shadow:0 0 0 5px rgba(255,184,28,.3)}
-.painel .det{color:#DCEDE3;font-size:16px}
-.painel .nota{display:flex;align-items:baseline;gap:8px;font-size:15px;color:#DCEDE3}
+.luz span.p.on{background:var(--faixa);box-shadow:0 0 0 5px rgba(230,94,192,.3)}
+.painel .det{color:#EDDCEC;font-size:16px}
+.painel .nota{display:flex;align-items:baseline;gap:8px;font-size:15px;color:#EDDCEC}
 .painel .nota b{font:400 34px/1 "Righteous";color:#fff}
 @media (max-width:760px){.painel .wrap{grid-template-columns:1fr}}
 
@@ -96,7 +96,7 @@ section{padding:72px 0}
 .saida span{background:var(--placa);color:#fff;padding:3px 10px}
 h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .lead{font-size:18px;color:var(--suave);max-width:46ch;margin:0 0 8px}
-.exemplo{display:inline-block;font-size:14px;background:#FFF4D6;border:1.5px dashed #A87300;padding:6px 10px;border-radius:6px;color:#5C3F00;margin:10px 0 0}
+.exemplo{display:inline-block;font-size:14px;background:#F4E1F2;border:1.5px dashed #9B1877;padding:6px 10px;border-radius:6px;color:#590E44;margin:10px 0 0}
 .surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .surge.ok{opacity:1;transform:none}
 
@@ -116,7 +116,7 @@ h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .chips input:checked+span{background:var(--asfalto);color:#fff;border-color:var(--asfalto)}
 .chips input:focus-visible+span{outline:3px solid var(--placa);outline-offset:2px}
 .chips input:disabled+span{opacity:.45;cursor:not-allowed;text-decoration:line-through}
-.alerta{font-size:14px;font-weight:500;color:#7A2E00;background:#FFF0E3;border-left:4px solid #D86A00;padding:8px 12px;border-radius:4px}
+.alerta{font-size:14px;font-weight:500;color:#731258;background:#F7EBF6;border-left:4px solid #C51E96;padding:8px 12px;border-radius:4px}
 .alerta[hidden]{display:none}
 
 /* banho e tosa */
@@ -135,7 +135,7 @@ h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .hotel .form label,.hotel .form legend{color:#fff}
 .hotel .form .dica{color:var(--suave-esc)}
 .hotel .form input,.hotel .form select,.hotel .form textarea{background:var(--asfalto);border-color:var(--asfalto-3);color:#fff;color-scheme:dark}
-.hotel .form input:focus,.hotel .form select:focus,.hotel .form textarea:focus{border-color:var(--faixa);box-shadow:0 0 0 3px rgba(255,184,28,.25)}
+.hotel .form input:focus,.hotel .form select:focus,.hotel .form textarea:focus{border-color:var(--faixa);box-shadow:0 0 0 3px rgba(230,94,192,.25)}
 .hotel .chips span{background:var(--asfalto);border-color:var(--asfalto-3)}
 .hotel .chips input:checked+span{background:var(--faixa);color:var(--asfalto);border-color:var(--faixa)}
 .hotel .chips input:focus-visible+span{outline-color:var(--faixa)}
@@ -145,7 +145,7 @@ h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .perguntas{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
 .perguntas li{padding-left:22px;position:relative;color:#E6E8EB;font-size:16px}
 .perguntas li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:6px;background:var(--faixa)}
-.hotel .alerta{background:#3A2A12;color:#FFD98A;border-left-color:var(--faixa)}
+.hotel .alerta{background:#371535;color:#F1A3DB;border-left-color:var(--faixa)}
 @media (max-width:860px){.hotel .grade{grid-template-columns:1fr}.hotel .grade>form{order:2}}
 
 /* onde e quando */
@@ -153,11 +153,11 @@ h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .cartao{background:#fff;border:2px solid var(--linha);border-radius:var(--raio);padding:26px}
 .placa-end{background:var(--placa);color:#fff;border-radius:8px;border:2px solid #fff;outline:3px solid var(--placa);padding:18px 20px;margin:3px 3px 18px}
 .placa-end h3{font-size:clamp(22px,3vw,28px);line-height:1.15}
-.placa-end p{margin:4px 0 0;color:#DCEDE3}
+.placa-end p{margin:4px 0 0;color:#EDDCEC}
 .horas{list-style:none;margin:0;padding:0}
 .horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px dashed var(--linha)}
-.horas li.hoje{background:#FFF4D6;font-weight:700;border-radius:6px;border-bottom-color:transparent}
-.horas li.hoje span:first-child::after{content:" · hoje";color:#7A5200;font-weight:500}
+.horas li.hoje{background:#F4E1F2;font-weight:700;border-radius:6px;border-bottom-color:transparent}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#731258;font-weight:500}
 .cartao h3{font-size:26px;margin-bottom:12px}
 .etiqueta{display:inline-flex;align-items:center;gap:8px;background:var(--placa-clara);color:var(--placa-2);font-weight:700;font-size:14px;border-radius:6px;padding:6px 12px;margin-top:16px}
 @media (max-width:760px){.onde{grid-template-columns:1fr}}
@@ -166,7 +166,7 @@ h2{font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin-bottom:14px}
 .aval{padding-top:0}
 .aval .caixa{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border-top:4px solid var(--asfalto);padding-top:36px}
 .aval .num{font:400 88px/1 "Righteous";color:var(--asfalto)}
-.aval .estrelas{color:#A87300;font-size:22px;letter-spacing:3px}
+.aval .estrelas{color:#9B1877;font-size:22px;letter-spacing:3px}
 .aval blockquote{margin:0;font-size:clamp(20px,2.6vw,26px);line-height:1.4;font-weight:500;max-width:40ch}
 .aval cite{display:block;margin-top:10px;font-style:normal;font-size:15px;color:var(--suave)}
 @media (max-width:620px){.aval .caixa{grid-template-columns:1fr;gap:14px}.aval .num{font-size:64px}}
@@ -182,6 +182,11 @@ footer b{color:#fff;font:400 22px "Righteous";display:block;margin-bottom:4px}
   .surge{opacity:1;transform:none;transition:none}
   .btn,nav a,.chips span{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -201,9 +206,7 @@ footer b{color:#fff;font:400 22px "Righteous";display:block;margin-bottom:4px}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Viapet, início">
-      <span class="placa-mini"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><g fill="#FFB81C"><ellipse cx="10" cy="13.5" rx="4.2" ry="3.6"/><circle cx="4" cy="8" r="2"/><circle cx="8" cy="4.6" r="2"/><circle cx="12.2" cy="4.6" r="2"/><circle cx="16" cy="8" r="2"/></g></svg>VIAPET</span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Viapet, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Viapet" width="40" height="40"><div class="marca-texto"><span class="placa-mini"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><g fill="#E65EC0"><ellipse cx="10" cy="13.5" rx="4.2" ry="3.6"/><circle cx="4" cy="8" r="2"/><circle cx="8" cy="4.6" r="2"/><circle cx="12.2" cy="4.6" r="2"/><circle cx="16" cy="8" r="2"/></g></svg>VIAPET</span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#tosa">Pedir horário</a></li>
@@ -230,18 +233,18 @@ footer b{color:#fff;font:400 22px "Righteous";display:block;margin-bottom:4px}
         <svg viewBox="0 0 300 330" role="img">
           <rect x="143" y="120" width="14" height="210" fill="#8D949C"/>
           <g class="balanca">
-            <rect x="20" y="28" width="260" height="128" rx="12" fill="#00693E" stroke="#fff" stroke-width="5"/>
+            <rect x="20" y="28" width="260" height="128" rx="12" fill="#5C0256" stroke="#fff" stroke-width="5"/>
             <text x="150" y="70" text-anchor="middle" font-family="Righteous, sans-serif" font-size="30" fill="#fff" letter-spacing="2">VIAPET</text>
             <line x1="44" y1="86" x2="256" y2="86" stroke="#fff" stroke-width="2" opacity=".5"/>
             <text x="44" y="116" font-family="Mukta, sans-serif" font-weight="700" font-size="17" fill="#fff">Hotelzinho</text>
-            <path d="M224 110h24m-8-8 8 8-8 8" stroke="#FFB81C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M224 110h24m-8-8 8 8-8 8" stroke="#E65EC0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             <text x="44" y="138" font-family="Mukta, sans-serif" font-weight="700" font-size="17" fill="#fff">Pet shop</text>
-            <path d="M236 148v-18m-7 7 7-7 7 7" stroke="#FFB81C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M236 148v-18m-7 7 7-7 7 7" stroke="#E65EC0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           </g>
           <g transform="translate(150 230) rotate(45)">
-            <rect x="-52" y="-52" width="104" height="104" rx="10" fill="#FFB81C" stroke="#24272C" stroke-width="5"/>
+            <rect x="-52" y="-52" width="104" height="104" rx="10" fill="#E65EC0" stroke="#1B161B" stroke-width="5"/>
           </g>
-          <g fill="#24272C" transform="translate(150 234)">
+          <g fill="#1B161B" transform="translate(150 234)">
             <ellipse cx="0" cy="12" rx="17" ry="14"/>
             <circle cx="-24" cy="-8" r="7.5"/><circle cx="-9" cy="-22" r="7.5"/><circle cx="9" cy="-22" r="7.5"/><circle cx="24" cy="-8" r="7.5"/>
           </g>
@@ -374,7 +377,7 @@ footer b{color:#fff;font:400 22px "Righteous";display:block;margin-bottom:4px}
 
 <footer>
   <div class="wrap">
-    <b>Petshop e Hotelzinho Viapet</b>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Petshop e Hotelzinho Viapet</b>
     R. Juscelino Kubitschek, 366 · São Sebastião · Matozinhos/MG · <a href="https://wa.me/5531995960818?text=Ol%C3%A1%2C%20Viapet!" target="_blank" rel="noopener">WhatsApp (31) 99596-0818</a>
   </div>
 </footer>

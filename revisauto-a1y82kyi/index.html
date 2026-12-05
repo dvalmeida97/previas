@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --papel:#FAF8F3; --papel-2:#F0ECE2; --linha:#D9D2C3;
-  --petroleo:#134B5F; --petroleo-2:#0E3A4A; --petroleo-claro:#D5E4E8;
-  --sinal:#C62A21; --sinal-esc:#A11F18;
-  --tinta:#15262D; --suave:#4D5B60;
+  --papel:#FAF8F3; --papel-2:#F0EAE2; --linha:#D9D0C3;
+  --petroleo:#201D1E; --petroleo-2:#121111; --petroleo-claro:#E8E0D5;
+  --sinal:#976C25; --sinal-esc:#8B6322;
+  --tinta:#2D2315; --suave:#60584D;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -93,7 +93,7 @@ section{padding:72px 0}
 .num{display:block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo)}
 h2{font:400 clamp(42px,6.4vw,72px)/.92 "Bebas Neue",sans-serif;letter-spacing:.01em;margin:2px 0 0}
 .intro{max-width:56ch;color:var(--suave);margin:10px 0 0}
-.exemplo{display:inline-block;font-size:14px;font-weight:600;background:#FFF3D6;border:1.5px dashed #9A6A00;color:#5A3E00;padding:6px 10px}
+.exemplo{display:inline-block;font-size:14px;font-weight:600;background:#F4ECE1;border:1.5px dashed #CF943B;color:#A27228;padding:6px 10px}
 
 /* 01 pedido */
 #pedido{background:var(--petroleo);color:#fff}
@@ -159,7 +159,7 @@ h2{font:400 clamp(42px,6.4vw,72px)/.92 "Bebas Neue",sans-serif;letter-spacing:.0
 .onde-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px}
 .painel{background:#fff;border:2px solid var(--tinta);padding:26px;position:relative}
 .carimbo{display:inline-block;font:400 clamp(40px,7vw,58px)/1 "Bebas Neue";letter-spacing:.05em;padding:8px 18px 4px;border:4px solid currentColor;transform:rotate(-4deg);margin:6px 0 14px;color:var(--suave)}
-.carimbo.aberto{color:#1C6B3A}
+.carimbo.aberto{color:#AD7A2B}
 .carimbo.fechado{color:var(--sinal-esc)}
 .status-sub{font-size:19px;font-weight:600;margin:0 0 18px}
 .horas{list-style:none;margin:0;padding:0}
@@ -196,6 +196,11 @@ footer a{color:#fff}
   .caixa path{transition:none}
   .btn,.perg,.chips button,nav a,.os-linha{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -215,10 +220,7 @@ footer a{color:#fff}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Revisauto, início">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="2" y="2" width="32" height="32" fill="#134B5F"/><path d="M9 18.5l6 6L27 11" fill="none" stroke="#FAF8F3" stroke-width="4" stroke-linecap="square"/><rect x="27" y="27" width="7" height="7" fill="#C62A21"/></svg>
-      <span><b>Revisauto</b><small>Centro Automotivo</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Revisauto, início"><div class="marca-texto"><span><b>Revisauto</b><small>Centro Automotivo</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#pedido">Pedir orçamento</a></li>
@@ -373,12 +375,12 @@ footer a{color:#fff}
           <p style="margin:0">Centro · Pedro Leopoldo · MG</p>
           <div class="mapa" aria-hidden="true">
             <svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice">
-              <rect width="320" height="160" fill="#134B5F"/>
+              <rect width="320" height="160" fill="#201D1E"/>
               <path d="M-10 112 C 60 100, 110 70, 170 74 S 280 40, 340 30" stroke="#FAF8F3" stroke-width="14" fill="none" opacity=".9"/>
-              <path d="M-10 112 C 60 100, 110 70, 170 74 S 280 40, 340 30" stroke="#134B5F" stroke-width="2" stroke-dasharray="10 9" fill="none"/>
+              <path d="M-10 112 C 60 100, 110 70, 170 74 S 280 40, 340 30" stroke="#201D1E" stroke-width="2" stroke-dasharray="10 9" fill="none"/>
               <path d="M120 -10 L 150 170" stroke="#FAF8F3" stroke-width="8" opacity=".35"/>
               <path d="M235 -10 L 220 170" stroke="#FAF8F3" stroke-width="6" opacity=".25"/>
-              <g transform="translate(176 66)"><path d="M0 0 C -12 -14, -12 -30, 0 -34 C 12 -30, 12 -14, 0 0Z" fill="#C62A21" stroke="#FAF8F3" stroke-width="2"/><circle cx="0" cy="-22" r="4.5" fill="#FAF8F3"/></g>
+              <g transform="translate(176 66)"><path d="M0 0 C -12 -14, -12 -30, 0 -34 C 12 -30, 12 -14, 0 0Z" fill="#976C25" stroke="#FAF8F3" stroke-width="2"/><circle cx="0" cy="-22" r="4.5" fill="#FAF8F3"/></g>
             </svg>
           </div>
           <div class="onde-acoes">

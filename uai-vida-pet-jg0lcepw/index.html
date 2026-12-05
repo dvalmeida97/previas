@@ -11,16 +11,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800;900&family=Rethink+Sans:ital,wght@0,400;0,500;0,700;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --queijo:#FFF4D4;      /* fundo dominante: creme-queijo */
-  --casca:#F6E2A8;       /* superfície: casca do queijo */
-  --bandeira:#0A5C3B;    /* verde-bandeira escuro */
-  --bandeira-2:#0D6D46;
-  --bandeira-3:#084A30;
-  --doce:#E9932F;        /* laranja doce de leite: só ação */
-  --doce-2:#F3A54B;
-  --tinta:#13261C;
-  --suave:#4B5A50;
-  --linha:#E6D3A0;
+  --queijo:#F7F0F9;      /* fundo dominante: creme-queijo */
+  --casca:#FFFDC7;       /* superfície: casca do queijo */
+  --bandeira:#851CB0;    /* verde-bandeira escuro */
+  --bandeira-2:#921FC1;
+  --bandeira-3:#78199F;
+  --doce:#FEF842;        /* laranja doce de leite: só ação */
+  --doce-2:#FEF968;
+  --tinta:#201326;
+  --suave:#564B5A;
+  --linha:#FFFCAF;
   --raio:18px;
 }
 *{box-sizing:border-box}
@@ -30,11 +30,11 @@ a{color:inherit}
 img,svg{max-width:100%}
 :focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:6px}
 .escuro :focus-visible{outline-color:var(--doce-2)}
-.previa{background:var(--tinta);color:#FFF4D4;font-size:13px;text-align:center;padding:8px 16px;margin:0}
+.previa{background:var(--tinta);color:#F7F0F9;font-size:13px;text-align:center;padding:8px 16px;margin:0}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 h1,h2,h3{font-family:"Gabarito",system-ui,sans-serif;letter-spacing:-.025em;margin:0}
 .rotulo{display:inline-block;font:800 12px/1 "Gabarito",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border:2px solid currentColor;border-radius:4px}
-.exemplo{display:inline-block;font-size:13.5px;background:#FFFBEA;border:1.5px dashed #9A6A1C;color:#5C3F0E;padding:6px 11px;border-radius:8px}
+.exemplo{display:inline-block;font-size:13.5px;background:#F6F0F9;border:1.5px dashed #DDD601;color:#736F01;padding:6px 11px;border-radius:8px}
 
 /* header */
 header{position:sticky;top:0;z-index:20;background:var(--queijo);border-bottom:2px solid var(--tinta)}
@@ -63,7 +63,7 @@ nav a.nav-zap:hover{background:var(--doce-2)}
 .btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
 .btn-linha{background:var(--queijo)}
 .btn-linha:hover{background:#fff}
-.escuro .btn{box-shadow:4px 4px 0 #04281A}
+.escuro .btn{box-shadow:4px 4px 0 #1A0C20}
 
 /* hero */
 .hero{padding:34px 0 0}
@@ -82,14 +82,14 @@ nav a.nav-zap:hover{background:var(--doce-2)}
 /* faixa de fatos */
 .fatos{margin-top:-2px;background:var(--bandeira);color:var(--queijo);border-block:2px solid var(--tinta)}
 .fatos .wrap{display:grid;grid-template-columns:1.1fr 1fr 1.2fr;gap:0}
-.fato{padding:20px 22px;border-left:1.5px solid #2E7A58;display:flex;flex-direction:column;gap:2px;justify-content:center}
+.fato{padding:20px 22px;border-left:1.5px solid #9C56B8;display:flex;flex-direction:column;gap:2px;justify-content:center}
 .fato:first-child{border-left:0;padding-left:0}
-.fato small{font-size:13px;color:#CFE6D6}
+.fato small{font-size:13px;color:#DFCFE6}
 .fato b{font:800 22px/1.15 "Gabarito",sans-serif;letter-spacing:-.02em}
-.ponto{display:inline-block;width:11px;height:11px;border-radius:50%;background:#F09C9C;margin-right:8px;vertical-align:1px}
-.ponto.on{background:#8BF0B5;box-shadow:0 0 0 4px rgba(139,240,181,.25)}
+.ponto{display:inline-block;width:11px;height:11px;border-radius:50%;background:#FAF2FD;margin-right:8px;vertical-align:1px}
+.ponto.on{background:#F5E6FB;box-shadow:0 0 0 4px rgba(245,230,251,.25)}
 .estrelas{color:var(--doce-2);letter-spacing:2px;font-size:17px}
-@media (max-width:820px){.fatos .wrap{grid-template-columns:1fr}.fato{border-left:0;border-top:1.5px solid #2E7A58;padding:16px 0}.fato:first-child{border-top:0}}
+@media (max-width:820px){.fatos .wrap{grid-template-columns:1fr}.fato{border-left:0;border-top:1.5px solid #9C56B8;padding:16px 0}.fato:first-child{border-top:0}}
 
 /* ladrilho mineiro (divisor) */
 .ladrilho{height:26px;background-color:var(--queijo);background-image:radial-gradient(circle at 50% 50%,var(--bandeira) 0 4px,transparent 5px),conic-gradient(from 45deg,var(--casca) 0 25%,transparent 0 50%,var(--casca) 0 75%,transparent 0);background-size:26px 26px,26px 26px;border-bottom:2px solid var(--tinta)}
@@ -101,7 +101,7 @@ section{padding:72px 0}
 
 /* 1. pedido */
 .pedido{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
-form.f{background:#FFFDF4;border:2px solid var(--tinta);border-radius:var(--raio);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form.f{background:#FBF7FC;border:2px solid var(--tinta);border-radius:var(--raio);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bottom:8px;padding:0;display:block}
 .cheio{grid-column:1/-1}
@@ -113,25 +113,25 @@ legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bott
 .opcs input:focus-visible+label{outline:3px solid var(--tinta);outline-offset:2px}
 .campo{display:grid;gap:7px;font:800 15px "Gabarito",sans-serif}
 .campo input,.campo select{font:400 16px "Rethink Sans",sans-serif;padding:12px 14px;border:2px solid var(--linha);border-radius:10px;background:var(--queijo);color:var(--tinta);width:100%}
-.campo input:focus,.campo select:focus{border-color:var(--bandeira);outline:none;box-shadow:0 0 0 3px rgba(10,92,59,.2)}
+.campo input:focus,.campo select:focus{border-color:var(--bandeira);outline:none;box-shadow:0 0 0 3px rgba(133,28,176,.2)}
 .dicas{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:400 13.5px "Rethink Sans",sans-serif;color:var(--suave)}
-.dicas button{font:500 13.5px "Rethink Sans",sans-serif;border:1.5px dashed #9A6A1C;background:#FFFBEA;color:#5C3F0E;border-radius:6px;padding:4px 9px;cursor:pointer}
+.dicas button{font:500 13.5px "Rethink Sans",sans-serif;border:1.5px dashed #DDD601;background:#F6F0F9;color:#736F01;border-radius:6px;padding:4px 9px;cursor:pointer}
 .dicas button:hover{background:var(--casca)}
 .comanda{position:sticky;top:84px;background:var(--bandeira);color:var(--queijo);border:2px solid var(--tinta);border-radius:var(--raio);padding:24px;box-shadow:6px 6px 0 var(--tinta)}
 .comanda h3{font-size:22px;margin-bottom:4px}
-.comanda .sub{font-size:14px;color:#CFE6D6;margin:0 0 14px}
-.comanda pre{white-space:pre-wrap;word-break:break-word;font:500 15px/1.55 "Rethink Sans",sans-serif;background:var(--bandeira-3);border:1.5px dashed #3E8A66;border-radius:10px;padding:14px;margin:0 0 18px;min-height:150px}
+.comanda .sub{font-size:14px;color:#DFCFE6;margin:0 0 14px}
+.comanda pre{white-space:pre-wrap;word-break:break-word;font:500 15px/1.55 "Rethink Sans",sans-serif;background:var(--bandeira-3);border:1.5px dashed #A673BB;border-radius:10px;padding:14px;margin:0 0 18px;min-height:150px}
 .comanda .btn{width:100%}
 @media (max-width:900px){.pedido{grid-template-columns:1fr}.comanda{position:static}}
 @media (max-width:560px){form.f{grid-template-columns:1fr;padding:20px}}
 
 /* 2. prateleira */
 .loja{background:var(--bandeira);color:var(--queijo);border-block:2px solid var(--tinta)}
-.loja .cab p{color:#CFE6D6}
-.loja .exemplo{background:#FFF4D4}
+.loja .cab p{color:#DFCFE6}
+.loja .exemplo{background:#F7F0F9}
 .estante{background:var(--bandeira-3);border:2px solid var(--tinta);border-radius:var(--raio);padding:18px 18px 0;overflow:hidden}
 .prat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0 4px 0;position:relative}
-.prat::after{content:"";grid-column:1/-1;height:16px;background:#C97A22;border:2px solid var(--tinta);border-radius:3px;margin:0 -22px 18px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.prat::after{content:"";grid-column:1/-1;height:16px;background:#FEF615;border:2px solid var(--tinta);border-radius:3px;margin:0 -22px 18px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
 .item{appearance:none;font:inherit;text-align:left;cursor:pointer;background:var(--queijo);color:var(--tinta);border:2px solid var(--tinta);border-radius:10px 10px 4px 4px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;min-height:150px;transition:transform .18s ease,background .18s}
 .item:hover{transform:translateY(-4px)}
 .item svg{width:46px;height:46px}
@@ -143,11 +143,11 @@ legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bott
 .item:nth-child(4n+2){min-height:170px}
 .item:nth-child(4n+3){min-height:135px}
 .perguntar{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:22px}
-.perguntar p{margin:0;font-size:15px;color:#CFE6D6}
+.perguntar p{margin:0;font-size:15px;color:#DFCFE6}
 .perguntar p b{color:var(--queijo)}
-.outras{margin-top:34px;padding-top:24px;border-top:1.5px dashed #3E8A66}
+.outras{margin-top:34px;padding-top:24px;border-top:1.5px dashed #A673BB}
 .outras h3{font-size:22px;margin-bottom:6px}
-.outras p{margin:0 0 14px;color:#CFE6D6;font-size:15px}
+.outras p{margin:0 0 14px;color:#DFCFE6;font-size:15px}
 .qs{display:flex;flex-wrap:wrap;gap:10px}
 .qs a{text-decoration:none;border:2px solid var(--queijo);border-radius:999px;padding:10px 16px;font-weight:500;transition:background .15s,color .15s}
 .qs a:hover{background:var(--queijo);color:var(--tinta)}
@@ -155,16 +155,16 @@ legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bott
 
 /* 3. aberto agora + endereço */
 .onde{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px}
-.painel{border:2px solid var(--tinta);border-radius:var(--raio);padding:28px;background:#FFFDF4}
+.painel{border:2px solid var(--tinta);border-radius:var(--raio);padding:28px;background:#FBF7FC}
 .placa{background:var(--tinta);color:var(--queijo);position:relative}
 .placa .estado{display:flex;align-items:center;gap:10px;font:900 clamp(38px,6vw,64px)/1 "Gabarito",sans-serif;letter-spacing:-.04em;margin:14px 0 10px}
 .placa .estado .ponto{width:18px;height:18px;flex:none;margin:0}
-.placa #st-prox{font-size:18px;margin:0 0 22px;color:#E9DFC2}
-.semana{list-style:none;margin:0;padding:0;border-top:1.5px solid #3A4A40}
-.semana li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1.5px solid #3A4A40}
+.placa #st-prox{font-size:18px;margin:0 0 22px;color:#DDC3E8}
+.semana{list-style:none;margin:0;padding:0;border-top:1.5px solid #453A4A}
+.semana li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1.5px solid #453A4A}
 .semana li.hoje{color:var(--doce-2);font-weight:700}
 .semana li.hoje span:first-child::after{content:" · hoje";font-weight:500}
-.sab{margin:16px 0 0;font-size:14.5px;color:#E9DFC2;border-left:3px solid var(--doce);padding-left:12px}
+.sab{margin:16px 0 0;font-size:14.5px;color:#DDC3E8;border-left:3px solid var(--doce);padding-left:12px}
 .end h3{font-size:clamp(28px,3.6vw,38px);line-height:1;margin:14px 0 10px}
 .end address{font-style:normal;font-size:17px;margin-bottom:20px}
 .mapa{display:block;margin:0 0 22px;border:2px solid var(--tinta);border-radius:12px;background:var(--casca);overflow:hidden}
@@ -180,12 +180,12 @@ legend,.lbl{font:800 15px "Gabarito",sans-serif;letter-spacing:.01em;margin-bott
 blockquote{margin:0;font:600 clamp(22px,3vw,32px)/1.25 "Gabarito",sans-serif;letter-spacing:-.015em}
 blockquote::before{content:"“";color:var(--doce);font-size:1.6em;line-height:0;vertical-align:-.35em;margin-right:4px}
 figcaption{margin-top:12px;color:var(--suave);font-size:14.5px}
-.selo{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 14px;border:2px solid var(--tinta);border-radius:10px;background:#FFFDF4;font-size:15px}
+.selo{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 14px;border:2px solid var(--tinta);border-radius:10px;background:#FBF7FC;font-size:15px}
 .arco{display:inline-flex;height:14px;width:42px;border-radius:3px;overflow:hidden;flex:none;border:1px solid var(--tinta)}
 .arco i{flex:1}
 @media (max-width:700px){.voz .wrap{grid-template-columns:1fr;gap:18px}}
 
-footer{background:var(--tinta);color:#E9DFC2;padding:40px 0 110px;font-size:14.5px}
+footer{background:var(--tinta);color:#DDC3E8;padding:40px 0 110px;font-size:14.5px}
 footer b{display:block;font:900 26px "Gabarito",sans-serif;color:var(--queijo);letter-spacing:-.03em;margin-bottom:6px}
 footer a{color:var(--doce-2)}
 .zap{position:fixed;right:14px;bottom:14px;z-index:30;display:none}
@@ -200,6 +200,11 @@ footer a{color:var(--doce-2)}
   .btn,.item,.opcs label,nav a,.qs a{transition:none}
   .item:hover{transform:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -219,10 +224,7 @@ footer a{color:var(--doce-2)}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Uai Vida Pet, início">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#0A5C3B" stroke="#13261C" stroke-width="2"/><g fill="#FFF4D4"><ellipse cx="18" cy="22" rx="6" ry="5"/><circle cx="11" cy="15" r="2.6"/><circle cx="15.5" cy="11" r="2.6"/><circle cx="20.5" cy="11" r="2.6"/><circle cx="25" cy="15" r="2.6"/></g></svg>
-      Uai Vida Pet
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Uai Vida Pet, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Uai Vida Pet" width="40" height="40"><div class="marca-texto">Uai Vida Pet</div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções">
       <ul>
@@ -250,44 +252,44 @@ footer a{color:var(--doce-2)}
       <div class="arte" aria-hidden="true">
         <svg viewBox="0 0 420 360">
           <!-- fachada -->
-          <rect x="30" y="70" width="360" height="270" fill="#FFFDF4" stroke="#13261C" stroke-width="3"/>
-          <rect x="30" y="40" width="360" height="34" fill="#0A5C3B" stroke="#13261C" stroke-width="3"/>
-          <text x="210" y="64" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="20" fill="#FFF4D4" letter-spacing="1">UAI VIDA PET · LJ 6</text>
+          <rect x="30" y="70" width="360" height="270" fill="#FBF7FC" stroke="#201326" stroke-width="3"/>
+          <rect x="30" y="40" width="360" height="34" fill="#851CB0" stroke="#201326" stroke-width="3"/>
+          <text x="210" y="64" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="20" fill="#F7F0F9" letter-spacing="1">UAI VIDA PET · LJ 6</text>
           <!-- toldo -->
-          <g stroke="#13261C" stroke-width="3">
-            <path d="M30 74h360v34H30z" fill="#FFF4D4"/>
-            <path d="M30 74h40v34H30zM110 74h40v34h-40zM190 74h40v34h-40zM270 74h40v34h-40zM350 74h40v34h-40z" fill="#0A5C3B"/>
-            <path d="M30 108q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0" fill="#F6E2A8"/>
+          <g stroke="#201326" stroke-width="3">
+            <path d="M30 74h360v34H30z" fill="#F7F0F9"/>
+            <path d="M30 74h40v34H30zM110 74h40v34h-40zM190 74h40v34h-40zM270 74h40v34h-40zM350 74h40v34h-40z" fill="#851CB0"/>
+            <path d="M30 108q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0" fill="#FFFDC7"/>
           </g>
           <!-- prateleira de fundo -->
-          <rect x="56" y="150" width="150" height="10" fill="#C97A22" stroke="#13261C" stroke-width="2.5"/>
-          <rect x="64" y="122" width="26" height="28" rx="3" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/>
-          <rect x="96" y="114" width="22" height="36" rx="3" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/>
-          <circle cx="140" cy="138" r="12" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/>
-          <rect x="160" y="126" width="36" height="24" rx="3" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/>
+          <rect x="56" y="150" width="150" height="10" fill="#FEF615" stroke="#201326" stroke-width="2.5"/>
+          <rect x="64" y="122" width="26" height="28" rx="3" fill="#FEF842" stroke="#201326" stroke-width="2.5"/>
+          <rect x="96" y="114" width="22" height="36" rx="3" fill="#851CB0" stroke="#201326" stroke-width="2.5"/>
+          <circle cx="140" cy="138" r="12" fill="#FFFDC7" stroke="#201326" stroke-width="2.5"/>
+          <rect x="160" y="126" width="36" height="24" rx="3" fill="#F7F0F9" stroke="#201326" stroke-width="2.5"/>
           <!-- chão -->
-          <path d="M30 312h360" stroke="#13261C" stroke-width="3"/>
+          <path d="M30 312h360" stroke="#201326" stroke-width="3"/>
           <!-- saco de ração -->
-          <path d="M70 312V214q0-10 10-12l70-6q10 0 12 10l8 106z" fill="#E9932F" stroke="#13261C" stroke-width="3"/>
-          <path d="M78 206q40-14 82-8" fill="none" stroke="#13261C" stroke-width="3"/>
-          <rect x="86" y="236" width="66" height="44" rx="4" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/>
-          <text x="119" y="264" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="15" fill="#13261C">RAÇÃO</text>
+          <path d="M70 312V214q0-10 10-12l70-6q10 0 12 10l8 106z" fill="#FEF842" stroke="#201326" stroke-width="3"/>
+          <path d="M78 206q40-14 82-8" fill="none" stroke="#201326" stroke-width="3"/>
+          <rect x="86" y="236" width="66" height="44" rx="4" fill="#F7F0F9" stroke="#201326" stroke-width="2.5"/>
+          <text x="119" y="264" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="900" font-size="15" fill="#201326">RAÇÃO</text>
           <!-- cachorro -->
-          <g stroke="#13261C" stroke-width="3" stroke-linejoin="round">
+          <g stroke="#201326" stroke-width="3" stroke-linejoin="round">
             <path class="rabo" d="M232 268q30-6 34-40" fill="none" stroke-linecap="round" stroke-width="7"/>
-            <path d="M232 312v-58q0-30 34-34h22q30 4 30 34v58z" fill="#F6E2A8"/>
-            <circle cx="300" cy="196" r="38" fill="#F6E2A8"/>
-            <path d="M268 172q-18 10-14 44q14 2 22-14z" fill="#0A5C3B"/>
-            <path d="M332 172q18 10 14 44q-14 2-22-14z" fill="#0A5C3B"/>
-            <circle cx="288" cy="192" r="4" fill="#13261C" stroke="none"/>
-            <circle cx="312" cy="192" r="4" fill="#13261C" stroke="none"/>
-            <ellipse cx="300" cy="210" rx="7" ry="5" fill="#13261C" stroke="none"/>
+            <path d="M232 312v-58q0-30 34-34h22q30 4 30 34v58z" fill="#FFFDC7"/>
+            <circle cx="300" cy="196" r="38" fill="#FFFDC7"/>
+            <path d="M268 172q-18 10-14 44q14 2 22-14z" fill="#851CB0"/>
+            <path d="M332 172q18 10 14 44q-14 2-22-14z" fill="#851CB0"/>
+            <circle cx="288" cy="192" r="4" fill="#201326" stroke="none"/>
+            <circle cx="312" cy="192" r="4" fill="#201326" stroke="none"/>
+            <ellipse cx="300" cy="210" rx="7" ry="5" fill="#201326" stroke="none"/>
             <path d="M292 220q8 7 16 0" fill="none" stroke-linecap="round"/>
-            <path d="M262 240q38 14 76 0" fill="none" stroke="#E9932F" stroke-width="7" stroke-linecap="round"/>
+            <path d="M262 240q38 14 76 0" fill="none" stroke="#FEF842" stroke-width="7" stroke-linecap="round"/>
           </g>
           <!-- tigela -->
-          <path d="M340 312l6-20h40l6 20z" fill="#0A5C3B" stroke="#13261C" stroke-width="3"/>
-          <circle cx="356" cy="288" r="4" fill="#C97A22"/><circle cx="366" cy="286" r="4" fill="#C97A22"/><circle cx="376" cy="289" r="4" fill="#C97A22"/>
+          <path d="M340 312l6-20h40l6 20z" fill="#851CB0" stroke="#201326" stroke-width="3"/>
+          <circle cx="356" cy="288" r="4" fill="#FEF615"/><circle cx="366" cy="286" r="4" fill="#FEF615"/><circle cx="376" cy="289" r="4" fill="#FEF615"/>
         </svg>
       </div>
     </div>
@@ -365,14 +367,14 @@ footer a{color:var(--doce-2)}
       <p class="surge" style="margin:0 0 18px"><span class="exemplo">Prateleira de exemplo, sem preço: aqui entram os itens de vocês.</span></p>
       <div class="estante surge">
         <div class="prat" id="prat">
-          <button type="button" class="item" aria-pressed="false" data-i="ração seca para cachorro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2"/></svg><b>Ração seca · cachorro</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="ração seca para gato"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2"/></svg><b>Ração seca · gato</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="sachê"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 26H11z" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/><path d="M8 14l4-6h24l4 6" fill="none" stroke="#13261C" stroke-width="2.5"/><circle cx="24" cy="27" r="5" fill="#E9932F" stroke="#13261C" stroke-width="2"/></svg><b>Sachê</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="petisco"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20a5 5 0 1 1 6-6l8 8a5 5 0 1 1 6 6 5 5 0 1 1-6 6l-8-8a5 5 0 1 1-6-6z" fill="#F6E2A8" stroke="#13261C" stroke-width="2.5"/></svg><b>Petisco</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="areia higiênica"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="32" rx="3" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/><path d="M14 32q5-4 10 0t10 0" fill="none" stroke="#0A5C3B" stroke-width="2.5"/><rect x="10" y="10" width="28" height="7" fill="#0A5C3B" stroke="#13261C" stroke-width="2.5"/></svg><b>Areia higiênica</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="tapete higiênico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="2" fill="#FFF4D4" stroke="#13261C" stroke-width="2.5"/><rect x="14" y="18" width="20" height="12" fill="none" stroke="#E9932F" stroke-width="2.5"/></svg><b>Tapete higiênico</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="coleira e guia"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="26" r="12" fill="none" stroke="#0A5C3B" stroke-width="5"/><circle cx="20" cy="26" r="12" fill="none" stroke="#13261C" stroke-width="1.5"/><path d="M30 18l10-10" stroke="#E9932F" stroke-width="4" stroke-linecap="round"/></svg><b>Coleira e guia</b><span>Sob consulta</span></button>
-          <button type="button" class="item" aria-pressed="false" data-i="comedouro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36l4-14h28l4 14z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><path d="M12 22q12-6 24 0" fill="none" stroke="#13261C" stroke-width="2"/></svg><b>Comedouro</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="ração seca para cachorro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#FEF842" stroke="#201326" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#F7F0F9" stroke="#201326" stroke-width="2"/></svg><b>Ração seca · cachorro</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="ração seca para gato"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V14q0-4 4-5l20-2q4 0 5 4l3 33z" fill="#851CB0" stroke="#201326" stroke-width="2.5"/><rect x="15" y="22" width="20" height="12" rx="2" fill="#F7F0F9" stroke="#201326" stroke-width="2"/></svg><b>Ração seca · gato</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="sachê"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 26H11z" fill="#FFFDC7" stroke="#201326" stroke-width="2.5"/><path d="M8 14l4-6h24l4 6" fill="none" stroke="#201326" stroke-width="2.5"/><circle cx="24" cy="27" r="5" fill="#FEF842" stroke="#201326" stroke-width="2"/></svg><b>Sachê</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="petisco"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 20a5 5 0 1 1 6-6l8 8a5 5 0 1 1 6 6 5 5 0 1 1-6 6l-8-8a5 5 0 1 1-6-6z" fill="#FFFDC7" stroke="#201326" stroke-width="2.5"/></svg><b>Petisco</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="areia higiênica"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="32" rx="3" fill="#F7F0F9" stroke="#201326" stroke-width="2.5"/><path d="M14 32q5-4 10 0t10 0" fill="none" stroke="#851CB0" stroke-width="2.5"/><rect x="10" y="10" width="28" height="7" fill="#851CB0" stroke="#201326" stroke-width="2.5"/></svg><b>Areia higiênica</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="tapete higiênico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="2" fill="#F7F0F9" stroke="#201326" stroke-width="2.5"/><rect x="14" y="18" width="20" height="12" fill="none" stroke="#FEF842" stroke-width="2.5"/></svg><b>Tapete higiênico</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="coleira e guia"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="26" r="12" fill="none" stroke="#851CB0" stroke-width="5"/><circle cx="20" cy="26" r="12" fill="none" stroke="#201326" stroke-width="1.5"/><path d="M30 18l10-10" stroke="#FEF842" stroke-width="4" stroke-linecap="round"/></svg><b>Coleira e guia</b><span>Sob consulta</span></button>
+          <button type="button" class="item" aria-pressed="false" data-i="comedouro"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36l4-14h28l4 14z" fill="#FEF842" stroke="#201326" stroke-width="2.5"/><path d="M12 22q12-6 24 0" fill="none" stroke="#201326" stroke-width="2"/></svg><b>Comedouro</b><span>Sob consulta</span></button>
         </div>
       </div>
       <div class="perguntar surge">
@@ -421,12 +423,12 @@ footer a{color:var(--doce-2)}
           <address>Centro · Pedro Leopoldo · MG · CEP 33250-048</address>
           <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Uai%20Vida%20Pet%2C%20R.%20Otoni%20Alves%2C%2046%2C%20Lj%206%2C%20Centro%2C%20Pedro%20Leopoldo%20-%20MG%2C%2033250-048" target="_blank" rel="noopener" aria-label="Abrir a localização da Uai Vida Pet no mapa">
             <svg viewBox="0 0 400 150" aria-hidden="true">
-              <rect width="400" height="150" fill="#F6E2A8"/>
-              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#FFFDF4" stroke-width="18"/>
-              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#E6D3A0" stroke-width="1.5" stroke-dasharray="6 6"/>
-              <path d="M30 30h90v44H30zM180 20h90v54h-90zM180 116h60v34h-60zM20 116h110v34H20zM312 116h88v34h-88zM320 20h80v54h-80z" fill="#FFF4D4" stroke="#E6D3A0" stroke-width="1.5"/>
-              <text x="8" y="90" font-family="Rethink Sans,sans-serif" font-size="11" font-weight="700" fill="#4B5A50">R. OTONI ALVES</text>
-              <g transform="translate(212 58)"><path d="M0 34C-14 18-20 10-20 0a20 20 0 0 1 40 0c0 10-6 18-20 34z" fill="#E9932F" stroke="#13261C" stroke-width="2.5"/><circle cx="0" cy="0" r="7" fill="#0A5C3B"/></g>
+              <rect width="400" height="150" fill="#FFFDC7"/>
+              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#FBF7FC" stroke-width="18"/>
+              <path d="M0 96h400M150 0v150M300 0l-40 150" stroke="#FFFCAF" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <path d="M30 30h90v44H30zM180 20h90v54h-90zM180 116h60v34h-60zM20 116h110v34H20zM312 116h88v34h-88zM320 20h80v54h-80z" fill="#F7F0F9" stroke="#FFFCAF" stroke-width="1.5"/>
+              <text x="8" y="90" font-family="Rethink Sans,sans-serif" font-size="11" font-weight="700" fill="#564B5A">R. OTONI ALVES</text>
+              <g transform="translate(212 58)"><path d="M0 34C-14 18-20 10-20 0a20 20 0 0 1 40 0c0 10-6 18-20 34z" fill="#FEF842" stroke="#201326" stroke-width="2.5"/><circle cx="0" cy="0" r="7" fill="#851CB0"/></g>
             </svg>
           </a>
           <div class="acoes">
@@ -445,7 +447,7 @@ footer a{color:var(--doce-2)}
       <figure style="margin:0">
         <blockquote>Atendimento excepcional, produtos de qualidade e um cuidado nota 1.000 com os pets.</blockquote>
         <figcaption>Avaliação no Google</figcaption>
-        <p class="selo"><span class="arco" aria-hidden="true"><i style="background:#E40303"></i><i style="background:#FF8C00"></i><i style="background:#FFED00"></i><i style="background:#008026"></i><i style="background:#004DFF"></i><i style="background:#750787"></i></span>Etiqueta no Google: “Empresa que acolhe a comunidade LGBTQ+”</p>
+        <p class="selo"><span class="arco" aria-hidden="true"><i style="background:#C166E7"></i><i style="background:#FEF729"></i><i style="background:#FEF729"></i><i style="background:#9620C6"></i><i style="background:#CA7BEA"></i><i style="background:#9F21D3"></i></span>Etiqueta no Google: “Empresa que acolhe a comunidade LGBTQ+”</p>
       </figure>
     </div>
   </section>
@@ -453,7 +455,7 @@ footer a{color:var(--doce-2)}
 
 <footer>
   <div class="wrap">
-    <b>Uai Vida Pet</b>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Uai Vida Pet</b>
     Pet shop · R. Otoni Alves, 46, Lj 6 · Centro · Pedro Leopoldo/MG · 33250-048<br>
     Seg a sex 8h às 18h · sáb 8h às 12h · dom fechado · WhatsApp <a class="wa" data-t="Olá, Uai Vida Pet! Tudo bem?" href="https://wa.me/5531987890270" target="_blank" rel="noopener">(31) 98789-0270</a>
   </div>

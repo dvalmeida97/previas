@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --creme:#F6EFE3; --papel:#FFFBF4; --cafe:#3B2A20; --cafe-2:#5C4536;
-  --brasa:#B93A12; --brasa-escura:#8F2C0C; --linha:#E3D6C2; --verde:#2F5D3A;
+  --creme:#E4F5E6; --papel:#F7FCF8; --cafe:#203B23; --cafe-2:#365C3A;
+  --brasa:#B23A2E; --brasa-escura:#8C2E24; --linha:#C2E3C5; --verde:#2F5D34;
   --raio:14px;
 }
 *{box-sizing:border-box}
@@ -21,11 +21,11 @@ body{margin:0;background:var(--creme);color:var(--cafe);font:400 17px/1.6 "DM Sa
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--brasa);outline-offset:3px;border-radius:6px}
-.previa{background:var(--cafe);color:#F6EFE3;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.previa{background:var(--cafe);color:#E4F5E6;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.01em}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 
 /* topo */
-header.topo{position:sticky;top:0;z-index:20;background:rgba(246,239,227,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--linha)}
+header.topo{position:sticky;top:0;z-index:20;background:rgba(228,245,230,.94);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid var(--linha)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .marca{font:900 22px/1 "Fraunces",serif;letter-spacing:-.02em;text-decoration:none}
 .marca small{display:block;font:500 11px/1 "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--cafe-2);margin-top:4px}
@@ -53,14 +53,14 @@ nav.menu a:hover::after,nav.menu a:focus-visible::after{right:0}
 .abertura{padding:56px 0 40px;position:relative;overflow:hidden}
 .abertura .wrap{display:grid;gap:36px;grid-template-columns:1.15fr .85fr;align-items:end}
 .selo-status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;background:var(--papel);border:1px solid var(--linha);padding:6px 12px;border-radius:999px}
-.selo-status i{width:9px;height:9px;border-radius:50%;background:#9a8b7d}
-.selo-status.aberto i{background:#2E8B4A;box-shadow:0 0 0 4px rgba(46,139,74,.18)}
+.selo-status i{width:9px;height:9px;border-radius:50%;background:#7D9A80}
+.selo-status.aberto i{background:#2E6B34;box-shadow:0 0 0 4px rgba(46,107,52,.18)}
 h1{font:900 clamp(42px,8vw,86px)/.95 "Fraunces",serif;letter-spacing:-.035em;margin:18px 0 18px}
 h1 em{font-style:italic;font-weight:500;color:var(--brasa)}
 .abertura p.lead{font-size:19px;max-width:30ch;color:var(--cafe-2);margin:0 0 26px}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .prato-arte{aspect-ratio:1/1;background:var(--papel);border:1px solid var(--linha);border-radius:50%;display:grid;place-items:center;position:relative}
-.prato-arte::before{content:"";position:absolute;inset:-14px;border:1px dashed #cdbba1;border-radius:50%}
+.prato-arte::before{content:"";position:absolute;inset:-14px;border:1px dashed #A1CDA5;border-radius:50%}
 .nota-google{margin-top:26px;font-size:14px;color:var(--cafe-2)}
 .nota-google b{color:var(--cafe);font-size:18px}
 @media (max-width:760px){.abertura{padding-top:28px}.abertura .wrap{grid-template-columns:1fr;gap:18px}.prato-arte{width:40%;max-width:180px;margin:0 0 0 auto;order:-1}.prato-arte::before{inset:-8px}h1{margin-top:10px}}
@@ -75,7 +75,7 @@ section{padding:72px 0}
 .titulo-secao{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
 h2{font:700 clamp(30px,5vw,48px)/1.05 "Fraunces",serif;letter-spacing:-.025em;margin:0}
 .etiqueta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--brasa)}
-.aviso-exemplo{font-size:13px;background:#FFF1CF;border:1px solid #EBD28E;color:#5a4410;padding:6px 10px;border-radius:8px}
+.aviso-exemplo{font-size:13px;background:#DCF2DE;border:1px solid #8CCD92;color:#163419;padding:6px 10px;border-radius:8px}
 .quadro{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
 .lista-pratos{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:8px 24px}
 .prato{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0;border-bottom:1px dashed var(--linha);align-items:start}
@@ -89,14 +89,14 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 "Fraunces",serif;letter-spacing:-.025em;ma
 .qtd output{min-width:18px;text-align:center;font-weight:700}
 .pedido{background:var(--cafe);color:var(--creme);border-radius:var(--raio);padding:26px;position:sticky;top:84px;align-self:start}
 .pedido h3{font:700 26px "Fraunces",serif;margin:0 0 6px}
-.pedido p{color:#d9c9b5;margin:0 0 16px;font-size:15px}
+.pedido p{color:#B5D9B9;margin:0 0 16px;font-size:15px}
 .pedido ul{list-style:none;padding:0;margin:0 0 16px;min-height:28px}
-.pedido li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(246,239,227,.15)}
+.pedido li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(228,245,230,.15)}
 .campo{display:block;margin:12px 0}
-.campo span{display:block;font-size:13px;margin-bottom:6px;color:#d9c9b5}
-.campo select,.campo input{width:100%;padding:12px;border-radius:10px;border:1px solid #6b5444;background:#4a372b;color:#fff;font:inherit}
+.campo span{display:block;font-size:13px;margin-bottom:6px;color:#B5D9B9}
+.campo select,.campo input{width:100%;padding:12px;border-radius:10px;border:1px solid #446B48;background:#2B4A2E;color:#fff;font:inherit}
 .pedido .btn{width:100%;justify-content:center;margin-top:8px}
-.pedido .vazio{color:#bfae99;font-size:14px}
+.pedido .vazio{color:#99BF9D;font-size:14px}
 @media (max-width:860px){.quadro{grid-template-columns:1fr}.pedido{position:static}}
 
 /* como funciona */
@@ -125,9 +125,9 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 "Fraunces",serif;letter-spacing:-.025em;ma
 .horas tr.hoje td{color:var(--brasa);font-weight:700}
 @media (max-width:760px){.onde{grid-template-columns:1fr}}
 
-footer{background:var(--cafe);color:#d9c9b5;padding:40px 0 90px;font-size:14px}
+footer{background:var(--cafe);color:#B5D9B9;padding:40px 0 90px;font-size:14px}
 footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;margin-bottom:6px}
-.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 30px rgba(59,42,32,.35)}
+.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 30px rgba(32,59,35,.35)}
 
 .revela{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .revela.visivel{opacity:1;transform:none}
@@ -137,6 +137,11 @@ footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;ma
   .revela{opacity:1;transform:none;transition:none}
   .btn,.qtd button{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -156,7 +161,7 @@ footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;ma
 
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#inicio">Cantina Mineira<small>Sete Lagoas · Centro</small></a>
+    <a class="marca com-logo" href="#inicio"><img class="logo-cliente" src="logo.jpg" alt="Logo Cantina Mineira · Almoço caseiro no Centro de Sete Lagoas" width="40" height="40"><div class="marca-texto">Cantina Mineira<small>Sete Lagoas · Centro</small></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="menu" id="menu" aria-label="Seções">
       <ul>
@@ -183,13 +188,13 @@ footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;ma
       </div>
       <div class="prato-arte" aria-hidden="true">
         <svg viewBox="0 0 200 200" width="78%">
-          <circle cx="100" cy="100" r="92" fill="#fff" stroke="#E3D6C2" stroke-width="2"/>
-          <circle cx="100" cy="100" r="70" fill="#FFFBF4" stroke="#E3D6C2"/>
-          <path d="M58 92c8-22 34-30 50-18 10-14 34-8 36 12 4 20-14 30-30 30H74c-14 0-20-12-16-24z" fill="#F1E3B8"/>
-          <g fill="#3B2A20"><circle cx="86" cy="88" r="3"/><circle cx="96" cy="94" r="3"/><circle cx="90" cy="100" r="3"/><circle cx="104" cy="86" r="3"/><circle cx="100" cy="102" r="3"/></g>
-          <path d="M110 108c6-10 26-10 30 2 2 10-8 16-18 16s-16-8-12-18z" fill="#B93A12"/>
-          <path d="M66 118c10 6 28 8 40 2" stroke="#2F5D3A" stroke-width="7" stroke-linecap="round" fill="none"/>
-          <path d="M74 122c8 3 18 3 26 0" stroke="#4C8A57" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <circle cx="100" cy="100" r="92" fill="#fff" stroke="#C2E3C5" stroke-width="2"/>
+          <circle cx="100" cy="100" r="70" fill="#F7FCF8" stroke="#C2E3C5"/>
+          <path d="M58 92c8-22 34-30 50-18 10-14 34-8 36 12 4 20-14 30-30 30H74c-14 0-20-12-16-24z" fill="#ADDCB2"/>
+          <g fill="#203B23"><circle cx="86" cy="88" r="3"/><circle cx="96" cy="94" r="3"/><circle cx="90" cy="100" r="3"/><circle cx="104" cy="86" r="3"/><circle cx="100" cy="102" r="3"/></g>
+          <path d="M110 108c6-10 26-10 30 2 2 10-8 16-18 16s-16-8-12-18z" fill="#B23A2E"/>
+          <path d="M66 118c10 6 28 8 40 2" stroke="#2F5D34" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M74 122c8 3 18 3 26 0" stroke="#46704A" stroke-width="5" stroke-linecap="round" fill="none"/>
         </svg>
       </div>
     </div>
@@ -298,7 +303,7 @@ footer strong{color:var(--creme);font:700 22px "Fraunces",serif;display:block;ma
 
 <footer>
   <div class="wrap">
-    <strong>Cantina Mineira</strong>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><strong>Cantina Mineira</strong>
     Rua Prof. Abeylard, 637b · Centro · Sete Lagoas · WhatsApp (31) 99956-4162
   </div>
 </footer>

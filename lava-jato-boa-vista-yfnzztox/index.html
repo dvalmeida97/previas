@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --pista:#0B3B2E; --pista-2:#12493A; --pista-3:#1C5C4A;
-  --espuma:#F6F7F2; --espuma-2:#E7EBE2;
-  --shampoo:#FF4FA3; --shampoo-2:#FF77B9;
-  --tinta:#06201A; --suave:#4A5C55; --claro:#CFE0D8;
+  --pista:#132933; --pista-2:#193542; --pista-3:#103563;
+  --espuma:#F6F7F2; --espuma-2:#E2E8EB;
+  --shampoo:#1299D9; --shampoo-2:#26ADED;
+  --tinta:#0A161C; --suave:#4A565C; --claro:#CFDBE0;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -77,7 +77,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--shampoo);color:var(--shampoo-
 .faixa span{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--claro)}
 .faixa b{font:800 22px/1.2 "Rubik";display:block;margin-top:4px}
 .luz{display:inline-block;width:12px;height:12px;border-radius:50%;background:#8a9a93;margin-right:8px;vertical-align:1px}
-.luz.on{background:#3BE08A;box-shadow:0 0 0 5px rgba(59,224,138,.22)}
+.luz.on{background:#3782DF;box-shadow:0 0 0 5px rgba(55,130,223,.22)}
 .luz.off{background:var(--shampoo)}
 @media (max-width:860px){
   .capa .heroi{grid-template-columns:1fr;padding-top:40px}
@@ -91,7 +91,7 @@ section{padding:72px 0}
 .num{font:800 15px "Rubik";color:var(--tinta);background:var(--shampoo);padding:4px 10px;grid-row:span 2;align-self:start}
 .titulo h2{font-size:clamp(30px,5vw,52px);line-height:1;text-transform:uppercase;font-weight:800}
 .titulo p{margin:0;color:var(--suave);max-width:58ch;grid-column:2}
-.exemplo{display:inline-block;font-size:14px;background:#FFE3F0;color:#6B0F3C;border:1.5px dashed #C2276F;padding:6px 12px;margin:0 0 18px}
+.exemplo{display:inline-block;font-size:14px;background:#EBF3F7;color:#020F15;border:1.5px dashed #0A577C;padding:6px 12px;margin:0 0 18px}
 
 /* 01 agendar: ticket */
 .agenda{display:grid;grid-template-columns:1.25fr .75fr;gap:0;align-items:stretch}
@@ -111,7 +111,7 @@ legend{font:700 13px "Work Sans";letter-spacing:.14em;text-transform:uppercase;m
 .campo input,.campo select{font:inherit;padding:12px 14px;border:2px solid var(--tinta);background:var(--espuma);color:var(--tinta);width:100%;min-width:0}
 .campo input:focus-visible,.campo select:focus-visible{outline:3px solid var(--shampoo);outline-offset:1px}
 .alerta{font-size:15px;padding:12px 14px;border-left:5px solid var(--pista);background:var(--espuma-2);margin:0}
-.alerta.ruim{border-color:#C2276F;background:#FFE3F0;color:#5A0B31}
+.alerta.ruim{border-color:#0A577C;background:#EBF3F7;color:#010A0E}
 .resumo{background:var(--pista);color:#fff;padding:28px;display:flex;flex-direction:column;gap:16px}
 .resumo h3{font-size:22px;text-transform:uppercase}
 .resumo pre{white-space:pre-wrap;font:500 15px/1.6 "Work Sans";margin:0;color:var(--claro);border-top:2px dashed var(--pista-3);padding-top:14px;flex:1}
@@ -125,10 +125,10 @@ legend{font:700 13px "Work Sans";letter-spacing:.14em;text-transform:uppercase;m
 .painel{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--tinta);background:#fff}
 .painel ul{list-style:none;margin:0;padding:8px 24px}
 .painel ul+ul{border-left:2px solid var(--tinta)}
-.painel li{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1.5px dashed #B8C4BE}
+.painel li{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1.5px dashed #B8C0C4}
 .painel li:last-child{border-bottom:0}
 .painel li b{font:700 18px "Rubik"}
-.painel li i{flex:1;border-bottom:2px dotted #B8C4BE;transform:translateY(-4px);min-width:14px}
+.painel li i{flex:1;border-bottom:2px dotted #B8C0C4;transform:translateY(-4px);min-width:14px}
 .painel li span{font-weight:700;white-space:nowrap}
 .painel li small{display:block;font-size:14px;color:var(--suave);font-weight:400}
 @media (max-width:720px){.painel{grid-template-columns:1fr}.painel ul+ul{border-left:0;border-top:2px solid var(--tinta)}.painel ul{padding:4px 18px}}
@@ -150,16 +150,16 @@ blockquote footer{font:500 14px "Work Sans";color:var(--suave);margin-top:10px;l
 .onde .end .obs{font-size:14px}
 .onde .end .btn{align-self:flex-start;margin-top:auto}
 .horas{list-style:none;margin:0;padding:0}
-.horas li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1.5px dashed #B8C4BE;font-size:17px}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1.5px dashed #B8C0C4;font-size:17px}
 .horas li:last-child{border-bottom:0}
 .horas li.hoje{font-weight:700}
-.horas li.hoje span:first-child::after{content:" · hoje";color:#C2276F}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#0A577C}
 #status-onde{font:800 24px "Rubik";margin:0 0 10px;text-transform:uppercase}
 @media (max-width:720px){.onde{grid-template-columns:1fr}.onde>div{padding:22px}}
 
 footer.rodape{background:var(--tinta);color:var(--claro);padding:36px 0 110px;font-size:14px}
 footer.rodape b{display:block;color:#fff;font:800 20px "Rubik";text-transform:uppercase;margin-bottom:6px}
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 20px rgba(6,32,26,.35)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 6px 20px rgba(10,22,28,.35)}
 @media (min-width:781px){.zap{display:none}}
 
 .surge{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
@@ -171,6 +171,11 @@ footer.rodape b{display:block;color:#fff;font:800 20px "Rubik";text-transform:up
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chips span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -190,10 +195,7 @@ footer.rodape b{display:block;color:#fff;font:800 20px "Rubik";text-transform:up
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Lava Jato Boa Vista, início">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="#FF4FA3"/><path d="M8 7h4v14M15 7h4v18M22 7h4v12" stroke="#06201A" stroke-width="3" fill="none"/></svg>
-      <span>Lava Jato<small>BOA VISTA · SETE LAGOAS</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Lava Jato Boa Vista, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Lava Jato Boa Vista" width="40" height="40"><div class="marca-texto"><span>Lava Jato<small>BOA VISTA · SETE LAGOAS</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#agendar">Agendar lavagem</a></li>
@@ -216,28 +218,28 @@ footer.rodape b{display:block;color:#fff;font:800 20px "Rubik";text-transform:up
         </div>
       </div>
       <svg class="tunel" viewBox="0 0 520 300" role="img" aria-label="Desenho de um carro passando pela cortina de lavagem">
-        <rect x="0" y="262" width="520" height="38" fill="#06201A"/>
-        <path d="M0 281h520" stroke="#1C5C4A" stroke-width="3" stroke-dasharray="26 18"/>
-        <path d="M150 30h220v12H150z" fill="#1C5C4A"/>
-        <path d="M156 42v220M364 42v220" stroke="#1C5C4A" stroke-width="10"/>
+        <rect x="0" y="262" width="520" height="38" fill="#0A161C"/>
+        <path d="M0 281h520" stroke="#103563" stroke-width="3" stroke-dasharray="26 18"/>
+        <path d="M150 30h220v12H150z" fill="#103563"/>
+        <path d="M156 42v220M364 42v220" stroke="#103563" stroke-width="10"/>
         <g class="carro">
           <path d="M120 236c0-14 8-24 22-26l40-8 34-30c8-7 18-10 28-10h76c12 0 22 5 30 13l28 27 34 6c16 3 26 14 26 30v12H120z" fill="#F6F7F2"/>
-          <path d="M228 180c4-4 10-6 16-6h28v30h-62zM284 174h22c8 0 14 3 19 8l20 22h-61z" fill="#0B3B2E"/>
-          <rect x="186" y="214" width="20" height="5" fill="#FF4FA3"/>
-          <circle cx="182" cy="246" r="22" fill="#06201A"/><circle cx="182" cy="246" r="9" fill="#CFE0D8"/>
-          <circle cx="352" cy="246" r="22" fill="#06201A"/><circle cx="352" cy="246" r="9" fill="#CFE0D8"/>
+          <path d="M228 180c4-4 10-6 16-6h28v30h-62zM284 174h22c8 0 14 3 19 8l20 22h-61z" fill="#132933"/>
+          <rect x="186" y="214" width="20" height="5" fill="#1299D9"/>
+          <circle cx="182" cy="246" r="22" fill="#0A161C"/><circle cx="182" cy="246" r="9" fill="#CFDBE0"/>
+          <circle cx="352" cy="246" r="22" fill="#0A161C"/><circle cx="352" cy="246" r="9" fill="#CFDBE0"/>
         </g>
         <g class="cortina" opacity=".9">
-          <rect x="172" y="42" width="14" height="150" fill="#FF4FA3"/>
-          <rect x="190" y="42" width="14" height="140" fill="#FF77B9"/>
-          <rect x="208" y="42" width="14" height="155" fill="#FF4FA3"/>
-          <rect x="226" y="42" width="14" height="138" fill="#FF77B9"/>
-          <rect x="280" y="42" width="14" height="150" fill="#FF77B9"/>
-          <rect x="298" y="42" width="14" height="142" fill="#FF4FA3"/>
-          <rect x="316" y="42" width="14" height="156" fill="#FF77B9"/>
-          <rect x="334" y="42" width="14" height="140" fill="#FF4FA3"/>
+          <rect x="172" y="42" width="14" height="150" fill="#1299D9"/>
+          <rect x="190" y="42" width="14" height="140" fill="#26ADED"/>
+          <rect x="208" y="42" width="14" height="155" fill="#1299D9"/>
+          <rect x="226" y="42" width="14" height="138" fill="#26ADED"/>
+          <rect x="280" y="42" width="14" height="150" fill="#26ADED"/>
+          <rect x="298" y="42" width="14" height="142" fill="#1299D9"/>
+          <rect x="316" y="42" width="14" height="156" fill="#26ADED"/>
+          <rect x="334" y="42" width="14" height="140" fill="#1299D9"/>
         </g>
-        <g fill="#CFE0D8">
+        <g fill="#CFDBE0">
           <circle class="gota" cx="255" cy="60" r="4"/><circle class="gota" cx="268" cy="70" r="3"/>
           <circle class="gota" cx="246" cy="78" r="3"/><circle class="gota" cx="262" cy="52" r="2.5"/>
         </g>
@@ -352,7 +354,7 @@ footer.rodape b{display:block;color:#fff;font:800 20px "Rubik";text-transform:up
   </section>
 </main>
 
-<footer class="rodape"><div class="wrap"><b>Lava Jato Boa Vista</b>R. Cel. Randolfo Simões · Boa Vista · Sete Lagoas - MG · 35700-102 · WhatsApp <a href="https://wa.me/5531984501410?text=Ol%C3%A1%2C%20Lava%20Jato%20Boa%20Vista!">(31) 98450-1410</a></div></footer>
+<footer class="rodape"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Lava Jato Boa Vista</b>R. Cel. Randolfo Simões · Boa Vista · Sete Lagoas - MG · 35700-102 · WhatsApp <a href="https://wa.me/5531984501410?text=Ol%C3%A1%2C%20Lava%20Jato%20Boa%20Vista!">(31) 98450-1410</a></div></footer>
 <a class="btn zap" href="https://wa.me/5531984501410?text=Ol%C3%A1%2C%20Lava%20Jato%20Boa%20Vista!%20Queria%20agendar%20uma%20lavagem." target="_blank" rel="noopener" aria-label="Falar com o Lava Jato Boa Vista no WhatsApp">WhatsApp</a>
 
 <script>

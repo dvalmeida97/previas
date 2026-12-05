@@ -11,14 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --linho:#ECE5D8; --papel:#F8F4EC; --tinta:#1B1E27; --suave:#585246;
-  --cobalto:#1E3DB8; --cobalto-esc:#162D8A; --cobalto-claro:#DCE2F6;
-  --linha:#CFC5B2; --fita:#E9C46A;
+  --linho:#ECD8DD; --papel:#FAF0F2; --tinta:#271B1E; --suave:#58464A;
+  --cobalto:#8D5160; --cobalto-esc:#915463; --cobalto-claro:#F3DFE4;
+  --linha:#CFB2B9; --fita:#DABEC5;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--linho);color:var(--tinta);font:400 16px/1.6 "Karla",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
-  background-image:repeating-linear-gradient(0deg,rgba(27,30,39,.018) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(27,30,39,.018) 0 1px,transparent 1px 3px)}
+  background-image:repeating-linear-gradient(0deg,rgba(39,27,30,.018) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(39,27,30,.018) 0 1px,transparent 1px 3px)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--cobalto);outline-offset:3px}
 .previa{background:var(--tinta);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
@@ -28,7 +28,7 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;margin:0
 .costura{height:0;border-top:2px dashed var(--cobalto);opacity:.75}
 
 /* topo */
-header{position:sticky;top:0;z-index:20;background:rgba(236,229,216,.96);border-bottom:1px solid var(--linha)}
+header{position:sticky;top:0;z-index:20;background:rgba(236,216,221,.96);border-bottom:1px solid var(--linha)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 24px/1 "Cormorant Garamond",serif}
 .marca em{font-style:italic;font-weight:300;color:var(--suave)}
@@ -50,7 +50,7 @@ nav a:hover{border-bottom-color:var(--cobalto);color:var(--cobalto)}
 .btn:hover{background:var(--cobalto-esc)}
 .btn:active{transform:translateY(2px)}
 .btn-lin{background:transparent;color:var(--tinta);border-color:var(--tinta)}
-.btn-lin::after{border-color:rgba(27,30,39,.35)}
+.btn-lin::after{border-color:rgba(39,27,30,.35)}
 .btn-lin:hover{background:var(--papel)}
 
 /* capa */
@@ -58,7 +58,7 @@ nav a:hover{border-bottom-color:var(--cobalto);color:var(--cobalto)}
 .capa-grade{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end}
 .capa h1{font-size:clamp(44px,8.4vw,104px);line-height:.92;letter-spacing:-.025em;margin:14px 0 22px}
 .capa h1 i{font-weight:500;color:var(--cobalto)}
-.capa .lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:#2d2f36}
+.capa .lead{font-size:18px;max-width:44ch;margin:0 0 26px;color:#362D2F}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .ficha{background:var(--papel);border:1px solid var(--linha);padding:22px 22px 18px;position:relative}
 .ficha::before{content:"";position:absolute;inset:8px;border:1.5px dashed var(--linha);pointer-events:none}
@@ -67,15 +67,15 @@ nav a:hover{border-bottom-color:var(--cobalto);color:var(--cobalto)}
 .ficha small{font-size:13px;color:var(--suave)}
 .nota{font:500 54px/1 "Cormorant Garamond",serif}
 .estado{font-weight:700;display:flex;align-items:center;gap:8px}
-.ponto{width:10px;height:10px;border-radius:50%;background:#9a9283;flex:none}
-.ponto.on{background:#1C7A44;box-shadow:0 0 0 4px rgba(28,122,68,.18)}
+.ponto{width:10px;height:10px;border-radius:50%;background:#9A8389;flex:none}
+.ponto.on{background:#8B505F;box-shadow:0 0 0 4px rgba(139,80,95,.18)}
 @media (max-width:860px){.capa-grade{grid-template-columns:1fr;gap:28px}}
 
 /* fita métrica */
-.fita{margin:44px 0 0;height:56px;background:var(--fita);border-block:1px solid #b8933c;overflow:hidden;position:relative}
+.fita{margin:44px 0 0;height:56px;background:var(--fita);border-block:1px solid #B7828F;overflow:hidden;position:relative}
 .fita svg{display:block;height:56px;width:100%}
-.fita .t{stroke:#2a2418;stroke-width:1}
-.fita text{font:700 10px "Karla",sans-serif;fill:#2a2418}
+.fita .t{stroke:#2A181C;stroke-width:1}
+.fita text{font:700 10px "Karla",sans-serif;fill:#2A181C}
 .agulha{position:absolute;right:8%;top:-6px;height:68px;width:auto}
 
 /* seções */
@@ -115,26 +115,26 @@ textarea{min-height:88px;resize:vertical}
 @media (max-width:860px){.mont{grid-template-columns:1fr}.etiqueta{position:static}}
 
 /* deixar e buscar */
-.agenda{background:var(--tinta);color:#F2EDE3}
-.agenda .cab p{color:#c9c2b3}
-.agenda .cab .num{color:#AFC0F5}
+.agenda{background:var(--tinta);color:#F2E3E7}
+.agenda .cab p{color:#C9B3B8}
+.agenda .cab .num{color:#F7F2F3}
 .ag-grade{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
 .ag-form{display:grid;gap:16px;grid-template-columns:1fr 1fr}
 .ag-form .cheio{grid-column:1/-1}
-.agenda .campo{color:#F2EDE3}
-.agenda input,.agenda select{background:#262a35;border-color:#4a4f5d;color:#fff;color-scheme:dark}
-.agenda input:focus,.agenda select:focus{border-color:#AFC0F5}
-.agenda :focus-visible{outline-color:#AFC0F5}
-.aviso{grid-column:1/-1;font-size:15px;padding:12px 14px;border:1.5px dashed #AFC0F5;color:#e6e9f7;min-height:48px}
-.aviso.alerta{border-color:var(--fita);color:#f6e3b3}
-.agenda .btn{background:#F2EDE3;color:var(--tinta);border-color:#F2EDE3}
-.agenda .btn::after{border-color:rgba(27,30,39,.35)}
+.agenda .campo{color:#F2E3E7}
+.agenda input,.agenda select{background:#35262A;border-color:#5D4A4F;color:#fff;color-scheme:dark}
+.agenda input:focus,.agenda select:focus{border-color:#F7F2F3}
+.agenda :focus-visible{outline-color:#F7F2F3}
+.aviso{grid-column:1/-1;font-size:15px;padding:12px 14px;border:1.5px dashed #F7F2F3;color:#F6E7EB;min-height:48px}
+.aviso.alerta{border-color:var(--fita);color:#F9F5F6}
+.agenda .btn{background:#F2E3E7;color:var(--tinta);border-color:#F2E3E7}
+.agenda .btn::after{border-color:rgba(39,27,30,.35)}
 .agenda .btn:hover{background:#fff}
 .passos{list-style:none;margin:0;padding:0;counter-reset:p}
-.passos li{counter-increment:p;padding:16px 0 16px 54px;border-bottom:1px dashed #4a4f5d;position:relative}
-.passos li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:10px;font:300 italic 34px "Cormorant Garamond",serif;color:#AFC0F5}
+.passos li{counter-increment:p;padding:16px 0 16px 54px;border-bottom:1px dashed #5D4A4F;position:relative}
+.passos li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:10px;font:300 italic 34px "Cormorant Garamond",serif;color:#F7F2F3}
 .passos b{display:block;font-size:17px}
-.passos span{color:#c9c2b3;font-size:15px}
+.passos span{color:#C9B3B8;font-size:15px}
 @media (max-width:860px){.ag-grade{grid-template-columns:1fr}}
 @media (max-width:480px){.ag-form{grid-template-columns:1fr}}
 
@@ -152,7 +152,7 @@ textarea{min-height:88px;resize:vertical}
 
 footer{padding:40px 0 110px;font-size:14px;color:var(--suave);border-top:1px solid var(--linha)}
 footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tinta)}
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 6px 18px rgba(27,30,39,.25)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 6px 18px rgba(39,27,30,.25)}
 @media (max-width:760px){.zap{display:inline-flex}}
 
 /* movimento */
@@ -166,6 +166,11 @@ footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tint
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chip label,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -185,10 +190,7 @@ footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tint
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#1B1E27" stroke-width="1.5"/><circle cx="11" cy="11" r="1.8" fill="#1E3DB8"/><circle cx="19" cy="11" r="1.8" fill="#1E3DB8"/><circle cx="11" cy="19" r="1.8" fill="#1E3DB8"/><circle cx="19" cy="19" r="1.8" fill="#1E3DB8"/><path d="M11 11L19 19M19 11L11 19" stroke="#1E3DB8" stroke-width="1.2"/></svg>
-      <span>Ponto Firme <em>ateliê</em></span>
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Ponto Firme ateliê · Ajustes e consertos de roupas no Centro de Sete Lagoas" width="40" height="40"><div class="marca-texto"><span>Ponto Firme <em>ateliê</em></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#orcamento">Pedir valor</a></li>
@@ -218,7 +220,7 @@ footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tint
     </div>
     <div class="fita" aria-hidden="true">
       <svg id="fita-svg" preserveAspectRatio="xMinYMid slice"></svg>
-      <svg class="agulha" viewBox="0 0 40 68"><path d="M30 2 L12 62" stroke="#1B1E27" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="28.6" cy="7" rx="1.6" ry="3.6" transform="rotate(18 28.6 7)" fill="#E9C46A" stroke="#1B1E27" stroke-width="1.2"/><path class="linha-viva" d="M28 8 C 8 20, 40 38, 2 66" fill="none" stroke="#1E3DB8" stroke-width="1.8"/></svg>
+      <svg class="agulha" viewBox="0 0 40 68"><path d="M30 2 L12 62" stroke="#271B1E" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="28.6" cy="7" rx="1.6" ry="3.6" transform="rotate(18 28.6 7)" fill="#DABEC5" stroke="#271B1E" stroke-width="1.2"/><path class="linha-viva" d="M28 8 C 8 20, 40 38, 2 66" fill="none" stroke="#8D5160" stroke-width="1.8"/></svg>
     </div>
   </div>
 
@@ -316,11 +318,11 @@ footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tint
           <h3>R. Benedito Valadares, 179</h3>
           <p style="margin:0">Centro · Sete Lagoas · MG</p>
           <svg class="mapa-art" width="360" height="110" viewBox="0 0 360 110" aria-hidden="true">
-            <path d="M0 70 H360" stroke="#CFC5B2" stroke-width="14"/>
-            <path d="M120 0 V110 M260 0 V110" stroke="#CFC5B2" stroke-width="10"/>
-            <path d="M10 40 C 80 40, 120 70, 190 70" fill="none" stroke="#1E3DB8" stroke-width="2" stroke-dasharray="6 6"/>
-            <circle cx="190" cy="70" r="9" fill="#1E3DB8"/><circle cx="190" cy="70" r="3.5" fill="#F8F4EC"/>
-            <text x="204" y="56" font-family="Karla, sans-serif" font-size="12" font-weight="700" fill="#1B1E27">179</text>
+            <path d="M0 70 H360" stroke="#CFB2B9" stroke-width="14"/>
+            <path d="M120 0 V110 M260 0 V110" stroke="#CFB2B9" stroke-width="10"/>
+            <path d="M10 40 C 80 40, 120 70, 190 70" fill="none" stroke="#8D5160" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="190" cy="70" r="9" fill="#8D5160"/><circle cx="190" cy="70" r="3.5" fill="#FAF0F2"/>
+            <text x="204" y="56" font-family="Karla, sans-serif" font-size="12" font-weight="700" fill="#271B1E">179</text>
           </svg>
           <div class="acoes">
             <a class="btn" href="https://www.google.com/maps/search/?api=1&query=R.+Benedito+Valadares%2C+179+-+Centro%2C+Sete+Lagoas+-+MG" target="_blank" rel="noopener">Abrir no mapa</a>
@@ -341,7 +343,7 @@ footer b{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--tint
   </section>
 </main>
 
-<footer><div class="wrap"><b>Ponto Firme ateliê</b>Ajustes e consertos de roupas · R. Benedito Valadares, 179 · Centro · Sete Lagoas · MG · WhatsApp (31) 99930-4279</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Ponto Firme ateliê</b>Ajustes e consertos de roupas · R. Benedito Valadares, 179 · Centro · Sete Lagoas · MG · WhatsApp (31) 99930-4279</div></footer>
 <a class="btn zap" id="zap-fixo" href="https://wa.me/5531999304279" target="_blank" rel="noopener" aria-label="Falar com o Ponto Firme ateliê no WhatsApp">WhatsApp</a>
 
 <script>

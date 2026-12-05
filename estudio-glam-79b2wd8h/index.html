@@ -11,9 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --onix:#0E0D0C; --onix-2:#191715; --onix-3:#24211D; --linha:#3B352D;
-  --champanhe:#E9D7B0; --champanhe-2:#C9B48A; --texto:#F1E9DA; --suave:#B9AD98;
-  --magenta:#B8105F; --magenta-2:#D01C70;
+  --onix:#0E0D0C; --onix-2:#191715; --onix-3:#24211D; --linha:#3B3A2D;
+  --champanhe:#F2EFE8; --champanhe-2:#D9D0BB; --texto:#F1F0DA; --suave:#B9B798;
+  --magenta:#5C5B47; --magenta-2:#706F57;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -44,7 +44,7 @@ nav a:hover,nav a:focus-visible{color:var(--champanhe);border-color:var(--champa
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--magenta);color:#fff;font:700 15px "Urbanist";letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:1px solid var(--magenta);border-radius:2px;cursor:pointer;transition:background .2s,transform .12s,box-shadow .2s}
-.btn:hover{background:var(--magenta-2);box-shadow:0 0 0 4px rgba(184,16,95,.25)}
+.btn:hover{background:var(--magenta-2);box-shadow:0 0 0 4px rgba(92,91,71,.25)}
 .btn:active{transform:translateY(2px)}
 .btn-linha{background:transparent;color:var(--champanhe);border-color:var(--champanhe)}
 .btn-linha:hover{background:var(--champanhe);color:var(--onix);box-shadow:none}
@@ -72,7 +72,7 @@ nav a:hover,nav a:focus-visible{color:var(--champanhe);border-color:var(--champa
 .status b{display:block;font:400 30px/1.1 "Italiana",serif;color:var(--texto);margin:2px 0 4px}
 .status small{color:var(--suave);font-size:14px}
 .ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--suave);margin-right:8px;vertical-align:middle}
-.ponto.on{background:#3DD68C;box-shadow:0 0 0 4px rgba(61,214,140,.18)}
+.ponto.on{background:#868568;box-shadow:0 0 0 4px rgba(134,133,104,.18)}
 .nota{padding:22px 0 26px 32px;border-top:1px solid var(--linha);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .nota b{font:400 64px/1 "Italiana",serif;color:var(--champanhe)}
 .nota small{color:var(--suave);font-size:14px;line-height:1.4}
@@ -131,7 +131,7 @@ select:focus,input:focus{border-color:var(--champanhe);outline:none}
 .chip span:hover{border-color:var(--champanhe-2)}
 .outra{margin-top:14px;display:grid;gap:6px;max-width:280px}
 .outra label{font-size:14px;color:var(--suave)}
-.erro{color:#FF9CC4;font-size:14px;min-height:1.4em;margin:6px 0 0}
+.erro{color:#C4C3B2;font-size:14px;min-height:1.4em;margin:6px 0 0}
 .dupla{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media (max-width:860px){.agenda-grid{grid-template-columns:1fr;gap:36px}}
 @media (max-width:520px){.dupla{grid-template-columns:1fr}}
@@ -163,6 +163,11 @@ footer b{display:block;font:400 28px "Italiana",serif;color:var(--champanhe);let
   .surge{opacity:1;transform:none;transition:none}
   .btn,.menu-serv li,.chip span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -186,10 +191,7 @@ footer b{display:block;font:400 28px "Italiana",serif;color:var(--champanhe);let
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><use href="#estrela" fill="#E9D7B0"/></svg>
-      Estúdio Glam
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Estúdio Glam · Salão de beleza no Centro de Matozinhos" width="40" height="40"><div class="marca-texto">Estúdio Glam</div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#servicos">Serviços</a></li>
@@ -213,18 +215,18 @@ footer b{display:block;font:400 28px "Italiana",serif;color:var(--champanhe);let
     <div class="hero-lado">
       <div class="espelho" aria-hidden="true">
         <svg viewBox="0 0 240 300">
-          <ellipse cx="120" cy="140" rx="82" ry="112" fill="none" stroke="#E9D7B0" stroke-width="1.5"/>
-          <ellipse cx="120" cy="140" rx="70" ry="99" fill="#191715" stroke="#3B352D"/>
-          <g fill="#E9D7B0" opacity=".85">
+          <ellipse cx="120" cy="140" rx="82" ry="112" fill="none" stroke="#F2EFE8" stroke-width="1.5"/>
+          <ellipse cx="120" cy="140" rx="70" ry="99" fill="#191715" stroke="#3B3A2D"/>
+          <g fill="#F2EFE8" opacity=".85">
             <circle cx="120" cy="18" r="4"/><circle cx="64" cy="35" r="4"/><circle cx="176" cy="35" r="4"/>
             <circle cx="40" cy="90" r="4"/><circle cx="200" cy="90" r="4"/><circle cx="33" cy="150" r="4"/><circle cx="207" cy="150" r="4"/>
             <circle cx="44" cy="208" r="4"/><circle cx="196" cy="208" r="4"/>
           </g>
-          <path d="M120 252 L120 284 M86 288 L154 288" stroke="#E9D7B0" stroke-width="1.5"/>
-          <path d="M78 92 Q92 70 116 64" fill="none" stroke="#E9D7B0" stroke-width="1" opacity=".45"/>
-          <g class="brilho" transform="translate(150 118) scale(1.6)"><use href="#estrela" class="pisca" fill="#E9D7B0"/></g>
-          <g class="brilho" transform="translate(96 176) scale(.9)"><use href="#estrela" class="pisca d2" fill="#E9D7B0"/></g>
-          <g class="brilho" transform="translate(218 40) scale(.8)"><use href="#estrela" class="pisca d3" fill="#E9D7B0"/></g>
+          <path d="M120 252 L120 284 M86 288 L154 288" stroke="#F2EFE8" stroke-width="1.5"/>
+          <path d="M78 92 Q92 70 116 64" fill="none" stroke="#F2EFE8" stroke-width="1" opacity=".45"/>
+          <g class="brilho" transform="translate(150 118) scale(1.6)"><use href="#estrela" class="pisca" fill="#F2EFE8"/></g>
+          <g class="brilho" transform="translate(96 176) scale(.9)"><use href="#estrela" class="pisca d2" fill="#F2EFE8"/></g>
+          <g class="brilho" transform="translate(218 40) scale(.8)"><use href="#estrela" class="pisca d3" fill="#F2EFE8"/></g>
         </svg>
       </div>
       <div class="status">
@@ -341,7 +343,7 @@ footer b{display:block;font:400 28px "Italiana",serif;color:var(--champanhe);let
   </section>
 </main>
 
-<footer><div class="wrap"><b>Estúdio Glam</b>R. Cândido de Fonseca Sobrinho, 202 · Centro · Matozinhos - MG · <a href="https://wa.me/5531973635865?text=Ol%C3%A1%2C%20Est%C3%BAdio%20Glam!" target="_blank" rel="noopener">WhatsApp (31) 97363-5865</a> · <a href="https://www.instagram.com/estudioglam_oficial" target="_blank" rel="noopener">@estudioglam_oficial</a></div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Estúdio Glam</b>R. Cândido de Fonseca Sobrinho, 202 · Centro · Matozinhos - MG · <a href="https://wa.me/5531973635865?text=Ol%C3%A1%2C%20Est%C3%BAdio%20Glam!" target="_blank" rel="noopener">WhatsApp (31) 97363-5865</a> · <a href="https://www.instagram.com/estudioglam_oficial" target="_blank" rel="noopener">@estudioglam_oficial</a></div></footer>
 <a class="btn zap" href="https://wa.me/5531973635865?text=Ol%C3%A1%2C%20Est%C3%BAdio%20Glam!%20Queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar com o Estúdio Glam no WhatsApp">WhatsApp</a>
 
 <script>

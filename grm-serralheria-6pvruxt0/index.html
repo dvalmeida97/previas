@@ -13,7 +13,7 @@
 :root{
   --cimento:#E7E4DE; --cimento-2:#D8D4CC; --chapa:#F4F2EE;
   --aco:#1E1C1A; --aco-2:#2B2825; --aco-3:#3A3632;
-  --oxido:#F26B21; --oxido-hover:#FF8A45; --ferrugem:#A63D0A;
+  --oxido:#C47937; --oxido-hover:#D2935C; --ferrugem:#7E4A1E;
   --texto:#1E1C1A; --suave:#57524C; --claro:#C9C3BA; --risco:#B9B3A9;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
 }
@@ -75,7 +75,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--oxido);color:var(--oxido-hove
 .cota{stroke:var(--claro);stroke-width:1}
 .cota-txt{fill:var(--claro);font:500 12px var(--mono)}
 .solda circle{fill:var(--oxido)}
-.faisca{fill:#FFC79E;animation:faisca 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.faisca{fill:#DDB894;animation:faisca 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
 .faisca:nth-of-type(2){animation-delay:.3s}.faisca:nth-of-type(3){animation-delay:.7s}.faisca:nth-of-type(4){animation-delay:1.1s}.faisca:nth-of-type(5){animation-delay:.5s}
 @keyframes faisca{0%{opacity:0;transform:translate(0,0) scale(1)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3)}}
 .brilho{animation:brilho 1.6s ease-in-out infinite}
@@ -225,6 +225,11 @@ footer a{color:var(--chapa)}
   .surge{opacity:1;transform:none;transition:none}
   .btn,.abas button,nav a,.chips span{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -244,10 +249,7 @@ footer a{color:var(--chapa)}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="GRM Serralheria, início">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="2" width="30" height="30" fill="none" stroke="#F4F2EE" stroke-width="2.5"/><path d="M9 2v30M17 2v30M25 2v30" stroke="#F4F2EE" stroke-width="2"/><path d="M2 17h30" stroke="#F26B21" stroke-width="3"/></svg>
-      <div><b>GRM</b><br><span>Serralheria e móveis industriais</span></div>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="GRM Serralheria, início"><img class="logo-cliente" src="logo.jpg" alt="Logo GRM Serralheria" width="40" height="40"><div class="marca-texto"><div><b>GRM</b><br><span>Serralheria e móveis industriais</span></div></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#trabalhos">O que fazemos</a></li>
@@ -290,7 +292,7 @@ footer a{color:var(--chapa)}
           <circle cx="90" cy="310" r="10" fill="#1E1C1A" stroke="#F4F2EE" stroke-width="3"/><circle cx="330" cy="310" r="10" fill="#1E1C1A" stroke="#F4F2EE" stroke-width="3"/>
           <!-- cordão de solda -->
           <g class="solda"><circle cx="172" cy="110" r="4"/><circle cx="177" cy="110" r="4"/><circle cx="182" cy="110" r="4"/><circle cx="187" cy="110" r="4"/><circle cx="192" cy="110" r="4" class="brilho"/></g>
-          <circle cx="196" cy="110" r="7" fill="#FFE2CC" class="brilho"/>
+          <circle cx="196" cy="110" r="7" fill="#F1E2D3" class="brilho"/>
           <circle class="faisca" cx="196" cy="110" r="2.5" style="--dx:30px;--dy:-38px"/>
           <circle class="faisca" cx="196" cy="110" r="2" style="--dx:-26px;--dy:-30px"/>
           <circle class="faisca" cx="196" cy="110" r="2.5" style="--dx:42px;--dy:-12px"/>
@@ -495,7 +497,7 @@ footer a{color:var(--chapa)}
               <path d="M0 40h400M0 112h400M90 0v150M250 0v150M330 0v150" stroke="#D8D4CC" stroke-width="14"/>
               <path d="M0 76h400" stroke="#1E1C1A" stroke-width="16"/>
               <path d="M0 76h400" stroke="#F4F2EE" stroke-width="1.5" stroke-dasharray="10 8"/>
-              <rect x="186" y="44" width="28" height="22" fill="#F26B21" stroke="#1E1C1A" stroke-width="2"/>
+              <rect x="186" y="44" width="28" height="22" fill="#C47937" stroke="#1E1C1A" stroke-width="2"/>
               <text x="222" y="60" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#1E1C1A">GRM · 1270</text>
               <text x="12" y="104" font-family="IBM Plex Mono, monospace" font-size="11" fill="#57524C">R. CEL. ANTÔNIO ANDRADE</text>
             </svg>
@@ -521,7 +523,7 @@ footer a{color:var(--chapa)}
 
 <footer>
   <div class="wrap">
-    <b>GRM Serralheria e Móveis Industriais</b>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>GRM Serralheria e Móveis Industriais</b>
     R. Cel. Antônio Andrade, 1270 · São Geraldo · Sete Lagoas · MG<br>
     WhatsApp <a href="https://wa.me/5531971684797?text=Ol%C3%A1%2C%20GRM%20Serralheria!" target="_blank" rel="noopener">(31) 97168-4797</a> · Seg a qui 7h30–18h · Sex 7h30–17h
   </div>

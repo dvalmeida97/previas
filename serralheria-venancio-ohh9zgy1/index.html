@@ -11,18 +11,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --noite:#101A22; --noite-2:#17252F; --linha:#2A3B47;
-  --cal:#EDEAE3; --cal-2:#E2DED4; --tinta:#101A22;
-  --latao:#D4A24C; --latao-claro:#E5BC6E;
-  --suave:#A9B3BA; --suave-escuro:#4A5560;
-  --foco:#D4A24C;
+  --noite:#101922; --noite-2:#17232F; --linha:#2A3847;
+  --cal:#E3E8ED; --cal-2:#D4DBE2; --tinta:#101922;
+  --latao:#E07A2E; --latao-claro:#E7965A;
+  --suave:#A9B2BA; --suave-escuro:#4A5560;
+  --foco:#E07A2E;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--noite);color:var(--cal);font:400 16px/1.6 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--foco);outline-offset:3px}
-.claro{--foco:#101A22;background:var(--cal);color:var(--tinta)}
+.claro{--foco:#101922;background:var(--cal);color:var(--tinta)}
 .previa{background:var(--latao);color:var(--tinta);font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
 .wrap{width:min(1160px,100% - 32px);margin-inline:auto}
 h1,h2,h3{font-family:"Syne",sans-serif;margin:0}
@@ -50,7 +50,7 @@ nav a:hover{border-color:var(--latao);color:#fff}
 .btn:hover{background:var(--latao-claro)}
 .btn:active{transform:translateY(2px)}
 .btn-linha{background:transparent;color:inherit;clip-path:none;border:1.5px solid currentColor}
-.btn-linha:hover{background:rgba(212,162,76,.12)}
+.btn-linha:hover{background:rgba(224,122,46,.12)}
 .claro .btn-linha:hover{background:var(--cal-2)}
 .btn .seta{transition:transform .2s}
 .btn:hover .seta{transform:translateX(3px)}
@@ -62,7 +62,7 @@ nav a:hover{border-color:var(--latao);color:#fff}
 .selo::before{content:"";width:34px;height:2px;background:var(--latao)}
 .capa h1{font-weight:800;font-size:clamp(40px,7.4vw,92px);line-height:.95;letter-spacing:-.03em;margin-bottom:24px}
 .capa h1 em{font-style:normal;color:var(--latao)}
-.capa .lead{font-size:18px;max-width:44ch;color:#CDD3D7;margin:0 0 30px}
+.capa .lead{font-size:18px;max-width:44ch;color:#CDD2D7;margin:0 0 30px}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .portao{width:100%;max-width:440px;height:auto;display:block;margin-left:auto}
 .portao .tr{fill:none;stroke:var(--latao);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -77,8 +77,8 @@ nav a:hover{border-color:var(--latao);color:#fff}
 .plaqueta{padding:26px 26px 30px 0;position:relative}
 .plaqueta+.plaqueta{border-left:1px solid var(--linha);padding-left:26px}
 .rotulo{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--suave);display:flex;align-items:center;gap:8px}
-.luz{width:10px;height:10px;border-radius:50%;background:#6B7780}
-.luz.on{background:#4FC27A;box-shadow:0 0 0 4px rgba(79,194,122,.22)}
+.luz{width:10px;height:10px;border-radius:50%;background:#6B7680}
+.luz.on{background:#3A3F44;box-shadow:0 0 0 4px rgba(58,63,68,.22)}
 .plaqueta b{display:block;font:700 clamp(24px,3.2vw,34px)/1.1 "Syne";margin:10px 0 6px;letter-spacing:-.01em}
 .plaqueta span.sub{color:var(--suave);font-size:15px}
 .nota b{font-size:clamp(40px,5vw,56px)}
@@ -115,7 +115,7 @@ h2{font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-
 .form label,.form fieldset{display:grid;gap:7px;font-size:14px;font-weight:600}
 .form fieldset{border:0;padding:0;margin:0}
 .form legend{padding:0;margin-bottom:7px}
-.form input,.form select,.form textarea{font:400 16px "Public Sans";padding:12px 14px;border:1.5px solid #9AA3AA;background:var(--cal);color:var(--tinta);border-radius:0;width:100%;min-width:0}
+.form input,.form select,.form textarea{font:400 16px "Public Sans";padding:12px 14px;border:1.5px solid #9AA2AA;background:var(--cal);color:var(--tinta);border-radius:0;width:100%;min-width:0}
 .form input:focus,.form select:focus,.form textarea:focus{outline:3px solid var(--tinta);outline-offset:0;border-color:var(--tinta)}
 .form textarea{min-height:84px;resize:vertical}
 .cheio{grid-column:1/-1}
@@ -130,7 +130,7 @@ h2{font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-
 .check{display:flex!important;grid-template-columns:none;align-items:flex-start;gap:10px;font-weight:500!important}
 .check input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--tinta);flex:none}
 .nota-form{font-size:13px;color:var(--suave-escuro);margin:0}
-.previa-msg{background:var(--cal);border-left:4px solid var(--latao);padding:12px 14px;font-size:14px;white-space:pre-line;color:#2B3640;margin:0}
+.previa-msg{background:var(--cal);border-left:4px solid var(--latao);padding:12px 14px;font-size:14px;white-space:pre-line;color:#2B3540;margin:0}
 @media (max-width:860px){.orc{grid-template-columns:1fr}}
 @media (max-width:520px){.form{grid-template-columns:1fr;padding:20px}}
 
@@ -141,7 +141,7 @@ h2{font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-
 .lista .ico{width:56px;height:56px}
 .lista .ico *{fill:none;stroke:var(--latao);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .lista h3{font-size:clamp(22px,3vw,30px);font-weight:700;letter-spacing:-.01em}
-.lista p{margin:4px 0 0;color:#C4CBD0;max-width:56ch}
+.lista p{margin:4px 0 0;color:#C4CAD0;max-width:56ch}
 .lista button{background:none;border:1.5px solid var(--cal);color:var(--cal);font:600 14px "Public Sans";padding:10px 16px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
 .lista button:hover{background:var(--latao);border-color:var(--latao);color:var(--tinta)}
 .lista button:active{transform:scale(.97)}
@@ -189,6 +189,11 @@ footer.rod b{display:block;color:var(--cal);font:800 20px "Syne";text-transform:
   .surge{opacity:1;transform:none;transition:none}
   .btn,.btn .seta,.lista li,.lista button,nav a,.tipos label{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -208,10 +213,7 @@ footer.rod b{display:block;color:var(--cal);font:800 20px "Syne";text-transform:
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Serralheria Venâncio, início">
-      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1.5" y="1.5" width="35" height="35" fill="none" stroke="#D4A24C" stroke-width="2"/><path d="M9 9 L19 29 L29 9" fill="none" stroke="#EDEAE3" stroke-width="3" stroke-linejoin="miter"/><path d="M19 4v4M9 4v3M29 4v3" stroke="#D4A24C" stroke-width="2"/></svg>
-      <span>Venâncio<small>Serralheria</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Serralheria Venâncio, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Serralheria Venâncio" width="40" height="40"><div class="marca-texto"><span>Venâncio<small>Serralheria</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#orcamento">Pedir orçamento</a></li>
@@ -391,8 +393,8 @@ footer.rod b{display:block;color:var(--cal);font:800 20px "Syne";text-transform:
           <h3>Rua Felipe dos Santos, 354a</h3>
           <p class="endereco">Papavento · Sete Lagoas · MG<br><span style="color:var(--suave);font-size:15px">CEP 35700-482</span></p>
           <svg class="mapa-svg" viewBox="0 0 400 120" aria-hidden="true">
-            <path d="M0 80 H400 M120 0 V120 M300 0 V120 M0 20 L400 60" stroke="#2A3B47" stroke-width="10" fill="none"/>
-            <circle cx="210" cy="80" r="14" fill="#D4A24C"/><circle cx="210" cy="80" r="5" fill="#101A22"/>
+            <path d="M0 80 H400 M120 0 V120 M300 0 V120 M0 20 L400 60" stroke="#2A3847" stroke-width="10" fill="none"/>
+            <circle cx="210" cy="80" r="14" fill="#E07A2E"/><circle cx="210" cy="80" r="5" fill="#101922"/>
           </svg>
           <div class="acoes">
             <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Serralheria%20Ven%C3%A2ncio%2C%20R.%20Felipe%20dos%20Santos%2C%20354a%2C%20Papavento%2C%20Sete%20Lagoas%20-%20MG%2C%2035700-482" target="_blank" rel="noopener">Abrir no mapa <span class="seta" aria-hidden="true">→</span></a>
@@ -404,7 +406,7 @@ footer.rod b{display:block;color:var(--cal);font:800 20px "Syne";text-transform:
   </section>
 </main>
 
-<footer class="rod"><div class="wrap"><b>Serralheria Venâncio</b>R. Felipe dos Santos, 354a · Papavento · Sete Lagoas - MG · 35700-482 · WhatsApp <a href="https://wa.me/5531988548628?text=Ol%C3%A1%2C%20Serralheria%20Ven%C3%A2ncio!" target="_blank" rel="noopener">(31) 98854-8628</a></div></footer>
+<footer class="rod"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Serralheria Venâncio</b>R. Felipe dos Santos, 354a · Papavento · Sete Lagoas - MG · 35700-482 · WhatsApp <a href="https://wa.me/5531988548628?text=Ol%C3%A1%2C%20Serralheria%20Ven%C3%A2ncio!" target="_blank" rel="noopener">(31) 98854-8628</a></div></footer>
 <a class="btn zap" href="https://wa.me/5531988548628?text=Ol%C3%A1%2C%20Serralheria%20Ven%C3%A2ncio!%20Queria%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar com a Serralheria Venâncio no WhatsApp">WhatsApp</a>
 
 <script>

@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --mata:#12241A; --mata-2:#1B3325; --mata-3:#2A4634; --linha-esc:#35523F;
-  --areia:#E9DEC6; --areia-2:#DCCDAE; --papel:#F5EFE2;
-  --trilha:#D7381E; --trilha-hover:#B92C14; --trilha-texto:#A3260F;
-  --claro:#C3CCB8; --texto:#12241A; --suave:#4D5A4F;
+  --mata:#100C08; --mata-2:#33271B; --mata-3:#46382A; --linha-esc:#524435;
+  --areia:#F9F5F0; --areia-2:#DCC5AE; --papel:#F4ECE3;
+  --trilha:#9C632B; --trilha-hover:#C37C35; --trilha-texto:#7E5022;
+  --claro:#F7F4F3; --texto:#100C08; --suave:#4D5A4F;
   --tit:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
 }
 *{box-sizing:border-box}
@@ -22,7 +22,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--mata);color:var(--areia);font:400 17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 img,svg{max-width:100%}
-:focus-visible{outline:3px solid #F2B84B;outline-offset:3px}
+:focus-visible{outline:3px solid #7E7E7E;outline-offset:3px}
 .previa{background:var(--areia);color:var(--mata);font-size:13px;text-align:center;padding:8px 16px;font-weight:700}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 .tit{font-family:var(--tit);font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.9;margin:0}
@@ -61,7 +61,7 @@ nav a:hover{border-color:var(--linha-esc);background:var(--mata-2)}
 /* hero */
 .hero{position:relative;overflow:hidden;padding:56px 0 0}
 .topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.topo use{fill:none;stroke:#2C4A36;stroke-width:1.2}
+.topo use{fill:none;stroke:#4A3B2C;stroke-width:1.2}
 .topo .rota{fill:none;stroke:var(--trilha);stroke-width:3;stroke-dasharray:2 12;stroke-linecap:round}
 .topo .wp{fill:var(--trilha)}
 .anda{animation:anda 3s linear infinite}
@@ -83,7 +83,7 @@ nav a:hover{border-color:var(--linha-esc);background:var(--mata-2)}
 .placa .val{font:900 34px/1 var(--tit);text-transform:uppercase;text-align:right}
 .status{display:flex;align-items:center;gap:10px;font:900 30px/1 var(--tit);text-transform:uppercase}
 .luz{width:14px;height:14px;border-radius:50%;background:#8B8B80;flex:none}
-.luz.on{background:#1E8A47;box-shadow:0 0 0 5px rgba(30,138,71,.22)}
+.luz.on{background:#333333;box-shadow:0 0 0 5px rgba(51,51,51,.22)}
 .placa small{display:block;font-size:14px;color:var(--suave);margin-top:4px}
 .nota-n{font:900 64px/.85 var(--tit)}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:32px}}
@@ -113,7 +113,7 @@ h2.tit{font-size:clamp(46px,7.5vw,92px)}
 .lista{list-style:none;margin:20px 0 0;padding:0;border-top:2px solid var(--mata)}
 .lista li{border-bottom:1px solid var(--areia-2)}
 .lista button{width:100%;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;text-align:left;background:none;border:0;padding:13px 4px;font:inherit;color:var(--texto);cursor:pointer;transition:background .15s,padding .15s}
-.lista button:hover{background:#EFE5CF;padding-left:10px}
+.lista button:hover{background:#EDDFD1;padding-left:10px}
 .lista .num{font:900 24px var(--tit);color:var(--suave)}
 .lista .nome{font:800 28px/1 var(--tit);text-transform:uppercase}
 .lista .marca-x{width:28px;height:28px;border:2px solid var(--mata);display:grid;place-items:center;font-weight:700}
@@ -200,6 +200,11 @@ footer b{display:block;color:var(--areia);font:900 30px var(--tit);text-transfor
   .surge{opacity:1;transform:none;transition:none}
   .btn,.btn .seta,.lista button,.barra{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -219,10 +224,7 @@ footer b{display:block;color:var(--areia);font:900 30px var(--tit);text-transfor
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Sete Trilhas Aventura, início">
-      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M2 32 L14 12 L20 21 L25 14 L36 32Z" fill="#E9DEC6"/><path d="M4 35 C12 29 18 36 26 30 S34 27 37 25" fill="none" stroke="#D7381E" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 5"/></svg>
-      <span>Sete Trilhas<small>Aventura</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Sete Trilhas Aventura, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Sete Trilhas Aventura" width="40" height="40"><div class="marca-texto"><span>Sete Trilhas<small>Aventura</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#tem-isso">Tem isso?</a></li>
@@ -243,7 +245,7 @@ footer b{display:block;color:var(--areia);font:900 30px var(--tit);text-transfor
         <use href="#curva" transform="scale(.5)"/><use href="#curva" transform="scale(1.1)"/><use href="#curva" transform="scale(1.75)"/><use href="#curva" transform="scale(2.4)"/><use href="#curva" transform="scale(3.1)"/>
       </g>
       <path class="rota anda" d="M-20 560 C140 520 220 600 360 540 S560 380 700 420 S860 300 930 170"/>
-      <circle class="wp" cx="930" cy="170" r="9"/><circle cx="930" cy="170" r="18" fill="none" stroke="#D7381E" stroke-width="2"/>
+      <circle class="wp" cx="930" cy="170" r="9"/><circle cx="930" cy="170" r="18" fill="none" stroke="#9C632B" stroke-width="2"/>
     </svg>
     <div class="wrap hero-grid">
       <div>
@@ -359,9 +361,9 @@ footer b{display:block;color:var(--areia);font:900 30px var(--tit);text-transfor
       </div>
       <div class="ponto-mapa surge">
         <svg class="pin" viewBox="0 0 320 120" aria-hidden="true">
-          <g fill="none" stroke="#35523F" stroke-width="1.2"><path d="M0 90 C60 70 110 100 170 80 S270 40 320 55"/><path d="M0 70 C70 50 120 78 180 58 S270 22 320 32"/><path d="M0 108 C70 92 130 116 190 100 S280 72 320 80"/><path d="M0 48 C60 30 130 52 190 36 S280 6 320 12"/></g>
-          <path d="M20 112 C80 100 120 70 160 62" fill="none" stroke="#D7381E" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
-          <path d="M160 18c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37c0-13-10-23-24-23z" fill="#D7381E"/><circle cx="160" cy="41" r="8" fill="#12241A"/>
+          <g fill="none" stroke="#524435" stroke-width="1.2"><path d="M0 90 C60 70 110 100 170 80 S270 40 320 55"/><path d="M0 70 C70 50 120 78 180 58 S270 22 320 32"/><path d="M0 108 C70 92 130 116 190 100 S280 72 320 80"/><path d="M0 48 C60 30 130 52 190 36 S280 6 320 12"/></g>
+          <path d="M20 112 C80 100 120 70 160 62" fill="none" stroke="#9C632B" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <path d="M160 18c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37c0-13-10-23-24-23z" fill="#9C632B"/><circle cx="160" cy="41" r="8" fill="#100C08"/>
         </svg>
         <h3>R. Paulo Frontin, 1437</h3>
         <p>Centro · Sete Lagoas · MG<br>Compra e retirada na loja.</p>
@@ -374,7 +376,7 @@ footer b{display:block;color:var(--areia);font:900 30px var(--tit);text-transfor
   </section>
 </main>
 
-<footer><div class="wrap"><b>Sete Trilhas Aventura</b>Bicicleta, equipamentos e acessórios para pedal · R. Paulo Frontin, 1437, Centro, Sete Lagoas - MG · WhatsApp (31) 97546-0919<br>Seg a sex 8h30 às 18h30 · Sáb 8h30 às 13h · Dom fechado</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Sete Trilhas Aventura</b>Bicicleta, equipamentos e acessórios para pedal · R. Paulo Frontin, 1437, Centro, Sete Lagoas - MG · WhatsApp (31) 97546-0919<br>Seg a sex 8h30 às 18h30 · Sáb 8h30 às 13h · Dom fechado</div></footer>
 <a class="btn zap" id="zap" href="#" target="_blank" rel="noopener" aria-label="Falar com a Sete Trilhas Aventura no WhatsApp">WhatsApp</a>
 
 <script>

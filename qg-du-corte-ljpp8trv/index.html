@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bordo:#3B0F18; --bordo-2:#4E1722; --bordo-3:#6A2331;
-  --creme:#F2E8D5; --creme-2:#E6D8BD; --papel:#FBF6EC;
-  --latao:#BE9A52; --latao-claro:#D3B477; --latao-texto:#76591C;
-  --tinta:#2A0A11; --suave:#5E4A44; --rosado:#E3CFC4;
+  --bordo:#0F0607; --bordo-2:#491C23; --bordo-3:#1A1A1A;
+  --creme:#F0D7DB; --creme-2:#E6BDC4; --papel:#F9EEF0;
+  --latao:#5378CF; --latao-claro:#6888D6; --latao-texto:#101C38;
+  --tinta:#0F0606; --suave:#5E4448; --rosado:#E3C4C9;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -57,10 +57,10 @@ nav a:hover,nav a:focus-visible{border-color:var(--latao);color:var(--latao-clar
 
 /* capa: letreiro */
 .capa{background:var(--bordo);color:var(--creme);position:relative;overflow:hidden;padding:52px 0 64px}
-.capa::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(190,154,82,.06) 46px 47px);pointer-events:none}
+.capa::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(83,120,207,.06) 46px 47px);pointer-events:none}
 .capa .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
 .placa{border:2px solid var(--latao);padding:34px 30px 30px;position:relative}
-.placa::before{content:"";position:absolute;inset:7px;border:1px solid rgba(190,154,82,.55);pointer-events:none}
+.placa::before{content:"";position:absolute;inset:7px;border:1px solid rgba(83,120,207,.55);pointer-events:none}
 .placa .canto{position:absolute;width:18px;height:18px;background:var(--latao);transform:rotate(45deg)}
 .c1{top:-10px;left:-10px}.c2{top:-10px;right:-10px}.c3{bottom:-10px;left:-10px}.c4{bottom:-10px;right:-10px}
 .placa .versal{color:var(--latao-claro)}
@@ -85,8 +85,8 @@ nav a:hover,nav a:focus-visible{border-color:var(--latao);color:var(--latao-clar
 .quadro{background:var(--tinta);border:1px solid var(--bordo-3);padding:20px 22px;width:100%;max-width:300px}
 .quadro .versal{color:var(--latao-claro)}
 .status{display:flex;align-items:center;gap:10px;font:400 28px/1.1 "Abril Fatface",serif;margin:10px 0 4px}
-.luz{width:12px;height:12px;border-radius:50%;background:#8C7A74;flex:none}
-.luz.on{background:#7FD08A;box-shadow:0 0 0 4px rgba(127,208,138,.22)}
+.luz{width:12px;height:12px;border-radius:50%;background:#8C7478;flex:none}
+.luz.on{background:#C8102E;box-shadow:0 0 0 4px rgba(200,16,46,.22)}
 .quadro p{margin:0;color:var(--rosado);font-size:15px}
 @media (max-width:860px){
   .capa .wrap{grid-template-columns:1fr}
@@ -130,7 +130,7 @@ legend{font:800 13px "Libre Franklin";letter-spacing:.16em;text-transform:upperc
 .outra{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:var(--suave)}
 input[type=date],input[type=text]{font:inherit;color:var(--tinta);padding:11px 13px;border:2px solid var(--creme-2);background:#fff;min-width:0}
 input[type=date]:focus,input[type=text]:focus{border-color:var(--bordo);outline:none}
-.erro{color:#9B1C1C;font-size:14px;font-weight:500;margin:8px 0 0;min-height:0}
+.erro{color:#2F2F2F;font-size:14px;font-weight:500;margin:8px 0 0;min-height:0}
 .erro:empty{display:none}
 label.campo{display:grid;gap:8px;font:800 13px "Libre Franklin";letter-spacing:.16em;text-transform:uppercase;color:var(--bordo)}
 label.campo input{letter-spacing:0;text-transform:none;font-weight:400}
@@ -146,7 +146,7 @@ label.campo input{letter-spacing:0;text-transform:none;font-weight:400}
 .letreiro .versal{display:block;text-align:center;color:var(--rosado);margin-bottom:22px}
 .linha-s{display:flex;align-items:baseline;gap:10px;padding:13px 0}
 .linha-s .nome{font:400 22px/1.15 "Abril Fatface"}
-.linha-s .pontos{flex:1;border-bottom:2px dotted rgba(211,180,119,.55);transform:translateY(-5px);min-width:16px}
+.linha-s .pontos{flex:1;border-bottom:2px dotted rgba(104,136,214,.55);transform:translateY(-5px);min-width:16px}
 .linha-s .preco{font-weight:700;color:var(--latao-claro);white-space:nowrap}
 .linha-s button{background:none;border:1px solid var(--latao);color:var(--creme);font:700 11px "Libre Franklin";letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;cursor:pointer;transition:background .15s,color .15s;white-space:nowrap}
 .linha-s button:hover,.linha-s button:focus-visible{background:var(--latao);color:var(--tinta)}
@@ -185,6 +185,11 @@ footer b{color:var(--creme);font:400 24px "Abril Fatface";display:block;margin-b
   .surge{opacity:1;transform:none;transition:none}
   .btn,.chip span,nav a,.linha-s button{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -204,10 +209,7 @@ footer b{color:var(--creme);font:400 24px "Abril Fatface";display:block;margin-b
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="QG du Corte, início">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#BE9A52" stroke-width="2"/><path d="M10 11l14 12M24 11L10 23" stroke="#F2E8D5" stroke-width="2.2" stroke-linecap="round"/><circle cx="9" cy="10" r="2.6" fill="none" stroke="#BE9A52" stroke-width="1.8"/><circle cx="25" cy="10" r="2.6" fill="none" stroke="#BE9A52" stroke-width="1.8"/></svg>
-      <span>QG du Corte<small>Barbearia · Boa Vista</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="QG du Corte, início"><img class="logo-cliente" src="logo.jpg" alt="Logo QG du Corte" width="40" height="40"><div class="marca-texto"><span>QG du Corte<small>Barbearia · Boa Vista</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#horario">Pedir horário</a></li>
@@ -355,7 +357,7 @@ footer b{color:var(--creme);font:400 24px "Abril Fatface";display:block;margin-b
   </section>
 </main>
 
-<footer><div class="wrap"><b>QG du Corte Barbearia e Tabacaria</b>R. Santana, 37 · Boa Vista · Sete Lagoas · MG · 35700-108 · WhatsApp (31) 99666-4918</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>QG du Corte Barbearia e Tabacaria</b>R. Santana, 37 · Boa Vista · Sete Lagoas · MG · 35700-108 · WhatsApp (31) 99666-4918</div></footer>
 <a class="btn zap" href="https://wa.me/5531996664918?text=Ol%C3%A1%2C%20QG%20du%20Corte!%20Queria%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar com o QG du Corte no WhatsApp">WhatsApp</a>
 
 <script>

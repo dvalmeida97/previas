@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --travertino:#ECE6DC; --travertino-2:#E1D9CB; --calcita:#F8F5EF;
-  --nero:#1C2024; --nero-2:#2A2F34; --veio:#A79A84;
-  --guatemala:#1D6A50; --guatemala-2:#15553F;
-  --texto:#1C2024; --suave:#59554E; --linha:#D3C9B8;
+  --travertino:#F8F3F2; --travertino-2:#E1D2CB; --calcita:#F9F3F1;
+  --nero:#0B0A09; --nero-2:#342D2A; --veio:#786256;
+  --guatemala:#BD4A0F; --guatemala-2:#ED641D;
+  --texto:#0B0A09; --suave:#59554E; --linha:#D3C1B8;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -22,7 +22,7 @@ body{margin:0;background:var(--travertino);color:var(--texto);font:400 16px/1.6 
 a{color:inherit}
 img,svg{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--guatemala);outline-offset:3px}
-.previa{background:var(--nero);color:#F3EFE8;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.previa{background:var(--nero);color:#F3ECE8;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -52,14 +52,14 @@ nav a:hover{border-color:var(--veio)}
 .btn-linha{background:transparent;color:var(--texto);box-shadow:inset 0 0 0 1.5px var(--texto)}
 .btn-linha:hover{background:var(--calcita)}
 .etq{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);margin-bottom:14px}
-.exemplo{display:inline-block;font-size:13px;line-height:1.45;background:var(--calcita);border:1px dashed var(--veio);padding:7px 11px;color:#4A463F}
+.exemplo{display:inline-block;font-size:13px;line-height:1.45;background:var(--calcita);border:1px dashed var(--veio);padding:7px 11px;color:#4A433F}
 
 /* capa */
 .capa{padding:48px 0 72px}
 .capa .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .capa h1{font-size:clamp(40px,6.4vw,78px);line-height:1.02;max-width:13ch}
 .capa h1 em{font-style:normal;color:var(--guatemala)}
-.capa p.lead{font-size:18px;max-width:46ch;color:#3B3832;margin:22px 0 28px}
+.capa p.lead{font-size:18px;max-width:46ch;color:#3B3532;margin:22px 0 28px}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .fatos{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid var(--linha)}
 .fatos div{padding:14px 22px 0 0;margin-right:22px}
@@ -67,12 +67,12 @@ nav a:hover{border-color:var(--veio)}
 .fatos b{display:block;font:400 30px/1.1 "Libre Caslon Display",serif}
 .fatos span{font-size:13px;color:var(--suave)}
 .ponto{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8C857A;margin-right:7px;vertical-align:middle}
-.ponto.on{background:var(--guatemala);box-shadow:0 0 0 4px rgba(29,106,80,.18)}
+.ponto.on{background:var(--guatemala);box-shadow:0 0 0 4px rgba(189,74,15,.18)}
 
 .laje{position:relative;aspect-ratio:4/5;max-height:620px;width:100%;justify-self:end}
 .laje svg{width:100%;height:100%}
-.laje .borda{position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(28,32,36,.12),18px 18px 0 var(--travertino-2)}
-.laje .rot{position:absolute;left:-14px;bottom:28px;background:var(--nero);color:#F3EFE8;padding:12px 16px;font-size:13px;line-height:1.4;max-width:220px}
+.laje .borda{position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(11,10,9,.12),18px 18px 0 var(--travertino-2)}
+.laje .rot{position:absolute;left:-14px;bottom:28px;background:var(--nero);color:#F3ECE8;padding:12px 16px;font-size:13px;line-height:1.4;max-width:220px}
 .laje .rot b{display:block;font:400 19px "Libre Caslon Display",serif}
 .veio-anim{stroke-dasharray:1400;stroke-dashoffset:1400;animation:traça 3.2s cubic-bezier(.3,.6,.2,1) forwards}
 .veio-anim.v2{animation-delay:.35s}.veio-anim.v3{animation-delay:.7s}.veio-anim.v4{animation-delay:1s}
@@ -82,12 +82,12 @@ nav a:hover{border-color:var(--veio)}
   .laje{justify-self:stretch;aspect-ratio:16/11}
   .laje .rot{left:12px;bottom:12px}
 }
-@media (max-width:520px){.laje .borda{box-shadow:inset 0 0 0 1px rgba(28,32,36,.12),8px 8px 0 var(--travertino-2)}.fatos{flex-direction:column}.fatos div{margin-right:0;padding-right:0}.fatos div+div{border-left:0;padding-left:0;margin-top:12px;padding-top:12px;border-top:1px solid var(--linha)}}
+@media (max-width:520px){.laje .borda{box-shadow:inset 0 0 0 1px rgba(11,10,9,.12),8px 8px 0 var(--travertino-2)}.fatos{flex-direction:column}.fatos div{margin-right:0;padding-right:0}.fatos div+div{border-left:0;padding-left:0;margin-top:12px;padding-top:12px;border-top:1px solid var(--linha)}}
 
 section{padding:80px 0}
 .cab{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:34px}
 h2{font-size:clamp(34px,4.8vw,56px);line-height:1.05}
-.cab p{max-width:44ch;margin:12px 0 0;color:#3B3832}
+.cab p{max-width:44ch;margin:12px 0 0;color:#3B3532}
 
 /* orçamento */
 #orcamento{background:var(--calcita);border-block:1px solid var(--linha)}
@@ -109,12 +109,12 @@ legend i,.rot-campo i{font-style:normal;font:400 14px "Libre Caslon Display",ser
 .campo{display:grid;gap:6px;font-size:14px;font-weight:500}
 .campo input,.campo select,.campo textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--linha);background:#fff;color:var(--texto);border-radius:0;width:100%}
 .campo textarea{min-height:84px;resize:vertical}
-.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--guatemala);box-shadow:0 0 0 3px rgba(29,106,80,.15)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--guatemala);box-shadow:0 0 0 3px rgba(189,74,15,.15)}
 .linha2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .check{display:flex;gap:10px;align-items:center;font-size:15px;margin-top:10px;cursor:pointer}
 .check input{width:20px;height:20px;accent-color:var(--guatemala)}
 .oculto{display:none}
-.recibo{position:sticky;top:92px;background:var(--nero);color:#EDE8DF;padding:26px}
+.recibo{position:sticky;top:92px;background:var(--nero);color:#EDE4DF;padding:26px}
 .recibo h3{font-size:26px;color:#fff;margin-bottom:6px}
 .recibo .sub{font-size:13px;color:#BDB6AA;margin:0 0 16px}
 .recibo pre{white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 "Spline Sans",sans-serif;background:var(--nero-2);padding:16px;margin:0 0 18px;border-left:3px solid var(--veio);min-height:160px}
@@ -126,7 +126,7 @@ legend i,.rot-campo i{font-style:normal;font:400 14px "Libre Caslon Display",ser
 /* amostras */
 .chapas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .chapa{background:#fff;border:1px solid var(--linha);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
-.chapa:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(28,32,36,.45)}
+.chapa:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(11,10,9,.45)}
 .chapa .amostra{aspect-ratio:4/3;overflow:hidden;background:var(--travertino-2)}
 .chapa .amostra svg{width:100%;height:100%}
 .chapa .info{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -142,9 +142,9 @@ legend i,.rot-campo i{font-style:normal;font:400 14px "Libre Caslon Display",ser
 .chapa.grande .info{flex:none}
 .chapa.dupla{grid-column:span 2}
 .chapa.dupla .amostra{aspect-ratio:8/3}
-.nao-achou{grid-column:span 2;background:var(--nero);color:#EDE8DF;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.nao-achou{grid-column:span 2;background:var(--nero);color:#EDE4DF;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
 .nao-achou h3{color:#fff;font-size:28px}
-.nao-achou p{margin:0;color:#CFC8BC}
+.nao-achou p{margin:0;color:#CFC2BC}
 .nao-achou .btn{align-self:flex-start}
 @media (max-width:900px){
   .chapas{grid-template-columns:1fr 1fr}
@@ -162,20 +162,20 @@ legend i,.rot-campo i{font-style:normal;font:400 14px "Libre Caslon Display",ser
 }
 
 /* visita */
-.visita{background:var(--nero);color:#EDE8DF;position:relative;overflow:hidden}
+.visita{background:var(--nero);color:#EDE4DF;position:relative;overflow:hidden}
 .visita .fundo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.5}
 .visita .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .visita h2{color:#fff}
 .agora{font:400 clamp(40px,6vw,68px)/1 "Libre Caslon Display",serif;color:#fff;margin:14px 0 8px}
-.agora-sub{color:#CFC8BC;margin:0 0 26px;font-size:17px}
+.agora-sub{color:#CFC2BC;margin:0 0 26px;font-size:17px}
 .visita .etq{color:#BDB6AA}
-.horas{list-style:none;margin:0;padding:0;border-top:1px solid #3A4046}
-.horas li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #3A4046}
+.horas{list-style:none;margin:0;padding:0;border-top:1px solid #463E3A}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #463E3A}
 .horas li.hoje{color:#fff;font-weight:600}
-.horas li.hoje span:first-child::after{content:" · hoje";color:#9FD3BF;font-weight:500}
+.horas li.hoje span:first-child::after{content:" · hoje";color:#D3B19F;font-weight:500}
 .end{background:var(--calcita);color:var(--texto);padding:30px}
 .end h3{font-size:30px;line-height:1.1;margin-bottom:8px}
-.end p{margin:0 0 22px;color:#3B3832}
+.end p{margin:0 0 22px;color:#3B3532}
 .end .acoes{margin-bottom:26px}
 .nota{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--linha);padding-top:20px}
 .nota b{font:400 56px/1 "Libre Caslon Display",serif}
@@ -197,6 +197,11 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
   .btn,.chapa,.chips span,nav a{transition:none}
   .chapa:hover{transform:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -216,14 +221,7 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Marmoraria Iporanga, início">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-        <rect x="1" y="1" width="34" height="34" fill="#F8F5EF" stroke="#1C2024" stroke-width="1.5"/>
-        <path d="M2 24 C 10 20, 14 26, 22 15 S 32 9, 34 6" fill="none" stroke="#A79A84" stroke-width="1.6"/>
-        <path d="M8 34 C 12 28, 20 30, 34 22" fill="none" stroke="#1D6A50" stroke-width="1.4"/>
-      </svg>
-      <span><b>Marmoraria Iporanga</b><small>Sete Lagoas · MG</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Marmoraria Iporanga, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Marmoraria Iporanga" width="40" height="40"><div class="marca-texto"><span><b>Marmoraria Iporanga</b><small>Sete Lagoas · MG</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#orcamento">Pedir orçamento</a></li>
@@ -253,30 +251,30 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
         <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
           <defs>
             <linearGradient id="g-base" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#F6F2EB"/><stop offset=".55" stop-color="#ECE5DA"/><stop offset="1" stop-color="#DDD4C5"/>
+              <stop offset="0" stop-color="#F6EFEB"/><stop offset=".55" stop-color="#ECE0DA"/><stop offset="1" stop-color="#DDCDC5"/>
             </linearGradient>
             <linearGradient id="g-veio" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#8E8473" stop-opacity=".2"/><stop offset=".5" stop-color="#7C7262"/><stop offset="1" stop-color="#8E8473" stop-opacity=".3"/>
+              <stop offset="0" stop-color="#8E7C73" stop-opacity=".2"/><stop offset=".5" stop-color="#7C6B62"/><stop offset="1" stop-color="#8E7C73" stop-opacity=".3"/>
             </linearGradient>
             <linearGradient id="g-ouro" x1="0" y1="1" x2="1" y2="0">
-              <stop offset="0" stop-color="#B49A6E" stop-opacity="0"/><stop offset=".4" stop-color="#B49A6E"/><stop offset="1" stop-color="#C9B48E" stop-opacity=".2"/>
+              <stop offset="0" stop-color="#D9D6D2" stop-opacity="0"/><stop offset=".4" stop-color="#D9D6D2"/><stop offset="1" stop-color="#F1F0EF" stop-opacity=".2"/>
             </linearGradient>
             <filter id="f-suave"><feGaussianBlur stdDeviation="1.4"/></filter>
             <filter id="f-nuvem"><feGaussianBlur stdDeviation="14"/></filter>
           </defs>
           <rect width="400" height="500" fill="url(#g-base)"/>
           <g filter="url(#f-nuvem)" opacity=".55">
-            <ellipse cx="300" cy="120" rx="120" ry="40" fill="#D6CCBB" transform="rotate(-28 300 120)"/>
-            <ellipse cx="90" cy="380" rx="140" ry="36" fill="#E2D9CA" transform="rotate(-22 90 380)"/>
+            <ellipse cx="300" cy="120" rx="120" ry="40" fill="#D6C4BB" transform="rotate(-28 300 120)"/>
+            <ellipse cx="90" cy="380" rx="140" ry="36" fill="#E2D2CA" transform="rotate(-22 90 380)"/>
           </g>
           <g fill="none" stroke-linecap="round">
             <path class="veio-anim" d="M-20 330 C 60 300, 90 340, 150 270 S 250 210, 290 150 S 360 70, 430 40" stroke="url(#g-veio)" stroke-width="5" filter="url(#f-suave)"/>
-            <path class="veio-anim v2" d="M-20 330 C 60 300, 90 340, 150 270 S 250 210, 290 150 S 360 70, 430 40" stroke="#6F6657" stroke-width="1.2" opacity=".8"/>
+            <path class="veio-anim v2" d="M-20 330 C 60 300, 90 340, 150 270 S 250 210, 290 150 S 360 70, 430 40" stroke="#6F5F57" stroke-width="1.2" opacity=".8"/>
             <path class="veio-anim v2" d="M150 270 C 170 300, 160 360, 210 400 S 300 450, 330 520" stroke="url(#g-veio)" stroke-width="2.2" opacity=".7"/>
-            <path class="veio-anim v3" d="M-10 140 C 50 160, 80 120, 140 150 S 220 120, 250 90 S 300 30, 320 -20" stroke="#8E8473" stroke-width="1" opacity=".55"/>
+            <path class="veio-anim v3" d="M-10 140 C 50 160, 80 120, 140 150 S 220 120, 250 90 S 300 30, 320 -20" stroke="#8E7C73" stroke-width="1" opacity=".55"/>
             <path class="veio-anim v3" d="M60 520 C 90 460, 140 470, 180 430 S 260 380, 300 330 S 380 290, 420 300" stroke="url(#g-ouro)" stroke-width="3" opacity=".8"/>
-            <path class="veio-anim v4" d="M250 210 C 280 230, 330 220, 360 250 S 400 300, 430 290" stroke="#8E8473" stroke-width=".8" opacity=".6"/>
-            <path class="veio-anim v4" d="M90 340 C 100 380, 70 420, 40 470" stroke="#8E8473" stroke-width=".7" opacity=".5"/>
+            <path class="veio-anim v4" d="M250 210 C 280 230, 330 220, 360 250 S 400 300, 430 290" stroke="#8E7C73" stroke-width=".8" opacity=".6"/>
+            <path class="veio-anim v4" d="M90 340 C 100 380, 70 420, 40 470" stroke="#8E7C73" stroke-width=".7" opacity=".5"/>
           </g>
         </svg>
         <div class="borda"></div>
@@ -365,27 +363,27 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
       </div>
       <div class="chapas" id="chapas">
         <article class="chapa grande surge" data-nome="mármore claro" data-op="Mármore claro">
-          <div class="amostra" data-tipo="veio" data-c="#F4F0E9,#E0D8CB,#857B6B"></div>
+          <div class="amostra" data-tipo="veio" data-c="#F4EDE9,#E0D2CB,#85746B"></div>
           <div class="info"><p class="tipo">Exemplo · mármore</p><h3>Mármore claro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com mármore claro?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <article class="chapa surge" data-nome="granito escuro" data-op="Granito escuro">
-          <div class="amostra" data-tipo="grao" data-c="#2A2C2F,#17191B,#8C8880,#CFC7B8"></div>
+          <div class="amostra" data-tipo="grao" data-c="#2A2C2F,#17191B,#8C8880,#CFC0B8"></div>
           <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito escuro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito escuro?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <article class="chapa surge" data-nome="quartzo branco" data-op="Quartzo branco">
-          <div class="amostra" data-tipo="fino" data-c="#F7F6F3,#ECE9E3,#C9C4BA,#DAD5CC"></div>
+          <div class="amostra" data-tipo="fino" data-c="#F7F6F3,#ECE6E3,#C9BFBA,#DAD1CC"></div>
           <div class="info"><p class="tipo">Exemplo · quartzo</p><h3>Quartzo branco</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com quartzo branco?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <article class="chapa surge" data-nome="granito bege" data-op="Granito bege">
-          <div class="amostra" data-tipo="grao" data-c="#DCCAA9,#C6AF8B,#7A6A52,#F2E8D6"></div>
+          <div class="amostra" data-tipo="grao" data-c="#DCBAA9,#EFEDEB,#7A6052,#F0E0D8"></div>
           <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito bege</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito bege?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <article class="chapa surge" data-nome="mármore escuro" data-op="Mármore escuro">
-          <div class="amostra" data-tipo="veio" data-c="#2E3235,#1D2023,#D9D2C4"></div>
+          <div class="amostra" data-tipo="veio" data-c="#2E3235,#1D2023,#D9CBC4"></div>
           <div class="info"><p class="tipo">Exemplo · mármore</p><h3>Mármore escuro</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com mármore escuro?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <article class="chapa dupla surge" data-nome="granito verde" data-op="Granito verde">
-          <div class="amostra" data-tipo="grao" data-c="#22413A,#132A24,#7E9C8C,#0B1A16"></div>
+          <div class="amostra" data-tipo="grao" data-c="#412D22,#2A1B13,#9C887E,#1A100B"></div>
           <div class="info"><p class="tipo">Exemplo · granito</p><h3>Granito verde</h3><a class="perg" href="#" target="_blank" rel="noopener">Vocês trabalham com granito verde?</a><button type="button" class="usar">Usar no orçamento</button></div>
         </article>
         <div class="nao-achou surge">
@@ -400,10 +398,10 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
   <section id="visita" class="visita">
     <svg class="fundo" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
       <g fill="none" stroke-linecap="round">
-        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#3B4248" stroke-width="2"/>
-        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#575049" stroke-width=".8"/>
-        <path d="M520 430 C 600 380, 640 250, 760 200 S 1000 80, 1220 60" stroke="#3B4248" stroke-width="1.2"/>
-        <path d="M100 -10 C 160 90, 120 160, 220 240" stroke="#33393E" stroke-width="1"/>
+        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#483F3B" stroke-width="2"/>
+        <path d="M-20 520 C 200 470, 320 540, 520 430 S 860 300, 1220 340" stroke="#574E49" stroke-width=".8"/>
+        <path d="M520 430 C 600 380, 640 250, 760 200 S 1000 80, 1220 60" stroke="#483F3B" stroke-width="1.2"/>
+        <path d="M100 -10 C 160 90, 120 160, 220 240" stroke="#3E3733" stroke-width="1"/>
       </g>
     </svg>
     <div class="wrap">
@@ -431,7 +429,7 @@ footer b{display:block;font:400 22px "Libre Caslon Display",serif;color:var(--te
   </section>
 </main>
 
-<footer><div class="wrap"><b>Marmoraria Iporanga</b>Av. Pref. Alberto Moura, 2280 · Iporanga · Sete Lagoas · MG · WhatsApp (31) 99515-4130</div></footer>
+<footer><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Marmoraria Iporanga</b>Av. Pref. Alberto Moura, 2280 · Iporanga · Sete Lagoas · MG · WhatsApp (31) 99515-4130</div></footer>
 <a class="btn zap" href="https://wa.me/5531995154130?text=Ol%C3%A1%2C%20Marmoraria%20Iporanga!%20Vi%20a%20pr%C3%A9via%20do%20site%20e%20queria%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar com a Marmoraria Iporanga no WhatsApp">WhatsApp</a>
 
 <script>

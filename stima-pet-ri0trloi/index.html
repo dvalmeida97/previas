@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..150,600..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --off:#F5F4EE; --papel:#FFFEFA; --piscina:#0B6E86; --piscina-2:#095B70; --agua:#CFEDF1;
-  --tangerina:#FF8C1A; --tangerina-2:#FFA445; --tinta:#10262D; --suave:#4A5D63; --linha:#DAD8CE;
+  --off:#F5F4EE; --papel:#FFFEFA; --piscina:#A81C1F; --piscina-2:#93191B; --agua:#EEE5D2;
+  --tangerina:#F5AC0A; --tangerina-2:#F7BA33; --tinta:#2C2411; --suave:#635B4A; --linha:#DAD6CE;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -61,12 +61,12 @@ nav a:active{background:var(--agua)}
 .hero-arte{background:var(--piscina);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:28px}
 .azulejo{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.09) 2px,transparent 2px);background-size:44px 44px;pointer-events:none}
 .status{position:relative;display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;background:var(--tinta);align-self:flex-start;padding:8px 14px}
-.ponto{width:11px;height:11px;border-radius:50%;background:#9AA7AB;flex:none}
-.ponto.on{background:#45D483;box-shadow:0 0 0 4px rgba(69,212,131,.25)}
+.ponto{width:11px;height:11px;border-radius:50%;background:#ABA69A;flex:none}
+.ponto.on{background:#E66669;box-shadow:0 0 0 4px rgba(230,102,105,.25)}
 .saco{position:relative;width:min(300px,82%);margin:18px auto 6px;display:block}
 .saco .bal{transform-origin:150px 330px;animation:balanca 5s ease-in-out infinite}
 @keyframes balanca{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-.legenda{position:relative;font-size:14px;color:#E3F4F7;margin:0}
+.legenda{position:relative;font-size:14px;color:#F5F0E5;margin:0}
 @media (max-width:860px){
   .hero{grid-template-columns:1fr}
   .hero-txt{border-right:0;padding:40px 0 36px}
@@ -79,7 +79,7 @@ section{padding:72px 0}
 h2.tit{font-size:clamp(32px,5.4vw,62px);margin:0}
 .cab p{grid-column:2;margin:0;max-width:60ch;color:var(--suave);font-size:17px}
 @media (max-width:560px){.cab{grid-template-columns:1fr}.cab p{grid-column:1}.num{justify-self:start}}
-.exemplo{display:inline-block;font-size:13px;font-weight:600;background:#FFF0DC;border:2px dashed #B45D07;color:#6B3600;padding:6px 10px}
+.exemplo{display:inline-block;font-size:13px;font-weight:600;background:#F5F0E6;border:2px dashed #9B6D06;color:#4E3703;padding:6px 10px}
 
 /* 1. pedido */
 .pedido{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
@@ -107,19 +107,19 @@ legend,.rot{font-weight:700;font-size:14px;margin-bottom:8px;display:block;paddi
 .comanda .topo span{font-size:13px;font-weight:700}
 .comanda pre{white-space:pre-wrap;word-break:break-word;font:500 16px/1.55 "Hanken Grotesk";margin:0 0 20px;min-height:180px}
 .comanda .btn{width:100%;background:var(--tinta);color:#fff;box-shadow:5px 5px 0 var(--papel)}
-.comanda .btn:hover{background:#1d3d47}
+.comanda .btn:hover{background:#473A1D}
 .comanda small{display:block;margin-top:14px;font-size:14px}
 @media (max-width:860px){.comanda{position:static}}
 
 /* 2. tem isso */
 .temisso{background:var(--piscina);color:#fff;border-block:2px solid var(--tinta)}
 .temisso h2,.temisso .cab p{color:#fff}
-.temisso .cab p{color:#DDF1F5}
+.temisso .cab p{color:#F3EDDF}
 .temisso .num{background:var(--tangerina);color:var(--tinta)}
 .prateleira{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--tinta);background:var(--tinta);gap:2px}
 .item{background:var(--papel);color:var(--tinta);padding:18px 16px 16px;display:flex;flex-direction:column;gap:10px;min-height:170px;text-align:left;border:0;font:inherit;cursor:pointer;position:relative;transition:background .15s}
 .item:nth-child(5n+2){min-height:auto}
-.item:hover{background:#FFF6EA}
+.item:hover{background:#F9F6F0}
 .item[aria-pressed="true"]{background:var(--tangerina)}
 .item .cat{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--suave)}
 .item[aria-pressed="true"] .cat{color:var(--tinta)}
@@ -132,7 +132,7 @@ legend,.rot{font-weight:700;font-size:14px;margin-bottom:8px;display:block;paddi
 @media (max-width:900px){.prateleira{grid-template-columns:repeat(2,1fr)}}
 .barra-perg{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:22px}
 .barra-perg p{margin:0;font-weight:600}
-.barra-perg .exemplo{background:#FFF0DC}
+.barra-perg .exemplo{background:#F5F0E6}
 .perg-extra{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .perg-extra span{font-weight:700;margin-right:4px}
 .perg-extra a{color:#fff;text-decoration:none;border:2px solid #fff;padding:8px 14px;font-weight:600;font-size:15px;transition:background .15s,color .15s}
@@ -142,7 +142,7 @@ legend,.rot{font-weight:700;font-size:14px;margin-bottom:8px;display:block;paddi
 .onde{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--tinta);background:var(--papel)}
 .relogio{padding:30px;border-right:2px solid var(--tinta)}
 .agora{font:900 clamp(30px,4.6vw,52px)/1 "Anybody";font-stretch:130%;text-transform:uppercase;margin:6px 0 8px}
-.agora.on{color:#0F7A3F}
+.agora.on{color:#A11B1E}
 .prox{font-size:17px;margin:0 0 22px;color:var(--suave)}
 .horas{list-style:none;margin:0;padding:0}
 .horas li{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-bottom:1px solid var(--linha)}
@@ -161,7 +161,7 @@ legend,.rot{font-weight:700;font-size:14px;margin-bottom:8px;display:block;paddi
 .aval{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
 .nota{background:var(--tinta);color:var(--off);padding:26px 30px;text-align:center}
 .nota b{display:block;font:900 72px/1 "Anybody";font-stretch:120%;color:var(--tangerina)}
-.nota small{font-size:14px;display:block;margin-top:6px;color:#D5DEE0}
+.nota small{font-size:14px;display:block;margin-top:6px;color:#E0DDD5}
 blockquote{margin:0;font:700 clamp(22px,3vw,32px)/1.25 "Hanken Grotesk";letter-spacing:-.01em;border-left:6px solid var(--tangerina);padding-left:22px}
 blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:12px;letter-spacing:0}
 @media (max-width:640px){.aval{grid-template-columns:1fr}.nota{justify-self:start}}
@@ -179,6 +179,11 @@ blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:1
   .surge{opacity:1;transform:none;transition:none}
   .btn,.item,.seg span,nav a{transition:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -198,10 +203,7 @@ blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:1
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="#0B6E86"/><circle cx="18" cy="22" r="6.5" fill="#FF8C1A"/><circle cx="9.5" cy="14" r="3" fill="#FF8C1A"/><circle cx="15" cy="9" r="3" fill="#FF8C1A"/><circle cx="21" cy="9" r="3" fill="#FF8C1A"/><circle cx="26.5" cy="14" r="3" fill="#FF8C1A"/></svg>
-      <span>Stima Pet<small>NOVA CIDADE</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo"><img class="logo-cliente" src="logo.jpg" alt="Logo Stima Pet Nova Cidade · Pet shop no Manoa, Sete Lagoas" width="40" height="40"><div class="marca-texto"><span>Stima Pet<small>NOVA CIDADE</small></span></div></a>
     <button class="btn-menu" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#pedido">Pedir ração</a></li>
@@ -227,16 +229,16 @@ blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:1
       <div class="status" aria-live="polite"><span class="ponto" id="ponto"></span><span id="status-hero">Horário da loja</span></div>
       <svg class="saco" viewBox="0 0 300 340" role="img" aria-label="Ilustração de um saco de ração com uma tigela ao lado">
         <g class="bal">
-          <path d="M70 40 L230 40 L250 300 Q150 322 50 300 Z" fill="#F5F4EE" stroke="#10262D" stroke-width="5" stroke-linejoin="round"/>
-          <path d="M70 40 Q150 20 230 40 L226 70 Q150 54 74 70 Z" fill="#10262D"/>
+          <path d="M70 40 L230 40 L250 300 Q150 322 50 300 Z" fill="#F5F4EE" stroke="#2C2411" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M70 40 Q150 20 230 40 L226 70 Q150 54 74 70 Z" fill="#2C2411"/>
           <path d="M84 30 L96 46 M108 26 L118 44 M132 24 L140 42 M160 24 L164 42 M186 26 L188 44 M212 30 L210 46" stroke="#F5F4EE" stroke-width="3"/>
-          <rect x="82" y="108" width="136" height="104" fill="#FF8C1A" stroke="#10262D" stroke-width="5"/>
-          <circle cx="150" cy="170" r="17" fill="#10262D"/>
-          <circle cx="126" cy="146" r="7" fill="#10262D"/><circle cx="142" cy="134" r="7" fill="#10262D"/><circle cx="158" cy="134" r="7" fill="#10262D"/><circle cx="174" cy="146" r="7" fill="#10262D"/>
-          <path d="M92 236 H208 M100 256 H200" stroke="#10262D" stroke-width="5" stroke-linecap="round"/>
+          <rect x="82" y="108" width="136" height="104" fill="#F5AC0A" stroke="#2C2411" stroke-width="5"/>
+          <circle cx="150" cy="170" r="17" fill="#2C2411"/>
+          <circle cx="126" cy="146" r="7" fill="#2C2411"/><circle cx="142" cy="134" r="7" fill="#2C2411"/><circle cx="158" cy="134" r="7" fill="#2C2411"/><circle cx="174" cy="146" r="7" fill="#2C2411"/>
+          <path d="M92 236 H208 M100 256 H200" stroke="#2C2411" stroke-width="5" stroke-linecap="round"/>
         </g>
-        <path d="M196 300 Q248 336 296 300 Z" fill="#FF8C1A" stroke="#10262D" stroke-width="5" stroke-linejoin="round"/>
-        <circle cx="226" cy="296" r="7" fill="#8A4A10"/><circle cx="244" cy="291" r="7" fill="#8A4A10"/><circle cx="262" cy="296" r="7" fill="#8A4A10"/><circle cx="252" cy="300" r="6" fill="#8A4A10"/>
+        <path d="M196 300 Q248 336 296 300 Z" fill="#F5AC0A" stroke="#2C2411" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="226" cy="296" r="7" fill="#7B5605"/><circle cx="244" cy="291" r="7" fill="#7B5605"/><circle cx="262" cy="296" r="7" fill="#7B5605"/><circle cx="252" cy="300" r="6" fill="#7B5605"/>
       </svg>
       <p class="legenda">Seg a qui 8h às 18h30 · Sex 8h às 18h · Sáb 8h às 14h</p>
     </div>
@@ -353,20 +355,20 @@ blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:1
           <h3>R. Prof. Abeylard, 2358</h3>
           <p>Manoa · Sete Lagoas · MG · 35700-069</p>
           <svg class="mapa-arte" viewBox="0 0 320 160" role="img" aria-label="Desenho de mapa ilustrativo com um marcador">
-            <rect width="320" height="160" fill="#CFEDF1"/>
+            <rect width="320" height="160" fill="#EEE5D2"/>
             <path d="M-10 112 L330 70" stroke="#FFFEFA" stroke-width="18"/>
             <path d="M120 -10 L150 170" stroke="#FFFEFA" stroke-width="12"/>
             <path d="M240 -10 L262 170" stroke="#FFFEFA" stroke-width="8"/>
             <path d="M-10 40 L120 28" stroke="#FFFEFA" stroke-width="8"/>
-            <path d="M196 62 c0-14 22-14 22 0 c0 12-11 24-11 24 s-11-12-11-24z" fill="#FF8C1A" stroke="#10262D" stroke-width="3"/>
-            <circle cx="207" cy="62" r="4" fill="#10262D"/>
+            <path d="M196 62 c0-14 22-14 22 0 c0 12-11 24-11 24 s-11-12-11-24z" fill="#F5AC0A" stroke="#2C2411" stroke-width="3"/>
+            <circle cx="207" cy="62" r="4" fill="#2C2411"/>
           </svg>
           <div class="acoes">
             <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Stima%20Pet%20Nova%20Cidade%2C%20R.%20Prof.%20Abeylard%2C%202358%2C%20Manoa%2C%20Sete%20Lagoas%20-%20MG%2C%2035700-069" target="_blank" rel="noopener">Abrir no mapa</a>
             <a class="btn btn-linha" id="z-chegar" href="#" target="_blank" rel="noopener">Avisar que estou indo</a>
           </div>
           <div class="selo">
-            <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1.5" y="1.5" width="35" height="35" fill="#FF8C1A" stroke="#10262D" stroke-width="3"/><path d="M11 20 l6 6 l11 -13" fill="none" stroke="#10262D" stroke-width="3.5" stroke-linecap="square"/></svg>
+            <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1.5" y="1.5" width="35" height="35" fill="#F5AC0A" stroke="#2C2411" stroke-width="3"/><path d="M11 20 l6 6 l11 -13" fill="none" stroke="#2C2411" stroke-width="3.5" stroke-linecap="square"/></svg>
             <span>No Google, a loja se identifica como uma empresa de empreendedoras.</span>
           </div>
         </div>
@@ -385,7 +387,7 @@ blockquote footer{font:500 15px "Hanken Grotesk";color:var(--suave);margin-top:1
   </section>
 </main>
 
-<footer class="rodape"><div class="wrap"><b>Stima Pet Nova Cidade</b>Pet shop · R. Prof. Abeylard, 2358 · Manoa · Sete Lagoas · MG · 35700-069 · WhatsApp (31) 99853-7136</div></footer>
+<footer class="rodape"><div class="wrap"><img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Stima Pet Nova Cidade</b>Pet shop · R. Prof. Abeylard, 2358 · Manoa · Sete Lagoas · MG · 35700-069 · WhatsApp (31) 99853-7136</div></footer>
 <a class="btn zap" id="zap" href="#" target="_blank" rel="noopener" aria-label="Falar com a Stima Pet Nova Cidade no WhatsApp">WhatsApp</a>
 
 <script>

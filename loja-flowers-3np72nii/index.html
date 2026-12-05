@@ -11,16 +11,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --po:#F1DED6;      /* rosa-pó: fundo dominante */
-  --po-2:#E7CBC0;
-  --papel:#FBF4EF;
-  --musgo:#2C3A24;   /* verde-musgo profundo: superfície e texto */
-  --musgo-2:#3B4C30;
-  --musgo-3:#56684A;
-  --papoula:#C4361F; /* destaque: só botões e pontos focais */
-  --papoula-esc:#A12A16;
-  --suave:#5A4F47;
-  --linha:#D9BDB1;
+  --po:#F0D7D7;      /* rosa-pó: fundo dominante */
+  --po-2:#E7C0C0;
+  --papel:#F9F0F0;
+  --musgo:#3A2424;   /* verde-musgo profundo: superfície e texto */
+  --musgo-2:#4C3030;
+  --musgo-3:#684A4A;
+  --papoula:#816B5D; /* destaque: só botões e pontos focais */
+  --papoula-esc:#DCD3CD;
+  --suave:#5A4747;
+  --linha:#D9B1B1;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -74,7 +74,7 @@ nav a:hover{background:var(--po-2)}
 .selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .selo{display:inline-flex;align-items:center;gap:8px;background:var(--papel);border:1px solid var(--linha);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
 .ponto{width:9px;height:9px;border-radius:50%;background:#8A7E76;flex:none}
-.ponto.on{background:#2F7A3A;box-shadow:0 0 0 4px rgba(47,122,58,.18)}
+.ponto.on{background:#1A1A1A;box-shadow:0 0 0 4px rgba(26,26,26,.18)}
 .arte{position:relative;justify-self:center;width:100%;max-width:460px}
 .arte svg{display:block;width:100%;height:auto}
 .balanca{transform-origin:230px 560px;animation:balanca 7s ease-in-out infinite}
@@ -92,10 +92,10 @@ nav a:hover{background:var(--po-2)}
 .faixa .wrap{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:34px 0}
 .nota{display:flex;align-items:baseline;gap:14px}
 .nota b{font:800 64px/1 "Playfair Display",serif;letter-spacing:-.03em}
-.estrelas{color:#F0B9A8;letter-spacing:3px;font-size:18px}
-.nota small{display:block;font-size:13px;color:#D8C6BC}
+.estrelas{color:#F9F7F6;letter-spacing:3px;font-size:18px}
+.nota small{display:block;font-size:13px;color:#D8BCBC}
 .faixa blockquote{margin:0;font:italic 500 clamp(20px,2.6vw,28px)/1.35 "Playfair Display",serif;border-left:1px solid var(--musgo-3);padding-left:26px}
-.faixa cite{display:block;font:600 12px "Raleway";font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#D8C6BC;margin-top:10px}
+.faixa cite{display:block;font:600 12px "Raleway";font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#D8BCBC;margin-top:10px}
 @media (max-width:700px){.faixa .wrap{grid-template-columns:1fr;gap:18px}.faixa blockquote{border-left:0;padding-left:0;border-top:1px solid var(--musgo-3);padding-top:18px}}
 
 section{padding:80px 0}
@@ -103,7 +103,7 @@ section{padding:80px 0}
 .cab h2{font-size:clamp(34px,5vw,58px);line-height:1.02}
 .cab h2 em{font-style:italic;font-weight:500}
 .cab p{margin:12px 0 0;max-width:52ch;color:var(--suave)}
-.exemplo{display:inline-block;font-size:13px;font-weight:600;background:var(--papel);border:1px dashed var(--papoula-esc);color:#7A2414;padding:8px 12px;border-radius:4px;max-width:300px}
+.exemplo{display:inline-block;font-size:13px;font-weight:600;background:var(--papel);border:1px dashed var(--papoula-esc);color:#746052;padding:8px 12px;border-radius:4px;max-width:300px}
 @media (max-width:760px){.cab{grid-template-columns:1fr}}
 
 /* 01 tamanho */
@@ -126,34 +126,34 @@ section{padding:80px 0}
 @media (max-width:980px){.pecas{grid-template-columns:repeat(2,1fr)}.peca:nth-child(even) .cartao{margin-top:0}}
 .painel{background:var(--musgo);color:var(--po);border-radius:3px;padding:28px;position:sticky;top:90px}
 .painel h3{font-size:28px;margin-bottom:6px}
-.painel p{color:#D8C6BC;margin:0 0 18px;font-size:15px}
+.painel p{color:#D8BCBC;margin:0 0 18px;font-size:15px}
 .tamanhos{border:0;margin:0 0 18px;padding:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;pointer-events:none}
-.chip span{display:inline-block;min-width:52px;text-align:center;padding:10px 14px;border:1.5px solid #7D8C70;border-radius:999px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip span{display:inline-block;min-width:52px;text-align:center;padding:10px 14px;border:1.5px solid #8C7070;border-radius:999px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .chip span:hover{border-color:var(--po)}
 .chip input:checked + span{background:var(--po);color:var(--musgo);border-color:var(--po)}
 .chip input:focus-visible + span{outline:3px solid var(--po);outline-offset:3px}
 .campo{display:grid;gap:6px;font-size:14px;font-weight:600;margin-bottom:14px}
 .campo input,.campo select{font:500 16px "Raleway",sans-serif;padding:12px 14px;border-radius:3px;border:1.5px solid var(--linha);background:var(--papel);color:var(--musgo);width:100%}
-.campo input:focus,.campo select:focus{outline:none;border-color:var(--musgo);box-shadow:0 0 0 3px rgba(44,58,36,.2)}
-.escuro .campo input,.escuro .campo select{border-color:#7D8C70}
-.escuro .campo input:focus,.escuro .campo select:focus{border-color:var(--po);box-shadow:0 0 0 3px rgba(241,222,214,.3)}
-.previa-msg{background:var(--musgo-2);border-radius:3px;padding:12px 14px;font-size:14px;color:#E9DAD2;white-space:pre-line;margin:0 0 16px;border-left:3px solid #F0B9A8}
+.campo input:focus,.campo select:focus{outline:none;border-color:var(--musgo);box-shadow:0 0 0 3px rgba(58,36,36,.2)}
+.escuro .campo input,.escuro .campo select{border-color:#8C7070}
+.escuro .campo input:focus,.escuro .campo select:focus{border-color:var(--po);box-shadow:0 0 0 3px rgba(240,215,215,.3)}
+.previa-msg{background:var(--musgo-2);border-radius:3px;padding:12px 14px;font-size:14px;color:#E9D2D2;white-space:pre-line;margin:0 0 16px;border-left:3px solid #F9F7F6}
 .painel .btn{width:100%}
 @media (max-width:980px){.provador{grid-template-columns:1fr}.painel{position:static}}
 
 /* 02 separar */
 #separar{background:var(--musgo);color:var(--po);position:relative;overflow:hidden}
-#separar .num{color:#B9C4AE}
-#separar .cab p{color:#D8C6BC}
+#separar .num{color:#C4AEAE}
+#separar .cab p{color:#D8BCBC}
 .separar{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
 .passos{list-style:none;margin:0;padding:0;counter-reset:p}
 .passos li{counter-increment:p;display:grid;grid-template-columns:54px 1fr;gap:6px 14px;padding:18px 0;border-top:1px solid var(--musgo-3)}
-.passos li::before{content:counter(p,upper-roman);font:italic 500 30px/1 "Playfair Display",serif;color:#F0B9A8}
+.passos li::before{content:counter(p,upper-roman);font:italic 500 30px/1 "Playfair Display",serif;color:#F9F7F6}
 .passos b{display:block;font-size:17px}
-.passos span{color:#D8C6BC;font-size:15px}
+.passos span{color:#D8BCBC;font-size:15px}
 .form-sep{background:var(--po);color:var(--musgo);border-radius:3px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .form-sep .cheio{grid-column:1/-1}
 .form-sep .nota-form{font-size:13px;color:var(--suave);margin:4px 0 16px}
@@ -181,12 +181,12 @@ section{padding:80px 0}
 .empreend{margin-top:26px;font:italic 500 18px/1.4 "Playfair Display",serif;color:var(--musgo-2)}
 @media (max-width:860px){.visite{grid-template-columns:1fr}.visite > div{padding:26px 22px}.visite > div + div{border-left:0;border-top:1px solid var(--linha)}}
 
-footer{background:var(--musgo);color:#D8C6BC;padding:40px 0 110px;font-size:14px}
+footer{background:var(--musgo);color:#D8BCBC;padding:40px 0 110px;font-size:14px}
 footer b{display:block;color:var(--po);font:italic 700 24px "Playfair Display",serif;margin-bottom:6px}
 footer a{color:var(--po)}
 @media (min-width:761px){footer{padding-bottom:40px}}
 
-.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 22px rgba(44,58,36,.3)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 22px rgba(58,36,36,.3)}
 @media (min-width:761px){.zap{display:none}}
 
 .surge{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -198,6 +198,11 @@ footer a{color:var(--po)}
   .btn,.peca .cartao,.chip span,.peca .marcado,nav a{transition:none}
   .peca:hover .cartao{transform:none}
 }
+
+a.com-logo{display:inline-flex!important;align-items:center;gap:10px}
+.marca-texto{display:block}
+.logo-cliente{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.logo-rodape{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px}
 </style>
 <!-- og:inicio -->
 <meta property="og:type" content="website">
@@ -217,10 +222,7 @@ footer a{color:var(--po)}
 
 <header>
   <div class="wrap">
-    <a class="marca" href="#topo" aria-label="Loja Flowers Moda Feminina, início">
-      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><g fill="#C4361F"><ellipse cx="15" cy="8" rx="5.5" ry="6.5"/><ellipse cx="22" cy="14" rx="6.5" ry="5.5"/><ellipse cx="15" cy="20" rx="5.5" ry="6"/><ellipse cx="8" cy="14" rx="6.5" ry="5.5"/></g><circle cx="15" cy="14" r="3.4" fill="#2C3A24"/></svg>
-      <span><b>Flowers</b><small>Moda feminina</small></span>
-    </a>
+    <a class="marca com-logo" href="#topo" aria-label="Loja Flowers Moda Feminina, início"><img class="logo-cliente" src="logo.jpg" alt="Logo Loja Flowers Moda Feminina" width="40" height="40"><div class="marca-texto"><span><b>Flowers</b><small>Moda feminina</small></span></div></a>
     <button class="btn-menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Seções"><ul>
       <li><a href="#tamanho">Tem no meu tamanho?</a></li>
@@ -250,38 +252,38 @@ footer a{color:var(--po)}
         <svg viewBox="0 0 460 560" role="presentation">
           <!-- ramo de fundo -->
           <g class="balanca b2">
-            <path d="M300 560 C300 430 340 330 380 230" fill="none" stroke="#56684A" stroke-width="3"/>
-            <path d="M322 420 C350 400 372 372 378 336 C348 350 330 380 322 420Z" fill="#56684A"/>
-            <path d="M338 330 C312 316 296 292 294 262 C322 274 336 298 338 330Z" fill="#3B4C30"/>
-            <path d="M360 274 C386 256 404 230 406 200 C380 214 364 240 360 274Z" fill="#56684A"/>
+            <path d="M300 560 C300 430 340 330 380 230" fill="none" stroke="#684A4A" stroke-width="3"/>
+            <path d="M322 420 C350 400 372 372 378 336 C348 350 330 380 322 420Z" fill="#684A4A"/>
+            <path d="M338 330 C312 316 296 292 294 262 C322 274 336 298 338 330Z" fill="#4C3030"/>
+            <path d="M360 274 C386 256 404 230 406 200 C380 214 364 240 360 274Z" fill="#684A4A"/>
             <g transform="translate(384 214)">
-              <ellipse cx="0" cy="-16" rx="12" ry="20" fill="#E7CBC0" stroke="#3B4C30" stroke-width="2"/>
-              <path d="M-12 -6 C-6 2 6 2 12 -6" fill="none" stroke="#3B4C30" stroke-width="2"/>
+              <ellipse cx="0" cy="-16" rx="12" ry="20" fill="#E7C0C0" stroke="#4C3030" stroke-width="2"/>
+              <path d="M-12 -6 C-6 2 6 2 12 -6" fill="none" stroke="#4C3030" stroke-width="2"/>
             </g>
           </g>
           <!-- papoula principal -->
           <g class="balanca">
-            <path d="M230 560 C226 470 214 390 196 300 C188 260 184 236 186 210" fill="none" stroke="#2C3A24" stroke-width="4"/>
-            <path d="M208 470 C172 452 146 420 138 380 C176 392 202 424 208 470Z" fill="#2C3A24"/>
-            <path d="M212 430 C176 436 150 470 120 480" fill="none" stroke="#2C3A24" stroke-width="2"/>
-            <path d="M200 360 C236 340 258 308 262 270 C226 286 204 318 200 360Z" fill="#3B4C30"/>
-            <path d="M172 300 C150 294 134 278 128 256" fill="none" stroke="#56684A" stroke-width="2"/>
+            <path d="M230 560 C226 470 214 390 196 300 C188 260 184 236 186 210" fill="none" stroke="#3A2424" stroke-width="4"/>
+            <path d="M208 470 C172 452 146 420 138 380 C176 392 202 424 208 470Z" fill="#3A2424"/>
+            <path d="M212 430 C176 436 150 470 120 480" fill="none" stroke="#3A2424" stroke-width="2"/>
+            <path d="M200 360 C236 340 258 308 262 270 C226 286 204 318 200 360Z" fill="#4C3030"/>
+            <path d="M172 300 C150 294 134 278 128 256" fill="none" stroke="#684A4A" stroke-width="2"/>
             <g transform="translate(186 170)">
-              <path d="M0 0 C-70 -10 -96 -70 -60 -112 C-34 -140 -6 -120 0 -96Z" fill="#C4361F"/>
-              <path d="M0 0 C70 -10 96 -70 60 -112 C34 -140 6 -120 0 -96Z" fill="#A12A16"/>
-              <path d="M0 0 C-90 6 -110 52 -70 74 C-38 90 -10 60 0 30Z" fill="#A12A16"/>
-              <path d="M0 0 C90 6 110 52 70 74 C38 90 10 60 0 30Z" fill="#C4361F"/>
-              <path d="M-50 -60 C-30 -50 -14 -30 -6 -8 M50 -60 C30 -50 14 -30 6 -8 M-60 40 C-36 30 -18 18 -6 6 M60 40 C36 30 18 18 6 6" fill="none" stroke="#7E1E10" stroke-width="1.4" opacity=".55"/>
-              <circle r="20" fill="#2C3A24"/>
-              <g stroke="#F1DED6" stroke-width="1.6" opacity=".85"><path d="M-12 0H12M0 -12V12M-8 -8L8 8M8 -8L-8 8"/></g>
-              <g fill="#2C3A24"><circle cx="-28" cy="-18" r="3"/><circle cx="30" cy="-14" r="3"/><circle cx="-24" cy="24" r="3"/><circle cx="26" cy="26" r="3"/><circle cx="0" cy="-32" r="3"/><circle cx="2" cy="33" r="3"/></g>
+              <path d="M0 0 C-70 -10 -96 -70 -60 -112 C-34 -140 -6 -120 0 -96Z" fill="#816B5D"/>
+              <path d="M0 0 C70 -10 96 -70 60 -112 C34 -140 6 -120 0 -96Z" fill="#DCD3CD"/>
+              <path d="M0 0 C-90 6 -110 52 -70 74 C-38 90 -10 60 0 30Z" fill="#DCD3CD"/>
+              <path d="M0 0 C90 6 110 52 70 74 C38 90 10 60 0 30Z" fill="#816B5D"/>
+              <path d="M-50 -60 C-30 -50 -14 -30 -6 -8 M50 -60 C30 -50 14 -30 6 -8 M-60 40 C-36 30 -18 18 -6 6 M60 40 C36 30 18 18 6 6" fill="none" stroke="#746052" stroke-width="1.4" opacity=".55"/>
+              <circle r="20" fill="#3A2424"/>
+              <g stroke="#F0D7D7" stroke-width="1.6" opacity=".85"><path d="M-12 0H12M0 -12V12M-8 -8L8 8M8 -8L-8 8"/></g>
+              <g fill="#3A2424"><circle cx="-28" cy="-18" r="3"/><circle cx="30" cy="-14" r="3"/><circle cx="-24" cy="24" r="3"/><circle cx="26" cy="26" r="3"/><circle cx="0" cy="-32" r="3"/><circle cx="2" cy="33" r="3"/></g>
             </g>
           </g>
           <!-- botão de papoula -->
           <g class="balanca b2">
-            <path d="M120 560 C116 500 100 440 86 400" fill="none" stroke="#3B4C30" stroke-width="3"/>
-            <path d="M86 400 C66 392 60 364 76 346 C96 326 120 346 112 372 C108 386 98 396 86 400Z" fill="#56684A"/>
-            <path d="M84 352 C92 348 102 352 104 362" fill="none" stroke="#C4361F" stroke-width="5" stroke-linecap="round"/>
+            <path d="M120 560 C116 500 100 440 86 400" fill="none" stroke="#4C3030" stroke-width="3"/>
+            <path d="M86 400 C66 392 60 364 76 346 C96 326 120 346 112 372 C108 386 98 396 86 400Z" fill="#684A4A"/>
+            <path d="M84 352 C92 348 102 352 104 362" fill="none" stroke="#816B5D" stroke-width="5" stroke-linecap="round"/>
           </g>
         </svg>
         <p class="etiqueta-v">Uma empresa de empreendedoras</p>
@@ -316,7 +318,7 @@ footer a{color:var(--po)}
           <label class="peca">
             <input type="radio" name="peca" value="o vestido" checked>
             <span class="cartao">
-              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v10" stroke="#56684A" stroke-width="2"/><path d="M38 20 L60 14 L82 20" fill="none" stroke="#56684A" stroke-width="2"/><path d="M46 22 C50 34 70 34 74 22 L80 52 C78 58 76 62 76 66 L102 150 H18 L44 66 C44 62 42 58 40 52Z" fill="#2C3A24"/><path d="M44 66 H76" stroke="#E7CBC0" stroke-width="2"/><g fill="#E7CBC0"><circle cx="50" cy="96" r="3"/><circle cx="68" cy="110" r="3"/><circle cx="44" cy="128" r="3"/><circle cx="78" cy="134" r="3"/><circle cx="60" cy="82" r="3"/></g></svg>
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v10" stroke="#684A4A" stroke-width="2"/><path d="M38 20 L60 14 L82 20" fill="none" stroke="#684A4A" stroke-width="2"/><path d="M46 22 C50 34 70 34 74 22 L80 52 C78 58 76 62 76 66 L102 150 H18 L44 66 C44 62 42 58 40 52Z" fill="#3A2424"/><path d="M44 66 H76" stroke="#E7C0C0" stroke-width="2"/><g fill="#E7C0C0"><circle cx="50" cy="96" r="3"/><circle cx="68" cy="110" r="3"/><circle cx="44" cy="128" r="3"/><circle cx="78" cy="134" r="3"/><circle cx="60" cy="82" r="3"/></g></svg>
               <b>Vestido</b><span class="preco">R$ 00,00 · exemplo</span>
             </span>
             <span class="marcado" aria-hidden="true">✓</span>
@@ -324,7 +326,7 @@ footer a{color:var(--po)}
           <label class="peca">
             <input type="radio" name="peca" value="a blusa">
             <span class="cartao">
-              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 20 v10" stroke="#56684A" stroke-width="2"/><path d="M36 32 L60 26 L84 32" fill="none" stroke="#56684A" stroke-width="2"/><path d="M44 36 C50 48 70 48 76 36 L104 54 L94 76 L84 70 L86 128 H34 L36 70 L26 76 L16 54Z" fill="#C4361F"/><path d="M44 36 C50 48 70 48 76 36" fill="none" stroke="#7E1E10" stroke-width="2"/><path d="M60 46 V126" stroke="#7E1E10" stroke-width="1.5" stroke-dasharray="2 8"/></svg>
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 20 v10" stroke="#684A4A" stroke-width="2"/><path d="M36 32 L60 26 L84 32" fill="none" stroke="#684A4A" stroke-width="2"/><path d="M44 36 C50 48 70 48 76 36 L104 54 L94 76 L84 70 L86 128 H34 L36 70 L26 76 L16 54Z" fill="#816B5D"/><path d="M44 36 C50 48 70 48 76 36" fill="none" stroke="#746052" stroke-width="2"/><path d="M60 46 V126" stroke="#746052" stroke-width="1.5" stroke-dasharray="2 8"/></svg>
               <b>Blusa</b><span class="preco">R$ 00,00 · exemplo</span>
             </span>
             <span class="marcado" aria-hidden="true">✓</span>
@@ -332,7 +334,7 @@ footer a{color:var(--po)}
           <label class="peca">
             <input type="radio" name="peca" value="a calça">
             <span class="cartao">
-              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M34 14 H86" stroke="#56684A" stroke-width="2"/><path d="M36 18 H84 L92 150 H66 L60 64 L54 150 H28Z" fill="#56684A"/><path d="M36 30 H84" stroke="#F1DED6" stroke-width="2"/><path d="M60 30 V62" stroke="#2C3A24" stroke-width="1.5"/></svg>
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M34 14 H86" stroke="#684A4A" stroke-width="2"/><path d="M36 18 H84 L92 150 H66 L60 64 L54 150 H28Z" fill="#684A4A"/><path d="M36 30 H84" stroke="#F0D7D7" stroke-width="2"/><path d="M60 30 V62" stroke="#3A2424" stroke-width="1.5"/></svg>
               <b>Calça</b><span class="preco">R$ 00,00 · exemplo</span>
             </span>
             <span class="marcado" aria-hidden="true">✓</span>
@@ -340,7 +342,7 @@ footer a{color:var(--po)}
           <label class="peca">
             <input type="radio" name="peca" value="o conjunto">
             <span class="cartao">
-              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v8" stroke="#56684A" stroke-width="2"/><path d="M40 18 L60 12 L80 18" fill="none" stroke="#56684A" stroke-width="2"/><path d="M42 20 C48 30 72 30 78 20 L94 32 L86 46 L80 42 L80 70 H40 L40 42 L34 46 L26 32Z" fill="#A12A16"/><path d="M38 76 H82 L94 150 H26Z" fill="#A12A16"/><path d="M38 84 H82" stroke="#F1DED6" stroke-width="2"/><g fill="#F1DED6" opacity=".9"><circle cx="50" cy="104" r="4"/><circle cx="72" cy="122" r="4"/><circle cx="46" cy="136" r="4"/><circle cx="60" cy="50" r="4"/></g></svg>
+              <svg viewBox="0 0 120 160" aria-hidden="true"><path d="M60 8 v8" stroke="#684A4A" stroke-width="2"/><path d="M40 18 L60 12 L80 18" fill="none" stroke="#684A4A" stroke-width="2"/><path d="M42 20 C48 30 72 30 78 20 L94 32 L86 46 L80 42 L80 70 H40 L40 42 L34 46 L26 32Z" fill="#DCD3CD"/><path d="M38 76 H82 L94 150 H26Z" fill="#DCD3CD"/><path d="M38 84 H82" stroke="#F0D7D7" stroke-width="2"/><g fill="#F0D7D7" opacity=".9"><circle cx="50" cy="104" r="4"/><circle cx="72" cy="122" r="4"/><circle cx="46" cy="136" r="4"/><circle cx="60" cy="50" r="4"/></g></svg>
               <b>Conjunto</b><span class="preco">Sob consulta · exemplo</span>
             </span>
             <span class="marcado" aria-hidden="true">✓</span>
@@ -373,7 +375,7 @@ footer a{color:var(--po)}
   </section>
 
   <section id="separar" class="escuro" aria-labelledby="t-sep">
-    <svg class="ramo" viewBox="0 0 200 300" aria-hidden="true"><path d="M40 300 C60 200 110 120 180 20" fill="none" stroke="#F1DED6" stroke-width="3"/><g fill="#F1DED6"><path d="M70 220 C40 200 34 170 44 146 C68 166 74 194 70 220Z"/><path d="M92 170 C126 160 142 136 144 110 C112 118 96 142 92 170Z"/><path d="M118 124 C90 110 82 84 88 62 C112 78 120 102 118 124Z"/><path d="M146 80 C172 70 184 48 184 26 C158 36 148 58 146 80Z"/></g></svg>
+    <svg class="ramo" viewBox="0 0 200 300" aria-hidden="true"><path d="M40 300 C60 200 110 120 180 20" fill="none" stroke="#F0D7D7" stroke-width="3"/><g fill="#F0D7D7"><path d="M70 220 C40 200 34 170 44 146 C68 166 74 194 70 220Z"/><path d="M92 170 C126 160 142 136 144 110 C112 118 96 142 92 170Z"/><path d="M118 124 C90 110 82 84 88 62 C112 78 120 102 118 124Z"/><path d="M146 80 C172 70 184 48 184 26 C158 36 148 58 146 80Z"/></g></svg>
     <div class="wrap">
       <div class="cab surge">
         <div>
@@ -429,7 +431,7 @@ footer a{color:var(--po)}
             <a class="btn btn-linha" id="v-zap" href="https://wa.me/5531999301430?text=Ol%C3%A1%2C%20Loja%20Flowers!%20Estou%20indo%20at%C3%A9%20a%20loja.%20Voc%C3%AAs%20est%C3%A3o%20abertas%20agora%3F" target="_blank" rel="noopener">Avisar que estou indo</a>
           </div>
           <a class="insta" href="https://www.instagram.com/amoflowersx/" target="_blank" rel="noopener">
-            <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="10" fill="none" stroke="#2C3A24" stroke-width="2.4"/><circle cx="20" cy="20" r="8" fill="none" stroke="#2C3A24" stroke-width="2.4"/><circle cx="29.5" cy="10.5" r="2" fill="#C4361F"/></svg>
+            <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="10" fill="none" stroke="#3A2424" stroke-width="2.4"/><circle cx="20" cy="20" r="8" fill="none" stroke="#3A2424" stroke-width="2.4"/><circle cx="29.5" cy="10.5" r="2" fill="#816B5D"/></svg>
             <span><b>@amoflowersx</b><small>Veja as peças no Instagram da loja</small></span>
           </a>
           <p class="empreend">“Se identifica como uma empresa de empreendedoras.” <span style="font:500 13px Raleway;font-style:normal;color:var(--suave)">(perfil no Google)</span></p>
@@ -441,7 +443,7 @@ footer a{color:var(--po)}
 
 <footer>
   <div class="wrap">
-    <b>Loja Flowers Moda Feminina</b>
+    <img class="logo-rodape" src="logo.jpg" alt="" width="44" height="44" loading="lazy"><b>Loja Flowers Moda Feminina</b>
     R. Alcídes Pereira Cunha, 238 · Dom Bosco · Paraopeba/MG · 35774-000<br>
     Seg a sex 9h–18h · sáb 9h–14h · dom fechado · <a href="https://wa.me/5531999301430?text=Ol%C3%A1%2C%20Loja%20Flowers!" target="_blank" rel="noopener">(31) 99930-1430</a> · <a href="https://www.instagram.com/amoflowersx/" target="_blank" rel="noopener">Instagram</a>
   </div>
